@@ -10,7 +10,10 @@ Environment variables
   JOB_PROVIDER      "jooble" (default) or "jsearch"
   JOOBLE_API_KEY    required when JOB_PROVIDER=jooble
   RAPIDAPI_KEY      required when JOB_PROVIDER=jsearch
-  DEEPSEEK_API_KEY  required
+  LLM_API_KEY       key for any OpenAI-compatible AI service (falls back to DEEPSEEK_API_KEY).
+                    Leave empty to use only the free built-in rule-based rewrite.
+  LLM_BASE_URL      default https://api.deepseek.com
+  LLM_MODEL         default deepseek-chat
   MAX_NEW_PER_CITY  optional, max jobs to AI-rewrite per city per run (default 15)
 """
 from __future__ import annotations
@@ -203,11 +206,73 @@ Reply with ONE JSON object and nothing else, with exactly these keys:
 }}"""
 
 
-def make_client() -> OpenAI:
-    return OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url="https://api.deepseek.com")
+LLM_API_KEY = os.getenv("LLM_API_KEY") or os.getenv("DEEPSEEK_API_KEY") or ""
+LLM_BASE_URL = os.getenv("LLM_BASE_URL") or "https://api.deepseek.com"
+LLM_MODEL = os.getenv("LLM_MODEL") or "deepseek-chat"
+AI_DISABLED = not LLM_API_KEY  # flips to True if the AI service rejects us (no balance, bad key)
 
 
-def rewrite(client: OpenAI, raw: dict, city: str) -> dict | None:
+def make_client() -> OpenAI | None:
+    if not LLM_API_KEY:
+        log.warning("No LLM_API_KEY set: using the free rule-based rewrite only.")
+        return None
+    return OpenAI(api_key=LLM_API_KEY, base_url=LLM_BASE_URL)
+
+
+def extract_json(text: str) -> dict:
+    """Parse JSON even if the model wraps it in text or code fences."""
+    match = re.search(r"\{.*\}", text, re.S)
+    return json.loads(match.group(0) if match else text)
+
+
+def guess_type(hint: str, title: str, description: str) -> str:
+    blob = f"{hint} {title} {description[:300]}".lower()
+    if "intern" in blob:
+        return "Internship"
+    if "part-time" in blob or "part time" in blob or "parttime" in blob:
+        return "Part-time"
+    if "contract" in blob or "freelance" in blob:
+        return "Contract"
+    if "temporary" in blob or "temp " in blob or "seasonal" in blob:
+        return "Temporary"
+    if "full-time" in blob or "full time" in blob or "fulltime" in blob:
+        return "Full-time"
+    return "Other"
+
+
+def fallback_rewrite(raw: dict, city: str) -> dict:
+    """Free, no-AI rewrite: clean text, 2-sentence summary, requirement-like sentences."""
+    sentences = [x.strip() for x in re.split(r"(?<=[.!?])\s+", raw["description"]) if len(x.strip()) > 20]
+    summary = " ".join(sentences[:2])[:300].strip()
+    if not summary:
+        summary = f"{raw['title']} position at {raw['company']} in {city}. See the employer's site for full details."
+    keywords = re.compile(r"\b(experience|years|degree|skills?|knowledge|ability|proficien\w*|required|must|certif\w*|bachelor|licen[sc]e)\b", re.I)
+    reqs = [x[:140].rstrip(" .") for x in sentences if keywords.search(x)][:5]
+    for x in sentences[2:]:
+        if len(reqs) >= 3:
+            break
+        if x[:140].rstrip(" .") not in reqs:
+            reqs.append(x[:140].rstrip(" ."))
+    if not reqs:
+        reqs = ["See the full job details on the employer's official site"]
+    title = raw["title"].title() if raw["title"].isupper() else raw["title"]
+    return {
+        "id": raw["id"],
+        "title": title,
+        "company": raw["company"],
+        "city": city,
+        "job_type": guess_type(raw["type_hint"], raw["title"], raw["description"]),
+        "summary": summary,
+        "requirements": reqs,
+        "apply_url": raw["apply_url"],
+        "posted_at": iso(raw["posted_at"]),
+    }
+
+
+def rewrite(client: OpenAI | None, raw: dict, city: str) -> dict | None:
+    global AI_DISABLED
+    if AI_DISABLED or client is None:
+        return fallback_rewrite(raw, city)
     user_msg = (
         f"Job title: {raw['title']}\nCompany: {raw['company']}\nLocation: {city}\n"
         f"Employment type hint: {raw['type_hint'] or 'unknown'}\n"
@@ -216,14 +281,13 @@ def rewrite(client: OpenAI, raw: dict, city: str) -> dict | None:
     for attempt in range(3):
         try:
             resp = client.chat.completions.create(
-                model="deepseek-chat",
+                model=LLM_MODEL,
                 messages=[{"role": "system", "content": SYSTEM_PROMPT},
                           {"role": "user", "content": user_msg}],
-                response_format={"type": "json_object"},
                 temperature=0.3,
                 max_tokens=600,
             )
-            data = json.loads(resp.choices[0].message.content)
+            data = extract_json(resp.choices[0].message.content)
             reqs = [str(r).strip().lstrip("-•* ").strip() for r in data.get("requirements", []) if str(r).strip()]
             summary = str(data.get("summary", "")).strip()
             title = str(data.get("title", "")).strip() or raw["title"]
@@ -242,9 +306,13 @@ def rewrite(client: OpenAI, raw: dict, city: str) -> dict | None:
                 "posted_at": iso(raw["posted_at"]),
             }
         except Exception as exc:
+            if getattr(exc, "status_code", None) in (401, 402, 403):
+                log.error("AI service rejected the request (%s). Using the free rewrite for the rest of this run.", exc)
+                AI_DISABLED = True
+                break
             log.warning("Rewrite attempt %d failed for %s: %s", attempt + 1, raw["id"], exc)
-            time.sleep(2 * (attempt + 1))
-    return None
+            time.sleep(4 * (attempt + 1))  # also helps with free-tier rate limits
+    return fallback_rewrite(raw, city)
 
 
 # ───────────────────────── pipeline ────────────────────────
@@ -253,7 +321,7 @@ def is_fresh(job: dict) -> bool:
     return bool(dt) and dt >= NOW - timedelta(days=MAX_AGE_DAYS) and not str(job.get("id", "")).startswith("sample-")
 
 
-def process_city(city: str, client: OpenAI) -> tuple[list[dict], bool]:
+def process_city(city: str, client: OpenAI | None) -> tuple[list[dict], bool]:
     path = DATA_DIR / f"{slugify(city)}.json"
     stored = load_json(path, [])
     existing = [j for j in stored if is_fresh(j)]          # 14-day cleanup
