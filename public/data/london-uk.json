@@ -1,5 +1,1015 @@
 [
   {
+    "id": "gh-helsing-4981556101",
+    "title": "Simulation Engineer",
+    "company": "Helsing",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Who we are Helsing is a defence AI company. Our mission is to protect our democracies.",
+    "requirements": [
+      "We are looking for mission-driven people to join our European teams – and apply their skills to solve the most complex and impactful problem",
+      "We encourage you to apply even if you don't meet all the listed qualifications; ability and impact cannot be summarised in a few bullet poin",
+      "We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standa"
+    ],
+    "apply_url": "https://helsing.ai/jobs/4981556101?gh_jid=4981556101",
+    "posted_at": "2026-12-02T14:33:01Z"
+  },
+  {
+    "id": "gh-wppmedia-5414843008",
+    "title": "Associate Director, Analytics Modelling Services, UK",
+    "company": "WPP Media",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliv",
+    "requirements": [
+      "Key responsibilities are: Line-manage a team of 3-6 direct reports with responsibility for their growth and development through regular feed",
+      "WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at sc",
+      "Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5414843008",
+    "posted_at": "2026-12-02T14:29:59Z"
+  },
+  {
+    "id": "gh-globalwebindex-8886402002",
+    "title": "Senior Data Journalist",
+    "company": "GWI",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Every business is using AI. The ones that get it right start with real people.",
+    "requirements": [
+      "You’ll need to be able to demonstrate the core skills this role requires",
+      "Here’s what the team will be looking for in you: Expert analysis and storytelling skills, with the ability to turn data into insights that d",
+      "Adaptability to engage diverse audiences—from research specialists to commercial leaders—always bringing the room with you Experience in PR",
+      "Strong presentation and writing skills, with the confidence to deliver hour-long sessions,co-present, and field challenging questions on the",
+      "Deep experience with quantitative research methods and mastery of GWI’s data and software"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8886402002",
+    "posted_at": "2026-12-02T14:25:50Z"
+  },
+  {
+    "id": "gh-deliveroo-8367228",
+    "title": "Senior Data Science Manager",
+    "company": "Deliveroo",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt.",
+    "requirements": [
+      "Data Science helps us understand those relationships, test new approaches and balance delivery reliability, rider experience and sustainable",
+      "Experience setting analytical strategy and allocating people and effort across competing priorities, with clear evidence of product, operati",
+      "The ability to reason about interconnected systems and trade-offs, including how an intervention in one part of a marketplace can affect out",
+      "Experience influencing senior cross-functional leaders, aligning teams around shared goals and turning complex evidence into clear, actionab",
+      "Experience developing other people managers would be particularly valuable"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8367228",
+    "posted_at": "2026-12-02T14:25:48Z"
+  },
+  {
+    "id": "gh-globalwebindex-8925238002",
+    "title": "Account Director - Enterprise Tech & Media",
+    "company": "GWI",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Every business is using AI. The ones that get it right start with real people.",
+    "requirements": [
+      "Help to drive and execute the expansion strategy and grow assigned portfolio year-on-year; including building client mappings and ability to",
+      "You’ll need to be able to demonstrate the core skills this role requires",
+      "Proven Account Management experience working with top tier clients in the media, platform, advertising or research industry",
+      "Knowledge/network of clients of the media/advertising industry",
+      "Detailed understanding of the SaaS revenue model and how to identify growth potentials Great knowledge in consumer research and how current"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8925238002",
+    "posted_at": "2026-12-02T14:23:07Z"
+  },
+  {
+    "id": "gh-deliveroo-8276259",
+    "title": "Senior Software Engineer (Backend)- Merchants",
+    "company": "Deliveroo",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt.",
+    "requirements": [
+      "Backend Expertise: Significant experience building web-based applications (we use Go, Ruby/Rails, Python, Scala, and Rust)",
+      "Data Proficiency: Practical experience with relational databases (PostgreSQL, MySQL) and \"NoSQL\" backends like Redis, DynamoDB, or ElasticSe",
+      "Systems at Scale: Proven ability to manage web architecture at scale (handling 20krpm and above)",
+      "Technical Leadership: Experience breaking down large pieces of work and guiding implementation choices for a team of engineers",
+      "We aim to create a fair process that lets your skills shine—our interview typically includes 3-4 stages"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8276259",
+    "posted_at": "2026-12-02T14:22:53Z"
+  },
+  {
+    "id": "gh-towerresearchcapital-7979738",
+    "title": "Software Engineer, C++",
+    "company": "Tower Research Capital",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams.",
+    "requirements": [
+      "Responsibilities Designing and implementing a high-frequency trading platform for cryptocurrency markets, which includes collecting quotes a",
+      "Experience in financial and crypto markets is a plus, but not required",
+      "We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities"
+    ],
+    "apply_url": "https://www.tower-research.com/open-positions/?gh_jid=7979738",
+    "posted_at": "2026-12-02T14:21:29Z"
+  },
+  {
+    "id": "gh-geotab-5473006008",
+    "title": "Partner Account Manager UK&I",
+    "company": "Geotab",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is advan",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of divers",
+      "To be successful in this role you will be a diplomatic, customer-obsessed self-starter with strong communication, presentation, negotiation,",
+      "Assist with RFPs/RFIs, serve as an intermediary between Partners and Geotab’s internal RFX team as required",
+      "Liaise with internal teams to share knowledge, insight and understanding from Partner networks about Partner and end customer satisfaction",
+      "Maintain current knowledge of all Geotab solutions, technology platforms, competitors and industry trends that impact the Partner network"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5473006008",
+    "posted_at": "2026-12-02T14:18:17Z"
+  },
+  {
+    "id": "gh-geotab-5460005008",
+    "title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
+    "company": "Geotab",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is advan",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of divers",
+      "To be successful in this role you will be a self-starter, resourceful, empathetic listener, and a strong team player with well-defined diplo",
+      "In addition, the successful candidate will have strong analytical and problem-solving skills, an entrepreneurial mindset, strategic thinking",
+      "What you'll bring to this role: 5 - 8 years of required experience in product management and/or customer discovery",
+      "Bachelor’s degree or Post-Secondary Diploma/Degree (or equivalent work experience), with specialization in Engineering, Business, Computer S"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5460005008",
+    "posted_at": "2026-12-02T14:18:17Z"
+  },
+  {
+    "id": "gh-geotab-5376456008",
+    "title": "Solutions Engineering",
+    "company": "Geotab",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is advan",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of divers",
+      "In addition, the successful candidate will have solid business acumen, the ability to manage multiple priorities simultaneously, and a genui",
+      "How you'll make an impact: Develop and maintain comprehensive knowledge of the Geotab ecosystem, serving as a Subject Matter Expert (SME) to",
+      "enabling an enriching customer engagement experience",
+      "What you'll bring to this role: Bachelor's degree in Engineering, Computer Science, Information Technology, or a related field; equivalent c"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5376456008",
+    "posted_at": "2026-12-02T14:18:17Z"
+  },
+  {
+    "id": "gh-capco-8336312",
+    "title": "Principal DevOps Engineer - Azure",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal DevOps Engineer – Azure Location: London | Practice Area: Technology & Engineering | Type: Permanent Build the platforms that power secure, intelligent and scalable enterprise engineering. The Role We’re looking for a Principal DevOps Engineer with deep Azure expertise to design, build and",
+    "requirements": [
+      "Enable engineering teams and champion responsible innovation, developing reusable platform services, supporting onboarding and knowledge tra",
+      "What We’re Looking For Proven principal-level engineering capability, with experience designing, building and operating complex enterprise s",
+      "Strong architectural and engineering judgement, with the ability to evaluate technical trade-offs, challenge proposed solutions constructive",
+      "A security-first engineering mindset, with experience integrating governance, risk management, automated quality controls and compliance con",
+      "Demonstrated enterprise modernisation experience, including integrating complex technology environments, resolving implementation challenges"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8336312",
+    "posted_at": "2026-12-02T14:14:06Z"
+  },
+  {
+    "id": "gh-capco-7658016",
+    "title": "Management Consultant – Commercial & Specialty Insurance",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Management Consultant – Commercial & Specialty Insurance Location: London (Hybrid) | Practice Area: Insurance | Type: Permanent Shape the future of Commercial & Specialty Insurance by delivering strategic, technology-enabled transformation and measurable business outcomes. The Role Capco is seeking",
+    "requirements": [
+      "What We’re Looking For Strong experience within Commercial or Specialty Insurance, including London Market or broader corporate insurance en",
+      "Knowledge of Specialty insurance lines, including Property, Liability, Marine or Energy, and the operational processes supporting underwriti",
+      "Demonstrable experience delivering business-led or technology-enabled transformation programmes, including business analysis, operating mode",
+      "Strong commercial awareness and stakeholder management capability, with the ability to bridge business and technology teams, navigate comple",
+      "Excellent communication, facilitation and structured problem-solving skills, combined with a proactive, outcomes-focused approach to consult"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7658016",
+    "posted_at": "2026-12-02T14:14:03Z"
+  },
+  {
+    "id": "gh-capco-8416644",
+    "title": "Managing Principal (Director) - Finance Transformation",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Managing Principal – Finance Transformation Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Empower financial leadership through strategic transformation The Role Capco is seeking an experienced Managing Principal to lead our Finance Transform",
+    "requirements": [
+      "What We’re Looking For Experience leading complex finance transformation initiatives within consulting or financial services, with responsib",
+      "Commercial awareness, with experience in business development, client relationship management and identifying opportunities for sustainable",
+      "Ability to guide multidisciplinary teams and foster collaborative working environments, including supporting the adoption of AI-enabled ways",
+      "Effective communication and stakeholder management skills, with experience engaging executive stakeholders and an understanding of responsib",
+      "Experience leading regulatory change initiatives involving Basel, IFRS, PRA, Solvency II or EBA requirements"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416644",
+    "posted_at": "2026-12-02T14:14:02Z"
+  },
+  {
+    "id": "gh-capco-8416704",
+    "title": "Principal Consultant (Senior Manager) - Operational Resilience & Cyber",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal Consultant (Senior Manager) – Operational Resilience & Cyber Risk Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Build resilience where it matters most across cyber, technology, and third-party risk The Role Capco is seeking experie",
+    "requirements": [
+      "What We’re Looking For Experience delivering operational resilience, cyber risk and third-party risk transformation within financial service",
+      "Experience leading transformation programmes, including scenario testing, IBS/ITOL calibration, control remediation and operating model tran",
+      "Experience with, or an interest in, using approved AI tools, automation and advanced analytics to enhance resilience, risk management and pr",
+      "Effective communication, leadership and stakeholder management skills, with the ability to engage senior stakeholders across business and te",
+      "Bonus Points For Experience leading enterprise-wide operational resilience or cyber transformation programmes"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416704",
+    "posted_at": "2026-12-02T14:14:01Z"
+  },
+  {
+    "id": "gh-capco-8399595",
+    "title": "Lead Solution & Enterprise Architect",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Lead Solution & Enterprise Architect Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Shape complex technology solutions and help redefine the future of financial services. The Role Lead the design of complex, resilient technology solutions that help financial se",
+    "requirements": [
+      "What We're Looking For Proven experience leading complex solution architecture initiatives, translating business and technology requirements",
+      "Strong architectural judgement, with the ability to evaluate options, challenge assumptions constructively and balance delivery priorities w",
+      "Ability to build trusted relationships with senior stakeholders, communicate complex technical concepts clearly and influence decisions acro",
+      "Experience guiding multidisciplinary technical teams, encouraging engineering excellence, collaboration, knowledge sharing and effective pro",
+      "Commercial awareness and a client-focused mindset, with the ability to understand business objectives, identify opportunities for improvemen"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8399595",
+    "posted_at": "2026-12-02T14:13:58Z"
+  },
+  {
+    "id": "gh-capco-8416719",
+    "title": "Trade & Transaction Reporting Business Analyst / Project Manager",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Trade & Transaction Reporting – Business Analyst / Project Manager Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Drive regulatory clarity and control across global reporting regimes The Role Capco is seeking Business Analysts and Project Man",
+    "requirements": [
+      "What We’re Looking For Experience delivering trade or transaction reporting change programmes as a Business Analyst or Project Manager withi",
+      "Practical knowledge of one or more regulatory reporting regimes, including EMIR Refit, MiFIR, SFTR, CFTC, HKMA or MAS",
+      "Experience defining business requirements, functional specifications, user stories, use cases, testing and implementation plans",
+      "Effective analytical, communication and stakeholder management skills, with an interest in using approved AI tools to enhance analysis, prod",
+      "Bonus Points For Experience delivering EMIR Refit, MiFIR or other global regulatory reporting implementations"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416719",
+    "posted_at": "2026-12-02T14:13:58Z"
+  },
+  {
+    "id": "gh-capco-7838505",
+    "title": "Senior AI Product Manager - Product & Experience",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior AI Product Manager – Product & Experience Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Shape meaningful products that improve customer outcomes across financial services and energy. The Role As a Senior AI Product Manager within Capco’s Product & Experienc",
+    "requirements": [
+      "Senior AI Product Manager – Product & Experience Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Shape mea",
+      "The Role As a Senior AI Product Manager within Capco’s Product & Experience practice, you’ll define, build and scale AI-enabled products and",
+      "What We’re Looking For Experience developing and delivering digital products or portfolios across B2B, B2C or B2B2C environments within fina",
+      "Deep knowledge of retail or commercial banking, wealth or asset management, capital markets, investment banking, insurance or energy",
+      "Proven experience building or scaling AI, data or platform-enabled products, including GenAI, LLM or agentic AI applications"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7838505",
+    "posted_at": "2026-12-02T14:13:57Z"
+  },
+  {
+    "id": "gh-capco-7593670",
+    "title": "Management Consultant: Data Analytics Lead – Managing Principal (Director)",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Management Consultant: Data Analytics Lead – Managing Principal (Director) Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Lead the Strategy. Shape the Future of Data & AI.",
+    "requirements": [
+      "You'll combine strategic leadership, commercial expertise and deep data knowledge to strengthen client relationships, develop new business o",
+      "What We're Looking For 8+ years' consulting experience, currently operating at Senior Management, Director or Managing Principal level",
+      "Proven experience leading large-scale transformation programmes and delivering measurable client outcomes",
+      "Strong commercial leadership, with experience winning engagements and building senior client relationships and partnerships",
+      "Experience leading multidisciplinary teams, developing talent and driving complex Financial Services transformation"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7593670",
+    "posted_at": "2026-12-02T14:13:54Z"
+  },
+  {
+    "id": "gh-capco-7988554",
+    "title": "AI Business Consultant / Senior Consultant -Wealth & Asset Management",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "AI Business Consultant / Senior Consultant Location: London (Hybrid) | Practice Area: Business Consulting | Type: Permanent Help financial services organisations turn AI ambition into practical, measurable business transformation. The Role Join Capco's Business Consulting practice and help leading f",
+    "requirements": [
+      "Encourage responsible experimentation, constructive challenge and knowledge sharing while helping teams build the capabilities needed for su",
+      "What We're Looking For Financial services experience: Experience working within financial services environments, with subject matter experti",
+      "AI knowledge and practical application: Strong understanding of AI tools and the wider AI/ML ecosystem, including GPT, Copilot, generative A",
+      "Transformation and delivery experience: Experience supporting business transformation programmes, product delivery or process improvement in",
+      "Stakeholder engagement and commercial judgement: Ability to build trusted relationships across business and technology teams, communicate co"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7988554",
+    "posted_at": "2026-12-02T14:13:52Z"
+  },
+  {
+    "id": "gh-capco-8416623",
+    "title": "Management Consultant - Non-Financial / Operational Risk",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Non-Financial Risk (Enterprise Risk) Consultant – All Levels Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Drive impactful change across enterprise risk, market abuse, and surveillance frameworks The Role Capco is looking for Management Cons",
+    "requirements": [
+      "What We’re Looking For Experience in enterprise or operational risk, ideally within financial services",
+      "Experience documenting end-to-end processes, identifying risk and control gaps, and an interest in using approved AI tools to support analys",
+      "Effective communication and stakeholder management skills, with the ability to explain complex concepts clearly across business and technolo",
+      "Bonus Points For Experience in control testing, risk assurance or remediation",
+      "Experience applying AI-enabled analytics, automation or model optimisation within enterprise risk or surveillance environments, including aw"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416623",
+    "posted_at": "2026-12-02T14:13:52Z"
+  },
+  {
+    "id": "gh-capco-7362526",
+    "title": "Data Science Manager",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Data Science Manager Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Shape intelligent solutions. Drive data innovation.",
+    "requirements": [
+      "What We’re Looking For Proven experience leading data science or AI projects from concept through to production",
+      "Strong technical judgement, with the ability to evaluate solution quality, scalability and delivery risks",
+      "Excellent communication and stakeholder management skills, with the confidence to influence and constructively challenge senior stakeholders",
+      "Strong leadership and problem-solving skills, with experience guiding multidisciplinary teams and balancing technical and commercial priorit",
+      "Strong knowledge of Python and core machine learning libraries, including spaCy, NumPy, SciPy and Transformers"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7362526",
+    "posted_at": "2026-12-02T14:13:49Z"
+  },
+  {
+    "id": "gh-capco-8258685",
+    "title": "Knowledge Graph & Semantics Consultant",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Knowledge Graph & Semantics Consultant Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Connect Complex Data. Shape the Future of Intelligent Data Solutions.",
+    "requirements": [
+      "Knowledge Graph & Semantics Consultant Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Connect Complex Data",
+      "The Role We're looking for a Knowledge Graph & Semantics Consultant to join Capco's Data & Analytics practice, helping leading financial ins",
+      "You'll combine technical expertise in knowledge graphs, semantic technologies and data management to design innovative solutions that improv",
+      "You'll take ownership of technical solutions, challenge assumptions and help clients transform fragmented information into connected, meanin",
+      "What You'll Do Design and implement knowledge graph and semantic solutions, connecting structured and unstructured data"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8258685",
+    "posted_at": "2026-12-02T14:13:49Z"
+  },
+  {
+    "id": "gh-capco-8416699",
+    "title": "Principal Consultant (Senior Manager) - Finance Transformation",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal Consultant – Finance Transformation Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Empower finance leadership through strategic transformation The Role Capco is looking for Principal Consultants to join our growing Finance Transform",
+    "requirements": [
+      "What We’re Looking For Experience delivering finance transformation programmes within financial services or management consulting",
+      "Experience with finance technology implementations, including ERP platforms, subledgers, automation and optimisation solutions",
+      "Analytical and problem-solving skills, with an interest in using approved AI tools to enhance analysis, productivity and decision-making whi",
+      "Effective stakeholder management and communication skills, with the ability to engage audiences from project teams through to CFOs and execu",
+      "Experience delivering finance transformation programmes involving RPA, cloud technologies or AI-enabled solutions, including Generative AI,"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416699",
+    "posted_at": "2026-12-02T14:13:48Z"
+  },
+  {
+    "id": "gh-capco-8416635",
+    "title": "Management Consultant - Operational Resilience & Cyber",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Location: London (Hybrid) | Practice Area: Financial Crime, Risk, Regulation & Finance Transformation | Type: Permanent Transform third-party risk management, strengthen incident response and build resilient operating models that help financial institutions anticipate, manage and respond to disrupti",
+    "requirements": [
+      "What We’re Looking For Experience delivering transformation programmes across third-party risk management, operational risk, incident respon",
+      "Proven experience designing, developing and implementing target operating models, governance frameworks, processes and capabilities to asses",
+      "Practical experience developing and performing third-party risk assessments, including supplier due diligence, risk identification, assessme",
+      "Experience designing or enhancing third-party incident response and crisis management capabilities, including incident escalation, response",
+      "Ability to translate business and regulatory requirements into practical transformation solutions, working collaboratively with risk, procur"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416635",
+    "posted_at": "2026-12-02T14:13:47Z"
+  },
+  {
+    "id": "gh-capco-8416581",
+    "title": "Management Consultant - AML Investigations, Sanctions & Fraud",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Management Consultant – AML Investigations, Sanctions & Fraud Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Transform the future of financial crime risk with Capco The Role Capco is seeking experienced Consultants and Senior Consultants to j",
+    "requirements": [
+      "What We’re Looking For Experience delivering financial crime transformation within financial services",
+      "Analytical, stakeholder management and communication skills, with an interest in using approved AI tools to enhance analysis, productivity a",
+      "Bonus Points For Programme or Project Management or Business Analysis experience within financial crime transformation",
+      "Experience designing and implementing target operating models and financial crime control frameworks",
+      "Experience delivering automation, AI-enabled analytics or advanced technology solutions within AML, sanctions or fraud, including awareness"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416581",
+    "posted_at": "2026-12-02T14:13:46Z"
+  },
+  {
+    "id": "gh-capco-7657691",
+    "title": "Project Manager – Wealth & Asset Management",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Project Manager – Wealth & Asset Management Location: London | Practice Area: Wealth & Asset Management | Type: Permanent Lead complex Wealth & Asset Management transformation across the Front, Middle and Back Office, driving operational excellence and successful post-integration outcomes. The Role",
+    "requirements": [
+      "Combining strong project management expertise with deep WAM industry knowledge, you'll take ownership of delivery plans, governance, risks,",
+      "What We're Looking For Wealth & Asset Management transformation experience: Demonstrable experience delivering complex transformation progra",
+      "Strong WAM operating model knowledge: A strong understanding of the Wealth & Asset Management operating environment, including the processes",
+      "Ability to apply this knowledge to complex business and technology transformation",
+      "Operational Excellence and Post-Integration delivery: Experience delivering Operational Excellence, Post-Integration, operating model or lar"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7657691",
+    "posted_at": "2026-12-02T14:13:44Z"
+  },
+  {
+    "id": "gh-capco-8416651",
+    "title": "Managing Principal (Director) - Financial Crime Transformation - AML Investigations, Sanctions & Fraud",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Managing Principal / Director – Financial Crime Transformation (AML, Sanctions & Fraud) Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Shape the future of financial crime transformation across global financial services The Role Capco is growi",
+    "requirements": [
+      "This role is suited to an individual with extensive domain expertise and experience delivering large-scale transformation programmes",
+      "What We’re Looking For Extensive experience in AML, sanctions compliance, fraud prevention and wider financial crime transformation within f",
+      "Experience leading large-scale transformation programmes within consulting or financial institutions, with responsibility for strategic deli",
+      "Knowledge of financial crime technology, automation and AI-enabled solutions, with an understanding of responsible AI governance, human over",
+      "Experience engaging executive stakeholders, developing client relationships and guiding multidisciplinary teams to deliver strategic transfo"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416651",
+    "posted_at": "2026-12-02T14:13:39Z"
+  },
+  {
+    "id": "gh-capco-7588659",
+    "title": "Principal Azure Data Engineer (Databricks)",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal Azure Data Engineer (Databricks) Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Build enterprise-grade Azure and Databricks data platforms that transform how financial services organisations manage and use data. The Role As a Principal Azure Data Engi",
+    "requirements": [
+      "Mentor engineering teams, develop internal capability and build a culture of engineering excellence through technical leadership, constructi",
+      "What We're Looking For Principal-level engineering leadership, with the ability to own complex architectural decisions, provide technical di",
+      "Sound architectural and engineering judgement, with the ability to evaluate competing technical approaches and balance performance, security",
+      "Excellent stakeholder engagement and communication skills, with the ability to explain complex technical decisions, build trusted client rel",
+      "Technical Skills & Experience Strong hands-on experience with at least one OOP language, such as Python, Java or Scala"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7588659",
+    "posted_at": "2026-12-02T14:13:38Z"
+  },
+  {
+    "id": "gh-capco-7588658",
+    "title": "Senior Azure Data Engineer (Databricks)",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Azure Data Engineer (Databricks) Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Build scalable Azure and Databricks data platforms that transform how financial services organisations use data. The Role As a Senior Azure Data Engineer (Databricks) at Capc",
+    "requirements": [
+      "Champion clean code, data lifecycle optimisation and engineering best practices, supporting colleagues through knowledge sharing, constructi",
+      "What We're Looking For Strong hands-on engineering capability, with experience taking ownership of complex technical deliverables and buildi",
+      "Sound technical judgement and problem-solving skills, with the ability to assess engineering trade-offs, identify delivery risks and balance",
+      "Strong communication and stakeholder engagement skills, with the ability to translate business requirements into practical technical solutio",
+      "Technical Skills & Experience Strong hands-on experience with at least one OOP language such as Python, Scala or Java"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7588658",
+    "posted_at": "2026-12-02T14:13:38Z"
+  },
+  {
+    "id": "gh-capco-7588474",
+    "title": "Principal Data Engineer - AWS",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal Data Engineer – AWS Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Build resilient AWS data platforms that turn complex financial services data into trusted, actionable insight. The Role We're looking for a Principal Data Engineer with AWS expertise t",
+    "requirements": [
+      "Mentor engineers, share technical expertise and establish a culture of engineering excellence through constructive technical challenge, know",
+      "What We're Looking For Principal-level engineering judgement, with the ability to take ownership of complex technical challenges, assess com",
+      "Experience delivering scalable cloud solutions, with a strong understanding of engineering quality, operational resilience and the importanc",
+      "Excellent stakeholder communication skills, with the ability to translate business requirements into practical technical solutions, explain",
+      "Technical Skills & Experience Strong proficiency in at least one OOP language such as Python, Scala, or Java"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7588474",
+    "posted_at": "2026-12-02T14:13:37Z"
+  },
+  {
+    "id": "gh-capco-7588472",
+    "title": "Senior Data Engineer - AWS",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Data Engineer – AWS Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Build secure, scalable AWS data platforms that power the future of financial services. The Role We're looking for a Senior Data Engineer with AWS expertise to join our growing team of eng",
+    "requirements": [
+      "Mentor junior engineers, contribute to knowledge sharing and promote engineering excellence through constructive code reviews, technical col",
+      "What We're Looking For Strong hands-on engineering capability, with experience delivering scalable cloud-based data solutions and taking own",
+      "Sound technical judgement, with the ability to evaluate engineering trade-offs, solve problems systematically and make practical decisions t",
+      "Strong communication and collaboration skills, with the ability to work effectively across multidisciplinary teams and client environments,",
+      "Technical Skills & Experience Strong proficiency in at least one OOP language such as Python, Scala, or Java"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7588472",
+    "posted_at": "2026-12-02T14:13:37Z"
+  },
+  {
+    "id": "gh-capco-8416615",
+    "title": "Management Consultant - Financial Risk",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Financial Risk Transformation Consultant / Senior Consultant Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Lead meaningful risk transformation at the heart of financial services The Role Capco is seeking Financial Risk Consultants and Senior",
+    "requirements": [
+      "What We’re Looking For Experience delivering risk and regulatory change initiatives within financial services",
+      "Knowledge of Basel, IFRS 9, BCBS 239 and wider prudential regulatory frameworks across credit, market, liquidity and capital risk",
+      "Practical experience in risk assessments, target operating model design and control implementation",
+      "Analytical and problem-solving skills, with an interest in using approved AI tools to enhance analysis, productivity and decision-making",
+      "Effective communication and stakeholder management skills, alongside curiosity about AI-enabled ways of working and a commitment to responsi"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416615",
+    "posted_at": "2026-12-02T14:13:36Z"
+  },
+  {
+    "id": "gh-capco-7858447",
+    "title": "Avaloq Business Analyst / Project Manager",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Avaloq Consultant / Management Consultant Location: London (Hybrid) | Practice Area: Wealth & Asset Management | Type: Permanent Drive transformation across core banking and wealth management platforms using Avaloq. The Role Join Capco's growing Wealth & Asset Management practice and help leading fi",
+    "requirements": [
+      "Experience working with the Avaloq Core Platform is essential for this role",
+      "What We're Looking For Essential Avaloq Core Platform experience: Proven experience working with the Avaloq Core Platform in a business, fun",
+      "Practical Avaloq delivery experience: Experience in at least one of Avaloq configuration, parameterisation, integration, data migration or p",
+      "Ability to apply this experience to complex platform change initiatives and contribute to successful delivery outcomes",
+      "Banking and wealth management knowledge: Strong understanding of private banking, wealth management or core banking operations, including th"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7858447",
+    "posted_at": "2026-12-02T14:13:35Z"
+  },
+  {
+    "id": "gh-capco-8035902",
+    "title": "AI Strategy & Transformation – Managing Principal",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "AI Strategy & Transformation – Managing Principal Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Shape Enterprise AI Strategy and Turn Ambition into Measurable Business Value The Role We're looking for an experienced Managing Principal to join Capco's AI Strategy & Tra",
+    "requirements": [
+      "What We're Looking For Extensive consulting or advisory experience delivering AI, digital or enterprise transformation within Financial Serv",
+      "Proven ability to advise C-suite stakeholders and lead complex transformation programmes from strategy through implementation",
+      "Commercial experience developing client relationships, winning engagements and leading multidisciplinary teams",
+      "Excellent communication, facilitation and stakeholder management skills, with the ability to simplify complexity and influence senior execut",
+      "Experience delivering AI, digital or enterprise transformation within Financial Services"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8035902",
+    "posted_at": "2026-12-02T14:13:34Z"
+  },
+  {
+    "id": "gh-capco-7826048",
+    "title": "Principal Consultant (Senior Manager) - Non-Financial / Operational Risk",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal Consultant – Non-Financial Risk (Enterprise Risk) Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Lead enterprise-wide risk transformation and shape the future of non-financial risk The Role Capco is seeking experienced Principal Con",
+    "requirements": [
+      "What We're Looking For Extensive experience delivering enterprise or operational risk transformation within financial services or management",
+      "Strong knowledge of market abuse regulation, trade surveillance frameworks, operational risk, and wider financial crime risk management",
+      "Experience working with AI, machine learning, or advanced analytics within risk or surveillance environments, including model optimisation a",
+      "Proven ability to lead complex transformation programmes and influence senior stakeholders across business, technology, compliance, and risk",
+      "Excellent communication, leadership, and stakeholder management skills, with the ability to translate complex risk challenges into practical"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7826048",
+    "posted_at": "2026-12-02T14:13:34Z"
+  },
+  {
+    "id": "gh-capco-8399819",
+    "title": "Senior Security Architect",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Security Architect Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Design security that works in the real world. Shape resilient systems, solve complex engineering challenges and help clients deliver secure change with confidence.",
+    "requirements": [
+      "What We're Looking For Experience delivering security architecture in complex environments: A track record of designing and supporting chang",
+      "Strong practical engineering credibility: A hands-on background and the confidence to investigate technical issues, validate designs, experi",
+      "Sound architectural judgement: The ability to evaluate security risks, challenge assumptions and make proportionate decisions that balance p",
+      "Clear communication and collaboration: The ability to work effectively with engineering specialists, client stakeholders and multidisciplina",
+      "Technical Skills & Experience Proven security architecture experience across complex cloud, on-premises and hybrid environments, spanning ap"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8399819",
+    "posted_at": "2026-12-02T14:13:34Z"
+  },
+  {
+    "id": "gh-capco-7581025",
+    "title": "Applied AI & Analytics - Principal Consultant",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Applied AI & Analytics – Principal Consultant Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Lead AI-Driven Analytics and Deliver Measurable Business Impact Across Financial Services The Role We're looking for an experienced Principal Consultant to join Capco's Data &",
+    "requirements": [
+      "What We're Looking For Proven experience leading AI-driven data and analytics programmes within consulting or complex enterprise environment",
+      "Strong technical judgement, with the ability to challenge design decisions and deliver scalable, production-ready solutions",
+      "Ability to translate complex AI and analytics capabilities into measurable business value for senior stakeholders",
+      "Experience leading multiple workstreams, balancing delivery priorities, technical risks and client expectations",
+      "Excellent communication, stakeholder management and leadership skills, with a focus on developing high-performing teams"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7581025",
+    "posted_at": "2026-12-02T14:13:33Z"
+  },
+  {
+    "id": "gh-capco-7758001",
+    "title": "Business Analyst - Commercial and Specialty Insurance",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Business Analyst – Commercial and Specialty Insurance Location: London (Hybrid) | Practice Area: Insurance | Type: Permanent Shape the future of Commercial & Specialty Insurance through business-led transformation, technology innovation and meaningful client outcomes. The Role Capco is seeking a Bus",
+    "requirements": [
+      "What We’re Looking For Strong experience as a Business Analyst within Commercial or Specialty Insurance, including London Market or corporat",
+      "Knowledge of Specialty insurance lines, including Property, Liability, Marine or Energy, and the business processes supporting underwriting,",
+      "Proven experience in requirements gathering, process modelling and supporting business or technology transformation initiatives, with the ab",
+      "Strong commercial awareness, analytical judgement and stakeholder management skills, with the confidence to challenge assumptions constructi",
+      "Bonus Points For Experience with insurance platforms such as Guidewire, Sequel or legacy policy and claims systems"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7758001",
+    "posted_at": "2026-12-02T14:13:33Z"
+  },
+  {
+    "id": "gh-capco-8416668",
+    "title": "Managing Principal (Director) - Operational Resilience & Cyber",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Managing Principal – Third-Party Risk Management & Operational Resilience Transformation Location: London (Hybrid) | Practice Area: Financial Crime, Risk, Regulation, & Financial Crime | Type: Permanent Shape the future of third-party risk management, lead complex transformation programmes and help",
+    "requirements": [
+      "A key focus will be helping clients strengthen their ability to prepare for, manage and respond to third-party incidents and crises",
+      "What We’re Looking For Significant experience leading complex transformation programmes across third-party risk management, operational risk",
+      "Extensive experience designing and implementing TPRM target operating models, governance frameworks, risk management processes and organisat",
+      "In-depth experience developing and enhancing third-party risk assessment frameworks, including risk methodologies, supplier due diligence, r",
+      "Experience shaping and delivering third-party incident response and crisis management capabilities, including crisis governance, escalation"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416668",
+    "posted_at": "2026-12-02T14:13:31Z"
+  },
+  {
+    "id": "gh-capco-7570817",
+    "title": "Senior Data Architect",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Data Architect Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Design Scalable Data Architectures. Drive Cloud Transformation.",
+    "requirements": [
+      "Practical Snowflake experience is a strong advantage, particularly in data platform architecture, dimensional / data modelling, ELT pipeline",
+      "What We're Looking For Proven experience delivering complex data architecture and cloud transformation initiatives",
+      "Strong architectural judgement, with the ability to challenge designs and balance scalability, security and cost",
+      "Experience leading technical decisions and delivering reliable, maintainable solutions across complex environments",
+      "Ability to translate business requirements into practical architecture designs and measurable outcomes"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7570817",
+    "posted_at": "2026-12-02T14:13:30Z"
+  },
+  {
+    "id": "gh-capco-7637843",
+    "title": "Senior Data Architect - Wealth & Asset Management.",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Data Architect – Wealth & Asset Management Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Design Scalable Data Architectures. Drive Cloud Transformation.",
+    "requirements": [
+      "You'll combine deep technical expertise with industry knowledge to design scalable, secure and future-ready data platforms",
+      "What We're Looking For Proven experience delivering complex data architecture and cloud transformation initiatives within Wealth & Asset Man",
+      "Strong architectural judgement, with the ability to challenge designs and balance scalability, security and cost",
+      "Experience leading technical decisions and delivering reliable, maintainable solutions across complex environments",
+      "Ability to translate business requirements into practical architecture designs and measurable client outcomes"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7637843",
+    "posted_at": "2026-12-02T14:13:30Z"
+  },
+  {
+    "id": "gh-capco-7570849",
+    "title": "Data & AI Strategy Consultant - Manager/Senior Manager",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Data & AI Strategy Consultant Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Shape Enterprise Data & AI Strategies and Drive Meaningful Transformation Across Financial Services The Role We're looking for an experienced Manager or Senior Manager to join Capco's Data Str",
+    "requirements": [
+      "What We're Looking For 5+ years' experience in strategy consulting, digital transformation or corporate innovation, ideally within Financial",
+      "Proven ability to develop executive presentations, facilitate workshops and influence senior stakeholders",
+      "Experience aligning cross-functional stakeholders and translating complex challenges into practical recommendations",
+      "Knowledge of Responsible AI, ethics and governance, including their application to enterprise transformation",
+      "Experience translating strategic opportunities into actionable data and AI transformation roadmaps"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7570849",
+    "posted_at": "2026-12-02T14:13:29Z"
+  },
+  {
+    "id": "gh-capco-8303213",
+    "title": "Transformation Consultant – Corporate & Institutional Banking and Lending",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Transformation Consultant – Corporate & Institutional Banking and Lending Location: London (Hybrid) | Practice Area: Banking | Type: Permanent Shape the future of Corporate & Institutional Banking and Lending by delivering strategic, technology-enabled transformation and measurable client outcomes.",
+    "requirements": [
+      "As a trusted client adviser, you will combine deep domain knowledge with commercial insight, structured problem-solving and constructive cha",
+      "Depending on your experience, you will lead workstreams or engagements, develop senior client relationships, support and mentor colleagues,",
+      "Evaluate solution options and delivery trade-offs to improve efficiency, controls, customer experience and business performance",
+      "What We're Looking For Strong experience within Corporate & Institutional Banking and/or Lending, with expertise in one or more areas such a",
+      "Management consulting experience or significant experience delivering complex transformation within a leading bank or financial institution,"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8303213",
+    "posted_at": "2026-12-02T14:13:26Z"
+  },
+  {
+    "id": "gh-capco-7526625",
+    "title": "Principal Backend Engineer - Java",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal Backend Engineer – Java Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Architect the next generation of financial platforms. Lead with Java expertise.",
+    "requirements": [
+      "You'll combine deep Java engineering expertise with strong architectural judgement, a security-first mindset and the ability to guide engine",
+      "What We’re Looking For Proven principal-level engineering capability, with experience leading the design and delivery of complex, enterprise",
+      "Strong architectural judgement, with the ability to assess complex technical challenges, evaluate competing approaches and make informed dec",
+      "A security-first engineering mindset, with experience identifying technical risks, embedding appropriate controls and ensuring security cons",
+      "Demonstrated technical leadership, including the ability to manage, mentor and develop engineering teams, influence technical strategy and g"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7526625",
+    "posted_at": "2026-12-02T14:13:24Z"
+  },
+  {
+    "id": "gh-capco-8088975",
+    "title": "CX Transformation Specialist - Product & Experience",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CX Transformation Specialist – Product & Experience Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Help leading financial institutions transform customer experiences, unlock growth and deliver measurable outcomes through strategy and innovation. The Role As a CX Tr",
+    "requirements": [
+      "CX Transformation Specialist – Product & Experience Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Help l",
+      "The Role As a CX Transformation Specialist within Capco’s Product & Experience practice, you’ll help financial services clients transform ho",
+      "What We’re Looking For Experience delivering CX, digital or business transformation within financial services",
+      "Experience developing customer strategies, service propositions, operating models or go-to-market approaches",
+      "Experience conducting market, competitor and customer research, translating findings into business cases and executive recommendations"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8088975",
+    "posted_at": "2026-12-02T14:13:23Z"
+  },
+  {
+    "id": "gh-capco-6870486",
+    "title": "Lead AI Engineer",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Lead AI Engineer Location: London (Hybrid) | Practice Area : Technology & Engineering | Type: Permanent Empower the next frontier of AI with Capco. Shape, build, and deliver future-ready generative systems.",
+    "requirements": [
+      "What You’ll Do Architect and develop autonomous AI systems integrating multi-modal LLMs (text, image, audio, video) Design agentic workflows",
+      "Take your pick; workshops, certifications, e-learning",
+      "The Role We’re looking for a Lead AI Engineer (Senior/Principal Consultant) to join our Technology Delivery Team"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/6870486",
+    "posted_at": "2026-12-02T14:13:23Z"
+  },
+  {
+    "id": "gh-capco-8102924",
+    "title": "Platform consultant - BA/PM",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Platform Consultant / Management Consultant Location: London (Hybrid) | Practice Area: Wealth & Asset Management | Type: Permanent Drive transformation across leading investment and core banking platforms, helping financial services organisations maximise the value of their technology investments. T",
+    "requirements": [
+      "We're particularly interested in professionals with experience across platforms such as Aladdin, Avaloq and Charles River or similar front-t",
+      "Combining platform knowledge with strong consulting capabilities, you'll help clients improve operational efficiency, optimise workflows and",
+      "What We're Looking For Essential financial services platform experience: Proven experience working with at least one major financial service",
+      "Platform transformation delivery experience: Experience supporting platform implementation, configuration, integration, migration or optimis",
+      "Financial services domain knowledge: Strong understanding of wealth management, asset management, investment management or core banking proc"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8102924",
+    "posted_at": "2026-12-02T14:13:23Z"
+  },
+  {
+    "id": "gh-capco-7908903",
+    "title": "Senior AI Engineer",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior AI Engineer Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Empower the next frontier of AI with Capco. Shape, build and deliver future-ready generative systems.",
+    "requirements": [
+      "What We’re Looking For Bachelor’s degree or higher in Computer Science, AI, Engineering or a related STEM discipline",
+      "Hands-on experience deploying LLMs and multimodal AI models in enterprise or large-scale production environments",
+      "Excellent communication, stakeholder management and problem-solving skills in Agile environments, with the ability to influence technical de",
+      "Bonus Points For Experience building AI agent frameworks or autonomous orchestration platforms",
+      "Knowledge of vector databases, semantic search and advanced RAG architectures"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7908903",
+    "posted_at": "2026-12-02T14:13:23Z"
+  },
+  {
+    "id": "gh-capco-7988635",
+    "title": "AI Business Consulting Lead- Wealth & Asset Management",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "AI Business Consulting Lead Location: London (Hybrid) | Practice Area: Wealth & Asset Management | Type: Permanent Lead AI transformation across the future of Wealth & Asset Management. Wealth & Asset Management experience essential The Role Join Capco's Wealth & Asset Management practice as an AI B",
+    "requirements": [
+      "Wealth & Asset Management experience essential The Role Join Capco's Wealth & Asset Management practice as an AI Business Consulting Lead ,",
+      "Operating at Principal Consultant level , you'll lead complex client engagements, shape AI-enabled transformation strategies and help organi",
+      "Working at the intersection of strategic advisory, business transformation, AI enablement and delivery consulting, you'll help clients unloc"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7988635",
+    "posted_at": "2026-12-02T14:13:21Z"
+  },
+  {
+    "id": "gh-capco-8112412",
+    "title": "Managing Principal Consultant – Life & Pensions",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Managing Principal Consultant – Life & Pensions Location: London (Hybrid) | Practice Area: Insurance, Business Consulting | Type: Permanent Shape the future of Life & Pensions by leading strategic transformation, building trusted client partnerships and delivering measurable business value. The Role",
+    "requirements": [
+      "Working across digital transformation, customer experience, data, regulatory change, target operating models and AI-enabled business transfo",
+      "Shape and advise on transformation initiatives spanning digital modernisation, customer experience, data, regulatory change, target operatin",
+      "What We're Looking For Proven consulting experience within the Life & Pensions sector, with a strong understanding of the UK market, industr",
+      "Deep knowledge of Life & Pensions operations, including policy administration, customer servicing, digital enablement, data governance and t",
+      "Excellent senior stakeholder management, influencing and relationship-building skills, with the ability to act as a trusted adviser, challen"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8112412",
+    "posted_at": "2026-12-02T14:13:21Z"
+  },
+  {
+    "id": "gh-capco-7570751",
+    "title": "Senior Data Modelling Consultant",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Data Modelling Consultant Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Shape Enterprise Data Models. Drive Data Transformation.",
+    "requirements": [
+      "You'll combine technical expertise with strong analytical skills to design enterprise-grade data models that support business needs, data mi",
+      "What We're Looking For Proven experience delivering complex data modelling initiatives within Financial Services environments",
+      "Strong analytical judgement, with the ability to challenge requirements and resolve modelling challenges",
+      "Experience translating business needs into accurate, maintainable data models and documentation",
+      "Ability to collaborate with technical and business teams, ensuring modelling quality and consistency"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7570751",
+    "posted_at": "2026-12-02T14:13:20Z"
+  },
+  {
+    "id": "gh-capco-7549466",
+    "title": "Senior Data Scientist",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Data Scientist Location: London (Hybrid) | Practice Area: Data & Analytics | Type: Permanent Shape intelligent solutions. Drive data innovation.",
+    "requirements": [
+      "What We’re Looking For Hands-on experience developing and deploying data science solutions using Python and related ML libraries",
+      "Experience with cloud platforms (Azure, AWS or GCP) and big data technologies, including Spark, Hive and Redshift",
+      "Proven ability to lead multidisciplinary teams, mentor junior practitioners and communicate complex technical concepts to stakeholders, bala",
+      "Experience with MLOps practices, including CI/CD, model monitoring and DevOps integration",
+      "Financial services or banking experience"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7549466",
+    "posted_at": "2026-12-02T14:13:19Z"
+  },
+  {
+    "id": "gh-capco-8001028",
+    "title": "Aladdin platform consultant",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Platform Consultant / Management Consultant – Aladdin Location: London (Hybrid) | Practice Area: Wealth & Asset Management | Type: Permanent Drive transformation across one of the world's leading investment management platforms, helping clients maximise the value of BlackRock Aladdin through strateg",
+    "requirements": [
+      "Combining hands-on Aladdin knowledge with strong consulting capabilities, you'll act as a trusted advisor throughout the transformation life",
+      "Experience with complementary investment platforms such as Charles River, SimCorp, Avaloq, Temenos or FNZ is beneficial, but BlackRock Aladd",
+      "What We're Looking For Essential BlackRock Aladdin experience: Proven experience delivering BlackRock Aladdin implementation, enhancement, m",
+      "Strong investment platform knowledge: A strong understanding of Aladdin capabilities across portfolio management, trading, investment operat",
+      "Wealth & Asset Management transformation experience: Experience working with business and technology stakeholders across large-scale transfo"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8001028",
+    "posted_at": "2026-12-02T14:13:17Z"
+  },
+  {
+    "id": "gh-capco-7824330",
+    "title": "Financial Risk Principal Consultant (Senior Manager)",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Financial Risk Transformation Principal Consultant (Senior Manager) Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Lead complex risk transformation across financial services at scale The Role Capco is seeking a Financial Risk Transformation P",
+    "requirements": [
+      "What We're Looking For Extensive experience delivering financial risk transformation programmes within financial services or management cons",
+      "Deep expertise across liquidity risk, credit risk, market risk, and model risk, with strong knowledge of Basel, IFRS 9, BCBS 239, and relate",
+      "Proven experience leading complex transformation programmes and influencing senior stakeholders, including Chief Risk Officers and executive",
+      "Strong analytical and strategic problem-solving skills, with experience using approved AI tools and automation to enhance delivery while mai",
+      "Excellent communication and stakeholder management skills with the ability to translate complex risk challenges into practical, business-foc"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7824330",
+    "posted_at": "2026-12-02T14:13:17Z"
+  },
+  {
+    "id": "gh-capco-8213763",
+    "title": "Principal Security Engineer",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal Security Engineer Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Lead complex security engineering engagements, solve the toughest technical challenges and help shape the future of secure technology delivery. The Role As a Principal Security Engineer",
+    "requirements": [
+      "Strong technical judgement and the ability to make balanced decisions under uncertainty, constructively challenge designs and prioritise sec",
+      "The ability to shape end-to-end technical solutions, establish clear engineering direction and maintain high standards of quality, reliabili",
+      "A collaborative leadership style, with the ability to mentor engineers, develop technical capability, influence stakeholders and turn succes",
+      "Technical Skills & Experience The following are must have requirements for this role: Hands-on security engineering and technical delivery:",
+      "DevSecOps and secure SDLC: Deep experience implementing secure software development lifecycle practices and DevSecOps capabilities at scale,"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8213763",
+    "posted_at": "2026-12-02T14:13:15Z"
+  },
+  {
+    "id": "gh-capco-8213764",
+    "title": "Senior Security Engineer",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Security Engineer Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Build security into the way technology is engineered, delivered and operated — without compromising the pace of innovation. The Role As a Senior Security Engineer at Capco, you'll deliver h",
+    "requirements": [
+      "What We're Looking For Proven hands-on security engineering experience, with the ability and willingness to personally configure, script, in",
+      "Practical delivery capability matters more than credentials or purely advisory experience",
+      "Strong engineering judgement, with the ability to assess security risks, evaluate implementation options and make proportionate decisions th",
+      "Strong communication and problem-solving skills, with the ability to engage clients and technical stakeholders, translate requirements into",
+      "Technical Skills & Experience The following are must have requirements for this role: Hands-on security engineering: Experience configuring,"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8213764",
+    "posted_at": "2026-12-02T14:13:15Z"
+  },
+  {
+    "id": "gh-capco-7738221",
+    "title": "Senior Backend Engineer - Java",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Backend Engineer – Java Location: London (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Power the platforms behind modern finance. Shape cloud-native solutions with Java at their core.",
+    "requirements": [
+      "What We’re Looking For Strong backend engineering capability, with experience designing, developing and maintaining robust enterprise-grade",
+      "Sound architectural judgement and the ability to evaluate technical trade-offs across scalability, performance, security, reliability and lo",
+      "Experience taking ownership of complex engineering challenges, identifying risks early and driving practical solutions through to delivery",
+      "Technical Skills & Experience You'll bring hands-on experience across the following essential technologies and engineering practices: Java &",
+      "Cloud & Architecture: Deep knowledge of public cloud platforms, preferably AWS, including cloud-native, microservices and event-driven archi"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7738221",
+    "posted_at": "2026-12-02T14:13:13Z"
+  },
+  {
+    "id": "gh-capco-7593684",
+    "title": "Senior Service Designer - Product & Experience",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Service Designer Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Design with impact. Transform experiences.",
+    "requirements": [
+      "Senior Service Designer Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Design with impact",
+      "What You’ll Do Lead discovery activities and facilitate senior stakeholder workshops to define experience design strategies",
+      "What We’re Looking For Strong expertise in service design methodologies, customer experience and human-centred design",
+      "Proven ability to lead change, influence senior stakeholders and deliver measurable client outcomes",
+      "Experience in Customer Journey Management, including tools such as Theydo and analytics-driven journey optimisation"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/7593684",
+    "posted_at": "2026-12-02T14:13:12Z"
+  },
+  {
+    "id": "gh-capco-8416574",
+    "title": "Management Consultant - Finance Transformation",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Management Consultant – Finance Transformation (All Levels) Location: London (Hybrid) | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Drive transformation in the heart of financial services The Role Join Capco as a Finance Transformation Consultant and help leading fin",
+    "requirements": [
+      "You'll work on projects that demand problem-solving skills, stakeholder management, and a passion for delivering measurable outcomes, with a",
+      "What We're Looking For Proven experience delivering finance transformation projects within financial services",
+      "Experience with process automation technologies and optimisation methodologies",
+      "Strong analytical and problem-solving skills, with the ability to leverage approved AI tools to enhance analysis, productivity, and decision",
+      "Excellent communication and stakeholder management skills, together with an interest in responsible AI adoption within finance transformatio"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416574",
+    "posted_at": "2026-12-02T14:13:06Z"
+  },
+  {
+    "id": "gh-capco-8416682",
+    "title": "Managing Principal (Director) - Trade & Transaction Reporting",
+    "company": "Capco",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Trade & Transaction Reporting Director (Managing Principal) Location: London | Practice Area: Finance, Risk, Regulatory & Financial Crime | Type: Permanent Shape the future of global regulatory reporting transformation The Role Capco is seeking a Managing Principal (Director level) to lead our Trade",
+    "requirements": [
+      "This role combines strategic leadership with extensive regulatory reporting expertise and experience delivering complex, multi-jurisdictiona",
+      "What We’re Looking For Extensive experience leading trade and transaction reporting transformation programmes across multiple global regulat",
+      "Knowledge of capital markets products, including OTC derivatives, listed derivatives, equities, fixed income and FX",
+      "Experience with reporting technology, automation and AI-enabled solutions, including an understanding of responsible AI governance, human ov",
+      "Experience engaging executive stakeholders, developing strategic client relationships, guiding consulting teams and delivering large-scale t"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8416682",
+    "posted_at": "2026-12-02T14:13:06Z"
+  },
+  {
     "id": "jooble--2887714713787759952",
     "title": "Account Manager",
     "company": "Globalli",
