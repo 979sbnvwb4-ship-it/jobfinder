@@ -23,10 +23,12 @@ import html
 import json
 import logging
 import os
+import random
 import re
 import sys
 import time
-from datetime import datetime, timedelta, timezone
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -69,16 +71,15 @@ COUNTRY_OF = {c: (name, info["code"]) for name, info in COUNTRIES.items() for c 
 SEARCH_KEYWORDS = [""]
 
 # Direct-to-employer sources (provider "ats"): public job boards of companies that use
-# Greenhouse or Lever. Apply links go straight to the employer's own application page.
-# Format: (company name shown in the app, "greenhouse" | "lever", board token).
-# The token is the last part of the company's board URL, e.g.
-#   https://boards.greenhouse.io/<token>   or   https://jobs.lever.co/<token>
-# These are EXAMPLES: open each URL in a browser to confirm it works, then add your own.
-ATS_COMPANIES = [
-    ("Stripe", "greenhouse", "stripe"),
-    ("Airbnb", "greenhouse", "airbnb"),
-    ("Spotify", "lever", "spotify"),
-]
+# Greenhouse, Lever or Ashby. Apply links go straight to the employer's own application page.
+# The board list lives in backend/ats_boards.json: {"greenhouse": [slug, ...], "lever": [...], "ashby": [...]}.
+ATS_BOARDS_FILE = Path(__file__).resolve().parent / "ats_boards.json"
+ATS_CACHE_FILE = Path(__file__).resolve().parent / "ats_cache.json"   # remembers dead/empty boards
+ATS_WORKERS = int(os.getenv("ATS_WORKERS", "12"))                     # parallel requests
+ATS_TIME_BUDGET = int(os.getenv("ATS_TIME_BUDGET", "1500"))           # seconds per run for the board scan
+ATS_DEAD_DAYS = 30    # skip boards that returned 404 for this many days
+ATS_EMPTY_DAYS = 7    # skip boards with no open jobs for this many days
+MAX_NEW_NO_AI = int(os.getenv("MAX_NEW_NO_AI", "60"))  # per-city cap when AI is off (rewrite is free)
 
 MAX_AGE_DAYS = 14
 MAX_JOBS_PER_CITY = 200
@@ -202,68 +203,180 @@ def clean_html(text: str | None) -> str:
     return strip_html(html.unescape(text or ""))
 
 
+_SESSION = None
+
+
+def http_get(url: str, **kwargs):
+    global _SESSION
+    if _SESSION is None:
+        _SESSION = requests.Session()
+        adapter = requests.adapters.HTTPAdapter(pool_connections=32, pool_maxsize=32)
+        _SESSION.mount("https://", adapter)
+    kwargs.setdefault("timeout", 15)
+    return _SESSION.get(url, **kwargs)
+
+
+def pretty_company(slug: str) -> str:
+    return re.sub(r"[-_.]+", " ", slug).strip().title()
+
+
+def scan_board(system: str, slug: str, needles: set[str]) -> tuple[str, list[dict]]:
+    """Check one company board. Returns (status, matching jobs); status: ok | empty | dead | error."""
+    try:
+        if system == "greenhouse":
+            r = http_get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
+        elif system == "lever":
+            r = http_get(f"https://api.lever.co/v0/postings/{slug}", params={"mode": "json"})
+        else:
+            r = http_get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")
+        if r.status_code == 404:
+            return "dead", []
+        if r.status_code == 429:
+            time.sleep(5)
+            return "error", []
+        r.raise_for_status()
+        data = r.json()
+    except Exception:
+        return "error", []
+
+    def wanted(location: str) -> bool:
+        loc = location.lower()
+        return any(n in loc for n in needles)
+
+    items = data.get("jobs", []) if isinstance(data, dict) else data
+    if not items:
+        return "empty", []
+    out: list[dict] = []
+    try:
+        for j in items:
+            if system == "greenhouse":
+                loc = (j.get("location") or {}).get("name", "")
+                if not wanted(loc) or not j.get("absolute_url"):
+                    continue
+                out.append({
+                    "id": f"gh-{slug}-{j['id']}",
+                    "title": clean_html(j.get("title")),
+                    "company": clean_html(j.get("company_name")) or pretty_company(slug),
+                    "location": loc,
+                    "description": "",  # fetched later, only for jobs we actually process
+                    "type_hint": "",
+                    "apply_url": j["absolute_url"],
+                    "posted_at": parse_dt(j.get("updated_at")) or NOW,
+                    "detail": ("greenhouse", slug, j["id"]),
+                })
+            elif system == "lever":
+                cats = j.get("categories") or {}
+                loc = " ".join([cats.get("location") or ""] + list(cats.get("allLocations") or []))
+                link = j.get("hostedUrl") or j.get("applyUrl")
+                if not wanted(loc) or not link:
+                    continue
+                created = j.get("createdAt")
+                out.append({
+                    "id": f"lever-{slug}-{j['id']}",
+                    "title": clean_html(j.get("text")),
+                    "company": pretty_company(slug),
+                    "location": loc,
+                    "description": clean_html(j.get("descriptionPlain")),
+                    "type_hint": cats.get("commitment") or "",
+                    "apply_url": link,
+                    "posted_at": datetime.fromtimestamp(created / 1000, tz=timezone.utc) if created else NOW,
+                })
+            else:  # ashby
+                loc = " ".join([j.get("location") or ""] + [x.get("location", "") for x in (j.get("secondaryLocations") or []) if isinstance(x, dict)])
+                link = j.get("jobUrl") or j.get("applyUrl")
+                if j.get("isListed") is False or not wanted(loc) or not link:
+                    continue
+                out.append({
+                    "id": f"ashby-{slug}-{j['id']}",
+                    "title": clean_html(j.get("title")),
+                    "company": pretty_company(slug),
+                    "location": loc,
+                    "description": clean_html(j.get("descriptionPlain")),
+                    "type_hint": j.get("employmentType") or "",
+                    "apply_url": link,
+                    "posted_at": parse_dt(j.get("publishedAt")) or NOW,
+                })
+    except Exception as exc:
+        log.warning("Could not parse board %s/%s: %s", system, slug, exc)
+        return "error", []
+    return "ok", out
+
+
 _ATS_CACHE: list[dict] | None = None
 
 
 def load_ats_jobs() -> list[dict]:
-    """Download every configured company board once per run."""
+    """Scan all company boards once per run (parallel), keeping only jobs in our target cities."""
     global _ATS_CACHE
     if _ATS_CACHE is not None:
         return _ATS_CACHE
+    boards = load_json(ATS_BOARDS_FILE, {})
+    cache = load_json(ATS_CACHE_FILE, {})
+    needles = {c.split(",")[0].strip().lower() for c in CITIES}
+    today = NOW.date()
+
+    todo = []
+    for system in ("greenhouse", "lever", "ashby"):
+        for slug in boards.get(system, []):
+            entry = cache.get(f"{system}:{slug}")
+            if entry:
+                try:
+                    age = (today - date.fromisoformat(entry["d"])).days
+                except (ValueError, KeyError):
+                    age = 10**6
+                if age < (ATS_DEAD_DAYS if entry.get("s") == "dead" else ATS_EMPTY_DAYS):
+                    continue
+            todo.append((system, slug))
+    random.shuffle(todo)  # if the time budget runs out, different boards get skipped each run
+    log.info("ATS: scanning %d boards (%d skipped by cache)", len(todo), sum(len(v) for v in boards.values()) - len(todo))
+
+    deadline = time.monotonic() + ATS_TIME_BUDGET
     jobs: list[dict] = []
-    for company, system, token in ATS_COMPANIES:
-        try:
-            if system == "greenhouse":
-                r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs",
-                                 params={"content": "true"}, timeout=30)
-                r.raise_for_status()
-                for j in r.json().get("jobs", []):
-                    if not j.get("absolute_url"):
-                        continue
-                    jobs.append({
-                        "id": f"gh-{token}-{j['id']}",
-                        "title": clean_html(j.get("title")),
-                        "company": company,
-                        "location": (j.get("location") or {}).get("name", ""),
-                        "description": clean_html(j.get("content")),
-                        "type_hint": "",
-                        "apply_url": j["absolute_url"],
-                        "posted_at": parse_dt(j.get("updated_at")) or NOW,
-                    })
-            elif system == "lever":
-                r = requests.get(f"https://api.lever.co/v0/postings/{token}", params={"mode": "json"}, timeout=30)
-                r.raise_for_status()
-                for j in r.json():
-                    link = j.get("hostedUrl") or j.get("applyUrl")
-                    if not link:
-                        continue
-                    cats = j.get("categories") or {}
-                    created = j.get("createdAt")
-                    posted = datetime.fromtimestamp(created / 1000, tz=timezone.utc) if created else NOW
-                    jobs.append({
-                        "id": f"lever-{token}-{j['id']}",
-                        "title": clean_html(j.get("text")),
-                        "company": company,
-                        "location": cats.get("location") or "",
-                        "description": clean_html(j.get("descriptionPlain")),
-                        "type_hint": cats.get("commitment") or "",
-                        "apply_url": link,
-                        "posted_at": posted,
-                    })
-            else:
-                log.warning("Unknown ATS system %r for %s", system, company)
-        except Exception as exc:
-            log.warning("ATS board %s/%s failed: %s", system, token, exc)
-        time.sleep(0.3)
-    log.info("ATS: loaded %d jobs from %d company boards", len(jobs), len(ATS_COMPANIES))
+    counts = {"ok": 0, "empty": 0, "dead": 0, "error": 0, "skipped": 0}
+
+    def work(item):
+        if time.monotonic() > deadline:
+            return None
+        return scan_board(item[0], item[1], needles)
+
+    with ThreadPoolExecutor(max_workers=ATS_WORKERS) as pool:
+        for item, result in zip(todo, pool.map(work, todo)):
+            key = f"{item[0]}:{item[1]}"
+            if result is None:
+                counts["skipped"] += 1
+                continue
+            status, found = result
+            counts[status] += 1
+            if status in ("dead", "empty"):
+                cache[key] = {"s": status, "d": today.isoformat()}
+            elif status == "ok":
+                cache.pop(key, None)
+                jobs.extend(found)
+
+    ATS_CACHE_FILE.write_text(json.dumps(cache, separators=(",", ":"), sort_keys=True), encoding="utf-8")
+    log.info("ATS scan done: %s, %d jobs in target cities", counts, len(jobs))
     _ATS_CACHE = jobs
     return jobs
 
 
 def fetch_ats(city: str) -> list[dict]:
-    """Jobs from company boards whose location text mentions this city."""
     needle = city.split(",")[0].strip().lower()
-    return [j for j in load_ats_jobs() if needle and needle in j["location"].lower()]
+    return [dict(j) for j in load_ats_jobs() if needle and needle in j["location"].lower()]
+
+
+def hydrate(raw: dict) -> None:
+    """Fetch the full description for jobs whose board listing only had the basics."""
+    detail = raw.get("detail")
+    if not detail or raw.get("description"):
+        return
+    system, slug, job_id = detail
+    if system == "greenhouse":
+        try:
+            r = http_get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs/{job_id}")
+            if r.status_code == 200:
+                raw["description"] = clean_html(r.json().get("content"))
+        except Exception as exc:
+            log.warning("Could not load details for %s: %s", raw["id"], exc)
 
 
 def fetch_city(city: str) -> list[dict]:
@@ -421,10 +534,12 @@ def process_city(city: str, client: OpenAI | None) -> tuple[list[dict], bool]:
 
     candidates = [j for j in fetch_city(city) if j["id"] not in known and j["posted_at"] >= NOW - timedelta(days=MAX_AGE_DAYS)]
     candidates.sort(key=lambda j: j["posted_at"], reverse=True)
-    log.info("%s: %d existing, %d new candidates (processing up to %d)", city, len(existing), len(candidates), MAX_NEW_PER_CITY)
+    log.info("%s: %d existing, %d new candidates", city, len(existing), len(candidates))
 
     added = []
-    for raw in candidates[:MAX_NEW_PER_CITY]:               # AI only for NEW ids
+    limit = MAX_NEW_NO_AI if (AI_DISABLED or client is None) else MAX_NEW_PER_CITY
+    for raw in candidates[:limit]:                          # only NEW ids are processed
+        hydrate(raw)
         job = rewrite(client, raw, city)
         if job:
             added.append(job)
