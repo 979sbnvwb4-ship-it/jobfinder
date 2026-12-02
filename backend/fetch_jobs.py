@@ -444,19 +444,27 @@ def guess_type(hint: str, title: str, description: str) -> str:
     return "Other"
 
 
+def shorten(text: str, limit: int) -> str:
+    """Cut at a word boundary and add an ellipsis instead of chopping mid-word."""
+    text = text.strip()
+    if len(text) <= limit:
+        return text.rstrip(" .") if text.endswith(" .") else text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:.-") + "…"
+
+
 def fallback_rewrite(raw: dict, city: str) -> dict:
     """Free, no-AI rewrite: clean text, 2-sentence summary, requirement-like sentences."""
     sentences = [x.strip() for x in re.split(r"(?<=[.!?])\s+", raw["description"]) if len(x.strip()) > 20]
-    summary = " ".join(sentences[:2])[:300].strip()
+    summary = shorten(" ".join(sentences[:2]), 300)
     if not summary:
         summary = f"{raw['title']} position at {raw['company']} in {city}. See the employer's site for full details."
     keywords = re.compile(r"\b(experience|years|degree|skills?|knowledge|ability|proficien\w*|required|must|certif\w*|bachelor|licen[sc]e)\b", re.I)
-    reqs = [x[:140].rstrip(" .") for x in sentences if keywords.search(x)][:5]
+    reqs = [shorten(x, 140) for x in sentences if keywords.search(x)][:5]
     for x in sentences[2:]:
         if len(reqs) >= 3:
             break
-        if x[:140].rstrip(" .") not in reqs:
-            reqs.append(x[:140].rstrip(" ."))
+        if shorten(x, 140) not in reqs:
+            reqs.append(shorten(x, 140))
     if not reqs:
         reqs = ["See the full job details on the employer's official site"]
     title = raw["title"].title() if raw["title"].isupper() else raw["title"]
