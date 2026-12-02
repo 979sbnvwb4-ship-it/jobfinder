@@ -7,7 +7,7 @@ Outputs
   public/data/cities.json        list of cities that currently have jobs
 
 Environment variables
-  JOB_PROVIDER      "jooble" (default) or "jsearch"
+  JOB_PROVIDER      one or more of "jooble", "jsearch", "ats", comma separated (default "jooble")
   JOOBLE_API_KEY    required when JOB_PROVIDER=jooble
   RAPIDAPI_KEY      required when JOB_PROVIDER=jsearch
   LLM_API_KEY       key for any OpenAI-compatible AI service (falls back to DEEPSEEK_API_KEY).
@@ -68,10 +68,23 @@ COUNTRY_OF = {c: (name, info["code"]) for name, info in COUNTRIES.items() for c 
 # to run one request per keyword per city (more API calls).
 SEARCH_KEYWORDS = [""]
 
+# Direct-to-employer sources (provider "ats"): public job boards of companies that use
+# Greenhouse or Lever. Apply links go straight to the employer's own application page.
+# Format: (company name shown in the app, "greenhouse" | "lever", board token).
+# The token is the last part of the company's board URL, e.g.
+#   https://boards.greenhouse.io/<token>   or   https://jobs.lever.co/<token>
+# These are EXAMPLES: open each URL in a browser to confirm it works, then add your own.
+ATS_COMPANIES = [
+    ("Stripe", "greenhouse", "stripe"),
+    ("Airbnb", "greenhouse", "airbnb"),
+    ("Spotify", "lever", "spotify"),
+]
+
 MAX_AGE_DAYS = 14
 MAX_JOBS_PER_CITY = 200
 MAX_NEW_PER_CITY = int(os.getenv("MAX_NEW_PER_CITY", "15"))
-PROVIDER = os.getenv("JOB_PROVIDER", "jooble").lower()
+# One or more sources, comma separated: "jooble", "jsearch", "ats"  (e.g. JOB_PROVIDER=jooble,ats)
+PROVIDERS = [x.strip() for x in os.getenv("JOB_PROVIDER", "jooble").lower().split(",") if x.strip()]
 ALLOWED_TYPES = ["Full-time", "Part-time", "Contract", "Internship", "Temporary", "Other"]
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "public" / "data"
@@ -166,6 +179,10 @@ def fetch_jsearch(city: str, keywords: str) -> list[dict]:
     out = []
     for j in resp.json().get("data", []):
         link = j.get("job_apply_link")
+        for option in j.get("apply_options") or []:      # prefer a direct employer link
+            if option.get("is_direct") and option.get("apply_link"):
+                link = option["apply_link"]
+                break
         if not link:
             continue
         out.append({
@@ -180,16 +197,90 @@ def fetch_jsearch(city: str, keywords: str) -> list[dict]:
     return out
 
 
-def fetch_city(city: str) -> list[dict]:
-    fetcher = fetch_jsearch if PROVIDER == "jsearch" else fetch_jooble
-    jobs: dict[str, dict] = {}
-    for kw in SEARCH_KEYWORDS:
+def clean_html(text: str | None) -> str:
+    """For feeds that return HTML-escaped markup (e.g. Greenhouse)."""
+    return strip_html(html.unescape(text or ""))
+
+
+_ATS_CACHE: list[dict] | None = None
+
+
+def load_ats_jobs() -> list[dict]:
+    """Download every configured company board once per run."""
+    global _ATS_CACHE
+    if _ATS_CACHE is not None:
+        return _ATS_CACHE
+    jobs: list[dict] = []
+    for company, system, token in ATS_COMPANIES:
         try:
-            for j in fetcher(city, kw):
+            if system == "greenhouse":
+                r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs",
+                                 params={"content": "true"}, timeout=30)
+                r.raise_for_status()
+                for j in r.json().get("jobs", []):
+                    if not j.get("absolute_url"):
+                        continue
+                    jobs.append({
+                        "id": f"gh-{token}-{j['id']}",
+                        "title": clean_html(j.get("title")),
+                        "company": company,
+                        "location": (j.get("location") or {}).get("name", ""),
+                        "description": clean_html(j.get("content")),
+                        "type_hint": "",
+                        "apply_url": j["absolute_url"],
+                        "posted_at": parse_dt(j.get("updated_at")) or NOW,
+                    })
+            elif system == "lever":
+                r = requests.get(f"https://api.lever.co/v0/postings/{token}", params={"mode": "json"}, timeout=30)
+                r.raise_for_status()
+                for j in r.json():
+                    link = j.get("hostedUrl") or j.get("applyUrl")
+                    if not link:
+                        continue
+                    cats = j.get("categories") or {}
+                    created = j.get("createdAt")
+                    posted = datetime.fromtimestamp(created / 1000, tz=timezone.utc) if created else NOW
+                    jobs.append({
+                        "id": f"lever-{token}-{j['id']}",
+                        "title": clean_html(j.get("text")),
+                        "company": company,
+                        "location": cats.get("location") or "",
+                        "description": clean_html(j.get("descriptionPlain")),
+                        "type_hint": cats.get("commitment") or "",
+                        "apply_url": link,
+                        "posted_at": posted,
+                    })
+            else:
+                log.warning("Unknown ATS system %r for %s", system, company)
+        except Exception as exc:
+            log.warning("ATS board %s/%s failed: %s", system, token, exc)
+        time.sleep(0.3)
+    log.info("ATS: loaded %d jobs from %d company boards", len(jobs), len(ATS_COMPANIES))
+    _ATS_CACHE = jobs
+    return jobs
+
+
+def fetch_ats(city: str) -> list[dict]:
+    """Jobs from company boards whose location text mentions this city."""
+    needle = city.split(",")[0].strip().lower()
+    return [j for j in load_ats_jobs() if needle and needle in j["location"].lower()]
+
+
+def fetch_city(city: str) -> list[dict]:
+    jobs: dict[str, dict] = {}
+    for provider in PROVIDERS:
+        if provider == "ats":
+            for j in fetch_ats(city):
                 jobs.setdefault(j["id"], j)
-        except Exception as exc:  # keep going with other keywords
-            log.warning("Fetch failed for %s / %r: %s", city, kw, exc)
-        time.sleep(0.5)
+            continue
+        fetcher = fetch_jsearch if provider == "jsearch" else fetch_jooble
+        for kw in SEARCH_KEYWORDS:
+            try:
+                for j in fetcher(city, kw):
+                    jobs.setdefault(j["id"], j)
+            except Exception as exc:  # keep going with other keywords/providers
+                log.warning("Fetch failed for %s / %s / %r: %s", provider, city, kw, exc)
+            time.sleep(0.5)
     return list(jobs.values())
 
 
