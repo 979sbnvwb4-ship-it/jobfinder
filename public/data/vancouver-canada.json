@@ -1,5 +1,880 @@
 [
   {
+    "id": "ashby-xero-cd54c13f-6028-4c44-8efa-0c969999a423",
+    "title": "Lead Engineer - Accounting Core",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE Xero’s ledger is the source of truth for millions of businesses, and every product we ship is built on top of it. We are rebuilding this integrity layer for the next 20 years, and we are standing up the Vancouver engineering hub around it from day one.",
+    "requirements": [
+      "We are rebuilding this integrity layer for the next 20 years, and we are standing up the Vancouver engineering hub around it from day one.",
+      "- Your work reaches customers through every product built on the ledger, and the decisions made now will shape Xero for years.",
+      "He has over 10 years of SaaS software experience, including six years building platforms and growing teams at Samsara.",
+      "WHAT YOU BRING MUST-HAVE: - You set the standard for your team in AI-assisted development, operational excellence, and flexible…",
+      "- Depth in system architecture, API design, and both SQL and NoSQL databases - Proficiency in a modern backend stack such as C#, Java, Go…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/cd54c13f-6028-4c44-8efa-0c969999a423",
+    "posted_at": "2026-12-02T23:57:56Z"
+  },
+  {
+    "id": "gh-procogia-5265312008",
+    "title": "Statistical Programming Intern",
+    "company": "ProCogia",
+    "city": "Vancouver, Canada",
+    "job_type": "Internship",
+    "summary": "About ProCogia: ProCogia is a data and AI consulting firm helping organizations turn complex technology challenges into measurable business outcomes. We work across highly regulated and high-stakes industries, including telecommunications, financial services, life sciences, healthcare, and the…",
+    "requirements": [
+      "ProCogia has experienced considerable growth over the last three years & core to our culture is maintaining a high level of cultural…",
+      "Work with senior consultants to document patterns, write up translation approaches, and contribute to knowledge-sharing within the team —…",
+      "Hands on experience with interactive data analysis is plus such as Shiny and plotly Comfortable with reproducible analysis — Git for…",
+      "Some experience with LLMs, prompt engineering, or building automated workflows Strong problem-solving skills and the ability to work…",
+      "Strongly preferred Working knowledge of Python is a plus — translation work involves all three languages, and bilingual R+Python candidates…"
+    ],
+    "apply_url": "https://procogia.com/about-us/careers/?gh_jid=5265312008",
+    "posted_at": "2026-12-02T23:11:27Z"
+  },
+  {
+    "id": "gh-panthalassa-6221022004",
+    "title": "Senior Technical Program Manager, Vancouver Pilot Manufacturing",
+    "company": "Panthalassa",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About the Company We are a renewable energy and ocean technology company committed to rapidly developing and deploying technologies that will ensure a sustainable future for Earth by unlocking the vast energy potential of its oceans. Our focus is on capturing civilizational levels of ultra-low-cost…",
+    "requirements": [
+      "About the Job Our core technology is the node, a device that produces energy in the ocean’s harshest conditions for years at a time without…",
+      "Candidates should have strong interpersonal skills and be able to thrive in a creative, scrappy, and collaborative environment in which the…",
+      "Required Qualifications Bachelor’s degree in Engineering or a related technical field.",
+      "2+ years of experience managing technical programs in a manufacturing process development environment, including direct responsibility for…",
+      "5+ years working in hardware engineering or manufacturing engineering environments."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/panthalassa/jobs/6221022004",
+    "posted_at": "2026-12-02T22:52:14Z"
+  },
+  {
+    "id": "gh-panthalassa-6262098004",
+    "title": "Senior Pilot Production Technician, Structures",
+    "company": "Panthalassa",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About the Company We are a renewable energy and ocean technology company committed to rapidly developing and deploying technologies that will ensure a sustainable future for Earth by unlocking the vast energy potential of its oceans. Our focus is on capturing civilizational levels of ultra-low-cost…",
+    "requirements": [
+      "About the Job Our core technology is the node, a device that produces energy in the ocean’s harshest conditions for years at a time without…",
+      "Candidates should have strong interpersonal skills and be able to thrive in a creative, scrappy, and collaborative environment in which the…",
+      "Responsibilities Fabricate steel structure components from prints or models Assist in developing build plans, rigging plans and work…",
+      "Communicate redlines, production delays, and non-conformances to internal engineering teams to ensure quality and delivery targets are met…",
+      "We encourage you to apply if you are a strong candidate with only some of the desired skills and experience listed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/panthalassa/jobs/6262098004",
+    "posted_at": "2026-12-02T22:49:16Z"
+  },
+  {
+    "id": "gh-panthalassa-6266513004",
+    "title": "Manufacturing Engineer, Hull Manufacturing",
+    "company": "Panthalassa",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About the Company We are a renewable energy and ocean technology company committed to rapidly developing and deploying technologies that will ensure a sustainable future for Earth by unlocking the vast energy potential of its oceans. Our focus is on capturing civilizational levels of ultra-low-cost…",
+    "requirements": [
+      "About the Job Our core technology is the node, a device that produces energy in the ocean’s harshest conditions for years at a time without…",
+      "Candidates should have strong interpersonal skills and be able to thrive in a creative, scrappy, and collaborative environment in which the…",
+      "Own development of workcenters, stations, operations, tooling, and fixtures from concept through pilot production implementation Own…",
+      "Some relevant industries include automotive, aerospace, heavy steel fabrication, marine, and energy Strong foundation in mechanical…",
+      "We encourage you to apply if you are a strong candidate with only some of the desired skills and experience listed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/panthalassa/jobs/6266513004",
+    "posted_at": "2026-12-02T22:41:32Z"
+  },
+  {
+    "id": "gh-panthalassa-6266466004",
+    "title": "Manager, Hull Manufacturing Engineering",
+    "company": "Panthalassa",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About the Company We are a renewable energy and ocean technology company committed to rapidly developing and deploying technologies that will ensure a sustainable future for Earth by unlocking the vast energy potential of its oceans. Our focus is on capturing civilizational levels of ultra-low-cost…",
+    "requirements": [
+      "About the Job Our core technology is the node, a device that produces energy in the ocean’s harshest conditions for years at a time without…",
+      "Candidates should have strong interpersonal skills and be able to thrive in a creative, scrappy, and collaborative environment in which the…",
+      "Develop and execute roadmaps across work centers that results in a robust, effective Pilot manufacturing line that can quickly ramp to…",
+      "Some relevant industries include automotive, aerospace, heavy steel fabrication, marine, and energy Hands-on experience commissioning and…",
+      "We encourage you to apply if you are a strong candidate with only some of the desired skills and experience listed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/panthalassa/jobs/6266466004",
+    "posted_at": "2026-12-02T22:40:42Z"
+  },
+  {
+    "id": "gh-asana-8369142",
+    "title": "Senior Manager, Product Design",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "We’re looking for a collaborative, customer-focused Design Manager to lead the Admin Area design team in our growing Vancouver office and define how organizations adopt, manage, secure, and govern Asana at scale. You will lead a team of Product Designers to make complex administrative, security…",
+    "requirements": [
+      "You will lead a team of Product Designers to make complex administrative, security, and AI governance systems feel simple and intuitive…",
+      "8+ years of experience in Product Design, including 3+ years leading and developing teams of designers.",
+      "Experience designing B2B SaaS, enterprise products, or complex platform experiences, with familiarity in administration, security…",
+      "At Asana, we're committed to building teams that include a variety of backgrounds, perspectives, and skills, as this is critical to helping…",
+      "Asana has been named to Fortune's Best Workplaces for 7+ years and recognized by Fast Company, Forbes, and Gartner for excellence in…"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8369142?gh_jid=8369142",
+    "posted_at": "2026-12-02T22:36:10Z"
+  },
+  {
+    "id": "lever-kabam-8a406eca-f45c-43d8-bec8-2d841b4e32ac",
+    "title": "Software Engineer (Systems)",
+    "company": "Kabam",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill.",
+    "requirements": [
+      "We hire for passion and diversity so that we can triumph in our collective skill.",
+      "Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive…",
+      "And this is where you come in..."
+    ],
+    "apply_url": "https://jobs.lever.co/kabam/8a406eca-f45c-43d8-bec8-2d841b4e32ac",
+    "posted_at": "2026-12-02T21:31:12Z"
+  },
+  {
+    "id": "lever-beedie-b96059d9-59df-4f4c-bd3f-372535f1af09",
+    "title": "Senior Site Superintendent, Residential Construction",
+    "company": "Beedie",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "At Beedie, we foster talent, encourage innovation, and reward success. We’re always looking for like-minded people to join our team and share our passion for doing the best work of our lives.",
+    "requirements": [
+      "Our approach is simple: we work hard, we have fun, and we make a difference.",
+      "And, we’ve been recognized as a top employer provincially and nationally.",
+      "Our people are the heart and soul of our organization."
+    ],
+    "apply_url": "https://jobs.lever.co/beedie/b96059d9-59df-4f4c-bd3f-372535f1af09",
+    "posted_at": "2026-12-02T21:04:36Z"
+  },
+  {
+    "id": "ashby-jobber-47dd0497-076e-4677-a927-9f0757962192",
+    "title": "Senior Customer Success Operations Manager",
+    "company": "Jobber",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "DO YOU GET ENERGIZED BY TURNING COMPLEX CUSTOMER SUCCESS PROBLEMS INTO PROCESSES, TOOLS, AND AUTOMATIONS THAT SCALE? Then Jobber might be the place for you!",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience of leading the way, we've come a long way from our first customer…",
+      "You'll partner with Customer Success leaders on initiatives that improve the customer experience, support retention and expansion, and help…",
+      "The Senior Customer Success Operations Manager will: - Design and implement scalable customer journeys that improve how customers…",
+      "Significant experience in Customer Success Operations, Revenue Operations, or a similar role, working directly with post-sale teams such as…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/47dd0497-076e-4677-a927-9f0757962192",
+    "posted_at": "2026-12-02T20:55:22Z"
+  },
+  {
+    "id": "ashby-telus-digital-ad05a633-4609-43f8-8f44-503e9b299e25",
+    "title": "Senior Business Consultant",
+    "company": "Telus Digital",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "WHO WE ARE Welcome to TELUS Digital https://www.telusdigital.com/ - where innovation drives impact at a global scale. As an award-winning digital product consultancy and the digital division of TELUS https://www.telus.com/en/, one of Canada’s largest telecommunications providers, we design and…",
+    "requirements": [
+      "In January 2023, TELUS Digital https://www.telusdigital.com/ acquired WillowTree, creating a combined firm with service offerings spanning…",
+      "RESPONSIBILITIES - Create and review financial models as part of digital projects, specifically focusing on business issues such as…",
+      "With a global team across North America, South America, Central America, Europe, and APAC, we offer end-to-end expertise across eight core…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/telus-digital/ad05a633-4609-43f8-8f44-503e9b299e25",
+    "posted_at": "2026-12-02T20:31:21Z"
+  },
+  {
+    "id": "gh-zoominfo-8965372002",
+    "title": "Senior Team Lead, GTM Customer Onboarding",
+    "company": "ZoomInfo Technologies LLC",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life.",
+    "requirements": [
+      "This role is critical in ensuring a world-class onboarding experience that accelerates customer adoption, value realization, and long-term…",
+      "You will provide coaching, leadership, and strategic direction to your team while collaborating cross-functionally with Sales, Customer…",
+      "Manage Escalations and Strategic Accounts - Partner with internal stakeholders to resolve challenges, mitigate risk, and ensure a seamless…",
+      "Customer Experience and Quality Oversight - Champion customer advocacy within the onboarding journey, maintaining focus on value…",
+      "What You Bring: Minimum 5+ years of relevant professional experience , with at least 2+ years working with Enterprise or Fortune 500…"
+    ],
+    "apply_url": "https://www.zoominfo.com/careers?gh_jid=8965372002",
+    "posted_at": "2026-12-02T19:29:08Z"
+  },
+  {
+    "id": "lever-kabam-2ad08d8e-ab01-42b2-81b4-13da45d75f20",
+    "title": "Senior Network Engineer",
+    "company": "Kabam",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill.",
+    "requirements": [
+      "We hire for passion and diversity so that we can triumph in our collective skill.",
+      "Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive…",
+      "And this is where you come in..."
+    ],
+    "apply_url": "https://jobs.lever.co/kabam/2ad08d8e-ab01-42b2-81b4-13da45d75f20",
+    "posted_at": "2026-12-02T18:31:11Z"
+  },
+  {
+    "id": "gh-destinationcanada-5495357008",
+    "title": "Accounting Manager",
+    "company": "Destination Canada",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Location: Vancouver Department: Finance / Finances Employment Type: Indeterminate (Permanent) / Hybrid Language Designation: English Essential Posting Close Date: December 16, 2026 About Destination Canada Tourism is the heartbeat of communities from coast to coast to coast. At Destination Canada…",
+    "requirements": [
+      "The role maintains financial reporting controls and processes and coordinates required reporting for a federal Crown corporation.",
+      "Stakeholder Reporting and Training: Prepares or oversees management and government-required financial reports and provides guidance and…",
+      "Projects and Coverage: Coordinates financial operations projects and provides backup support to the Director, Accounting & Governance, as…",
+      "At least four years of post-designation accounting experience, including full-cycle accounting and preparation of financial statements and…",
+      "People management: experience supervising employees, assigning work, coaching staff and supporting performance and development."
+    ],
+    "apply_url": "https://www.destinationcanada.com/en-ca/career-details?gh_jid=5495357008&gh_src=5495357008&gh_jid=5495357008",
+    "posted_at": "2026-12-02T18:15:19Z"
+  },
+  {
+    "id": "gh-aloyoga-6250984004",
+    "title": "Operations Lead (Full-Time) - Oakridge Centre",
+    "company": "ALO",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
+    "requirements": [
+      "Operations Leader Lead & execute inventory management processes effectively with a focus on maximizing inventory accuracy and reducing…",
+      "Directly oversee the Operations Associates; responsible for recruitment and development of talent Use company performance tools to evaluate…",
+      "It changes who yogis are off the mat, making their lives and their communities better."
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6250984004?gh_jid=6250984004",
+    "posted_at": "2026-12-02T18:15:11Z"
+  },
+  {
+    "id": "gh-aloyoga-5765804004",
+    "title": "Sales Associate (Full-Time) - Oakridge Centre",
+    "company": "ALO",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
+    "requirements": [
+      "Role Objective The Sales Associate works to achieve store sales goals by setting the ALO experience & Brand Mission standard.",
+      "Creating an authentic, organic experience of excellence for every guest through genuine connection, product education and educating…",
+      "This individual is an expert in all facets of product knowledge, including features, benefits, fabric, usage, design, and care.",
+      "Knowledge of store goals, company communication, initiatives, new product launches and any additional information required by the Store…",
+      "Sales Associate Qualifications Preferred 1+ years prior work experience in a client-centric, sales environment Passion for customer service…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/5765804004?gh_jid=5765804004",
+    "posted_at": "2026-12-02T18:15:11Z"
+  },
+  {
+    "id": "gh-aloyoga-6160512004",
+    "title": "Seasonal Operations Associate (Part-Time) - CF Pacific Centre",
+    "company": "ALO",
+    "city": "Vancouver, Canada",
+    "job_type": "Part-time",
+    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
+    "requirements": [
+      "ASSOCIATE QUALIFICATIONS 1+ years prior work experience in a client-centric, sales & operational environment Requires constant movement in…",
+      "It changes who yogis are off the mat, making their lives and their communities better.",
+      "That’s the real meaning of studio-to-street: taking the consciousness from practice on the mat and putting it into practice in life."
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6160512004?gh_jid=6160512004",
+    "posted_at": "2026-12-02T18:15:11Z"
+  },
+  {
+    "id": "gh-aloyoga-6160564004",
+    "title": "Seasonal Operations Associate (Part-Time) - Oakridge Centre",
+    "company": "ALO",
+    "city": "Vancouver, Canada",
+    "job_type": "Part-time",
+    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
+    "requirements": [
+      "ASSOCIATE QUALIFICATIONS 1+ years prior work experience in a client-centric, sales & operational environment Requires constant movement in…",
+      "It changes who yogis are off the mat, making their lives and their communities better.",
+      "That’s the real meaning of studio-to-street: taking the consciousness from practice on the mat and putting it into practice in life."
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6160564004?gh_jid=6160564004",
+    "posted_at": "2026-12-02T18:15:11Z"
+  },
+  {
+    "id": "gh-aloyoga-6156805004",
+    "title": "Seasonal Sales Associate (Part-Time) - Oakridge Centre",
+    "company": "ALO",
+    "city": "Vancouver, Canada",
+    "job_type": "Part-time",
+    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
+    "requirements": [
+      "Knowledge of store goals, company communication, initiatives, new product launches and any additional information required by the Store…",
+      "ASSOCIATE QUALIFICATIONS Preferred 1+ years prior work experience in a client-centric, sales environment Passion for customer service and…",
+      "It changes who yogis are off the mat, making their lives and their communities better."
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6156805004?gh_jid=6156805004",
+    "posted_at": "2026-12-02T18:15:11Z"
+  },
+  {
+    "id": "gh-aloyoga-6156597004",
+    "title": "Seasonal Sales Associate (Part-Time) - Pacific Centre",
+    "company": "ALO",
+    "city": "Vancouver, Canada",
+    "job_type": "Part-time",
+    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
+    "requirements": [
+      "Knowledge of store goals, company communication, initiatives, new product launches and any additional information required by the Store…",
+      "ASSOCIATE QUALIFICATIONS Preferred 1+ years prior work experience in a client-centric, sales environment Passion for customer service and…",
+      "It changes who yogis are off the mat, making their lives and their communities better."
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6156597004?gh_jid=6156597004",
+    "posted_at": "2026-12-02T18:15:11Z"
+  },
+  {
+    "id": "gh-aloyoga-6193069004",
+    "title": "Visual Lead - Pacific Centre",
+    "company": "ALO",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
+    "requirements": [
+      "Makes changes as necessary Business Leader Partner with Operations & Visual Managers to manage reporting, budgets, expenses, inventory…",
+      "It changes who yogis are off the mat, making their lives and their communities better.",
+      "That’s the real meaning of studio-to-street: taking the consciousness from practice on the mat and putting it into practice in life."
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6193069004?gh_jid=6193069004",
+    "posted_at": "2026-12-02T18:15:11Z"
+  },
+  {
+    "id": "ashby-a-place-for-mom-214f8f0a-3760-47bf-89fe-65f5526b543c",
+    "title": "Senior Inside Sales Advisor (Remote/Pacific Time)",
+    "company": "A Place For Mom",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "As a Senior Inside Sales Consultant, you will work with families who have already begun their search with A Place for Mom and guide them through the final stages of their decision. This is a high-activity, performance-driven inside sales role focused on re-engaging families, managing a pipeline of…",
+    "requirements": [
+      "Your ability to follow through, guide effectively, and drive outcomes directly impacts both family experiences and business success.",
+      "What will make you successful: - High daily activity and consistent follow-up execution - Strong pipeline management and organization…",
+      "You will be responsible for consistent follow-up, strong consultative selling, and disciplined execution across every stage of the sales…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/a-place-for-mom/214f8f0a-3760-47bf-89fe-65f5526b543c",
+    "posted_at": "2026-12-02T17:13:04Z"
+  },
+  {
+    "id": "gh-via-8700271002",
+    "title": "Account Director",
+    "company": "Via",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and…",
+    "requirements": [
+      "About the Role: Own a portfolio of complex, high-value partner relationships, serving as the primary point of contact for executive city…",
+      "Quantitatively inclined and data savvy; you use complex data sets to drive strategic decisions and influence senior stakeholders both…",
+      "With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8700271002",
+    "posted_at": "2026-12-02T17:09:59Z"
+  },
+  {
+    "id": "gh-via-8830564002",
+    "title": "Director of Strategic Partnerships",
+    "company": "Via",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and…",
+    "requirements": [
+      "About the Role: Own a portfolio of complex, high-value partner relationships, serving as the primary point of contact for executive city…",
+      "Quantitatively inclined and data savvy; you use complex data sets to drive strategic decisions and influence senior stakeholders both…",
+      "With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8830564002",
+    "posted_at": "2026-12-02T17:09:59Z"
+  },
+  {
+    "id": "gh-via-8813887002",
+    "title": "Senior Partner Success Manager",
+    "company": "Via",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and…",
+    "requirements": [
+      "About the Role: Own the success of advanced transportation systems across a portfolio of partners, serving as the primary point of contact…",
+      "Quantitatively inclined and data savvy; you don't just draw conclusions from complex data sets, you use them to drive strategic decisions…",
+      "With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8813887002",
+    "posted_at": "2026-12-02T17:09:59Z"
+  },
+  {
+    "id": "gh-urpt-5240562007",
+    "title": "Certified Occupational Therapist Assistant",
+    "company": "Upstream Rehabilitation",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Occupational Therapist Assistant – Outpatient Ortho Grow Your Outpatient COTA Career with us! Vancouver, WA At Peoples Injury Network Northwest part of the Upstream Rehabilitation network, you’ll have the support, mentorship, and tools you need to thrive as an Occupational Therapist Assistant…",
+    "requirements": [
+      "Upstream clinicians are supported by Generative AI Documentation Scribe – purpose-built AI technology that automatically generates…",
+      "CLICK HERE TO LEARN EVEN MORE ABOUT UPSTREAM Estimated pay ranges listed above are based on several factors including but not limited to…",
+      "We’re hiring full-time, part-time, and PRN COTAs who are passionate about helping patients recover movement and return to the activities…"
+    ],
+    "apply_url": "https://yourfuture.urpt.com/job/5240562007/?gh_jid=5240562007",
+    "posted_at": "2026-12-02T17:01:45Z"
+  },
+  {
+    "id": "lever-zeneducate-302113cc-6e38-4c5f-9903-9565b4227383",
+    "title": "Junior Educator Recruitment Associate",
+    "company": "Zeneducate",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Junior Educator Recruitment Associate position at Zeneducate in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://jobs.lever.co/zeneducate/302113cc-6e38-4c5f-9903-9565b4227383",
+    "posted_at": "2026-12-02T16:59:24Z"
+  },
+  {
+    "id": "gh-zoominfo-8909125002",
+    "title": "Senior Software Engineer - AI Platform",
+    "company": "ZoomInfo Technologies LLC",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life.",
+    "requirements": [
+      "What You'll Bring Skills 7+ years of professional software engineering experience, including hands-on experience building generative AI or…",
+      "Bachelor's degree in Computer Science or a related field, or equivalent practical experience.",
+      "Experience building agentic or multi-step LLM systems: tool-calling agents, planning and routing logic, and managing state across steps…",
+      "Strong practical context engineering skills: prompt and tool-schema design, retrieval and grounding, structured outputs, and managing…",
+      "Experience designing tools or integrations that agents act through, such as MCP servers or structured APIs, with attention to verified…"
+    ],
+    "apply_url": "https://www.zoominfo.com/careers?gh_jid=8909125002",
+    "posted_at": "2026-12-02T16:32:48Z"
+  },
+  {
+    "id": "gh-brex-8968888002",
+    "title": "Solutions Consultant, Banking",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "You'll partner with Account Executives to shape customer evaluations, demonstrate value, and provide specialized Banking guidance…",
+      "What we're looking for Experience in Solutions Consulting, Sales Engineering, consultative sales, or a similar customer-facing role Strong…",
+      "We'll support the development of specialized Banking expertise and required licensing.",
+      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8968888002?gh_jid=8968888002",
+    "posted_at": "2026-12-02T16:20:48Z"
+  },
+  {
+    "id": "gh-destinationcanadafr-5495358008",
+    "title": "Gestionnaire, Comptabilité",
+    "company": "Destination Canada (français)",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Lieu : Vancouver Service : Finance / Finances Type d’emploi : À durée indéterminée (permanent) / Hybride Exigences linguistiques : Anglais essentiel Date de fin d’affichage : 16 decembre 2026 À propos de Destination Canada Le tourisme est au cœur des communautés vivant aux quatre coins du pays. À…",
+    "requirements": [
+      "Notre mission est d’influencer l’offre et de stimuler la demande dans l’intérêt des résidents, des communautés et des visiteurs, le tout…",
+      "Nous cherchons des esprits inventifs ayant une curiosité intellectuelle et un profond désir de faire croître l’industrie canadienne du…",
+      "À propos du poste Relevant de la direction, Comptabilité et gouvernance, la ou le gestionnaire de la comptabilité supervise les opérations…"
+    ],
+    "apply_url": "https://www.destinationcanada.com/fr-ca/Informations-sur-la-carriere?gh_jid=5495358008&gh_src=5495358008&gh_jid=5495358008",
+    "posted_at": "2026-12-02T16:06:33Z"
+  },
+  {
+    "id": "gh-mongodb-8213748",
+    "title": "Senior Project Manager - Professional Services",
+    "company": "MongoDB",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About the Team MongoDB Professional Services serves as the delivery owner for complex customer initiatives, translating strategic goals into disciplined execution and measurable business outcomes across modernization, migration, cloud, data, and AI-related programs. The team drives delivery…",
+    "requirements": [
+      "They must bring strong services delivery leadership, executive communication skills, and the ability to operate effectively in technically…",
+      "What you will do: Lead complex Professional Services engagements from kickoff through closeout, maintaining continuity, accountability, and…",
+      "Rather than focusing on process, you act as the architect of the delivery experience—shaping priorities, navigating complex trade-offs, and…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8213748",
+    "posted_at": "2026-12-02T16:00:06Z"
+  },
+  {
+    "id": "gh-mongodb-8397701",
+    "title": "Senior Software Engineer, Cloud Payments",
+    "company": "MongoDB",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "MongoDB’s mission is to empower innovators to create, transform and disrupt industries by unleashing the power of software and data. Cloud Payments helps make that possible by ensuring that usage of MongoDB Atlas and our growing suite of products becomes accurate, reliable revenue every day.",
+    "requirements": [
+      "What you’ll do Lead the technical design and delivery of substantial backend capabilities, from problem definition and requirements through…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "Our systems support the financial foundation of MongoDB’s cloud business, processing large volumes of usage and billing data where…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8397701",
+    "posted_at": "2026-12-02T16:00:06Z"
+  },
+  {
+    "id": "gh-samsara-8236004",
+    "title": "Implementation Consultant",
+    "company": "Samsara",
+    "city": "Vancouver, Canada",
+    "job_type": "Internship",
+    "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping…",
+    "requirements": [
+      "Your role will be cross-functional in nature, working alongside and connecting Sales, Support, Sales Engineering, and Product, enabling you…",
+      "This role requires exceptional customer-facing communication skills, the ability to quickly understand a customer's business, and comfort…",
+      "In this role, you will: Be on the front-lines and ensure our customers increase the safety, efficiency, and sustainability of their…",
+      "Mid-Market SaaS experience preferred English and French fluency This is a demanding position with high internal visibility, that requires…",
+      "Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and…"
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
+    "posted_at": "2026-12-02T15:47:46Z"
+  },
+  {
+    "id": "gh-samsara-8282635",
+    "title": "Technical Account Manager",
+    "company": "Samsara",
+    "city": "Vancouver, Canada",
+    "job_type": "Internship",
+    "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping…",
+    "requirements": [
+      "Your primary responsibilities will be to build and maintain relationships with customers and account teams, develop a technical…",
+      "Our TAM is the primary technical interface on behalf of our customers and works closely across internal and external stakeholders, as…",
+      "In this role, you will: Transform your assigned customers’ support experience through technical proficiency and problem solving.",
+      "Develop a comprehensive understanding of our customers' business operations and use this knowledge to align Samsara's solutions with their…",
+      "Actively participate in scaling and building the Technical Account Management team, sharing knowledge and best practices to enhance the…"
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8282635?gh_jid=8282635",
+    "posted_at": "2026-12-02T15:47:46Z"
+  },
+  {
+    "id": "gh-later-8939751002",
+    "title": "Director of Creator Operations",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Creators are on one side of every campaign we run, and as we bring the creator experience together across our programs, we need one leader…",
+      "Systems and integration design Act as the primary integration designer between the creator product experience and the Success and Support…",
+      "6-8 years in Revenue Operations, Marketing Operations, or Growth Operations, with a track record of building the systems behind a…",
+      "Experience running B2C or creator-facing outreach at scale across both product-led and person-to-person motions, including designing how…",
+      "Deep HubSpot experience, including designing lifecycle stages, workflows, routing, and engagement tracking for a team that works directly…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8939751002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8358045002",
+    "title": "Enterprise Account Director",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Success in this role requires strong commercial instincts, executive presence, strategic thinking, and the ability to navigate complex…",
+      "Drive expansion by identifying whitespace, developing opportunities, and building the executive alignment required to increase Later’s…",
+      "What you bring: 10+ years of experience in strategic account management, customer success, or enterprise sales, with direct ownership of…",
+      "Proven experience working with enterprise brands in influencer or social marketing.",
+      "Exceptional communication, presentation, and negotiation skills, with the ability to command executive-level conversations."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8358045002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8497608002",
+    "title": "Influencer Marketing Account Lead",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "5+ years of experience in influencer marketing, social media, or digital campaign management, with direct client-facing experience.",
+      "Proven ability to lead client strategy and deliver results against brand objectives.",
+      "A track record of strong direct management and team development experience, including coaching, performance reviews, and day-to-day team…",
+      "Deep knowledge of social platforms, influencer best practices, and compliance requirements.",
+      "Data-driven mindset with the ability to translate performance into actionable insights."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8497608002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8738715002",
+    "title": "Manager, Talent Partnerships",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "What you bring: 4-5+ years of experience in influencer marketing, creator partnerships, or talent management, with a proven track record of…",
+      "Strong strategic and analytical skills with experience managing scalable systems that improve efficiency and outcomes.",
+      "Experience implementing AI and workflow to increase operational efficiencies.",
+      "Exceptional negotiation and relationship management skills, with the ability to cultivate trust and secure competitive agreements.",
+      "Experience collaborating cross-functionally with cross-departmental teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8738715002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8917544002",
+    "title": "Senior AI Automation Engineer",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Enablement & Coaching Coach and advise non-technical colleagues who are building their own automations: review their work, unblock them…",
+      "Strong written and verbal communication skills, with the ability to explain technical tradeoffs to non-technical audiences and coach others…",
+      "Experience in an internal-tools, RevOps, BizOps, or 'applied AI' function is a plus.",
+      "We deeply understand our business: If we don’t have the knowledge, we figure it out.",
+      "Skills, experience and other factors help determine the final salary we offer which may vary from the original range posted."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8917544002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8861465002",
+    "title": "Senior Coordinator, Talent Partnerships",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "What you bring: 2-3 years of experience in influencer marketing, creator partnerships, or talent management, with a proven track record of…",
+      "Experience casting talent for brands that sit highly regulated industries.",
+      "Strong strategic and analytical skills with experience managing scalable systems that improve efficiency and outcomes.",
+      "Experience implementing AI and workflow to increase operational efficiencies.",
+      "Exceptional negotiation and relationship management skills, with the ability to cultivate trust and secure competitive agreements."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8861465002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8863354002",
+    "title": "Senior Data Platform Engineer",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "What you'll bring Experience 6+ years in data engineering, backend engineering, or platform engineering, with a track record of owning…",
+      "Strong backend programming skills (Python or similar), solid SQL, and experience with dbt or a similar transformation framework.",
+      "Hands-on cloud experience, ideally GCP and BigQuery, and comfort working across more than one cloud.",
+      "Experience with infrastructure as code, CI/CD, and workflow orchestration.",
+      "Experience with batch and streaming architectures, and a working understanding of security, access control, and data governance."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8863354002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8954058002",
+    "title": "Senior Director, Media Measurement & Effectiveness",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "If your experience aligns with this opportunity, we encourage you to apply.",
+      "Progressive experience leading media effectiveness, advertising research, or marketing science programs, with ownership of strategy, study…",
+      "Direct experience with retail sales measurement, sales lift, and incrementality testing, including selecting appropriate test and control…",
+      "Experience with visitation studies and creative effectiveness research is also valuable.",
+      "Experience evaluating and managing third-party measurement providers, including methodology assessment, commercial negotiations, and study…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8954058002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8811513002",
+    "title": "Senior Engineer (Platform)",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Team / Collaboration Grow as a technical mentor to multiply team impact by elevating skills and practices of peers and junior engineers.",
+      "7–10 years of progressive software engineering experience (leadership required) In-depth knowledge of modern software development practices…",
+      "Proficiency or ability to ramp up quickly with typed, functional programming in C# or TypeScript.",
+      "Experience with SQL and NoSQL databases, with PostgreSQL expertise preferred.",
+      "Experience in system architecture, designing secure, scalable, and maintainable platforms."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8811513002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8751067002",
+    "title": "Senior Identity Engineer",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "What you'll be doing: Strategy Assess and continuously improve Later’s security posture across applications, infrastructure, and…",
+      "We deeply understand our business: If we don’t have the knowledge, we figure it out.",
+      "Skills, experience and other factors help determine the final salary we offer which may vary from the original range posted."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8751067002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8552308002",
+    "title": "Senior MLOps Engineer",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "This is a strong fit for a senior engineer with a solid DevOps and cloud foundation and real experience putting ML systems into production…",
+      "What you bring 7+ years of DevOps, cloud, or software engineering experience in production environments, including technical leadership…",
+      "People management is not required.",
+      "Hands-on AWS experience and a track record of using Terraform for scalable, auditable infrastructure as code.",
+      "Experience deploying, serving, and scaling ML models in production, including CI/CD for ML."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8552308002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8940295002",
+    "title": "Senior Product Analyst",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "As we invest in a unified data foundation and instrument more of the customer and creator experience, this role makes sure product and…",
+      "Measurement coming from Product & Technology is widely understood and read with a high degree of confidence.",
+      "What You Bring 6+ years of experience in product analytics or a closely related analytical role, with scope that extends beyond a single…",
+      "Advanced SQL skillset and familiarity with Python/R for analysis, and hands-on experience implementing and administering a product…",
+      "Experience specifying event instrumentation and data models with Engineering and Data teams, and working with cloud data warehouse and ETL…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8940295002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8912014002",
+    "title": "Senior Software Engineer (Security Team)",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "5-7+ years of professional software engineering experience, with a strong security focus.",
+      "Proven ability to build and operate production-quality software, automation, and internal tooling, in any modern language.",
+      "TypeScript or C# experience is a plus, but we care more about strong engineering fundamentals than a specific stack.",
+      "Hands-on experience finding and fixing vulnerabilities in real codebases, including secure software development, threat modeling, and…",
+      "Strong understanding of application security, API security, and cloud and infrastructure security, with experience building secure CI/CD…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8912014002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8863925002",
+    "title": "Sr. Manager, Creative Production",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Retail experience is strongly preferred, particularly experience developing campaigns around products, promotions, seasonal moments, and…",
+      "What we’re looking for 7+ years of experience in creative strategy, content strategy, copywriting, art direction, or integrated campaign…",
+      "Experience taking work from initial insight and concept through production and final delivery.",
+      "Strong scriptwriting, storytelling, presentation, and visual communication skills.",
+      "Experience creating storyboards, treatments, creative decks, or other materials that clearly communicate an idea."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8863925002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8750809002",
+    "title": "Staff Engineer (Platform)",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Team / Collaboration Act as a technical mentor , multiplying team impact by elevating skills and practices of peers and junior engineers.",
+      "Continuously improve system performance, scalability, and developer experience.",
+      "7+ years of professional experience in software development, with a strong background in distributed systems, platform engineering, and…",
+      "Proficiency with typed, functional programming in Haskell, Scala, C#, or TypeScript.",
+      "Strong experience with SQL and NoSQL databases, with PostgreSQL expertise preferred."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8750809002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8750834002",
+    "title": "Staff Engineer (Product)",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Promote continuous improvement, introducing practices that improve speed, quality, and developer experience.",
+      "What you bring: 8–15 years of professional experience in software development, with a track record of shipping large-scale, high-quality…",
+      "Strong frontend expertise in React and TypeScript Backend proficiency in Node.js (Kotlin experience a plus) Experience with SQL and NoSQL…",
+      "Deep experience with API integration and third-party API management.",
+      "Proven ability in system design, architecture, and performance optimization."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8750834002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8943273002",
+    "title": "Team Lead, Market Activation (BDR)",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "Experience building and maintaining AI agents or AI-assisted workflows in OpenAI, Claude, or another platform, including prompt writing…",
+      "Outbound sales or BDR experience with a record of booking meetings and generating pipeline, or comparable experience in marketing or agency…",
+      "Comfort with influencer and creator marketing, through direct experience, agency work, or deep working knowledge of the space.",
+      "Experience with a sales automation tool such as Outreach, Orum, or Nooks, and with LinkedIn Sales Navigator.",
+      "Ability to lead peers and influence without formal authority."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8943273002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8377478002",
+    "title": "VP Partnerships",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "What you bring: 10+ years of progressive leadership in enterprise sales, partnerships, or business development , ideally within SaaS…",
+      "Exceptional executive relationship-building and negotiation skills",
+      "Proficiency with CRM and analytics tools (e.g., Salesforce) to drive strategy and decision-making.",
+      "Bachelor’s degree required; MBA or advanced degree is an asset.",
+      "We deeply understand our business: If we don’t have the knowledge, we figure it out."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8377478002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "gh-later-8726004002",
+    "title": "VP, User Experience",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "About this position We're looking for a Vice President, User Experience to lead design across Later's product portfolio, spanning Later…",
+      "Reporting to the Chief Product Officer, you'll be the systems thinker who connects design decisions across teams into one coherent product…",
+      "This is a high-visibility role with regular exposure to senior leadership and direct influence over how brands and creators experience…",
+      "Travel is required 1-2 times per quarter.",
+      "Act as the ultimate safeguard for user experience on flagship launches, jumping in with the team to unblock strategic initiatives through…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8726004002",
+    "posted_at": "2026-12-02T14:39:49Z"
+  },
+  {
+    "id": "ashby-jobber-320245aa-78b1-45df-bbd8-3367797bae12",
+    "title": "Customer Onboarding Specialist",
+    "company": "Jobber",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "DOES YOUR DEFINITION OF SUCCESS MEAN EMPOWERING OTHERS? Then Jobber might be the place for you!",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers, while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience leading the way, we’ve come a long way from our first customer in…",
+      "To be successful, you’ll need - Customer service experience, ideally in a role providing high touch customer service.",
+      "We move fast, which means you’ll need to build a high degree of trust with peers, key stakeholders, and the customers who are our life…",
+      "- Experience with a modern CRM and scheduling stack (we use Salesforce, Chili Piper, and Slack) and the ability to pick up new tools…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/320245aa-78b1-45df-bbd8-3367797bae12",
+    "posted_at": "2026-12-02T14:29:59Z"
+  },
+  {
     "id": "gh-later-8792587002",
     "title": "Influencer Marketing Coordinator",
     "company": "Later",
@@ -980,6 +1855,105 @@
     ],
     "apply_url": "https://www.brex.com/careers/8618063002?gh_jid=8618063002",
     "posted_at": "2026-12-01T16:18:00Z"
+  },
+  {
+    "id": "gh-brex-8635342002",
+    "title": "Staff Software Engineer, Spend",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "Requirements: 8+ years of software engineering experience, with a track record of technical leadership across multiple teams or a group.",
+      "Demonstrated ability to identify and drive ambiguous, cross-cutting problems to resolution without a defined charter.",
+      "Deep experience designing and operating large-scale backend systems in production.",
+      "Strong collaboration skills; a track record of raising the bar for engineers around you and working effectively with both ICs and managers.",
+      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8635342002?gh_jid=8635342002",
+    "posted_at": "2026-12-01T16:18:00Z"
+  },
+  {
+    "id": "gh-brex-8606833002",
+    "title": "Finance Associate",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "This requires the ability to generate buy-in from a wide set of stakeholders on key initiatives Business intelligence: We are a data-driven…",
+      "This requires the ability to not only track and improve key metrics, but to define what those key metrics should be.",
+      "Responsibilities Build and own the frameworks used to evaluate investment decisions across the business, spanning R&D, GTM, headcount, and…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8606833002?gh_jid=8606833002",
+    "posted_at": "2026-12-01T16:17:59Z"
+  },
+  {
+    "id": "gh-brex-8477507002",
+    "title": "Manager, Sales Development",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "Success in the role requires excellent interpersonal and communication skills, cross-functional alignment and a focus on innovation and…",
+      "Responsibilities Lead and mentor an SDR team to achieve monthly and quarterly quota Recruit, hire, onboard and ramp SDRs effectively to…",
+      "SDR or full-cycle) Strong expertise in outbound sales, primarily through email, phone, and social selling You have full ability to operate…",
+      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8477507002?gh_jid=8477507002",
+    "posted_at": "2026-12-01T16:17:58Z"
+  },
+  {
+    "id": "gh-brex-8433764002",
+    "title": "Staff Product Manager",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "You must be willing to work in the office at least three days per week on Monday, Wednesday and Thursday.",
+      "Requirements Experience: 7–10+ years of product management experience, with a demonstrated track record of leading complex, high-impact…",
+      "Experience building platform or financial infrastructure products is strongly preferred.",
+      "Strategic rigor: Proven ability to define product strategy that translates into measurable business outcomes.",
+      "Strong experience defining metrics, running experiments, and using SQL (or similar tools) to guide decisions."
+    ],
+    "apply_url": "https://www.brex.com/careers/8433764002?gh_jid=8433764002",
+    "posted_at": "2026-12-01T16:17:58Z"
+  },
+  {
+    "id": "gh-brex-8436531002",
+    "title": "Staff Product Manager, Growth",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "You must be willing to work in the office at least three days per week on Monday, Wednesday and Thursday.",
+      "Requirements Experience building and scaling growth, revenue, or GTM systems in a high-growth technology company.",
+      "Experience owning and materially moving company-level metrics.",
+      "Strong systems thinking — ability to identify leverage points across product, process, and people systems.",
+      "Deep analytical fluency; comfortable working with funnel metrics, experimentation frameworks, and data tools (SQL proficiency preferred)."
+    ],
+    "apply_url": "https://www.brex.com/careers/8436531002?gh_jid=8436531002",
+    "posted_at": "2026-12-01T16:17:58Z"
+  },
+  {
+    "id": "gh-brex-8430196002",
+    "title": "Staff Software Engineer, Product Data Platform",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "What you’ll do This opportunity is on our Product Data Platform (PDP) team, which builds and operates the high-performance data, query, and…",
+      "Requirements 8+ years of backend engineering experience building and operating production systems at scale, including as a technical leader…",
+      "Ability to drive ambiguous, cross-cutting problems to resolution without a defined charter.",
+      "Strong written and verbal communication, with the ability to influence stakeholders and align teams without direct authority.",
+      "Experience mentoring senior engineers."
+    ],
+    "apply_url": "https://www.brex.com/careers/8430196002?gh_jid=8430196002",
+    "posted_at": "2026-12-01T16:17:58Z"
   },
   {
     "id": "jooble--5821930024877185941",

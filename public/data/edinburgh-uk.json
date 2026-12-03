@@ -1,5 +1,136 @@
 [
   {
+    "id": "gh-fanduel-8396287",
+    "title": "Data Engineer",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "ABOUT FANDUEL FanDuel Group is a world-class team of brands and products that deliver sports betting, gaming and entertainment to millions of US sports fans every day. That’s no easy task and wouldn't be possible without a fantastic team who have helped us pioneer new products and innovative…",
+    "requirements": [
+      "Data Quality & Operations Monitor data pipelines and troubleshoot issues in a timely, systematic manner Implement data quality checks and…",
+      "Strong SQL skills and familiarity with at least one programming language (e.g., Python, Java, or Scala).",
+      "Hands-on experience with modern data tools such as Databricks, Airflow, dbt, Spark, or Kafka.",
+      "Experience working with cloud-based data platforms (AWS, GCP, or Azure)."
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8396287",
+    "posted_at": "2026-12-02T18:49:22Z"
+  },
+  {
+    "id": "gh-fanduel-8258210",
+    "title": "Product Manager - Delivery",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "The Position Our roster has an opening with your name on it. We’re looking for a Product Manager, Delivery to join our Acquisitions & Onboarding team , a domain that touches every customer who plays on FanDuel.",
+    "requirements": [
+      "THE GAME PLAN Everyone on our team has a part to play Own the backlog’s priorities, epics and stories refinement Lead delivery by running…",
+      "Experience in regulated domains is a plus.",
+      "We encourage you to still apply if you have an adjacent skill set or are interested in this position.",
+      "There are always opportunities to learn new skills and broaden your horizons A sense of achievement - Our teams own their own software and…",
+      "If your skills are transferable and you are in the ballpark experience-wise, we'd love to speak to you!"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8258210",
+    "posted_at": "2026-12-02T18:49:22Z"
+  },
+  {
+    "id": "gh-fanduel-8201022",
+    "title": "Data Platform Engineer",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "FanDuel Group is a world-class team of brands and products that deliver sports betting, gaming and entertainment to millions of US sports fans every day. That’s no easy task and wouldn't be possible without a fantastic team who have helped us pioneer new products and innovative features that make…",
+    "requirements": [
+      "THE GAME PLAN Everyone on our team has a part to play Implement High-Impact Data Systems Implement and help design scalable, maintainable…",
+      "Proficiency at least one object-oriented programming language (e.g., Python, Java, Scala) and scripting Demonstrated experience working on…",
+      "There are always opportunities to learn new skills and broaden your horizons."
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8201022",
+    "posted_at": "2026-12-02T18:49:21Z"
+  },
+  {
+    "id": "gh-fanduel-8141428",
+    "title": "Data Engineering Senior Manager",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "ABOUT FANDUEL FanDuel Group (“FanDuel\") is an innovative sports-tech entertainment company that is changing the way consumers engage with their favorite sports, teams, and leagues. The premier gaming destination in the United States, FanDuel consists of a portfolio of leading brands across gaming…",
+    "requirements": [
+      "You should have a passion for imparting knowledge and a proven ability to grow a team and lead it to success.",
+      "You will show a pragmatic approach to problem-solving; your experience should be built on a solid foundation of engineering development and…",
+      "THE STATS What we’re looking for in our next teammate 10+ years of experience in Data Engineering, Data Platform, or related data roles.",
+      "3+ years leading engineering teams, including coaching, performance management, and organizational development.",
+      "Deep expertise building scalable data platforms and production-grade data pipelines, and strong experience with Python, Scala, or similar…"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8141428",
+    "posted_at": "2026-12-02T18:49:20Z"
+  },
+  {
+    "id": "gh-fanduel-8112079",
+    "title": "Senior Software Engineer - Core Marketing Platforms",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "THE POSITION Our roster has an opening with your name on it We're looking for a Senior Software Engineer to join one of our Core Marketing Platforms teams , where you'll build and optimize high-performance microservices that power FanDuel's marketing ecosystem. You'll work on systems enabling…",
+    "requirements": [
+      "Take the long-term view and consider what volumes our systems can handle today, vs 3 years from now.",
+      "Coaching and developing other software engineers' technical skills.",
+      "Contribute to the professional development of colleagues, improving their technical knowledge and the engineering practices.",
+      "Most importantly, you are humble, pragmatic, self-managed, thirsty for knowledge, never satisfied, and always challenge the norm.",
+      "What we’re looking for in our next teammate Degree in Computer Science or related software engineering field, or equivalent practical…"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8112079",
+    "posted_at": "2026-12-02T18:49:20Z"
+  },
+  {
+    "id": "gh-fanduel-8112084",
+    "title": "Software Engineer - Core Marketing Platforms",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "THE POSITION Our roster has an opening with your name on it We're looking for a Software Engineer to join one of our Core Marketing Platforms teams , where you'll build and optimize high-performance microservices that power FanDuel's marketing ecosystem. You'll work on systems enabling critical…",
+    "requirements": [
+      "Propose pragmatic solutions and share knowledge and learnings with the wider team.",
+      "Most importantly, you are humble, pragmatic, self-managed, thirsty for knowledge, never satisfied and always challenging the norm.",
+      "What We’re Looking For What we’re looking for in our next teammate Degree in Computer Science or related software engineering field, or…",
+      "2+ years of relevant work experience.",
+      "Strong backend experience with Java Understanding of AWS as well as DevOps concepts such as IaC (we use Terraform) Some experience with…"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8112084",
+    "posted_at": "2026-12-02T18:49:20Z"
+  },
+  {
+    "id": "gh-fanduel-7300157",
+    "title": "Data API Engineer",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "FanDuel Group is a world-class team of brands and products that deliver sports betting, gaming and entertainment to millions of US sports fans every day. That’s no easy task and wouldn't be possible without a fantastic team who have helped us pioneer new products and innovative features that make…",
+    "requirements": [
+      "Understanding and experience in developing batch and stream data ingestion or developed applications leveraging SQL database like Postrgres…",
+      "The company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland.",
+      "The company’s affiliates have offices worldwide, including in Ireland, Portugal, Romania, and Australia."
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=7300157",
+    "posted_at": "2026-12-02T18:49:19Z"
+  },
+  {
+    "id": "gh-fanduel-7201317",
+    "title": "Data Engineering Manager",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Our roster has an opening with your name on it We are seeking a Data Engineering Manager to lead a team of data engineers in building high-quality, scalable data products and infrastructure. In this hybrid role, you’ll balance people management with technical delivery—mentoring engineers, guiding…",
+    "requirements": [
+      "THE GAME PLAN Everyone on our team has a part to play Team Management & Growth Lead a team of data engineers through coaching, mentorship…",
+      "Proficiency in one or more programming languages (e.g., Python, Scala, or Java) and SQL.",
+      "Experience with cloud data platforms (e.g., AWS, GCP, or Azure).",
+      "Experience working with behavioural analytics tools and data (e.g., Snowplow, Amplitude, or Google Analytics).",
+      "Strong communication and collaboration skills with a passion for working across teams."
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=7201317",
+    "posted_at": "2026-12-02T18:49:19Z"
+  },
+  {
     "id": "gh-capco-8416705",
     "title": "Principal Consultant (Senior Manager) - Operational Resilience & Cyber",
     "company": "Capco",
@@ -1127,21 +1258,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/wordsmith/d1e84c3c-55ff-4411-afd5-ccecb2c03156",
     "posted_at": "2026-11-19T11:10:39Z"
-  },
-  {
-    "id": "ashby-m-kopa-1f13ba61-aa6f-4b4d-86a1-5a2b8be11aca",
-    "title": "Head of Workplace Engineering",
-    "company": "M Kopa",
-    "city": "Edinburgh, UK",
-    "job_type": "Full-time",
-    "summary": "[https://app.ashbyhq.com/api/images/user-content/1d985516-2a99-43c0-b591-957f5adaceb9/5ac97b31-49cd-4012-8bb0-5caf15e33c69/B25.png] Join our expanding Workplace Engineering team! We’re recruiting a Head of Workplace Engineering to run IT at M-KOPA as a product, with automation first, so 2,500+ colle",
-    "requirements": [
-      "🏆 Global recognition: Named by TIME 100 as one of the world’s most influential companies, and by the Financial Times as one of Africa’s fast",
-      "What You’ll Do You’ll lead our IT function, including the Helpdesk and IT Infrastructure teams, and be accountable for the cost, security, r",
-      "- A strong engineering background: you write code regularly and are comfortable with Git, pull requests and CI/CD - Deep Azure and Microsoft",
-      "Probably not a fit if your experience is mainly managing vendors and tickets rather than building"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/M-KOPA/1f13ba61-aa6f-4b4d-86a1-5a2b8be11aca",
-    "posted_at": "2026-11-18T14:57:07Z"
   }
 ]
