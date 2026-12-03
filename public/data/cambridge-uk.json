@@ -1,0 +1,999 @@
+[
+  {
+    "id": "gh-lilasciences-4472546009",
+    "title": "Associate Director, Agentic Computational Platform",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA As Associate Director/Director of Agentic Computational Platform within the Physical Sciences AI division, you will lead and grow the team responsible for the software infrastructure that enables Lila's scientific superintelligence to autonomously construct, execute, and…",
+    "requirements": [
+      "What You'll Need to Succeed MS/PhD or equivalent experience in Computer Science, ML/AI, Scientific Computing, or a related technical field.",
+      "Proven experience leading and growing engineering or research teams, including hiring, performance management, and career development.",
+      "Excellent communication and stakeholder management skills; able to operate effectively across research, engineering, and executive…",
+      "Bonus Points For Experience leading teams building agentic frameworks, autonomous ML pipelines, or multi-step tool-using agents —…",
+      "Experience navigating the intersection of deep research and production engineering — knowing when to invest in infrastructure versus move…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472546009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4429017009",
+    "title": "Associate Director/Director, Frontier and AI Product Counsel",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA As Associate Director/Director, Frontier and AI Product Counsel at Lila Sciences, you will be the dedicated legal partner to the teams building Scientific Superintelligence™ — our AI research organization, our AI Science Factory™ platform, and the data, safety, and security…",
+    "requirements": [
+      "This role reports to the Vice President, Associate General Counsel, Product and is scoped for an experienced attorney with 7–12 years of…",
+      "state bar in good standing 7–12 years of legal experience, with substantial time in-house at a technology, AI, or life sciences company…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4429017009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4459902009",
+    "title": "Associate Director/Director, Inference Engineering",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is hiring an Associate Director/Director, Inference Engineering to lead the team responsible for Lila's model serving platform: the inference APIs, serving frameworks, request routing, batching strategies, and deployment systems that bring models reliably to production. You…",
+    "requirements": [
+      "What You'll Be Building Own the inference service end to end: API contracts, latency SLAs, throughput guarantees, rate limits Drive serving…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.",
+      "The work spans people leadership, service ownership, cross-functional partnership, and deep technical judgment in modern LLM serving."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4459902009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4462613009",
+    "title": "Co-op, Agentic and Generative Protein Design",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Our team works on AI methods for therapeutic protein design, with a tight loop between computation and the wet lab. A co-op could take on either of two tracks, or a mix of both.",
+    "requirements": [
+      "Experience with coding agents.",
+      "Experience with machine learning for molecular design Bonus Points For Experience with customizing agents, building harnesses, or using…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4462613009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4465059009",
+    "title": "Co-Op, Agentic Simulations for Materials Science",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Join our physical sciences team to contribute to developing ML- and agent-driven infrastructure that enables Lila's scientific superintelligence to autonomously construct, execute, and interpret complex physics simulations and apply these to real-world scientific problems in…",
+    "requirements": [
+      "What You'll Need to Succeed Currently enrolled in an MS or PhD program in CS, Materials Science, Chemistry, Chemical Engineering, Physics…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.",
+      "What You'll Be Building Contribute to projects involving one of these areas: AI agents for simulations, ML models for atomistic…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465059009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4469152009",
+    "title": "Co-Op, AI-Driven Equation Discovery",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA The PS AI team sits at the intersection of Physical Sciences R&D and AI/ML. Lila runs high-throughput experiments across electrochemistry, formulations, and advanced materials, generating rich datasets that demand more than black-box models.",
+    "requirements": [
+      "What You'll Be Building Build end-to-end equation discovery pipelines from preprocessing through candidate generation and validation…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.",
+      "As a Co-Op focused on AI-driven equation discovery, you will develop and benchmark methods that extract interpretable governing equations…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4469148009",
+    "title": "Co-Op, Bayesian Methods for Complex Decision Making",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila Sciences builds AI systems that accelerate discovery across the physical and life sciences. Within Physical Sciences AI, we work with experimental teams to build autonomous discovery agents that decide which experiments Lila's AI Science Factories should run next.",
+    "requirements": [
+      "What You'll Be Building Design and benchmark experiment-selection strategies that balance exploration and exploitation under realistic…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.",
+      "Real scientific campaigns rarely look like textbook optimization problems."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469148009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4465064009",
+    "title": "Co-Op, Reaction Prediction & Benchmarking",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Internship",
+    "summary": "Your Impact at LILA Develop and evaluate machine learning methods supporting small molecule design and synthesis. Working with public and internal chemistry datasets, the co-op will pursue a focused research project in either reaction prediction and benchmarking or molecular property prediction for…",
+    "requirements": [
+      "The primary project will be selected based on the candidate’s interests, experience, and team priorities.",
+      "What You'll Be Building Plan and execute a Co-Op project in conjunction with the Molecular Intelligence team What You'll Need to Succeed…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465064009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4469150009",
+    "title": "Co-Op, Structuring Scientific Data for Discovery",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila Sciences builds AI systems that accelerate discovery across the physical and life sciences. Our team turns unstructured scientific knowledge, including literature, patents, and technical reports, into structured signals that power downstream Lila applications.",
+    "requirements": [
+      "Our team turns unstructured scientific knowledge, including literature, patents, and technical reports, into structured signals that power…",
+      "You will fine-tune and evaluate models for scientific knowledge extraction and retrieval, build pipelines for messy real-world data, and…",
+      "What You'll Be Building Fine-tune and evaluate language, multimodal, or specialized models for scientific data extraction Build retrieval…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469150009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4465079009",
+    "title": "Director / Senior Director, AI x Lab Integration",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building a platform where AI and automation co-evolve to accelerate scientific discovery. Within AI Research, the AI x Lab Integration team develops the capabilities that allow reasoning models to translate scientific intent into executable experiments.",
+    "requirements": [
+      "Your work will help LLMs hone scientific judgment and learn from practical knowledge needed to turn a research question into a reliable…",
+      "Learning from scientific expertise: Partner with the scientists to turn expert demonstrations, corrections, and experimental feedback into…",
+      "Rigorous capability evaluation: Establish independent evaluations spanning individual protocol skills, decisions made during a run, and…",
+      "What You'll Need to Succeed PhD in Machine Learning, Computer Science, Robotics, Computational Science, or a related field, or equivalent…",
+      "Demonstrated experience developing AI capabilities for automated laboratories, scientific agents, or closed-loop experimentation, with…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465079009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4477305009",
+    "title": "Director / Senior Director, Intellectual Property, Life Sciences",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila Sciences is building an autonomous scientific platform and applying it across therapeutics, materials, and other scientific domains. Our life sciences programs run from early research through candidate selection, often in collaboration with external partners, which makes…",
+    "requirements": [
+      "Serve as IP lead on collaboration, option, license, and services agreements, including the IP terms that follow from them.",
+      "Run IP due diligence for financings and partner transactions, including portfolio schedules, chain of title, and license obligations.",
+      "12+ years of substantive patent experience in the life sciences, in a law firm, in-house, or a combination.",
+      "Technical degree in chemistry, biochemistry, molecular or cellular biology, immunology, or a closely related field.",
+      "Experience across a range of therapeutic modalities."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477305009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4458156009",
+    "title": "Director/ Senior Director, Lab Platform Engineering",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is hiring a Director of Lab Platform Engineering to lead the team that builds and operates the hybrid on-premises and cloud infrastructure behind our automated labs. You will own the platform strategy for a fleet of distributed lab sites and lead the engineers who make new…",
+    "requirements": [
+      "What You'll Need to Succeed 15+ years in software or infrastructure engineering, with 8+ years leading teams, including managing managers…",
+      "Experience operating production fleets against explicit reliability targets, with ownership of on-call and incident practice.",
+      "Demonstrated ability to hire and develop senior and principal-level engineers.",
+      "Platform practice: infrastructure-as-code, GitOps, developer experience as a product, AI-assisted engineering workflows adopted across a…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4458156009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4205624009",
+    "title": "Head of Software Product",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA As the Head of Software Produc t you will serve as the primary architect of our software product strategy. You will lead the development of our “Agentic Superscience” software—the foundational platform designed to reinvent the scientific method through AI.",
+    "requirements": [
+      "Qualifications 15+ years of experience in Product Management, with a track record of shipping complex, multidisciplinary software systems…",
+      "Experience building software with AI at its core and must be AI-native.",
+      "Deep understanding of the scientific method, either via schooling in a scientific domain or from experience building software for…",
+      "A drive for impact against mission goals, with a high degree of comfort in the ambiguity of a ‘founding’ environment.",
+      "Bonus Points For Experience with automated or self-driving labs."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4205624009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4070054009",
+    "title": "Join Our Talent Community",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "If you don’t see a current role that matches your background but want to be considered for future opportunities at Lila, join our talent community by submitting your information below. About LILA Lila Sciences is building Scientific Superintelligence™ to solve humankind's greatest challenges.",
+    "requirements": [
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.",
+      "We believe science is the most inspiring frontier for AI.",
+      "LILA combines advanced AI models with proprietary AI Science Factory™ instruments into an operating system for science that executes the…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4070054009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4116513009",
+    "title": "Machine Learning Engineer, Physical Sciences AI",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila's Physical Science AI team uses AI to accelerate discovery in materials and chemistry. It’s a core part of Lila's mission to build Scientific Superintelligence and solve some of humanity’s most important challenges.",
+    "requirements": [
+      "What matters most is strong software engineering and real experience shipping ML systems to production.",
+      "What You’ll Need to Succeed BS/MS/PhD in Computer Science, Engineering, or a related quantitative field, or equivalent industry experience.",
+      "Strong Python software engineering fundamentals (testing, packaging, typing) and experience with machine learning frameworks (e.g…",
+      "Experience deploying AI/ML services in cloud-based infrastructure (e.g., FastAPI, containers, orchestration, databases).",
+      "Hands-on experience bringing models to production (e.g., deep learning models, LLMs, multimodal models, or RAG), with strong debugging…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4116513009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423490009",
+    "title": "Manager / Senior Manager, AI Safety Data and Evaluation Program",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "What You'll Need to Succeed Experience delivering expert-data, research-operations, evaluation or similarly demanding programs involving…",
+      "Strong operational judgment and the ability to manage dependencies, changing requirements and several parallel workstreams.",
+      "Clear communication, careful documentation and the ability to build effective relationships with researchers, experts and vendors.",
+      "Bonus Points For Experience contributing to scientific study design, assessing scientific validity or developing evaluation rubrics.",
+      "Deeper scientific expertise or research experience in biology, chemistry or materials science."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423490009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4195640009",
+    "title": "Manager / Senior Manager, Capital Equipment Accounting",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is seeking a Manager / Senior Manager, Capital Equipment Accounting to own the accounting for the Company's rapidly growing base of capital assets—the laboratory equipment and facilities buildouts, among other things, that power Lila's operations. As we scale, you will help…",
+    "requirements": [
+      "What You’ll Need to Succeed Bachelor's degree in Accounting or Finance; CPA or equivalent preferred.",
+      "6+ years of progressive accounting experience, including public accounting and/or industry experience in a capital-intensive environment.",
+      "Strong technical knowledge of U.S.",
+      "Hands-on experience owning a significant capex portfolio in a high-growth environment.",
+      "Experience supporting laboratory, manufacturing, research, or facility-intensive operations."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4195640009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4455701009",
+    "title": "ML Research Engineer, Performance Optimization",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building a platform where AI and automation co-evolve to accelerate scientific discovery Our AI Research team is looking to hire a ML Research Engineer to maximize iteration speed for mid- and post-training runs on 1T+ parameter LLMs using the latest NVIDIA chips. This…",
+    "requirements": [
+      "lower-precision compute, higher async staleness) to establish optimal points What You'll Need to Succeed BS/MS in Computer Science or a…",
+      "Experience with LLM inference libraries such as vLLM and training libraries such as Megatron, including usage and throughput optimization.",
+      "Experience running LLM inference and/or training at scale across multi-node GPU clusters.",
+      "Hands-on experience supporting and maintaining production libraries used by other engineers and researchers.",
+      "Strong CI/CD skills — experience designing integration test suites, build pipelines, and automated quality gates for multi-package…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4455701009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4462270009",
+    "title": "ML Research Scientist, Environments & Harnesses",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building a platform where AI and automation co-evolve to accelerate scientific discovery. Our AI Research team is looking to hire a ML Research Scientist to focus on synthetic RL environment pipelines and multi-agent harness design.",
+    "requirements": [
+      "What You'll Need to Succeed PhD (or equivalent experience) in Computer Science or a related quantitative field and two years of industry…",
+      "Strong prototyping and coding skills — comfortable quickly building and iterating on new ideas in Python.",
+      "Creativity and research intuition — ability to identify promising directions, design experiments, and navigate ambiguity.",
+      "Solid software engineering fundamentals — clean code, version control, testing, and ability to integrate experimental work into shared…",
+      "Background in biology, chemistry, or physics — or experience translating domain expertise into computational tasks."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4462270009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4472554009",
+    "title": "ML Research Scientist, Scientific Evaluations",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building a platform where AI and automation co-evolve to accelerate scientific discovery. Our AI Research team is looking to hire a ML Research Scientist to focus on building scientific problems and environments to evaluate frontier LLMs on.",
+    "requirements": [
+      "What You'll Need to Succeed Experience applying ML or computation to biology, chemistry, or material sciences.",
+      "A strong track record of creating environments or evaluations for model training Experience building large, complex data pipelines for…",
+      "Strong prototyping and coding skills — comfortable quickly building and iterating on new ideas in Python.",
+      "Creativity and research intuition — ability to identify promising directions, design experiments, and navigate ambiguity.",
+      "Solid software engineering fundamentals — clean code, version control, testing, and ability to integrate experimental work into shared…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472554009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4477299009",
+    "title": "ML Scientist, Retrieval & RAG for Scientific Literature",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building a platform where AI and automation co-evolve to accelerate scientific discovery. We are hiring an ML Scientist to advance the retrieval and RAG systems behind Lila's scientific literature review, so our AI agents and scientists can find and ground evidence…",
+    "requirements": [
+      "What You'll Need to Succeed PhD in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field, or equivalent…",
+      "Hands-on experience training embedding models and building end-to-end RAG systems, including multimodal retrieval.",
+      "Bonus Points For Experience with scientific literature corpora or document parsing.",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477299009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4400744009",
+    "title": "Principal Machine Learning Engineer, Applied AI",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We are growing our Applied AI org and seeking a Principal Machine Learning Engineer, Applied AI with deep expertise in model post-training, evaluation, and production-oriented ML systems. You’ll shape how Lila’s AI models are adapted to customer-specific scientific needs, with a…",
+    "requirements": [
+      "This is a high-impact senior IC role for someone who brings deep, hands-on expertise in model post-training, evaluation, and production ML…",
+      "What You'll Need to Succeed Minimum 2-3 years of hands-on post-training experience (SFT, RL methods such as DPO/PPO/GRPO) and evaluation…",
+      "Strong software engineering skills in Python and modern ML frameworks like PyTorch.",
+      "A demonstrated ability to debug ambiguous, high-stakes model behavior quickly, using data, traces, logs, and qualitative feedback - the…",
+      "Experience leading technical work across research and engineering teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4400744009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4273850009",
+    "title": "Principal Scientist / Associate Director, Agentic AI Research for Materials Science",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Internship",
+    "summary": "Your Impact at LILA Own the technical direction for agentic AI systems applied to materials science at Lila. You will set and execute the roadmap for autonomous agents that plan, run, and interpret materials experiments, based on understanding of internal knowledge and state-of-the-art research…",
+    "requirements": [
+      "You will set and execute the roadmap for autonomous agents that plan, run, and interpret materials experiments, based on understanding of…",
+      "What You'll Need to Succeed PhD in Computer Science, Machine Learning, Materials Science, Chemistry, Physics, or a related field, with 5+…",
+      "Working knowledge of materials science, computational chemistry, or condensed-matter physics sufficient to ground agent behavior in real…",
+      "Proficiency in Python and the ML software stack, with strong engineering habits around reproducibility, testing, and production deployment.",
+      "Experience leading scientists and engineers: setting technical direction, hiring, mentoring, and developing team members."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4273850009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4248036009",
+    "title": "Principal Software Engineer, App",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Scientists shouldn't have to context-switch between a dozen tools to go from hypothesis to result. We're building the platform that makes this a reality — and we need engineers who want to solve problems no one has solved before.",
+    "requirements": [
+      "About The Team The Application Team sits at the center of LILA — the integration point where Machine Learning, Life Sciences, Physical…",
+      "Connecting AI to automated lab workflows, ML pipelines, and multi-domain knowledge graphs means inventing patterns, not copying them.",
+      "What You'll Need To Succeed Bachelor’s or Master’s degree in Computer Science, Engineering, or related field.",
+      "8-15 years of engineering experience building and deploying large-scale systems in production.",
+      "You must be strong in either front-end or backend."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4248036009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4031455009",
+    "title": "Principal Software Engineer, Applied AI",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We are seeking a Principal Software Engineer to join our Applied AI group and help build the next generation of our AI-driven scientific platform. In this role, you will design and optimize the backend systems, data pipelines, and AI integrations that power intelligent…",
+    "requirements": [
+      "Database & Knowledge Systems: Implement and optimize SQL, NoSQL, and vector databases to support low-latency AI retrieval and inference…",
+      "What You’ll Need to Succeed Educational Background: Bachelor’s or Master’s in Computer Science, Engineering, or a related field.",
+      "Backend & Data Expertise: 7+ years of professional experience building and scaling production systems, including APIs, data pipelines, and…",
+      "Programming Skills: Strong Python skills (FastAPI, Flask, Django), with solid experience in backend service development.",
+      "Databases: Proven experience with SQL, NoSQL, and vector databases; skilled in schema design, indexing, and query optimization."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4031455009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4286513009",
+    "title": "Research Engineer, Scientific Data & Workflow Infrastructure",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building an operating system for science, powered by scientific superintelligence — generating hypotheses, designing and running experiments, and learning from new data in real time to speed up discovery in fields like therapeutics and advanced materials. The Molecular…",
+    "requirements": [
+      "What You'll Need to Succeed Strong Python engineering skills with a track record of designing and shipping maintainable systems.",
+      "Experience with data modeling — schemas, metadata, identifiers, versioning for data that changes over time.",
+      "Experience designing APIs and building libraries that other engineers or scientists depend on.",
+      "Experience supporting research workflows (ML experiments, simulations, data pipelines) with a clear sense of what makes results…",
+      "Experience with experiment tracking / data lineage tools (MLflow, Weights & Biases, OpenLineage, DVC)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4286513009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423488009",
+    "title": "Research Scientist / Research Engineer, Automated Safety",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "As scientific AI systems become more capable and autonomous, their safety assessment and safeguards must develop alongside them.",
+      "What You'll Need to Succeed Strong empirical judgment, practical programming ability and experience working with modern AI systems.",
+      "The ability to investigate ambiguous failures, design informative comparisons and communicate limitations clearly.",
+      "An interest in scientific misuse risks and the ability to collaborate productively with domain specialists.",
+      "Experience with safety monitoring, model-based evaluators or scalable experimental infrastructure."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423488009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4465081009",
+    "title": "Research Scientist, Soft Matter Simulations",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Your role will involve applying soft matter physics and molecular simulation expertise to accelerate the discovery, optimization, and understanding of complex soft matter systems. You will use coarse-grained and atomistic modeling, mesoscale simulation, analytical theory, and…",
+    "requirements": [
+      "What You'll Be Building Implement, extend, and deploy atomistic, coarse-grained, and mesoscale simulation capabilities for soft matter…",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.",
+      "You will work at the intersection of physics-based simulation, AI/ML, and autonomous scientific workflows."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465081009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4477297009",
+    "title": "Scientist II/ Senior ML Scientist, Multimodal Scientific Data Extraction & Understanding",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building a platform where AI and automation co-evolve to accelerate scientific discovery. We are hiring an ML Scientist to turn unstructured scientific data (papers, figures, tables, spectra, microscopy, and instrument outputs) into structured, actionable insight that…",
+    "requirements": [
+      "What You'll Need to Succeed PhD in Computer Science, Machine Learning, Chemistry, Materials Science, Physics, or a related field, plus…",
+      "Experience with noisy, heterogeneous scientific data (units, measurements, spectra) and data pipelines at scale.",
+      "Structured output generation and knowledge graph construction.",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477297009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423500009",
+    "title": "Senior / Principal Chemist, AI Safety",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "What You'll Need to Succeed Deep expertise (a PhD, or comparable experience) in synthetic chemistry or a closely related discipline…",
+      "Substantive experience assessing chemical dual-use risks (e.g.",
+      "Strong scientific judgment about feasibility, uncertainty and practical constraints, including the ability to investigate unfamiliar…",
+      "The ability to identify appropriate specialists, critically assess their evidence and combine findings across disciplines into defensible…",
+      "Clear scientific communication, independent research judgment and an ability to collaborate across science, engineering and policy."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423500009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423494009",
+    "title": "Senior / Principal Computational Biologist, AI Safety",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "What You'll Need to Succeed Deep expertise (a PhD, or comparable experience) in computational biology or a related quantitative biological…",
+      "Substantive experience assessing biological dual-use risks, with a strong understanding of relevant harmful applications, including…",
+      "Prior experience applying biological expertise to AI safety through analysis informing threat models, evaluation or red-teaming work, or…",
+      "Strong quantitative analysis and scientific programming skills, with the ability to develop computational approaches, run reproducible…",
+      "The ability to investigate unfamiliar questions, identify appropriate specialists and communicate defensible conclusions across scientific…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423494009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423496009",
+    "title": "Senior / Principal Materials Scientist, AI Safety",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "What You'll Need to Succeed Deep expertise (a PhD, or comparable experience) in materials science or a closely related discipline, with a…",
+      "Substantive experience assessing dual-use risks in a relevant area, with a strong understanding of harmful applications such as nuclear…",
+      "Sound judgment about physical possibility, practical feasibility and uncertainty, together with the ability to investigate risks beyond…",
+      "The ability to identify appropriate specialists, evaluate technical evidence and synthesize contributions across scientific and security…",
+      "Clear scientific communication, independent research judgment and an ability to collaborate across science, engineering and policy."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423496009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4248042009",
+    "title": "Senior Software Engineer, App",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Scientists shouldn't have to context-switch between a dozen tools to go from hypothesis to result. We're building the platform that makes this a reality — and we need engineers who want to solve problems no one has solved before.",
+    "requirements": [
+      "About The Team The Application Team sits at the center of LILA — the integration point where Machine Learning, Life Sciences, Physical…",
+      "Connecting AI to automated lab workflows, ML pipelines, and multi-domain knowledge graphs means inventing patterns, not copying them.",
+      "What You'll Need To Succeed Bachelor’s or Master’s degree in Computer Science, Engineering, or related field.",
+      "5-8+ years of engineering experience building and deploying large-scale systems in production.",
+      "You must be strong in backend."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4248042009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4250077009",
+    "title": "Senior Software Engineer, Data",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Join us in shaping the future of science! We are seeking Senior Software Engineers with backend experience to join our Data Platform Team (Data), where you’ll collaborate with software engineers, lab scientists, and machine learning engineers to build cutting-edge tools for…",
+    "requirements": [
+      "We are seeking Senior Software Engineers with backend experience to join our Data Platform Team (Data), where you’ll collaborate with…",
+      "What You'll Need To Succeed Bachelor’s or Master’s degree in Computer Science, Engineering, or related field.",
+      "5-8+ years of engineering experience building and deploying large-scale backend systems in production.",
+      "Cloud & DevOps Knowledge: Hands-on experience with AWS; strong understanding of Kubernetes and containerization, infrastructure-as-code…",
+      "Experience with ORMs: Experience with and web services for CRUD services (SQL Alchemy, SQLModel, FastAPI, Django)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4250077009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4248049009",
+    "title": "Senior Software Engineer, Scientific System of Record",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Join us in shaping the future of science! We are seeking Senior Software Engineers with full stack experience to join our Scientific System of Record Team (SSR), where you’ll collaborate with software engineers, lab scientists, and machine learning engineers to build…",
+    "requirements": [
+      "We are seeking Senior Software Engineers with full stack experience to join our Scientific System of Record Team (SSR), where you’ll…",
+      "What You'll Need To Succeed Bachelor’s or Master’s degree in Computer Science, Engineering, or related field.",
+      "4-6+ years of engineering experience building and deploying large-scale systems in production.",
+      "You must be strong in either front-end or backend.",
+      "Strong expertise in at least one of the following areas, with the ability to work across the stack: front-end engineering, backend…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4248049009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4302917009",
+    "title": "Senior / Staff Machine Learning Engineer, Applied AI",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We are growing our Applied AI org and seeking talented Senior/Staff Machine Learning Engineers with expertise in LLM training, evaluation, and production-oriented ML systems. You’ll work on improving Lila’s AI models for customer-specific scientific needs, with a focus on…",
+    "requirements": [
+      "What You'll Need to Succeed Strong experience building, training, adapting, or evaluating machine learning models.",
+      "Strong software engineering skills in Python and modern ML frameworks such as PyTorch, JAX, or TensorFlow.",
+      "Experience with distributed ML training frameworks (Megatron-LM, TorchTitan, DeepSpeed, Ray) Experience designing experiments, evaluation…",
+      "Ability to debug model behavior using data, traces, logs, and qualitative feedback.",
+      "Experience working across research and engineering teams to move ML capabilities into usable systems."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4302917009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4222065009",
+    "title": "Staff Engineer, Data Platform",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila Sciences is building the software platform that makes automated scientific discovery possible. At the heart of that platform is data: raw outputs from laboratory instruments, experimental model results, curated public datasets, and the scientific literature that…",
+    "requirements": [
+      "What You’ll Need to Succeed Bachelor's or Master's degree in Computer Science, Engineering, or a related field, and 8+ years as a software…",
+      "Production experience with relational and NoSQL databases, schema design, query optimization, and operational concerns at scale.",
+      "Experience with cloud infrastructure and containerized deployment (AWS, Kubernetes).",
+      "Hands-on experience with modern table formats and open lakehouse patterns (Iceberg, Delta Lake, Hudi).",
+      "Bonus Points For Experience with workflow orchestration systems (Flyte, Airflow, Dagster, or similar)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4222065009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4031282009",
+    "title": "Staff Forward Deployed Engineer, Life Sciences",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're seeking extraordinarily talented Forward Deployed Engineers to join our growing team. Our FDEs are high-performing generalists with a broad set of skills across scientific domains and software engineering, in addition to depth in one or more focus areas.",
+    "requirements": [
+      "Our FDEs are high-performing generalists with a broad set of skills across scientific domains and software engineering, in addition to…",
+      "Ability to communicate effectively with external partners and internal product and technical leaders.",
+      "Experience with data engineering, ETL pipelines, and working with complex datasets.",
+      "Strong full-stack development skills with the ability to work across backend, frontend, and data layers.",
+      "Knack for product discovery and an ability to pass well-defined customer requirements back to the product teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4031282009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4031303009",
+    "title": "Staff Forward Deployed Engineer, Physical Sciences (Level Flexible)",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're seeking extraordinarily talented Forward Deployed Engineers to join our growing team. Our FDEs are high-performing generalists with a broad set of skills across scientific domains and software engineering, in addition to depth in one or more focus areas.",
+    "requirements": [
+      "Our FDEs are high-performing generalists with a broad set of skills across scientific domains and software engineering, in addition to…",
+      "Ability to communicate effectively with external partners and internal product and technical leaders.",
+      "Experience with data engineering, ETL pipelines, and working with complexdatasets.",
+      "Strong full-stack development skills with the ability to work across backend, frontend, and data layers.",
+      "Knack for product discovery and an ability to pass well-defined customer requirements back to the product teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4031303009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423492009",
+    "title": "Staff / Principal Research Engineer, AI Safety Mitigations",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "This is a high-priority individual contributor role for an engineer who has built safety interventions within the development and…",
+      "What You'll Need to Succeed Hands-on experience developing and validating safety interventions for frontier models within training…",
+      "Experience working directly with model-development or safeguards teams, using access appropriate to the intervention—such as training…",
+      "Strong research-engineering skills and the ability to move from an ambiguous problem to working, maintainable implementations.",
+      "Sound experimental judgment, including an ability to assess robustness, interpret imperfect metrics and reason about competing objectives."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423492009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4429015009",
+    "title": "Staff / Principal Security Engineer, AI Safety and Security",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is developing AI systems for scientific discovery, connecting advanced models with scientific tools and automated laboratories. As these systems become more capable, we need to understand how they could be misused or compromised, which protections matter most, and how to…",
+    "requirements": [
+      "Prior experience in AI safety is welcome, but not required.",
+      "What You'll Need to Succeed Substantial hands-on security experience and deep expertise in at least one relevant discipline , such as…",
+      "We value demonstrated security depth, sound judgment and the ability to learn.",
+      "A research PhD or experience in every security discipline is not required.",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4429015009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4193827009",
+    "title": "Staff/ Principal Software Engineer, Scientific System of Record",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We are seeking a Staff or Principal Software Engineer, Scientific System of Record to join our Scientific System of Record Team and help define and build the next-generation AI-driven scientific platform. In this role, you will serve as a technical leader for systems that…",
+    "requirements": [
+      "What You'll Need To Succeed Bachelor’s or Master’s degree in Computer Science, Engineering, or related field.",
+      "8-15 years of engineering experience building and deploying large-scale systems in production.",
+      "You must be strong in either front-end or backend.",
+      "Strong expertise in at least one of the following areas, with the ability to reason across all three: front-end engineering, backend…",
+      "TypeScript, React, and Python: Strong experience building modern applications with React and TypeScript; Python experience is strongly…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4193827009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423484009",
+    "title": "Staff Software Engineer, AI Safety",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "Strong Python and backend engineering skills, with experience designing APIs, working with databases and building dependable data or…",
+      "Experience translating the needs of researchers, domain experts or other technical users into usable tools, and comfort working across…",
+      "Engineering experience in AI research, AI safety, scientific computing or other settings with rapidly evolving experimental workflows.",
+      "Clear communication and an interest in scientific AI safety, with the ability to understand research context and make informed engineering…",
+      "Experience with distributed experiment execution, model-serving integrations or isolated environments for agent evaluations."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423484009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4259557009",
+    "title": "Technical Program Manager, AI Data",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building toward scientific superintelligence, which depends on a steady supply of high-quality, purpose-built AI data. We're looking for a Senior or Principal Technical Program Manager to join our AI Research team to drive multiple AI data generation and curation…",
+    "requirements": [
+      "You don't need to be an ML researcher, but you must be genuinely curious about how AI data fuels model development and able to clearly…",
+      "What You'll Need to Succeed Bachelor's or Master's degree in Computer Science, Engineering, Life Sciences, or a related field.",
+      "8+ years of program or project management experience in the technology or life sciences field.",
+      "Proven experience leading cross-functional programs and driving them to successful completion under tight delivery timelines.",
+      "Strong analytical and problem-solving skills, with the ability to turn technical and data requirements into actionable program roadmaps."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4259557009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-lilasciences-4423474009",
+    "title": "Technical Recruiter, AI Research",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA As an AI Research Recruiter at Lila Sciences, you will partner directly with our AI research and engineering teams to identify, engage, and hire the researchers and engineers building our AI-driven platform. This is a strategic, full-cycle role: you'll shape hiring plans with…",
+    "requirements": [
+      "What You'll Need to Succeed 5+ years of full-cycle recruiting experience supporting technical research teams, with a track record of…",
+      "Proven ability to attract passive candidates from leading academic institutions and frontier labs, and to scale a high-performing technical…",
+      "Excellent negotiation, communication, and stakeholder-management skills with senior technical leaders.",
+      "Bonus Points For Hands-on experience with agentic recruiting tools/workflows (automations, enrichment/triage helpers) to improve candidate…",
+      "Experience recruiting at a deep-tech or frontier AI research organization."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423474009",
+    "posted_at": "2026-12-03T16:04:35Z"
+  },
+  {
+    "id": "gh-flagshippioneeringinc-8805459002",
+    "title": "Senior Analyst, Drug Development & Clinical Strategy",
+    "company": "Flagship Pioneering, Inc.",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Position Summary: Quotient is seeking a highly analytical and scientifically curious Senior Analyst to support strategic decision-making across our growing drug development pipeline. This is an exciting opportunity to work at the intersection of analytics, market intelligence, commercial strategy…",
+    "requirements": [
+      "The successful candidate will combine strong analytical skills and familiarity with scientific and clinical data with commercial curiosity…",
+      "Responsibilities: Across a range of disease/therapeutic areas, build a deep understanding of addressable markets, industry landscape…",
+      "Qualifications: Essential Bachelor's degree in health sciences discipline or a related field 3+ years of experience working in or with…",
+      "Flagship Pioneering has created over 100 groundbreaking companies over the past twenty years, all of which are pioneering novel and…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8805459002?gh_jid=8805459002",
+    "posted_at": "2026-12-03T07:03:36Z"
+  },
+  {
+    "id": "gh-graphcore-8383084002",
+    "title": "Silicon Physical Design Engineer — Multiple Levels",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About Graphcore At Graphcore, we’re building the future of AI compute. We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.",
+    "requirements": [
+      "We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and…",
+      "We have a range of roles available with focus on those with extensive ranges of skills and experience although exceptional candidates with…",
+      "Good communication is essential, as is the ability to adapt and learn – we value the right characteristics more than specific experience.",
+      "Contributions are expected to span multiple areas and involve: using state-of-the-art EDA tools and in-house Graphcore flows to deliver…",
+      "Candidate Profile Essential Skills and Experience: A Degree in Electronic/Electrical Engineering, Computer Science or related subject Be…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8383084002",
+    "posted_at": "2026-12-02T17:55:17Z"
+  },
+  {
+    "id": "gh-graphcore-8963908002",
+    "title": "Staff Research Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff Research Engineer in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
+    "requirements": [
+      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
+      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
+      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
+      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
+      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
+    "posted_at": "2026-12-02T17:49:49Z"
+  },
+  {
+    "id": "gh-graphcore-8963925002",
+    "title": "Staff Research Scientist",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff Research Scientist in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
+    "requirements": [
+      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
+      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
+      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
+      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
+      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
+    "posted_at": "2026-12-02T17:49:49Z"
+  },
+  {
+    "id": "gh-graphcore-8894738002",
+    "title": "AI Technology PhD Research Internship",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Internship",
+    "summary": "Location: UK based from either our Bristol, Cambridge or London office. Research PhD Internship Explore a research career at Graphcore through a PhD internship, gaining hands-on experience on real projects.",
+    "requirements": [
+      "Research PhD Internship Explore a research career at Graphcore through a PhD internship, gaining hands-on experience on real projects.",
+      "Along the way, you’ll tackle challenging problems with a team who welcome your questions and support you as you build your skills and…",
+      "How you’ll learn and grow Over the internship, you’ll build research experience by taking a question through experimentation…",
+      "Strong coding ability in Python or C++, demonstrated through projects, research or other practical experience Experience implementing…",
+      "Sponsorship Applicants must already have the right to work in the UK for the full duration of the programme, without requiring visa…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8894738002",
+    "posted_at": "2026-12-02T17:49:48Z"
+  },
+  {
+    "id": "gh-graphcore-8646786002",
+    "title": "Principal Hardware System Test Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-turn-id=\"request-6a61cc6f-a00c-8334-82ca-8a2dd2e477ca-0\"…",
+    "requirements": [
+      "What we're looking for Essential Extensive experience developing and deploying manufacturing test solutions for high-performance servers…",
+      "Strong cross-functional collaboration skills, with experience driving requirements and delivery with internal software/firmware/platform…",
+      "Hands-on experience using Linux, OpenBMC , and vendor-specific test tools, diagnostics, and system-level utilities to test hardware in lab…",
+      "Strong software engineering skills with scripting and automation (e.g., Python, Bash, or similar), including building reliable test…",
+      "Experience improving manufacturing KPIs (yield, test time, false fail reduction) through data-driven test optimisation and robust…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8646786002",
+    "posted_at": "2026-12-02T17:49:46Z"
+  },
+  {
+    "id": "gh-graphcore-8704676002",
+    "title": "Senior Linux Distribution & Validation Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Senior: GBP 73,500 - 99,500 Staff: GBP 97,300 - 131,700 Subject to alignment to the responsibilities and duties of the role - we currently have multiple positions available at both Senior and Staff level. About the job Build the Linux distribution foundation that turns upstream software into…",
+    "requirements": [
+      "What we're looking for Strong practical experience working in Linux environments Experience building or maintaining automated CI/CD…",
+      "Benefits Flexible working: Balance your work and personal life with greater flexibility Generous leave: Take time to rest, recharge and…",
+      "Sponsorship Applicants must have the legal right to work in the UK.",
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8704676002",
+    "posted_at": "2026-12-02T17:49:46Z"
+  },
+  {
+    "id": "gh-graphcore-8755486002",
+    "title": "Senior Software Engineer in Build Engineering",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Help Graphcore’s machine learning software build reproducibly and work as an integrated stack. A change in one component can cause a build failure elsewhere in the stack.",
+    "requirements": [
+      "Your experience with C++ builds will help you advise other engineers on practical choices about building, releasing and distributing…",
+      "Bring ideas from your own experience of building software and discuss with the team how to make builds easier for developers.",
+      "Experience managing dependencies in C++ and Python projects.",
+      "Experience using Python for tooling, packaging or dependency management.",
+      "Ability to debug build and integration failures in Linux, such as dependency incompatibilities."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002",
+    "posted_at": "2026-12-02T17:49:46Z"
+  },
+  {
+    "id": "gh-graphcore-8605424002",
+    "title": "Staff Hardware System Test Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Build the test systems that help deliver AI hardware at production scale. As a Staff Hardware System Test Engineer, you'll develop manufacturing test solutions for complex compute systems.",
+    "requirements": [
+      "What we're looking for Essential: Significant experience developing and deploying manufacturing test solutions for high-performance…",
+      "Strong technical leadership as an individual contributor, with experience owning substantial technical workstreams and collaborating across…",
+      "Strong cross-functional collaboration skills, with experience working with internal software/firmware/platform teams to enable testability…",
+      "Hands-on experience using Linux, OpenBMC , and vendor-specific test tools, diagnostics, and system-level utilities to test hardware in lab…",
+      "Strong software engineering skills with scripting and automation (e.g., Python, Bash, or similar), including building reliable test…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8605424002",
+    "posted_at": "2026-12-02T17:49:45Z"
+  },
+  {
+    "id": "gh-graphcore-8632583002",
+    "title": "AI Research Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About Graphcore At Graphcore, we’re building the future of AI compute.We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.As part of the SoftBank Group, backed by…",
+    "requirements": [
+      "About Graphcore At Graphcore, we’re building the future of AI compute.We’re a team of semiconductor, software and AI experts, with deep…",
+      "We are therefore looking for individuals who combine strong machine learning experience with practical engineering skills to deliver…",
+      "We are seeking AI researchers with strong software engineering experience, particularly in lower-level programming and performance…",
+      "If you’re excited to work at the cutting edge of AI supported by new hardware and want to develop your skills in this area, we’d love to…",
+      "About you: Essential: Master’s, PhD or equivalent experience in a technical discipline (e.g., Maths, Statistics, Computer Science, Physics…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8632583002",
+    "posted_at": "2026-12-02T17:49:44Z"
+  },
+  {
+    "id": "gh-graphcore-8636572002",
+    "title": "Infrastructure and MLOps Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About Graphcore At Graphcore, we’re building the future of AI compute. We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.",
+    "requirements": [
+      "We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and…",
+      "Work with our High-Performance Computing (HPC) AI platforms and gain invaluable experience in distributed systems The Team The Software…",
+      "Responsibilities and Duties Develop, own, and maintain tools and services to support AI research and engineering teams Deploy and maintain…",
+      "AWS) Experience managing or developing in Linux environments Understanding of CI/CD principles Experience using Kubernetes (k8s) Experience…",
+      "Desirable Experience with Infrastructure as Code (IaC) tools (e.g."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002",
+    "posted_at": "2026-12-02T17:49:44Z"
+  },
+  {
+    "id": "gh-graphcore-8902108002",
+    "title": "Senior Software Engineer (ML QA)",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Build the software that validates Graphcore’s machine learning stack, from frameworks to AI accelerator hardware. You’ll design production-quality test infrastructure that engineers can extend, maintain and rely on as Graphcore’s ML software grows.",
+    "requirements": [
+      "This role gives you scope to shape software architecture and developer experience, not just add tests to existing systems.",
+      "What we’re looking for Strong Python skills, demonstrated through designing, developing and maintaining production-quality software.",
+      "Software design and architecture skills for large, complex codebases, with a focus on testability and long-term maintainability.",
+      "Experience building CI/CD pipelines and automated testing systems in Linux environments.",
+      "Familiarity with C or C++, including the ability to read, debug and reason about low-level code."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8902108002",
+    "posted_at": "2026-12-02T17:49:44Z"
+  },
+  {
+    "id": "gh-graphcore-8605788002",
+    "title": "Principal Software Architect",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About Graphcore Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "Excellent communication skill, both written and verbal.",
+      "Collaborative mindset and ability to influence.",
+      "Desirable Demonstrable experience in a previous architecture role.",
+      "Applicants for this position must hold the right to work in the UK."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8605788002",
+    "posted_at": "2026-12-02T17:49:43Z"
+  },
+  {
+    "id": "gh-graphcore-8881595002",
+    "title": "Senior Machine Learning Engineer (Large Systems)",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Location: Bristol, London or Cambridge, UK About the job Help scale state-of-the art AI models across thousands of accelerators. As a Senior Machine Learning Engineer in the Applied AI team, you will contribute to advancing AI technology by developing and optimising new and existing AI models for…",
+    "requirements": [
+      "What we’re looking for Essential: Bachelor/Master's/PhD or equivalent experience in Machine Learning, Computer Science, Maths, Data…",
+      "Proficiency in deep learning frameworks like PyTorch/JAX.",
+      "Strong Python or C++ software development skills.",
+      "Ability to move quickly in a fast-moving field.",
+      "Desirable: Experience in one or more of: MLOps for Kubernetes-based clusters Building production systems with large language models…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8881595002",
+    "posted_at": "2026-12-02T17:49:43Z"
+  },
+  {
+    "id": "gh-graphcore-8605719002",
+    "title": "Senior Software Infrastructure Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Make it easier for Graphcore’s software teams to build and release their work reliably. As a Senior Software Infrastructure Engineer, you’ll own tools and services that developers across Graphcore rely on.",
+    "requirements": [
+      "Alongside that work, you’ll help junior and graduate engineers develop their technical skills as they contribute to the team.",
+      "If you have an idea that could help improve the developer experience, bring it to the team and help shape the fix.",
+      "What we’re looking for Knowledge of a programming language such as Python, Go or C++.",
+      "Experience deploying services in the cloud, ideally on AWS.",
+      "Experience using CI/CD as part of your day-to-day work to deploy to production."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8605719002",
+    "posted_at": "2026-12-02T17:49:43Z"
+  }
+]

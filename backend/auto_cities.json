@@ -1,0 +1,45 @@
+{
+ "US": [
+  "Costa Mesa, CA",
+  "Washington, DC",
+  "Hawthorne, CA",
+  "Dallas, TX",
+  "Bastrop, TX",
+  "Atlanta, GA",
+  "Denver, CO",
+  "Starbase, TX",
+  "Long Beach, CA",
+  "Sunnyvale, CA",
+  "San Jose, CA",
+  "Palo Alto, CA"
+ ],
+ "GB": [
+  "Bristol, UK",
+  "Cambridge, UK",
+  "Oxford, UK",
+  "Leeds, UK",
+  "Derby, UK",
+  "Daresbury, UK",
+  "Reading, UK",
+  "Glasgow, UK"
+ ],
+ "CA": [
+  "Montréal, Canada",
+  "Mississauga, Canada",
+  "Ottawa, Canada",
+  "Surrey, Canada",
+  "Ontario, Canada",
+  "Edmonton, Canada",
+  "Oakville, Canada",
+  "Halifax, Canada",
+  "Québec, Canada",
+  "Waterloo, Canada",
+  "London, Canada",
+  "Recife, Canada"
+ ],
+ "AU": [
+  "Canberra, Australia"
+ ],
+ "AE": [],
+ "SG": []
+}
