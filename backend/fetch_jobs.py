@@ -27,6 +27,7 @@ import random
 import re
 import sys
 import time
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -62,9 +63,20 @@ COUNTRIES = {
     ]},
 }
 
-# Flat list + lookup used by the pipeline (do not edit)
-CITIES = [c for info in COUNTRIES.values() for c in info["cities"]]
-COUNTRY_OF = {c: (name, info["code"]) for name, info in COUNTRIES.items() for c in info["cities"]}
+# Flat list + lookup used by the pipeline (do not edit; rebuilt after auto-discovery)
+CITIES: list[str] = []
+COUNTRY_OF: dict[str, tuple[str, str]] = {}
+
+
+def rebuild_city_tables() -> None:
+    global CITIES, COUNTRY_OF
+    CITIES = [c for info in COUNTRIES.values() for c in info["cities"]]
+    COUNTRY_OF = {c: (name, info["code"]) for name, info in COUNTRIES.items() for c in info["cities"]}
+
+
+rebuild_city_tables()
+TARGET_CODES = {info["code"] for info in COUNTRIES.values()}
+MANUAL_NEEDLES = {c.split(",")[0].strip().lower() for c in CITIES}
 
 # Search keywords. [""] = no keyword (all jobs). Add e.g. ["developer", "nurse"]
 # to run one request per keyword per city (more API calls).
@@ -79,6 +91,11 @@ ATS_WORKERS = int(os.getenv("ATS_WORKERS", "12"))                     # parallel
 ATS_TIME_BUDGET = int(os.getenv("ATS_TIME_BUDGET", "1500"))           # seconds per run for the board scan
 ATS_DEAD_DAYS = 30    # skip boards that returned 404 for this many days
 ATS_EMPTY_DAYS = 7    # skip boards with no open jobs for this many days
+# Auto-discovery of cities from the company boards ("ats" provider only).
+AUTO_CITIES = os.getenv("AUTO_CITIES", "1") != "0"                         # set AUTO_CITIES=0 to disable
+AUTO_CITIES_PER_COUNTRY = int(os.getenv("AUTO_CITIES_PER_COUNTRY", "12"))  # extra cities added per country
+AUTO_MIN_JOBS = int(os.getenv("AUTO_MIN_JOBS", "8"))                       # fresh jobs a city needs to qualify
+AUTO_CITIES_FILE = Path(__file__).resolve().parent / "auto_cities.json"    # remembers picks so the list stays stable
 MAX_NEW_NO_AI = int(os.getenv("MAX_NEW_NO_AI", "60"))  # per-city cap when AI is off (rewrite is free)
 
 MAX_AGE_DAYS = 14
@@ -220,8 +237,118 @@ def pretty_company(slug: str) -> str:
     return re.sub(r"[-_.]+", " ", slug).strip().title()
 
 
-def scan_board(system: str, slug: str, needles: set[str]) -> tuple[str, list[dict]]:
-    """Check one company board. Returns (status, matching jobs); status: ok | empty | dead | error."""
+# ───────────────── location parsing (city matching + auto-discovery) ─────────────────
+COUNTRY_ALIASES = {
+    "US": ["us", "usa", "u.s.", "u.s.a.", "united states", "united states of america"],
+    "GB": ["uk", "u.k.", "gb", "united kingdom", "great britain", "england", "scotland", "wales", "northern ireland"],
+    "CA": ["canada"],
+    "AU": ["australia"],
+    "AE": ["uae", "u.a.e.", "united arab emirates"],
+    "SG": ["singapore"],
+}
+ALIAS_TO_CC = {alias: cc for cc, aliases in COUNTRY_ALIASES.items() for alias in aliases}
+
+US_STATES = {
+    "AL": "alabama", "AK": "alaska", "AZ": "arizona", "AR": "arkansas", "CA": "california", "CO": "colorado",
+    "CT": "connecticut", "DE": "delaware", "FL": "florida", "GA": "georgia", "HI": "hawaii", "ID": "idaho",
+    "IL": "illinois", "IN": "indiana", "IA": "iowa", "KS": "kansas", "KY": "kentucky", "LA": "louisiana",
+    "ME": "maine", "MD": "maryland", "MA": "massachusetts", "MI": "michigan", "MN": "minnesota",
+    "MS": "mississippi", "MO": "missouri", "MT": "montana", "NE": "nebraska", "NV": "nevada",
+    "NH": "new hampshire", "NJ": "new jersey", "NM": "new mexico", "NY": "new york", "NC": "north carolina",
+    "ND": "north dakota", "OH": "ohio", "OK": "oklahoma", "OR": "oregon", "PA": "pennsylvania",
+    "RI": "rhode island", "SC": "south carolina", "SD": "south dakota", "TN": "tennessee", "TX": "texas",
+    "UT": "utah", "VT": "vermont", "VA": "virginia", "WA": "washington", "WV": "west virginia",
+    "WI": "wisconsin", "WY": "wyoming", "DC": "district of columbia",
+}
+CA_PROVINCES = {
+    "AB": "alberta", "BC": "british columbia", "MB": "manitoba", "NB": "new brunswick",
+    "NL": "newfoundland and labrador", "NS": "nova scotia", "NT": "northwest territories", "NU": "nunavut",
+    "ON": "ontario", "PE": "prince edward island", "QC": "quebec", "SK": "saskatchewan", "YT": "yukon",
+}
+AU_STATES = {
+    "NSW": "new south wales", "VIC": "victoria", "QLD": "queensland", "SA": "south australia",
+    "WA": "western australia", "TAS": "tasmania", "ACT": "australian capital territory", "NT": "northern territory",
+}
+REGION_TABLES = (("US", US_STATES), ("CA", CA_PROVINCES), ("AU", AU_STATES))  # first match wins (WA = Washington)
+CITY_ALIASES = {
+    "new york city": "New York", "nyc": "New York", "san francisco bay area": "San Francisco",
+    "greater london": "London", "london area": "London", "washington dc": "Washington",
+}
+NOT_A_CITY = re.compile(
+    r"remote|hybrid|anywhere|multiple|various|flexible|global|worldwide|headquarter|\bhq\b|office|location|"
+    r"north america|emea|apac|americas|europe|asia|nationwide|virtual|on-?site|\d", re.I)
+
+
+def region_lookup(token: str) -> tuple[str, str] | None:
+    """'TX' / 'Texas' -> ('US', 'TX'); 'ON' / 'Ontario' -> ('CA', 'ON'); 'NSW' -> ('AU', 'NSW')."""
+    token = token.strip()
+    if token in ("D.C.", "DC"):
+        return "US", "DC"
+    for cc, table in REGION_TABLES:
+        if token.isupper() and token in table:
+            return cc, token
+        for abbr, name in table.items():
+            if token.lower() == name:
+                return cc, abbr
+    return None
+
+
+def _parse_part(tokens: list[str]) -> tuple[str, str, str] | None:
+    if not tokens:
+        return None
+    low = [t.lower() for t in tokens]
+    if len(tokens) == 1:
+        return ("Singapore", "SG", "") if low[0] == "singapore" else None
+    cc, region = None, ""
+    if low[-1] in ALIAS_TO_CC:
+        cc = ALIAS_TO_CC[low[-1]]
+        if cc == "US" and len(tokens) >= 3:
+            found = region_lookup(tokens[-2])
+            region = found[1] if found and found[0] == "US" else ""
+    elif len(tokens) == 2:
+        found = region_lookup(tokens[-1])
+        if found:
+            cc = found[0]
+            region = found[1] if cc == "US" else ""
+    if cc is None:
+        return None
+    city = CITY_ALIASES.get(tokens[0].lower(), tokens[0]).strip()
+    if cc == "SG":
+        city = "Singapore"
+    if city.isupper() and len(city) > 3:
+        city = city.title()
+    if not city or len(city) > 40 or NOT_A_CITY.search(city) or city.lower() in ALIAS_TO_CC and cc != "SG":
+        return None
+    return city, cc, region
+
+
+def parse_places(location: str) -> tuple[list[tuple[str, str, str]], list[str]]:
+    """Split a messy location string into (city, country_code, region) places + unparsed parts."""
+    places: list[tuple[str, str, str]] = []
+    unparsed: list[str] = []
+    text = re.sub(r"\([^)]*\)", " ", location or "")
+    for part in re.split(r"\s*[|;/\n]\s*|\s+-\s+|\s+or\s+", text):
+        part = part.strip(" ,.-")
+        if not part:
+            continue
+        place = _parse_part([t.strip() for t in part.split(",") if t.strip()])
+        if place:
+            if place not in places:
+                places.append(place)
+        else:
+            unparsed.append(part)
+    return places, unparsed
+
+
+def keep_job(places: list, unparsed: list[str]) -> bool:
+    if any(p[1] in TARGET_CODES for p in places):
+        return True
+    return any(n in u.lower() for u in unparsed for n in MANUAL_NEEDLES)
+
+
+# ───────────────────────────── board scanning ─────────────────────────────
+def scan_board(system: str, slug: str) -> tuple[str, list[dict]]:
+    """Check one company board. Returns (status, fresh jobs in target countries); status: ok | empty | dead | error."""
     try:
         if system == "greenhouse":
             r = http_get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
@@ -239,63 +366,55 @@ def scan_board(system: str, slug: str, needles: set[str]) -> tuple[str, list[dic
     except Exception:
         return "error", []
 
-    def wanted(location: str) -> bool:
-        loc = location.lower()
-        return any(n in loc for n in needles)
-
     items = data.get("jobs", []) if isinstance(data, dict) else data
     if not items:
         return "empty", []
+    cutoff = NOW - timedelta(days=MAX_AGE_DAYS)
     out: list[dict] = []
     try:
         for j in items:
+            detail = None
             if system == "greenhouse":
                 loc = (j.get("location") or {}).get("name", "")
-                if not wanted(loc) or not j.get("absolute_url"):
-                    continue
-                out.append({
-                    "id": f"gh-{slug}-{j['id']}",
-                    "title": clean_html(j.get("title")),
-                    "company": clean_html(j.get("company_name")) or pretty_company(slug),
-                    "location": loc,
-                    "description": "",  # fetched later, only for jobs we actually process
-                    "type_hint": "",
-                    "apply_url": j["absolute_url"],
-                    "posted_at": parse_dt(j.get("updated_at")) or NOW,
-                    "detail": ("greenhouse", slug, j["id"]),
-                })
+                link = j.get("absolute_url")
+                title = clean_html(j.get("title"))
+                company = clean_html(j.get("company_name")) or pretty_company(slug)
+                desc, hint = "", ""  # fetched later, only for jobs we actually process
+                posted = parse_dt(j.get("updated_at")) or NOW
+                ident = f"gh-{slug}-{j['id']}"
+                detail = ("greenhouse", slug, j["id"])
             elif system == "lever":
                 cats = j.get("categories") or {}
-                loc = " ".join([cats.get("location") or ""] + list(cats.get("allLocations") or []))
+                loc = " | ".join([cats.get("location") or ""] + list(cats.get("allLocations") or []))
                 link = j.get("hostedUrl") or j.get("applyUrl")
-                if not wanted(loc) or not link:
-                    continue
+                title = clean_html(j.get("text"))
+                company = pretty_company(slug)
+                desc = clean_html(j.get("descriptionPlain"))[:2500]
+                hint = cats.get("commitment") or ""
                 created = j.get("createdAt")
-                out.append({
-                    "id": f"lever-{slug}-{j['id']}",
-                    "title": clean_html(j.get("text")),
-                    "company": pretty_company(slug),
-                    "location": loc,
-                    "description": clean_html(j.get("descriptionPlain")),
-                    "type_hint": cats.get("commitment") or "",
-                    "apply_url": link,
-                    "posted_at": datetime.fromtimestamp(created / 1000, tz=timezone.utc) if created else NOW,
-                })
+                posted = datetime.fromtimestamp(created / 1000, tz=timezone.utc) if created else NOW
+                ident = f"lever-{slug}-{j['id']}"
             else:  # ashby
-                loc = " ".join([j.get("location") or ""] + [x.get("location", "") for x in (j.get("secondaryLocations") or []) if isinstance(x, dict)])
+                loc = " | ".join([j.get("location") or ""] + [x.get("location", "") for x in (j.get("secondaryLocations") or []) if isinstance(x, dict)])
                 link = j.get("jobUrl") or j.get("applyUrl")
-                if j.get("isListed") is False or not wanted(loc) or not link:
+                if j.get("isListed") is False:
                     continue
-                out.append({
-                    "id": f"ashby-{slug}-{j['id']}",
-                    "title": clean_html(j.get("title")),
-                    "company": pretty_company(slug),
-                    "location": loc,
-                    "description": clean_html(j.get("descriptionPlain")),
-                    "type_hint": j.get("employmentType") or "",
-                    "apply_url": link,
-                    "posted_at": parse_dt(j.get("publishedAt")) or NOW,
-                })
+                title = clean_html(j.get("title"))
+                company = pretty_company(slug)
+                desc = clean_html(j.get("descriptionPlain"))[:2500]
+                hint = j.get("employmentType") or ""
+                posted = parse_dt(j.get("publishedAt")) or NOW
+                ident = f"ashby-{slug}-{j['id']}"
+            if not link or posted < cutoff:
+                continue
+            places, unparsed = parse_places(loc)
+            if not keep_job(places, unparsed):
+                continue
+            job = {"id": ident, "title": title, "company": company, "location": loc, "places": places,
+                   "unparsed": unparsed, "description": desc, "type_hint": hint, "apply_url": link, "posted_at": posted}
+            if detail:
+                job["detail"] = detail
+            out.append(job)
     except Exception as exc:
         log.warning("Could not parse board %s/%s: %s", system, slug, exc)
         return "error", []
@@ -306,13 +425,12 @@ _ATS_CACHE: list[dict] | None = None
 
 
 def load_ats_jobs() -> list[dict]:
-    """Scan all company boards once per run (parallel), keeping only jobs in our target cities."""
+    """Scan all company boards once per run (parallel); keeps fresh jobs located in the target countries."""
     global _ATS_CACHE
     if _ATS_CACHE is not None:
         return _ATS_CACHE
     boards = load_json(ATS_BOARDS_FILE, {})
     cache = load_json(ATS_CACHE_FILE, {})
-    needles = {c.split(",")[0].strip().lower() for c in CITIES}
     today = NOW.date()
 
     todo = []
@@ -337,7 +455,7 @@ def load_ats_jobs() -> list[dict]:
     def work(item):
         if time.monotonic() > deadline:
             return None
-        return scan_board(item[0], item[1], needles)
+        return scan_board(item[0], item[1])
 
     with ThreadPoolExecutor(max_workers=ATS_WORKERS) as pool:
         for item, result in zip(todo, pool.map(work, todo)):
@@ -354,14 +472,68 @@ def load_ats_jobs() -> list[dict]:
                 jobs.extend(found)
 
     ATS_CACHE_FILE.write_text(json.dumps(cache, separators=(",", ":"), sort_keys=True), encoding="utf-8")
-    log.info("ATS scan done: %s, %d jobs in target cities", counts, len(jobs))
+    log.info("ATS scan done: %s, %d fresh jobs in target countries", counts, len(jobs))
     _ATS_CACHE = jobs
     return jobs
 
 
 def fetch_ats(city: str) -> list[dict]:
+    """Jobs for one configured city: parsed (city, country) match, or the city name in an unparsed location."""
     needle = city.split(",")[0].strip().lower()
-    return [dict(j) for j in load_ats_jobs() if needle and needle in j["location"].lower()]
+    code = COUNTRY_OF.get(city, ("", ""))[1]
+    if not needle:
+        return []
+    return [
+        dict(j) for j in load_ats_jobs()
+        if any(p[1] == code and p[0].lower() == needle for p in j["places"])
+        or any(needle in u.lower() for u in j["unparsed"])
+    ]
+
+
+def city_label(city: str, code: str, region: str) -> str:
+    if code == "US":
+        return f"{city}, {region}" if region else f"{city}, USA"
+    return {"GB": f"{city}, UK", "CA": f"{city}, Canada", "AU": f"{city}, Australia", "AE": f"{city}, UAE"}.get(code, city)
+
+
+def discover_cities() -> None:
+    """Add the busiest cities found on the company boards to each configured country."""
+    if not AUTO_CITIES:
+        return
+    counts: Counter = Counter()
+    names: dict = defaultdict(Counter)
+    regions: dict = defaultdict(Counter)
+    for job in load_ats_jobs():
+        for city, code, region in job["places"]:
+            key = (code, city.lower())
+            counts[key] += 1
+            names[key][city] += 1
+            if region:
+                regions[key][region] += 1
+
+    have = {(info["code"], c.split(",")[0].strip().lower()) for info in COUNTRIES.values() for c in info["cities"]}
+    previous = load_json(AUTO_CITIES_FILE, {})
+    saved: dict[str, list[str]] = {}
+    for country, info in COUNTRIES.items():
+        code = info["code"]
+        chosen = []
+        for label in previous.get(code, []):               # keep earlier picks that still have jobs (stable list)
+            key = (code, label.split(",")[0].strip().lower())
+            if counts[key] >= 1 and key not in have:
+                chosen.append(label)
+        taken = {(code, c.split(",")[0].strip().lower()) for c in chosen}
+        for key, n in counts.most_common():
+            if len(chosen) >= AUTO_CITIES_PER_COUNTRY:
+                break
+            if key[0] != code or n < AUTO_MIN_JOBS or key in have or key in taken:
+                continue
+            region = regions[key].most_common(1)[0][0] if regions[key] else ""
+            chosen.append(city_label(names[key].most_common(1)[0][0], code, region))
+        info["cities"].extend(chosen)
+        saved[code] = chosen
+        log.info("Auto cities for %s: %s", country, chosen)
+    AUTO_CITIES_FILE.write_text(json.dumps(saved, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    rebuild_city_tables()
 
 
 def hydrate(raw: dict) -> None:
@@ -562,6 +734,8 @@ def process_city(city: str, client: OpenAI | None) -> tuple[list[dict], bool]:
 def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     client = make_client()
+    if "ats" in PROVIDERS:
+        discover_cities()  # scans the company boards once and may extend the city list
     old_cities = {c["slug"]: c for c in load_json(DATA_DIR / "cities.json", [])}
     cities_out = []
 
