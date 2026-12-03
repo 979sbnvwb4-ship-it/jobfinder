@@ -44,7 +44,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data
-          if [ -f backend/ats_cache.json ]; then git add backend/ats_cache.json; fi
+          for f in backend/ats_cache.json backend/auto_cities.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
