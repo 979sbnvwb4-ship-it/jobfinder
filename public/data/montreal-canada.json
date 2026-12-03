@@ -1,5 +1,22 @@
 [
   {
+    "id": "gh-coveoen-8963939002",
+    "title": "Architect, Identity and Access Management (IAM)",
+    "company": "Coveo",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Design the foundation for secure access at scale! What if every employee had exactly the access they needed from day one?",
+    "requirements": [
+      "Here is what will qualify you for the role: 5+ years of hands-on experience managing and automating identity providers such as Okta…",
+      "Proficiency in Python or a similar programming language, with experience building automation and API integrations.",
+      "Practical experience with Terraform, infrastructure as code, and AWS identity and access management in multi-account environments.",
+      "Experience designing and implementing identity lifecycle solutions and translating security principles, such as least privilege and…",
+      "What will make you stand out: Experience with just-in-time access, privileged access management, or architectures that eliminate permanent…"
+    ],
+    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8963939002",
+    "posted_at": "2026-12-03T13:33:20Z"
+  },
+  {
     "id": "gh-tankww-4760272005",
     "title": "Senior Copywriter",
     "company": "TANK Worldwide",
@@ -49,6 +66,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5264933007",
     "posted_at": "2026-12-02T20:46:15Z"
+  },
+  {
+    "id": "gh-ogilvyhealthcanada-4755088005",
+    "title": "Gestionnaire de projet - Project Manager",
+    "company": "Ogilvy Health Canada",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "À propos d'Ogilvy Health : Ogilvy Health se consacre à générer des résultats supérieurs dans un environnement de soins de santé en constante évolution, un marché de plus en plus complexe et dynamique. Nous inspirons les marques et les individus à avoir un impact sur le monde en plaçant les besoins…",
+    "requirements": [
+      "Through borderless creativity—operating, innovating, and creating at the intersection of talent and capabilities— Advertising, Experience…",
+      "This role requires strong organizational skills, attention to detail, and effective communication, to ensure successful execution of client…",
+      "The Project Manager must be proactive in daily maintenance of project timelines and resourcing within their assigned brand portfolio.",
+      "Process Adherence: Thorough understanding of the steps in OH’s integrated process and ability to ensure the process is followed throughout…",
+      "What You’ll Need 2 – 4 years of project management experience, within creative/pharma advertising agency preferred Proactive, can-do…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ogilvyhealthcanada/jobs/4755088005",
+    "posted_at": "2026-12-02T20:27:22Z"
   },
   {
     "id": "gh-ogilvycanada-4755800005",
@@ -2325,5 +2359,764 @@
     ],
     "apply_url": "https://epicgames.com/careers/jobs/6142413004?gh_jid=6142413004",
     "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6270609004",
+    "title": "Programmeur moteur sénior, Verse Framework",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6270609004?gh_jid=6270609004",
+    "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6193459004",
+    "title": "Programmeur plateforme mobile",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6193459004?gh_jid=6193459004",
+    "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6222449004",
+    "title": "Programmeur sénior, apprentissage automatique",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6222449004?gh_jid=6222449004",
+    "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6261115004",
+    "title": "Programmeur sénior en intelligence artificielle",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6261115004?gh_jid=6261115004",
+    "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6219975004",
+    "title": "Programmeur Sénior, Outils Graphiques",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6219975004?gh_jid=6219975004",
+    "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6258605004",
+    "title": "Programmeur sénior, sécurité de l'information",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6258605004?gh_jid=6258605004",
+    "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6138142004",
+    "title": "Stagiaire en apprentissage automatique",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6138142004?gh_jid=6138142004",
+    "posted_at": "2026-11-25T15:55:57Z"
+  },
+  {
+    "id": "gh-epicgames-6254629004",
+    "title": "Gaming Threat Intelligence Analyst",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "In this role, you will Investigate cheat developers, sellers and resellers, account sellers, tournament cheaters, DDoS providers, and…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6254629004?gh_jid=6254629004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6021022004",
+    "title": "Lead Gameplay Programmer",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "In this role, you will Manage a team of seasoned gameplay programmers and be the primary hub of communication and information for other…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6021022004?gh_jid=6021022004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6138140004",
+    "title": "Machine Learning Intern",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Improved user experience : personalised game recommendation, game representation, spam detection, etc.",
+      "Model distillation for realtime performance What we're looking for An ongoing or recently completed (within the last 12 months) PhD in…",
+      "Applicants must be legally authorized to work in the posting location for the duration of the internship.",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6142411004",
+    "title": "Machine Learning Programmer, Memory",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Systems must decide what is worth keeping and improve from experience.",
+      "You will work with researchers on projects across the company that require memory in different modalities to define general solutions that…",
+      "In this role, you will Design new memory architectures that work across problems, modalities and products Define new ways to measure and…",
+      "local deployment and model post-training of open weights models Memory, state, or long-horizon behaviour in foundation models: your…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6142411004?gh_jid=6142411004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6258000004",
+    "title": "Principal Backend Programmer (Developer Platform)",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Our mission is to provide world class tools and platforms to improve the experience of our developers and make it easier, faster, and safer…",
+      "In this role, you will Set the forward-looking technical strategy and design for the developer platform, across source control, CI/CD…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6258000004?gh_jid=6258000004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6261103004",
+    "title": "Senior AI Programmer",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years.",
+      "In this role, you will Extend, evolve, and maintain UE's NPC systems, including behavior, perception, and navigation Design and present new…",
+      "Claude Code) to improve development efficiency is a plus Live-service game experience is a plus EPIC JOB + EPIC BENEFITS = EPIC LIFE We pay…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6261103004?gh_jid=6261103004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6250173004",
+    "title": "Senior Backend Programmer (SCM & CI/CD)",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Our mission is to provide world class tools and platforms to improve the experience of our developers and make it easier, faster, and safer…",
+      "In this role, you will Design, build and operate the backend infrastructure for our CI/CD and artifact platforms on AWS and GCP Lead…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6250173004?gh_jid=6250173004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6270596004",
+    "title": "Senior Engine Programmer, Verse Framework",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years.",
+      "In this role, you will Design and implement low-level engine systems across Scene Graph, networking, analytics, and the language toolchain…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6270596004?gh_jid=6270596004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6222447004",
+    "title": "Senior Machine Learning Programmer",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "In this role, you will Create and deliver production-ready, scalable and high-quality machine learning models and associated algorithms…",
+      "experience with agentic systems, reward design, policy optimisation, evaluation, and building scalable training environments for agents…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6222447004?gh_jid=6222447004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6193455004",
+    "title": "Senior Mobile Programmer",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "You'll work with the latest in Unreal software and mobile hardware offerings to design and implement platform APIs, guide cross-platform…",
+      "Help us embrace, support, extend, and enhance our engine for future hardware What we're looking for Strong programming background and C++…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6193455004?gh_jid=6193455004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6217252004",
+    "title": "Senior Programmer, Graphics Tools",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years.",
+      "In this role, you will Support and extend existing artist tools for internal and external users Refactor existing tools to be more…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6217252004?gh_jid=6217252004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6258494004",
+    "title": "Senior Security Automation Software Programmer",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "In this role, you will Identify the highest-impact opportunities to automate security operations, then independently design, build, and…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6258494004?gh_jid=6258494004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6229255004",
+    "title": "Senior Tools Programmer, UI & AI Workflows",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years.",
+      "In this role, you will Design, build, and integrate AI-powered tools and frameworks for UI authoring, iteration, and debugging Own and…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6229255004?gh_jid=6229255004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-epicgames-6008376004",
+    "title": "Technical Designer in Animation",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "You will also help identify potential issues and deploy correct solutions, using your technical knowledge to help bridge and facilitate…",
+      "In this role, you will Build animation behavior tools, techniques, and frameworks that enable complex systems and entertaining characters…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6008376004?gh_jid=6008376004",
+    "posted_at": "2026-11-25T15:55:54Z"
+  },
+  {
+    "id": "gh-launch2-6198612004",
+    "title": "Senior Affiliate Manager",
+    "company": "Launch Potato",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Launch Potato is the discovery and conversion company. We reach tens of millions of people every month through our brands, including FinanceBuzz , All About Cookies , and OnlyInYourState",
+    "requirements": [
+      "What You'll Bring Four or more years managing publishers in affiliate.",
+      "Spotting it is not the skill.",
+      "Nice to Have Depth of relationship in insurance specifically More than one regulated vertical Experience across both direct publisher…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/launch2/jobs/6198612004",
+    "posted_at": "2026-11-25T08:14:01Z"
+  },
+  {
+    "id": "gh-launch2-6198698004",
+    "title": "Lead Affiliate Manager",
+    "company": "Launch Potato",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Launch Potato is the discovery and conversion company. We reach tens of millions of people every month through our brands, including FinanceBuzz , All About Cookies , and OnlyInYourState",
+    "requirements": [
+      "What You'll Bring Four or more years managing publishers in affiliate.",
+      "Spotting it is not the skill.",
+      "Nice to Have Depth of relationship in insurance specifically More than one regulated vertical Experience across both direct publisher…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/launch2/jobs/6198698004",
+    "posted_at": "2026-11-25T08:12:51Z"
+  },
+  {
+    "id": "gh-coveoen-8827727002",
+    "title": "Business Analysis Intern, Winter 2027",
+    "company": "Coveo",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "Do you enjoy working with data, systems, and cross-functional teams to turn information into insights that matter? Are you organized, detail-oriented, and curious about how data powers sales and business decisions?",
+    "requirements": [
+      "As an intern, you’ll gain hands-on experience with real business systems, collaborate with multiple stakeholders, and learn how data…",
+      "The Essentials: You are currently studying Business, Commerce, Management, or a related program at the Bachelor’s level or higher in the…",
+      "You have strong organizational skills, with the ability to manage and analyze large data sets.",
+      "You are proficient with Excel/Google Sheets; experience with Salesforce is an asset.",
+      "You don’t need to check every single box; passion goes a long way and we appreciate that skills are transferable."
+    ],
+    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8827727002",
+    "posted_at": "2026-11-24T21:36:45Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-104c702f-7dd2-479a-8137-d53c9cc18136",
+    "title": "Senior Business Analyst, Voice of Customer Insights",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market?",
+    "requirements": [
+      "And a little bit of… - Health Score Data Accuracy: Statistical correlation between health score states and actual renewal, churn, and…",
+      "- Account Health Ownership: Direct experience designing or owning a customer health score program, including input selection, weighting…",
+      "- Analytical Toolset: High proficiency in SQL and data visualization tools (Tableau, Looker, or Sigma) to supplement native system…",
+      "- Collaborative DNA: Experience enabling cross-functional teams, including building documentation, training, and operating rhythms that get…",
+      "Your future matters - Training opportunities to grow your skills and career - Health and wellness credit so you feel your best - Time off…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/104c702f-7dd2-479a-8137-d53c9cc18136",
+    "posted_at": "2026-11-24T21:01:54Z"
+  },
+  {
+    "id": "gh-appdirect-8868140002",
+    "title": "Responsable du marketing produit",
+    "company": "AppDirect",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Pour la version anglaise de cette description de poste, veuillez consulter le lien suivant / For the English version of this job description, please refer to the following link : Product Marketing Manager À propos d’AppDirecte Devenez un citoyen du monde à l’ère numérique et outillez une nouvelle…",
+    "requirements": [
+      "Nous alimentons des millions d’abonnements pour le compte d’organisations de partout dans le monde.",
+      "Notre action est toujours guidée par nos valeurs et notre culture – une culture qui vous permet d’être vu, de rester authentique et…",
+      "Votre profil En tant que responsable du marketing produit chez AppDirect, vous concevrez et mettrez en œuvre les plans de commercialisation…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/appdirect/jobs/8868140002",
+    "posted_at": "2026-11-24T20:34:23Z"
+  },
+  {
+    "id": "gh-appdirect-8837051002",
+    "title": "Product Marketing Manager",
+    "company": "AppDirect",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Pour la version française de cette description de poste, veuillez consulter le lien suivant / For the French version of this job description, please refer to the following link: Responsable du marketing produit About AppDirect Become a digital, global citizen and enable the new generation of…",
+    "requirements": [
+      "Some days you will use your right-brain skills to conceive and develop innovative sales enablement and demand generation programs, or craft…",
+      "Other days, you will go left-brain with your analytical skills to conduct in-depth market research and win/loss analysis that helps our…",
+      "What we're looking for 3+ years of consulting, channel/partner or product marketing experience, with demonstrated ownership of go-to-market…",
+      "Experience in B2B SaaS is a strong plus.",
+      "Experience conducting market research, competitive analysis, or win/loss research, and translating findings into positioning, pricing, or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/appdirect/jobs/8837051002",
+    "posted_at": "2026-11-24T20:34:21Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-964d2f5d-206a-4998-b333-54a18556e578",
+    "title": "Gestionnaire du marketing de croissance – Médias payants",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Merci de passer nous voir 👋 Tu es activement à la recherche d’une nouvelle opportunité ou tu regardes simplement ce qui se passe sur le marché? Dans tous les cas, tu es peut-être au bon endroit!",
+    "requirements": [
+      "On cherche une personne pour occuper le poste de Gestionnaire du marketing de croissance – Médias payants et diriger nos campagnes…",
+      "Tu seras responsable de planifier, déployer et optimiser des campagnes sur les moteurs de recherche, les réseaux sociaux, les réseaux…",
+      "Tu contribueras également à repenser notre approche des médias payants en utilisant l’IA pour travailler plus efficacement et les données…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/964d2f5d-206a-4998-b333-54a18556e578",
+    "posted_at": "2026-11-24T20:00:32Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-78dfba95-6b2e-42b2-9a63-46934bcbf78d",
+    "title": "Growth Marketing Manager, Paid Media",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market?",
+    "requirements": [
+      "- Shift optimization from keywords and manual levers to signals: feed the platforms high-quality first-party and conversion data, including…",
+      "- Have strong analytical skills and experience with BI tools (e.g.",
+      "Your future matters - Training opportunities to grow your skills and career - Health and wellness credit so you feel your best - Time off…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/78dfba95-6b2e-42b2-9a63-46934bcbf78d",
+    "posted_at": "2026-11-24T19:53:10Z"
+  },
+  {
+    "id": "ashby-nomic-9ea2d960-ef3f-4e98-9e03-49f2fc722cb5",
+    "title": "Director, Supply Chain | Directeur(trice), chaîne d'approvisionnement",
+    "company": "Nomic",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "AT A GLANCE - Location: Montréal, QC. Hybrid, with about half your time on-site.",
+    "requirements": [
+      "This role is ideal for someone with a strong track record in a high-growth environment, particularly in life sciences, and experience…",
+      "- Relevant experience.",
+      "7+ years in supply chain, operations or manufacturing roles supporting manufacturing.",
+      "Life-science tools experience is strongly preferred; we also welcome candidates from other industries with strong technical adaptability.",
+      "- Leadership and building experience."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/nomic/9ea2d960-ef3f-4e98-9e03-49f2fc722cb5",
+    "posted_at": "2026-11-24T19:04:05Z"
+  },
+  {
+    "id": "gh-convera-5014404101",
+    "title": "Senior Business Development Manager",
+    "company": "Convera",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "As a global leader in commercial payments that powers international business by moving money with ease, Convera is seeking a Senior Business Development Manager to drive sales of complex products, hedging solutions, and FX. We are looking for tenacious, motivated individuals with a competitive…",
+    "requirements": [
+      "Maintain documentation of all relevant SFDC records (e.g., sales diary, prospect’s next steps, etc.) Perform market analysis and attend…",
+      "Canadian Experience: Convera does not require Canadian work experience.",
+      "This role is hybrid, split between WFH and our office in Montreal."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/convera/jobs/5014404101",
+    "posted_at": "2026-11-24T17:58:03Z"
+  },
+  {
+    "id": "gh-quadbridge-4258501009",
+    "title": "Sales Enablement and Development Partner",
+    "company": "Quadbridge",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Sales Enablement & Development Partner Who We Are: Quadbridge is a fast-growing North American IT solutions provider, empowering businesses to navigate complex challenges daily, through strong partnerships with leading technology providers and close collaboration with our team and customers. With…",
+    "requirements": [
+      "Everything this role builds must be AI-first, scalable, and standardized so training quality, messaging, and methodology remain consistent…",
+      "This person must be a strong change leader who understands the IT channel, the mid-market landscape, and Quadbridge's shift toward helping…",
+      "They must adapt enablement programs as the business and go-to-market strategy evolve.",
+      "Key things needed in this role Proven ability to build scalable, AI-first enablement programs and infrastructure.",
+      "Ability to translate business strategy into practical training, coaching, curriculum, and development programs."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quadbridge/jobs/4258501009",
+    "posted_at": "2026-11-24T17:29:35Z"
+  },
+  {
+    "id": "gh-quadbridge-4258504009",
+    "title": "Partenaire, Développement et Enablement des Ventes",
+    "company": "Quadbridge",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Partenaire , Développement et Enablement des Ventes Qui nous sommes: Quadbridge est un fournisseur nord-américain de solutions informatiques en pleine croissance, qui permet aux entreprises de relever quotidiennement des défis complexes grâce à des partenariats solides avec des fournisseurs de…",
+    "requirements": [
+      "MEDDIC) et du coaching structuré Expérience avec des plateformes d’enablement, LMS et outils d’IA Expérience dans la transition vers des…",
+      "Nous sommes Quadbridge.",
+      "Ce Role: Nous sommes à la recherche d’un(e) Partenaire senior en Développement et Enablement des Ventes pour diriger la conception, la mise…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quadbridge/jobs/4258504009",
+    "posted_at": "2026-11-24T17:29:32Z"
+  },
+  {
+    "id": "gh-appdirect-8936691002",
+    "title": "Responsable de la réussite client",
+    "company": "AppDirect",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Pour la version anglaise de cette description de poste, veuillez consulter le lien suivant / For the English version of this job description, please refer to the following link : Senior Customer Success Manager À propos d’AppDirect Devenez un citoyen du monde à l’ère numérique et outillez une…",
+    "requirements": [
+      "Nous alimentons des millions d’abonnements pour le compte d’organisations de partout dans le monde.",
+      "Notre action est toujours guidée par nos valeurs et notre culture – une culture qui vous permet d’être vu, de rester authentique et…",
+      "Ce poste concerne l'unité commerciale Firstbase Le télétravail révolutionne le monde du travail comme jamais auparavant et pourrait…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/appdirect/jobs/8936691002",
+    "posted_at": "2026-11-24T17:26:30Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-2f81978d-f9d2-4920-97b0-95f406bb4716",
+    "title": "Senior Software Developer",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market?",
+    "requirements": [
+      "What you'll be responsible for: - Drive strategic collaboration in development planning, retrospectives, and demos; - Lead the system…",
+      "- A minimum of 5 years of experience working as a Software Developer - Experience working for a Saas product based company.",
+      "- Proven, extensive expertise in designing and architecting complex, event-driven distributed systems, with significant experience in…",
+      "- Our primary tech stack includes Node.js, React, TypeScript, and Java - Proven experience developing scalable, reliable applications on…",
+      "- You step up to solve problems for the business; - You set ambitious goals, and act with a sense of urgency and focus; - Acts as a…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/2f81978d-f9d2-4920-97b0-95f406bb4716",
+    "posted_at": "2026-11-24T17:06:55Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-2dcf0f02-249a-4314-9be6-8bea5477fd50",
+    "title": "Développeur(se) logiciel sénior",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Merci de ta visite 👋 Tu es activement à la recherche d’une nouvelle opportunité ? Ou tu te contentes de prendre la température du marché ?",
+    "requirements": [
+      "Eh bien… tu es peut-être au bon endroit pour rejoindre notre équipe.",
+      "Nous recherchons un(e) développeur(se) logiciel senior pour rejoindre notre équipe « Merchant Activation », qui fait partie du groupe «…",
+      "Cette équipe est chargée de concevoir et de mettre en place des expériences d’intégration fluides pour les nouveaux clients de Lightspeed."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/2dcf0f02-249a-4314-9be6-8bea5477fd50",
+    "posted_at": "2026-11-24T17:06:07Z"
+  },
+  {
+    "id": "gh-levio-8960342002",
+    "title": "Senior manager, Capital Markets",
+    "company": "Levio",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Are you looking to thrive in a stimulating work environment? Join Levio , a leader in digital transformation, and take your career to the next level.",
+    "requirements": [
+      "That is what these roles should expect to be delivering for the next several years.",
+      "And you help build the practice itself: its tools, its methods and the knowledge transfer that stops expertise from sitting with one person.",
+      "Drive deliberate knowledge transfer both internally into the team and externally to the client.",
+      "Qualifications and Experience Required qualifications Bachelor's degree in business, finance or a related discipline, or equivalent…",
+      "Delivery health is measured the same way it is for the Manager role, because selling work you cannot deliver costs more than not selling it…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/levio/jobs/8960342002",
+    "posted_at": "2026-11-24T16:40:33Z"
+  },
+  {
+    "id": "gh-capintel-5256697007",
+    "title": "Senior Product Designer",
+    "company": "CapIntel",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CapIntel is a software platform built for wealth management enterprises to help financial advisors explain complex investment strategies to their clients. Advisors at some of the biggest banks across North America are winning trust by using CapIntel to easily compare investments and create…",
+    "requirements": [
+      "Your area should be a place designers get better in What We’re Looking For You have owned a product area across multiple releases, with a…",
+      "Each role is assessed against the impact, skills, and experience it requires, and we align our pay to competitive market data so candidates…",
+      "Your final offer will reflect your experience, skillset, and location.",
+      "While experience matters, we know that careers aren’t always linear."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capintel/jobs/5256697007",
+    "posted_at": "2026-11-24T16:13:25Z"
+  },
+  {
+    "id": "gh-appdirect-8844504002",
+    "title": "Responsable des opérations marketing",
+    "company": "AppDirect",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Pour la version anglaise de cette description de poste, veuillez consulter le lien suivant / For the English version of this job description, please refer to the following link : Marketing Operations Manager À propos d’AppDirect Devenez un citoyen du monde à l’ère numérique et outillez une nouvelle…",
+    "requirements": [
+      "Nous alimentons des millions d’abonnements pour le compte d’organisations de partout dans le monde.",
+      "Notre action est toujours guidée par nos valeurs et notre culture – une culture qui vous permet d’être vu, de rester authentique et…",
+      "Votre profil Nous recherchons une personne motivée, passionnée de technologie et axée sur les processus pour combler un poste de…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/appdirect/jobs/8844504002",
+    "posted_at": "2026-11-24T15:45:02Z"
+  },
+  {
+    "id": "gh-appdirect-8811992002",
+    "title": "Marketing Operations Manager",
+    "company": "AppDirect",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Pour la version française de cette description de poste, veuillez consulter le lien suivant / For the French version of this job description, please refer to the following link: Responsable des opérations marketing About AppDirect Become a digital, global citizen and enable the new generation of…",
+    "requirements": [
+      "What we’re looking for 3+ years of experience in marketing operations or revenue operations within a B2B software environment.",
+      "Strong analytical skills with the ability to translate data into actionable insights.",
+      "Proven experience optimizing and automating processes to drive efficiency and scale.",
+      "Excellent communication and collaboration skills, with a track record of effective cross‑functional partnership.",
+      "Demonstrated ability to deliver measurable impact on marketing and sales performance."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/appdirect/jobs/8811992002",
+    "posted_at": "2026-11-24T15:44:59Z"
+  },
+  {
+    "id": "gh-levio-8959997002",
+    "title": "Business Analyst, Capital markets",
+    "company": "Levio",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Are you looking to thrive in a stimulating work environment? Join Levio , a leader in digital transformation, and take your career to the next level.",
+    "requirements": [
+      "That is what these roles should expect to be delivering for the next several years You are the person who turns a half formed business need…",
+      "Nobody is expected to cover every row Area What we work on What we expect at this level Securities financing Repo and reverse repo, bond…",
+      "Qualifications and Experience Required qualifications Bachelor's degree in business, finance or a related discipline, or equivalent…",
+      "Which vendor matters far less than knowing how a trade moves through one and where it stops Able to pull your own data and reconcile it…",
+      "French and English are both required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/levio/jobs/8959997002",
+    "posted_at": "2026-11-24T15:31:32Z"
+  },
+  {
+    "id": "gh-levio-8960139002",
+    "title": "Manager, Capital Markets",
+    "company": "Levio",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Are you looking to thrive in a stimulating work environment? Join Levio , a leader in digital transformation, and take your career to the next level.",
+    "requirements": [
+      "That is what these roles should expect to be delivering for the next several years.",
+      "Practice Building & Knowledge Transfer Prioritize practice development as the third call on your time, leaving reusable assets behind for…",
+      "Embed knowledge transfer to the client team into the plan from day one rather than leaving it for the final two weeks.",
+      "Qualifications and Experience Required qualifications Bachelor's degree in business, finance or a related discipline, or equivalent…",
+      "Benefits and Work Environment Levio offers a comprehensive and flexible benefits package designed to support your professional growth and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/levio/jobs/8960139002",
+    "posted_at": "2026-11-24T15:27:13Z"
+  },
+  {
+    "id": "gh-valtech-5047567101",
+    "title": "Commerce digital Consultant Shopify",
+    "company": "Valtech",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "Consultant numérique en commerce Pourquoi Valtech? Nous sommes l'entreprise d'innovation d'expérience – un partenaire de confiance pour les marques les plus reconnues au monde.",
+    "requirements": [
+      "C'est agréable d'avoir des qualifications La certification en technologie de recherche est un plus.",
+      "Une certification en technologie CRM est un plus.",
+      "À nos collaborateurs, nous offrons des opportunités de croissance, une culture axée sur les valeurs, des carrières internationales et la…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5047567101",
+    "posted_at": "2026-11-24T15:03:53Z"
+  },
+  {
+    "id": "gh-valtech-5042576101",
+    "title": "Consultant en commerce digital (Bloomreach)",
+    "company": "Valtech",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "Nous sommes l'entreprise d'innovation de l'expérience, un partenaire de confiance des marques les plus reconnues au monde. À nos équipes, nous offrons des possibilités de croissance, une culture axée sur les valeurs, des carrières internationales et l'occasion de façonner l'avenir de l'expérience.",
+    "requirements": [
+      "Maîtrise de l'anglais Leadership proactif et sens des affaires Attitude positive et approche diplomatique en communication Capacité à…",
+      "L'occasion Chez Valtech, vous trouverez un environnement conçu pour l'apprentissage continu, l'impact concret et l'évolution…",
+      "Que vous conceviez de nouvelles solutions numériques, remettiez en question les idées reçues ou bâtissiez la prochaine génération…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5042576101",
+    "posted_at": "2026-11-24T14:59:37Z"
+  },
+  {
+    "id": "gh-captiveaire-8580821002",
+    "title": "Commercial HVAC Service Technician",
+    "company": "CaptiveAire",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "*$2000 Signing Bonus* NO EXPERIENCE/LICENSING REQUIRED! Employment Eligibility: Applicants must currently be legally authorized to work in Canada.",
+    "requirements": [
+      "*$2000 Signing Bonus* NO EXPERIENCE/LICENSING REQUIRED!",
+      "Employment Eligibility: Applicants must currently be legally authorized to work in Canada.",
+      "Service Area: Montreal and the surrounding areas Salary Salary based on experience Monthly bonus based on productivity and profits Why Work…",
+      "Leader in the industry for over 40 years with innovative technologies, unmatched service, competitive pricing, and rapid lead times.",
+      "Customer Care: Communicate clearly and professionally with facility managers, property owners, and team members regarding system status…"
+    ],
+    "apply_url": "https://www.captiveaire.com/Careers/Opening.asp?id=8580821002&gh_jid=8580821002",
+    "posted_at": "2026-11-24T13:03:26Z"
+  },
+  {
+    "id": "gh-ebury-5042855101",
+    "title": "Director of Sales",
+    "company": "Ebury",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed.",
+    "requirements": [
+      "You will be responsible for developing their skills and helping them progress through their career Pitching and closing deals with…",
+      "A natural coach, you will enjoy sharing your experience and seeing your team develop as a result.",
+      "In addition, you will have the ability to develop sales strategies and techniques based on client feedback and your knowledge of the market.",
+      "import lending, export lending, international payments and collections, cash management) Have Financial Services experience - a network…",
+      "Compensation: Annual base salary depending on experience and seniority + uncapped commission structure + performance accelerators for…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5042855101",
+    "posted_at": "2026-11-24T09:48:07Z"
+  },
+  {
+    "id": "gh-abcellera-8214472003",
+    "title": "Spécialiste de la qualité clinique",
+    "company": "AbCellera",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Nous avons tous quelqu’un dans notre vie qui aura un jour besoin de médicaments. C’est pourquoi notre ambition est de toujours surmonter les obstacles pour mettre des médicaments novateurs à la disposition des patientes et des patients qui en ont besoin.",
+    "requirements": [
+      "Nous sommes en quête de vérité et de rigueur scientifique, et avons le courage d’explorer les frontières de l’inconnu.",
+      "Nous recherchons une personne très motivée pour occuper le poste de spécialiste de la qualité clinique, qui souhaite contribuer…",
+      "Vous soutiendrez les équipes de projet internes et externes afin de favoriser une gestion appropriée des risques et l'amélioration des…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8214472003",
+    "posted_at": "2026-11-23T22:47:59Z"
+  },
+  {
+    "id": "gh-drwfr-7560395",
+    "title": "Analyste de stratégie et d'opérations junior, Flow Macro (Marché Européen)",
+    "company": "DRW Montreal",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "DRW est une société de négoce diversifiée avec plus de 3 décennies d'expérience qui réunit une technologie sophistiquée et des personnes exceptionnelles pour opérer sur les marchés du monde entier. Nous valorisons l'autonomie et la capacité à pivoter rapidement pour saisir les opportunités, c'est…",
+    "requirements": [
+      "Basée à Chicago et disposant de bureaux aux États-Unis, au Canada, en Europe et en Asie, nous négocions diverses catégories d'actifs…",
+      "Nous avons également tiré parti de notre expertise et de notre technologie pour nous développer dans trois stratégies non traditionnelles…",
+      "Nous opérons avec respect, curiosité et ouverture d'esprit."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/drwfr/jobs/7560395",
+    "posted_at": "2026-11-23T22:22:00Z"
   }
 ]
