@@ -1,5 +1,818 @@
 [
   {
+    "id": "gh-perscholashires-4730894006",
+    "title": "Director, Talent Solutions",
+    "company": "Per Scholas",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "ABOUT PER SCHOLAS: For 30 years, Per Scholas has been on a mission to drive mobility and opportunity in the ever-advancing technology landscape by unlocking the untapped potential of individuals, uplifting communities, and meeting the needs of employers through rigorous tech training. By teaming up…",
+    "requirements": [
+      "ABOUT PER SCHOLAS: For 30 years, Per Scholas has been on a mission to drive mobility and opportunity in the ever-advancing technology…",
+      "With national remote training and campuses in 20+ cities and counting, Per Scholas offers no-cost training programs in the most…",
+      "Per Scholas candidates must reside in one of the following states, provided the position does not carry a specific office location…",
+      "The successful candidate will have strong experience in sales, marketing, relationship management, and business development, preferably in…",
+      "They will also have strong team management skills, since they will supervise 3-5 team members."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/perscholashires/jobs/4730894006",
+    "posted_at": "2026-12-04T02:03:01Z"
+  },
+  {
+    "id": "gh-anthropic-5498585008",
+    "title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
+    "company": "Anthropic",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "You'll draw on your knowledge of how misuse happens in the real world to test how our models behave before and after model and product…",
+      "Minimum qualifications Experience in enforcement, trust and safety, threat intelligence, investigations, or policy addressing deceptive…",
+      "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering…",
+      "Preferred qualifications Experience developing evals or red-teaming AI systems, particularly for harmful content or policy enforcement use…",
+      "Experience developing or applying content policies, including translating policy into clear decision criteria."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008",
+    "posted_at": "2026-12-04T01:54:17Z"
+  },
+  {
+    "id": "gh-anthropic-5498583008",
+    "title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
+    "company": "Anthropic",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "You'll draw on your knowledge of how misuse happens in the real world to test how our models behave before and after model and product…",
+      "Bring scientific judgment to eval design and grading, assessing the technical plausibility of model responses and where they cross from…",
+      "Minimum qualifications Substantial hands-on scientific or technical experience in a relevant field, such as the life sciences, chemistry…",
+      "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering…",
+      "Preferred qualifications Experience developing evals or red-teaming AI systems, particularly for harmful content or policy enforcement use…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008",
+    "posted_at": "2026-12-04T01:50:46Z"
+  },
+  {
+    "id": "gh-recordedfuture-8652561002",
+    "title": "Principal Data Engineer",
+    "company": "Recorded Future",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Recorded Future combats cyber security threats by delivering actionable intelligence from our various Digital Risk Protection data streams.",
+    "requirements": [
+      "What You'll Do: Identify, scope, and own technical solutions necessary to achieve data convergence across Digital Risk Protection systems…",
+      "Kafka, RabbitMQ), MongoDB, graph databases like AWS Neptune/Neo4j, cloud computing tools, and ElasticSearch Preferred experience with…",
+      "Flask, Django, FastAPI) Architecting and delivering production-grade applications and ETL/ELT pipelines Applying statistical techniques to…",
+      "Within the range, individual pay is determined by state, work location and additional factors, including job-related skills, experience…",
+      "Agencies must have a valid written agreement in place with Recorded Future's recruitment team and must receive written authorization before…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8652561002",
+    "posted_at": "2026-12-04T01:16:06Z"
+  },
+  {
+    "id": "ashby-reframesystems-8d8d60c9-7770-431b-9cf2-3899663a8efd",
+    "title": "Staff Software Engineer, Pixels to Parts",
+    "company": "Reframesystems",
+    "city": "Boston, MA",
+    "job_type": "Full-time",
+    "summary": "ABOUT US Reframe Systems is a Physical AI and robotics company on a mission to make high-performance housing attainable and abundant in the communities where people want to live. Through our vertically integrated delivery model and highly automated microfactories, we deliver climate resilient homes…",
+    "requirements": [
+      "You don't need CAD or architecture experience; we'd rather you question decades-old assumptions about design software and rebuild the stack…",
+      "Our volumetric modular buildings are produced in our Andover, MA microfactory, with a growing pipeline across North America and a new…",
+      "We are building a system that balances repeatability with site-responsive design, enabling homes that are adaptable to each site…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/reframesystems/8d8d60c9-7770-431b-9cf2-3899663a8efd",
+    "posted_at": "2026-12-04T00:19:34Z"
+  },
+  {
+    "id": "gh-digitalocean98-7782726",
+    "title": "Senior Software Engineer, Identity & Access Management",
+    "company": "DigitalOcean",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
+    "requirements": [
+      "What You’ll Add to DigitalOcean Experience: 5+ years of software engineering experience, with at least 2+ years focused on Identity…",
+      "Language Expert: Expert-level proficiency in Go and a strong understanding of gRPC microservices architecture.",
+      "Identity Specialist: Deep knowledge of identity protocols ( OIDC, OAuth2, SAML ) and access control models ( RBAC, ABAC, PBAC ).",
+      "Distributed Systems Guru: Proven ability to build systems that handle consensus, replication, and partitioning at cloud scale.",
+      "Cloud Native: Working experience with container orchestration (Kubernetes ) , SQL (MySQL), and Infrastructure as Code (Terraform)."
+    ],
+    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=7782726",
+    "posted_at": "2026-12-03T23:16:04Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8224013003",
+    "title": "Wound Care Physician",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Wound Care Physician Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Physician Jobs in Boston, MA: Your Clinical Skills, a Better Way to Practice You went into medicine to care for patients. But across the country…",
+    "requirements": [
+      "Job Title: Wound Care Physician Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for…",
+      "Wound Care Physician Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA…",
+      "Must be board-eligible.",
+      "Medical License: Unrestricted/clear medical license in the state of practice (or eligibility to obtain one) DEA License: Or eligibility to…",
+      "No previous wound care or procedural experience is required; we provide comprehensive wound care training Great Place to Work® Certified!"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8224013003",
+    "posted_at": "2026-12-03T23:14:33Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8224012003",
+    "title": "Vascular Surgeon",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Vascular Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Vascular Surgeon Jobs in Boston, MA: Your Wound Expertise, a Better Way to Practice Few specialists understand chronic wounds like a Vascular Surgeon. You’ve…",
+    "requirements": [
+      "Keep Your Surgical Skills: Surgical debridement and bedside procedures stay part of your daily practice.",
+      "Bedside procedures are far easier on your back, neck and shoulders, so you can keep practicing for years to come.",
+      "Vascular Surgeon Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA: Surgical…",
+      "Must be board-eligible.",
+      "Medical License: Unrestricted/clear medical license in the state of practice (or eligibility to obtain one) DEA License: Or eligibility to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8224012003",
+    "posted_at": "2026-12-03T23:12:04Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8224003003",
+    "title": "Trauma Surgeon",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Trauma Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Trauma Surgeon Jobs in Boston, MA: Your Surgical Skills, a Better Way to Practice You chose Trauma Surgery to be there in the moments that matter most. But years…",
+    "requirements": [
+      "Job Title: Trauma Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time…",
+      "But years of 24-hour in-house call, overnight activations, gunshot wounds and multi-system injuries take a real toll on your sleep, your…",
+      "Keep Your Surgical Skills: Surgical debridement and bedside procedures stay part of your daily practice.",
+      "Trauma Surgeon Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA: Surgical and…",
+      "Must be board-eligible."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8224003003",
+    "posted_at": "2026-12-03T23:09:47Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8224000003",
+    "title": "Plastic Surgeon",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Plastic Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Plastic Surgeon Jobs in Boston, MA: Your Wound Expertise, a Better Way to Practice No one understands wound healing and tissue management like a Plastic…",
+    "requirements": [
+      "Plastic Surgeon Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA: Surgical…",
+      "Must be board-eligible.",
+      "Medical License: Unrestricted/clear medical license in the state of practice (or eligibility to obtain one) DEA License: Or eligibility to…",
+      "No previous wound care experience is required; we provide comprehensive wound care training Great Place to Work® Certified!",
+      "Skilled Wound Care is proud to be Certified™ by Great Place to Work® for the 5th year in a row."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8224000003",
+    "posted_at": "2026-12-03T23:07:23Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8223996003",
+    "title": "Internal Medicine Physician",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Internship",
+    "summary": "Job Title: Internal Medicine Physician Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Internal Medicine Physician Jobs in Boston, MA : Your Clinical Expertise, a Better Way to Practice You chose Internal Medicine to solve complex…",
+    "requirements": [
+      "Internal Medicine Physician Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA…",
+      "Must be board-eligible.",
+      "Medical License: Unrestricted/clear medical license in the state of practice (or eligibility to obtain one) DEA License: Or eligibility to…",
+      "No previous wound care or procedural experience is required; we provide comprehensive wound care training Great Place to Work® Certified!",
+      "Skilled Wound Care is proud to be Certified™ by Great Place to Work® for the 5th year in a row."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223996003",
+    "posted_at": "2026-12-03T23:04:23Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8223988003",
+    "title": "General Surgeon",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: General Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 - $500,000 per year for Full-time General Surgeon Jobs in Boston, MA: Same Surgical Skills, a Better Way to Practice You trained for years to become a General Surgeon. But across the country…",
+    "requirements": [
+      "Job Title: General Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 - $500,000 per year for Full-time…",
+      "Keep Your Surgical Skills: Surgical debridement and bedside procedures stay part of your daily practice.",
+      "A Sustainable Surgical Career: Bedside procedures are far less physically demanding than long OR cases, so the strain on your back, neck…",
+      "General Surgeon Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA: Surgical…",
+      "Must be board-eligible."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223988003",
+    "posted_at": "2026-12-03T23:01:00Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8223987003",
+    "title": "Family Medicine Physician",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Family Medicine Physician Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Family Medicine Physician Jobs in Boston, MA: Your Clinical Skills, a Better Way to Practice You went into Family Medicine to care for patients…",
+    "requirements": [
+      "Job Title: Family Medicine Physician Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for…",
+      "Family Medicine Physician Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA…",
+      "Must be board-eligible.",
+      "Medical License: Unrestricted/clear medical license in the state of practice (or eligibility to obtain one) DEA License: Or eligibility to…",
+      "No previous wound care or procedural experience is required; we provide comprehensive wound care training Great Place to Work® Certified!"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223987003",
+    "posted_at": "2026-12-03T22:58:16Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8223984003",
+    "title": "Emergency Medicine Physician",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Emergency Medicine Physician Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 - $500,000 per year for Full-time Emergency Medicine Physician Jobs in Boston, MA : Your Procedural Skills, a Better Way to Practice You chose Emergency Medicine to treat whatever…",
+    "requirements": [
+      "Job Title: Emergency Medicine Physician Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 - $500,000 per year…",
+      "But years of rotating nights, weekends and holidays take a toll on your sleep, health and family life.",
+      "Keep Using Your Procedural Skills: Surgical debridement and bedside procedures are part of your daily practice.",
+      "Emergency Medicine Physician Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston…",
+      "Must be board-eligible."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223984003",
+    "posted_at": "2026-12-03T22:55:15Z"
+  },
+  {
+    "id": "gh-conga-5253993007",
+    "title": "Chief of Staff to the CEO",
+    "company": "Conga",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "A career that’s the whole package! At Conga, we’ve built a community where our colleagues can thrive.",
+    "requirements": [
+      "Strengthen KPI, QBR, and enterprise business-review practices , so leaders have timely visibility into performance, risks, decisions, and…",
+      "Make day-to-day decisions required to maintain momentum against agreed priorities, while escalating matters that require CEO or ELT…",
+      "Senior-level experience.",
+      "Significant experience in strategy, operations, transformation, PMO, or Chief of Staff leadership within a complex software or technology…",
+      "Demonstrated ability to understand operating and financial drivers, evaluate trade-offs, connect metrics to enterprise priorities, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/conga/jobs/5253993007",
+    "posted_at": "2026-12-03T22:54:11Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8223983003",
+    "title": "Bariatric Surgeon",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Bariatric Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Bariatric Surgeon Jobs in Boston, MA: Same Surgical Skills, a Better Way to Practice You trained for years to become a Bariatric Surgeon. But across the…",
+    "requirements": [
+      "Job Title: Bariatric Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for…",
+      "Keep Your Surgical Skills: Surgical debridement and bedside procedures stay part of your daily practice, so your procedural expertise stays…",
+      "A Sustainable Surgical Career: Bedside procedures are far less physically demanding than long laparoscopic cases with awkward positioning…",
+      "Bariatric Surgeon Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA: Surgical…",
+      "Must be board-eligible."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223983003",
+    "posted_at": "2026-12-03T22:53:12Z"
+  },
+  {
+    "id": "gh-skilledwoundcare-8223977003",
+    "title": "Acute Care Surgeon",
+    "company": "Skilled Wound Care",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "Job Title: Acute Care Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for Full-time Acute Care Surgeon Jobs in Boston, MA: Same Surgical Skills, a Better Way to Practice You trained for years to become an Acute Care Surgeon. But across the…",
+    "requirements": [
+      "Job Title: Acute Care Surgeon Location: Boston, MA Employment Type: Full-time or Part-time Salary: $250,000 – $500,000 per year for…",
+      "Keep Your Surgical Skills: Surgical debridement and bedside procedures stay part of your daily practice, so you can put your procedural…",
+      "A Sustainable Surgical Career: Bedside procedures are far less physically demanding than long operative cases and overnight shifts, so the…",
+      "Acute Care Surgeon Responsibilities Use the latest advancements in wound healing to change lives in communities across Boston, MA: Surgical…",
+      "Must be board-eligible."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223977003",
+    "posted_at": "2026-12-03T22:47:55Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-1107781",
+    "title": "Senior Associate/eDiscovery (Forensic Services practice)",
+    "company": "Charles River Associates",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations, and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
+    "requirements": [
+      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
+      "Desired Qualifications Bachelor's degree (Master's preferred) in Computer Science, Information Systems/Technology, Cybersecurity, or a…",
+      "Deep and broad technical knowledge of current eDiscovery tools and technologies (Relativity); Familiarity of the complete Electronic…",
+      "Career Growth and Benefits CRA’s robust skills development programs encourage you to thrive as an individual and team member.",
+      "Beginning with research and analysis skill building, training continues with technical training, presentation skills, internal seminars…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/1107781",
+    "posted_at": "2026-12-03T22:27:12Z"
+  },
+  {
+    "id": "gh-questdefensesystemssolutionsinc-5265797007",
+    "title": "Lead Quality Engineer",
+    "company": "Quest Defense Systems & Solutions, Inc.",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "We’re looking for humble geniuses who believe engineering can turn the impossible into reality—and who are driven to design, build, and test solutions that matter for some of the world’s most trusted companies. If you want to do meaningful work with a diverse team that believes in shared wins…",
+    "requirements": [
+      "Open to candidates willing to travel onsite rather than relocation depending on the candidate's experience level.",
+      "Citizenship: Due to the nature of the work, US Citizenship is required.",
+      "Serve as a lead for the team Required Qualifications Bachelor’s degree in Mechanical, Industrial, or Aerospace Engineering.",
+      "9+ years of aerospace and defense quality experience Experience developing inspection plans, interpreting engineering drawings and GD&T…",
+      "Experience with corrective actions, root-cause analysis, and quality issue tracking."
+    ],
+    "apply_url": "https://www.quest-defense.com/careers/life-at-quest-defense/current-opportunities/?gh_jid=5265797007",
+    "posted_at": "2026-12-03T22:11:17Z"
+  },
+  {
+    "id": "gh-cribl-6250464004",
+    "title": "Regional Director Sales, Boston (Enterprise)",
+    "company": "Cribl",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality.",
+    "requirements": [
+      "Reporting to the VP of Sales We are a remote-first company and work happens across many time-zones – you may be required to occasionally…",
+      "As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans…",
+      "We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market."
+    ],
+    "apply_url": "https://cribl.io/job-detail/?gh_jid=6250464004",
+    "posted_at": "2026-12-03T22:08:48Z"
+  },
+  {
+    "id": "gh-bdainc-5225627007",
+    "title": "Account Manager - Branded Promotional Merchandise Industry",
+    "company": "BDA",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Most companies claim to have the best people. We say to them, \"Keep dreaming.\" Our people are second to none.",
+    "requirements": [
+      "This role requires a deep understanding of the promotional products space, strong enterprise-level relationship management, and a proven…",
+      "You must be both a strategist and a closer and thrive on expanding client relationships, exceeding sales goals, and delivering creative…",
+      "For candidates base in Boston, this would remote position with the ability to visit clients for in-person meetings multiple times…",
+      "Cross-Functional Collaboration Work closely with Creative, Merchandising, Programs, Sales Ops, Supplier Relations, and other internal teams…",
+      "Participation in departmental and other meetings as required Other duties as assigned by direct manager, sales leadership and/or executive…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/bdainc/jobs/5225627007",
+    "posted_at": "2026-12-03T22:07:56Z"
+  },
+  {
+    "id": "gh-mongodb-7172630",
+    "title": "Commercial Growth Account Executive",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About the role Join us as a Commercial Growth Account Executive! In this role, you'll manage the complete sales process and drive revenue growth in your assigned region of current customers.",
+    "requirements": [
+      "What you will be doing Manage a book of business of several million dollars, responsible for growth and retention of high value accounts…",
+      "Demonstrated ability to open new accounts and generate qualified pipeline A proven track record of overachievement and hitting sales…",
+      "Possess a strong desire to be successful Familiarity with databases, develops and open source technology a plus Things we love Previous…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7172630",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8201245",
+    "title": "Compensation Manager, Customer",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "The Compensation team serves as a strategic advisor to business leaders, managers, and employees across MDB. We use data and insights to drive value and build the tools, models, and frameworks that support sound compensation decisions.",
+    "requirements": [
+      "They will bring deep experience supporting Customer organizations, a strong understanding of various incentive plans, and the ability to…",
+      "This person must be comfortable operating autonomously, influencing senior stakeholders, and navigating a fast-moving environment.",
+      "A Typical Day Serve as the dedicated compensation partner for the Customer organization, supporting leaders and People Partners across…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8201245",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-7027834",
+    "title": "Enterprise Account Executive, Growth",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace innovation, and unleash…",
+    "requirements": [
+      "What You’ll Be Doing Prospect into CTOs, Engineering/IT leaders, and technical end users Grow a current base of MongoDB customers by…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "Our industry-leading developer data platform, MongoDB Atlas, is the only globally distributed, multi-cloud database and is available in…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7027834",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-7310552",
+    "title": "Enterprise Business Development Representative",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At MongoDB, our Business Development team works closely with our partners in both Sales and Marketing to build fanatical customer enthusiasm around MongoDB. BDR reps are responsible for identifying and qualifying new opportunities for our sales organization.",
+    "requirements": [
+      "Day to Day Identify high-potential businesses that would be a good fit to work with MongoDB across your region Work with the Sales team to…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "We view our Business Development program as the best way to turbocharge a long and successful career in sales and view our Business…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7310552",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8304146",
+    "title": "Senior Forward Deployment Engineer",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "As a Senior Forward Deployed AI Engineer, you’ll work directly with enterprise customers on high-impact projects that leverage Generative AI, LLMs, and modern application development. You’ll be hands-on in helping organizations migrate legacy databases, modernize their architecture, and integrate…",
+    "requirements": [
+      "What You’ll Do Work with enterprise customers to refactor applications, migrate legacy databases, and optimize performance using MongoDB…",
+      "microservices architectures, including database migration and refactoring Strong problem-solving skills and a passion for tackling complex…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8304146",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-7409331",
+    "title": "Senior Pre-Sales Solutions Architect",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs of our customers. MongoDB Pre-Sales Solution Architects are responsible for guiding our customers and users…",
+    "requirements": [
+      "As an ideal candidate, you will have: Ideally 8 to 11 years of related experience in a customer facing role, with 5 to 7 years of…",
+      "C/C++, Java, C#) in a professional capacity Experience designing with scalable and highly available distributed systems in the cloud and…",
+      "by relaying field feedback to the product team), as well as proactively mentor other Solutions Consulting team members Personal Training…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7409331",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-7991447",
+    "title": "Senior Salesforce Engineer",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "The IT SaaS Engineering Team plays a critical role in optimizing MongoDB sales processes, streamlining customer interactions, and maximizing the efficiency of our sales efforts. By leveraging Salesforce, the team ensures that business users have the tools, automation, security, and governance…",
+    "requirements": [
+      "New York City, San Francisco, Austin, Palo Alto) What you’ll do Design, build, and maintain scalable Salesforce solutions across the core…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "With deep expertise in Salesforce development, platform governance, automation, and system operations, the team continuously enhances the…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7991447",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-7668289",
+    "title": "Senior Site Reliability Engineer, Infrastructure Security",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Who We Are At MongoDB, we are building the future of data platforms with MongoDB Atlas; our fully managed, multi-cloud database service. The Infrastructure Security (InfraSec) team sits within Site Reliability Engineering (SRE) in the CTO organization.",
+    "requirements": [
+      "Build and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access…",
+      "Hands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning.",
+      "Demonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure) Preferred…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7668289",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8397699",
+    "title": "Senior Software Engineer, Cloud Payments",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "MongoDB’s mission is to empower innovators to create, transform and disrupt industries by unleashing the power of software and data. Cloud Payments helps make that possible by ensuring that usage of MongoDB Atlas and our growing suite of products becomes accurate, reliable revenue every day.",
+    "requirements": [
+      "What you’ll do Lead the technical design and delivery of substantial backend capabilities, from problem definition and requirements through…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "Our systems support the financial foundation of MongoDB’s cloud business, processing large volumes of usage and billing data where…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8352433",
+    "title": "Senior Software Engineer, Database Integration & Observability",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "As a Senior Software Engineer on the Database Integration & Observability team, you will drive core initiatives across three key areas: Ecosystem Integrations: Seamlessly connect the MongoDB database with key ecosystem products, including Search, Vector Search, Atlas Stream Processing, and Atlas…",
+    "requirements": [
+      "Database Observability: Build advanced diagnostics, query shape statistics, logging systems, and process-level metrics to deliver deep…",
+      "Candidate Profile 5+ years of experience in software development and/or performance engineering Experience with large backend/compiled…",
+      "Experience with observability tooling (e.g.",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-7727910",
+    "title": "Senior Software Engineer, Deployments",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Platform Engineering is the department within SRE that is responsible for a range of critical infrastructure and operational functions that support the broader engineering organization. Among these are our multi-cloud-provider Kubernetes infrastructure, networking, load balancing (including our…",
+    "requirements": [
+      "The ideal candidate should Have 6+ years of experience in software development and operating distributed systems Proficiency in Python, Go…",
+      "We are a small team of software engineers with a strong bias towards software solutions to avoid toil Experience using and extending…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7727910",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8140620",
+    "title": "Senior Software Engineer, Identity & Access Management (FedRamp)",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "The MongoDB Atlas team is a diverse group of contributors working together to help our users manage MongoDB at global scale. We are responsible for MongoDB Atlas: our database as a service offering and fastest growing product which allows users to deploy fault-tolerant, globally distributed MongoDB…",
+    "requirements": [
+      "The IAM team’s mission is to enable customers to securely build their applications with Atlas through our best in class user experience.",
+      "Role Responsibilities Design, architect, build, and deliver core pieces of IAM Lead projects from specification to delivery Mentor and grow…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8274765",
+    "title": "Senior Software Engineer (SRE), Infrastructure Security",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Who We Are At MongoDB, we are building the future of data platforms with MongoDB Atlas; our fully managed, multi-cloud database service. The Infrastructure Security (InfraSec) team sits within Site Reliability Engineering (SRE) in the CTO organization.",
+    "requirements": [
+      "Build and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access…",
+      "Hands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning.",
+      "Demonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure) Preferred…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8274765",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-7727964",
+    "title": "Site Reliability Engineer (Senior or Staff), Atlas",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "The Team This role can sit in our NYC HQ on a hybrid basis, or it can be fully remote while working from a location based in either Eastern or Central time zones. We are looking for an experienced Senior Engineer for our SRE, Atlas team to support, maintain and grow the Atlas platform.",
+    "requirements": [
+      "This is an SRE team, which means you can expect a highly hands-on approach, tackling the technical challenges of implementing large scale…",
+      "This role requires engineers to have a customer-first mindset to ensure that everything we do results in a stronger product and a better…",
+      "The ideal candidate should Have 5+ years of experience running critical systems at scale Value efficiency in processes and operations, and…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7727964",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-6982487",
+    "title": "Staff Site Reliability Engineer, Infrastructure Security",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "InfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so…",
+    "requirements": [
+      "What You’ll Do Harden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "This role can be based out of our office or remotely in the United States."
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=6982487",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8367103",
+    "title": "Startup Lifecycle Marketing Lead",
+    "company": "MongoDB",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "We’re looking for a highly analytical, member-obsessed Startup Lifecycle Marketing Lead to own the post-acceptance member journey for MongoDB for Startups across the Americas, with the objective of helping founders use their credits, get real value from the program, and graduate to paid MongoDB…",
+    "requirements": [
+      "This role owns the AMER member experience from onboarding through graduation and is accountable for regional activation, consumption, and…",
+      "Position Expectations Own activation, consumption, and graduation in AMER: Set regional goals for and report on the rates at which AMER…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8367103",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-tenstorrentuniversity-5256691007",
+    "title": "Hardware Intern - Architecture, AI HW & SoC (USA)",
+    "company": "Tenstorrent University Jobs",
+    "city": "Boston, MA",
+    "job_type": "Internship",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "Self-starter who brings sound judgment and practical problem-solving to every project with a solid interest in AI and hardware, along with…",
+      "What We Need Familiarity with ASIC design concepts, ranging from performance simulations, RTL design / verification, and logic synthesis /…",
+      "FPGA design experience is nice to have.",
+      "Experience, skills, education, background and location all impact the actual offer made."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007",
+    "posted_at": "2026-12-03T21:46:21Z"
+  },
+  {
+    "id": "gh-tenstorrentuniversity-5256699007",
+    "title": "Intern, RISC-V CPU (USA)",
+    "company": "Tenstorrent University Jobs",
+    "city": "Boston, MA",
+    "job_type": "Internship",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "Final years of bachelors or later Implementation Engineer: Translate CPU microarchitecture into a synthesizable, performant design.",
+      "Who You Are Currently pursuing a BS, MS, or PhD in EE, ECE, CS, CE or related field Strong academic performance with hands-on related…",
+      "Strong debugging, analytical, communication, and collaboration skills.",
+      "Ability to learn new tools and work in an on-site engineering environment Interest or exposure with AI tools to accelerate development and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256699007",
+    "posted_at": "2026-12-03T21:46:21Z"
+  },
+  {
+    "id": "gh-tenstorrentuniversity-5256706007",
+    "title": "Silicon Intern - Physical Design & DFT (USA)",
+    "company": "Tenstorrent University Jobs",
+    "city": "Boston, MA",
+    "job_type": "Internship",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "What We Need Hands-on experience with a commercial PnR toolchain (Synopsys, Cadence).",
+      "Gain hands-on experience in Design-for-Testability (DFT) to enable efficient testing.",
+      "Experience, skills, education, background and location all impact the actual offer made.",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256706007",
+    "posted_at": "2026-12-03T21:46:21Z"
+  },
+  {
+    "id": "lever-veeva-cb1d8f67-a813-4f96-9df9-c295cd1aebe9",
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "company": "Veeva",
+    "city": "Boston, MA",
+    "job_type": "Full-time",
+    "summary": "Veeva is the industry cloud for Life Sciences. We are enabling agentic biopharma through applications, agents, data, and consulting working together.",
+    "requirements": [
+      "Launched in 2019, we’ve grown quickly and organically to over 500 global experts who combine deep industry knowledge and unique insights to…",
+      "You will be given the tools and resources to accelerate your consulting skills development.",
+      "If you’re graduating with an advanced degree, have 3-5 years of industry experience, or have served your country and are excited to pivot…"
+    ],
+    "apply_url": "https://jobs.lever.co/veeva/cb1d8f67-a813-4f96-9df9-c295cd1aebe9",
+    "posted_at": "2026-12-03T21:45:52Z"
+  },
+  {
+    "id": "gh-cargurus-8442045",
+    "title": "Senior Product Specialist",
+    "company": "CarGurus",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Who we are At CarGurus (NASDAQ: CARG), our mission is to give people the power to reach their destination. We started as a small team of developers determined to bring trust and transparency to car shopping.",
+    "requirements": [
+      "In fact, we’re the largest and fastest-growing automotive marketplace, and we’ve been profitable for over 15 years.",
+      "Your role will involve deep engagement with customers to understand their needs, provide expert guidance, and leverage your vast knowledge…",
+      "What you'll do Proactively deliver product onboarding and lifecycle support to single and multi-rooftop dealers across the CarGurus…",
+      "What you'll bring 5+ years of professional experience Prior experience supporting automotive dealers' vehicle acquisition and pricing…",
+      "Individual pay within this range is determined by work location and other factors such as job-related skills, experience, and relevant…"
+    ],
+    "apply_url": "https://careers.cargurus.com/us/en/job/8442045?gh_jid=8442045",
+    "posted_at": "2026-12-03T21:42:11Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-8355395",
+    "title": "Manager, Financial Planning & Analysis",
+    "company": "Charles River Associates",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About Charles River Associates Charles River Associates (CRA) is a leading global consulting firm specializing in economic, financial, and management consulting services. CRA advises clients on economic and financial matters pertaining to litigation and regulatory proceedings, and guides…",
+    "requirements": [
+      "Since 1965, clients have engaged CRA for its unique combination of functional expertise and industry knowledge, and for its objective…",
+      "Desired Qualifications Bachelor’s degree in business, finance, accounting, economics, or quantitative field from a rigorous university…",
+      "Starting pay within this range may vary based on factors such as education level, experience, skills, geographic location, market…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8355395",
+    "posted_at": "2026-12-03T21:38:29Z"
+  },
+  {
+    "id": "lever-portagepointpartners-1d217052-d6bd-4a6a-a053-3c225f0585d6",
+    "title": "Managing Director, Investment Banking // Restructuring (RX)",
+    "company": "Portagepointpartners",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Portage Point Partners (Portage Point), you are not a cog in a legacy machine, you are shaping strategy, influencing outcomes and being rewarded for driving impact. Backed by New Mountain Capital, Portage Point is recognized for accelerated growth and is consistently featured in rankings from…",
+    "requirements": [
+      "This recognition is a testament to our focus on excellence, intensity and pace and ability to attract blue chip talent committed to…",
+      "Our cross-functional platform spans the full business lifecycle and offers middle market clients integrated solutions across Transaction…",
+      "The IB team advises on Mergers & Acquisitions (M&A), capital raises, restructurings and special situations."
+    ],
+    "apply_url": "https://jobs.lever.co/portagepointpartners/1d217052-d6bd-4a6a-a053-3c225f0585d6",
+    "posted_at": "2026-12-03T21:28:26Z"
+  },
+  {
+    "id": "gh-axon-8223909003",
+    "title": "Director, Product Counsel",
+    "company": "Axon",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "jurisdiction Minimum of 5 to 7 years of legal experience, at a law firm, in-house, or both, with a focus on technology and/or product…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…",
+      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8223909003",
+    "posted_at": "2026-12-03T21:24:33Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-8053996",
+    "title": "(2027 Bachelor's/Master's graduates) Management Advisory Analyst/Associate",
+    "company": "Charles River Associates",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
+    "requirements": [
+      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
+      "Excel workbooks and PowerPoint presentations) under supervision; Proactively develop your knowledge of an industry as well as consulting…",
+      "Desired Qualifications Bachelor's or Master's degree with strong academic performance; Experience with, or keen interest in, the sector of…",
+      "Note: you must be graduating from a bachelor's or master's degree program for this role.",
+      "If you are graduating from an MBA/PhD program or have work experience, please visit our Careers site to see current open roles."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053996",
+    "posted_at": "2026-12-03T21:16:25Z"
+  },
+  {
+    "id": "gh-ionq-6007964004",
+    "title": "Senior Photonics Test Engineer",
+    "company": "IonQ",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About IonQ: IonQ, Inc . [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security.",
+    "requirements": [
+      "The ideal candidate is someone who is a detail-oriented problem solver with strong teamwork skills.",
+      "Requirements: 3+ years of professional experience in the hands-on characterization of PIC devices or an equivalent combination of education…",
+      "in engineering or related field/discipline or equivalent practical experience.",
+      "Programming experience in a general-purpose programming language (like Python, Matlab, etc.) for test automation.",
+      "Experience with test instrumentation and methods for characterizing classical integrated photonics devices."
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6007964004",
+    "posted_at": "2026-12-03T21:15:10Z"
+  },
+  {
+    "id": "gh-ionq-6211957004",
+    "title": "Technical Communications Writer - Quantum R&D",
+    "company": "IonQ",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About IonQ: IonQ, Inc . [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security.",
+    "requirements": [
+      "Requirements: 2 years of professional experience in technical writing, scientific communication, or related fields through a Ph.D.",
+      "Bachelor’s degree in physics, engineering, computer science, or a related field.",
+      "Strong ability to translate complex technical concepts into clear, compelling narratives.",
+      "Experience working cross-functionally with technical and non-technical stakeholders.",
+      "Ability to operate with autonomy and influence across senior stakeholders."
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6211957004",
+    "posted_at": "2026-12-03T21:15:10Z"
+  },
+  {
+    "id": "gh-accordion-8444001",
+    "title": "Vice President",
+    "company": "Accordion",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "You will provide extensive financial and operational support on client engagements across a variety of industries and markets; utilize…",
+      "What You’ll Do: Perform analysis of current and historical business performance and capital structure Develop 13-week cash flow forecasts…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
+      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8444001",
+    "posted_at": "2026-12-03T21:09:01Z"
+  },
+  {
+    "id": "gh-accordion-8412578",
+    "title": "Associate",
+    "company": "Accordion",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "You will provide extensive financial and operational support on client engagements across a variety of industries and markets; utilize…",
+      "What You’ll Do: Perform analysis of current and historical business performance and capital structure Develop 13-week cash flow forecasts…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
+      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8412578",
+    "posted_at": "2026-12-03T21:06:56Z"
+  },
+  {
     "id": "gh-lush-8177468",
     "title": "Seasonal Ambassador- Newbury Street",
     "company": "Lush Handmade Cosmetics",
@@ -999,6 +1812,172 @@
     ],
     "apply_url": "https://motional.com/open-positions/?gh_jid=7779985003#/7779985003",
     "posted_at": "2026-12-03T19:06:59Z"
+  },
+  {
+    "id": "gh-motional-7782401003",
+    "title": "Senior Engineer",
+    "company": "Motional",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "What You’ll Do: Work on large-scale solutions for mining challenging driving scenarios to boost learned model performance across various autonomous driving tasks. Collaborate with ML (Machine Learning) infrastructure teams and contribute to workflows for continuous learning through iterative…",
+    "requirements": [
+      "What You Bring: Bachelor’s degree in computer science, information technology, or a closely related technical field; Plus five years of…",
+      "Experience must include: industry experience with Python, production-quality software development, applying solid software engineering…",
+      "The salary range for this role is an estimate based on a wide range of compensation factors including but not limited to specific skills…",
+      "To do so successfully, we must design for everyone in our cities and on our roads."
+    ],
+    "apply_url": "https://motional.com/open-positions/?gh_jid=7782401003#/7782401003",
+    "posted_at": "2026-12-03T19:06:59Z"
+  },
+  {
+    "id": "gh-motional-7782198003",
+    "title": "Senior Engineer",
+    "company": "Motional",
+    "city": "Boston, MA",
+    "job_type": "Full-time",
+    "summary": "Senior Engineer (Autonomy Integration) Ref. N266 BOSTON – REMOTE U.S.",
+    "requirements": [
+      "What You Bring: Requires Bachelor’s degree or higher in Robotics, Computer Science, Computer Engineering, Mechanical Engineering, or…",
+      "Experience must include: C++ software development, Owning and leading technical development on features, leading processes from problem…",
+      "N266 The salary range for this role is an estimate based on a wide range of compensation factors including but not limited to specific…",
+      "To do so successfully, we must design for everyone in our cities and on our roads."
+    ],
+    "apply_url": "https://motional.com/open-positions/?gh_jid=7782198003#/7782198003",
+    "posted_at": "2026-12-03T19:06:59Z"
+  },
+  {
+    "id": "gh-motional-7788600003",
+    "title": "Senior Engineer, ML Data Services",
+    "company": "Motional",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Mission Summary: We are seeking a Senior Engineer to join our ML Data Services team and help us build and improve data infrastructure for Autonomy ML teams. As a Senior Engineer, you will be responsible for building scalable microservices, APIs, and tooling to support Autonomy labeling needs.",
+    "requirements": [
+      "What you'll be doing: Design and implement Restful APIs and microservices for data labeling and annotations Architect, build and maintain…",
+      "To do so successfully, we must design for everyone in our cities and on our roads.",
+      "You will also help architect and implement scalable pipelines to process terabytes of data and deliver datasets for ML training…"
+    ],
+    "apply_url": "https://motional.com/open-positions/?gh_jid=7788600003#/7788600003",
+    "posted_at": "2026-12-03T19:06:59Z"
+  },
+  {
+    "id": "gh-motional-7764077003",
+    "title": "Senior Technical Program Manager",
+    "company": "Motional",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Mission Summary: This is an exciting and pivotal role for an analytically-minded and highly organized individual to directly support the engineering executive leadership team in driving key strategic initiatives across the company. The ideal candidate will blend a technical foundation with proven…",
+    "requirements": [
+      "Qualifications: Required: Experience: 5 years of experience in a high-growth environment, ideally within a strategy consulting firm…",
+      "Technical Background: Demonstrated understanding of technical concepts, engineering workflows, or data analysis (e.g., a degree in…",
+      "Project Management Acumen: Proven ability to manage complex projects, involving multiple stakeholders and competing priorities, from…",
+      "Analytical & Communication Skills: Exceptional ability to think analytically, structure complex arguments, and communicate (written and…",
+      "Preferred: Industry Experience: Experience working in the technology sector."
+    ],
+    "apply_url": "https://motional.com/open-positions/?gh_jid=7764077003#/7764077003",
+    "posted_at": "2026-12-03T19:06:59Z"
+  },
+  {
+    "id": "gh-andurilindustries-5136925007",
+    "title": "2027 Early Career Electrical Engineer",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "Troubleshoot issues that span the electrical and software boundaries, with solid skills using both lab equipment (Oscilloscopes, DMM, etc.)…",
+      "Concurrently manage involvement in multiple projects at various stages REQUIRED QUALIFICATIONS Must be pursuing or have recently completed…",
+      "Person due to required access to U.S.",
+      "clearance eligibility may be required depending on program."
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007",
+    "posted_at": "2026-12-03T18:44:45Z"
+  },
+  {
+    "id": "gh-andurilindustries-5136970007",
+    "title": "2027 Early Career Manufacturing Engineer",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "Write documentation required for successfully manufacturing their hardware at scale, such as work instructions, quality plans, inspection…",
+      "Contribute to end-customer hardware mechanical or electrical design, including interconnects, board fabrication and inspection, etc…",
+      "Person due to required access to U.S.",
+      "clearance eligibility may be required depending on program."
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5136970007?gh_jid=5136970007",
+    "posted_at": "2026-12-03T18:44:45Z"
+  },
+  {
+    "id": "gh-andurilindustries-5136984007",
+    "title": "2027 Early Career Mechanical Engineer",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "REQUIRED QUALIFICATIONS Must be pursuing or have recently completed a bachelor’s or master’s degree in Mechanical Engineering, Computer…",
+      "Person due to required access to U.S.",
+      "clearance eligibility may be required depending on program.",
+      "PREFERRED QUALIFICATIONS Demonstrated hands-on fabrication or laboratory skills."
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007",
+    "posted_at": "2026-12-03T18:44:45Z"
+  },
+  {
+    "id": "gh-andurilindustries-5162263007",
+    "title": "2027 Early Career Software Engineer",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "REQUIRED QUALIFICATIONS Must be pursuing or have recently completed a bachelor’s or master’s degree in Computer Science, Computer/Software…",
+      "Person due to required access to U.S.",
+      "clearance eligibility may be required depending on program.",
+      "Proficiency in a variety of programming languages such as C++, Go, Rust, Java, and Python."
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007",
+    "posted_at": "2026-12-03T18:44:45Z"
+  },
+  {
+    "id": "gh-andurilindustries-5262340007",
+    "title": "2027 Early Career Systems Engineer",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "WHAT YOU’LL DO Assist the systems engineer team in building out new products to satisfy customer requirements in new and challenging…",
+      "Person due to required access to U.S.",
+      "clearance eligibility may be required depending on program.",
+      "PREFERRED QUALIFICATIONS Strong technical communication skills, providing the ability to deliver critical technical briefings and…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007",
+    "posted_at": "2026-12-03T18:44:45Z"
+  },
+  {
+    "id": "gh-andurilindustries-5148101007",
+    "title": "2027 Electrical Engineer Intern",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Internship",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "Troubleshoot issues that span the electrical and software boundaries, with solid skills using both lab equipment (Oscilloscopes, DMM, etc.)…",
+      "Concurrently manage involvement in multiple projects at various stages REQUIRED QUALIFICATIONS Must be pursuing a bachelor’s or master’s…",
+      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
+      "Person due to required access to U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007",
+    "posted_at": "2026-12-03T18:44:45Z"
   },
   {
     "id": "ashby-perk-351ef14e-27fa-443f-bf17-26e0a42a8f3b",
@@ -2332,1002 +3311,5 @@
     ],
     "apply_url": "https://nexamp.com//careers?gh_jid=8957115002#Open%20Roles",
     "posted_at": "2026-12-02T21:05:04Z"
-  },
-  {
-    "id": "gh-intersystems-7821445003",
-    "title": "Senior Solutions Engineer",
-    "company": "InterSystems",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "InterSystems’ Solution Innovation team is a highly talented, fast-moving group within HealthShare Product Management that extends core product offerings to deliver production-ready solutions for new and existing markets. We move quickly to create solutions that can achieve measurable value very…",
-    "requirements": [
-      "You have deep technical experience (10+ years) in architecting, implementing, and deploying enterprise solutions.",
-      "Education University degree in a technical discipline (or equivalent experience).",
-      "• Experience with InterSystems technology (especially HealthShare) highly desirable.",
-      "InterSystems is providing a current good faith estimate of the anticipated base salary range for this position depending on a variety of…",
-      "Candidates may use AI for CV or interview preparation, provided materials are truthful and reflect their own experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/intersystems/jobs/7821445003",
-    "posted_at": "2026-12-02T20:59:55Z"
-  },
-  {
-    "id": "gh-superluminalrx-5446165008",
-    "title": "Sr. Scientist, In-Vivo Pharmacology",
-    "company": "Superluminal Medicines, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "About Superluminal Medicines: Superluminal Medicines is a generative biology and chemistry company revolutionizing the speed and accuracy of how small molecule medicines are created. The Company’s platform aims to create candidate-ready compounds with unprecedented speed using a combination of deep…",
-    "requirements": [
-      "Responsibilities include applying knowledge of G protein-coupled receptor (GPCR) signaling pathways, conducting studies using rodent models…",
-      "in Pharmacology, Physiology, Biology, or a related life sciences discipline, and at least 5+ years of relevant experience.",
-      "2+ years of working experience in the biotech or pharmaceutical industry.",
-      "Demonstrated ability to independently design and conduct in vivo studies, analyze and interpret results, and communicate findings and…",
-      "Experience performing mouse and rat handling, dosing, blood collection, and tissue collection procedures."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/superluminalrx/jobs/5446165008",
-    "posted_at": "2026-12-02T20:52:42Z"
-  },
-  {
-    "id": "ashby-cloudzero-d83190c2-7f3e-44ac-ae71-25d2b593958f",
-    "title": "Senior Platform Engineer",
-    "company": "Cloudzero",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE CloudZero is growing fast. Our customer base is expanding, the data challenges we're solving are getting more complex, and the platform is scaling to match.",
-    "requirements": [
-      "You'll have the autonomy to identify opportunities, determine the right solutions, and drive improvements in reliability, performance, and…",
-      "WHAT YOU'LL DO - Administer and optimize our Amazon EKS environments, handling cluster scaling, node group management, namespace…",
-      "Strong experience with any Kubernetes environment is great, whether that's EKS, GKE, AKS, or self-hosted - Hands-on experience with…",
-      "While we operate on AWS, strong experience with any major cloud provider (GCP, Azure, etc.) is perfectly fine - Solid experience with…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/CloudZero/d83190c2-7f3e-44ac-ae71-25d2b593958f",
-    "posted_at": "2026-12-02T20:37:33Z"
-  },
-  {
-    "id": "gh-carvana-8438990",
-    "title": "Service Director",
-    "company": "Carvana",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "About Carvana At Carvana, we sell cars, but we're not car salesmen. Our promise is simple: we won't sell a car to a customer that we wouldn't sell to our own mom.",
-    "requirements": [
-      "We strive to provide only the highest quality vehicles to our customers in our mission to deliver a no-hassle, better car buying experience.",
-      "Own staffing, recruiting, and retention across service and parts, including technician development and certification.",
-      "Deliver the Customer Experience Own customer satisfaction scores for the department, from write-up to delivery.",
-      "What You Should Have 5+ years of franchise dealership fixed operations experience, including 3+ years as a Service Director, Fixed…",
-      "Must be able to read, write, speak, and understand English Must be at least 18 years of age Must have a valid driver's license A clean…"
-    ],
-    "apply_url": "https://www.carvana.com/careers/apply?gh_jid=8438990",
-    "posted_at": "2026-12-02T20:28:22Z"
-  },
-  {
-    "id": "gh-mergeworld-8394009",
-    "title": "Director, Accounting",
-    "company": "MERGE",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At MERGE, we are Built Different . We are a marketing and technology agency purpose-built for the intersection of health and wellness—where human impact matters most.",
-    "requirements": [
-      "Emerge to the Top of Your Career At MERGE, we strive to create a superior work experience where talented and ambitious people grow.",
-      "An experience that encourages people to think higher and feel deeper.",
-      "An experience where people engage their minds and hearts to do the best work of their careers.",
-      "Who You Are Experienced Agency Finance Pro: You hold a Bachelor’s degree (Masters or CPA preferred) and bring 4+ years of public audit…",
-      "M&A and integration experience: Demonstrated track record leading accounting for acquisitions and post-close integrations, including…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/mergeworld/jobs/8394009",
-    "posted_at": "2026-12-02T20:24:46Z"
-  },
-  {
-    "id": "gh-woolpert-4489453009",
-    "title": "Survey Crew Chief",
-    "company": "Woolpert",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Woolpert, you’ll do work that matters. As a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us.",
-    "requirements": [
-      "The Survey Crew Chief/Survey Party Chief role will require you to exercise technical expertise, leadership skills, and communication in a…",
-      "Applicants must already possess work authorization in the country the job is located.",
-      "What You Will Bring: Certified Survey Technician certification, OSHA certifications, or successfully passing the NCEES Fundamentals of…",
-      "FAA Part 107, Certified Remote Pilot certification is preferred.",
-      "Above average communication skills, both verbal and written and be able to effectively present information before clients and employees."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/woolpert/jobs/4489453009",
-    "posted_at": "2026-12-02T20:24:17Z"
-  },
-  {
-    "id": "gh-woolpert-4426156009",
-    "title": "Survey Internship (Summer 2027)",
-    "company": "Woolpert",
-    "city": "Boston, MA",
-    "job_type": "Internship",
-    "summary": "At Woolpert, you’ll do work that matters. As a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us.",
-    "requirements": [
-      "This full-time internship provides students with the opportunity to gain hands-on experience supporting field and office surveying…",
-      "Applicants must already possess authorization to work in the country where this position is located.",
-      "Collaborate with project teams while developing professional problem-solving, communication, and technical skills.",
-      "Currently enrolled in an accredited college or university pursuing an Associate's or Bachelor's degree in surveying, or related field.",
-      "Experience with surveying and design software such as Trimble Business Center (TBC), AutoCAD Civil 3D, MicroStation/OpenRoads, ArcGIS, etc."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/woolpert/jobs/4426156009",
-    "posted_at": "2026-12-02T20:24:17Z"
-  },
-  {
-    "id": "gh-woolpert-4426161009",
-    "title": "Survey Internship (Summer 2027)",
-    "company": "Woolpert",
-    "city": "Boston, MA",
-    "job_type": "Internship",
-    "summary": "At Woolpert, you’ll do work that matters. As a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us.",
-    "requirements": [
-      "This full-time internship provides students with the opportunity to gain hands-on experience supporting field and office surveying…",
-      "Applicants must already possess authorization to work in the country where this position is located.",
-      "Collaborate with project teams while developing professional problem-solving, communication, and technical skills.",
-      "Currently enrolled in an accredited college or university pursuing an Associate's or Bachelor's degree in surveying, or related field.",
-      "Experience with surveying and design software such as Trimble Business Center (TBC), AutoCAD Civil 3D, MicroStation/OpenRoads, ArcGIS, etc."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/woolpert/jobs/4426161009",
-    "posted_at": "2026-12-02T20:24:17Z"
-  },
-  {
-    "id": "gh-woolpert-4212401009",
-    "title": "Survey Team Leader",
-    "company": "Woolpert",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Woolpert, you’ll do work that matters. As a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us.",
-    "requirements": [
-      "This role requires strong leadership skills, technical expertise, and the ability to work collaboratively in a fast-paced environment.",
-      "The candidate should have foundational knowledge of topographic, control/geodetic, transportation, subsurface utility, boundary/ROW…",
-      "Applicants must already possess work authorization in the country the job is located.",
-      "Support sales efforts, including relationship building, opportunity identification, proposal preparation, project estimating, and…",
-      "What You Will Bring: Bachelor’s degree or a minimum of 8 years of related work experience in the land surveying field."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/woolpert/jobs/4212401009",
-    "posted_at": "2026-12-02T20:24:17Z"
-  },
-  {
-    "id": "gh-realchemistry-5492574008",
-    "title": "21GRAMS- New Business Design Director",
-    "company": "Real Chemistry",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
-    "requirements": [
-      "Experience #LifeatRealChem.",
-      "You are proactive, driven, and resourceful, with strong prioritization skills, intellectual curiosity, and a desire to leverage data to…",
-      "What you should have: Bachelor's Degree in Graphic Design, Visual Communication, or a related field, or equivalent professional experience…",
-      "Consistent with applicable law, compensation will be determined based on job-related, non-discriminatory factors including but not limited…",
-      "Real Chemistry is proud to be Great Place to Work® certified; check out what our people shared about our culture and workplace on our Great…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5492574008",
-    "posted_at": "2026-12-02T20:08:22Z"
-  },
-  {
-    "id": "gh-beaconbiosignals-4531199009",
-    "title": "Software Engineer",
-    "company": "Beacon Biosignals",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Beacon Biosignals is transforming precision medicine for the brain, from clinical development to clinical care. For Life Sciences partners, we offer the leading at-home EEG platform for clinical development of novel therapeutics for neurological, psychiatric, and sleep disorders.",
-    "requirements": [
-      "You should have experience writing SQL by hand, and to reason about schema design, indexes, and query behavior as a matter of course.",
-      "Beacon's robust asynchronous work practices ensure a first-class remote work experience, but we also have in-person office hubs available…",
-      "What success looks like You partner with product managers, scientific and clinical stakeholders, internal stakeholders, and other…",
-      "Experience deploying and operating services in containerized environments, with familiarity in Kubernetes and Infrastructure as Code (IaC)…",
-      "Salary ranges are determined using current market compensation data for this role and adjusted based on experience, skills, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/beaconbiosignals/jobs/4531199009",
-    "posted_at": "2026-12-02T20:04:26Z"
-  },
-  {
-    "id": "lever-arcadia-fa263cef-d502-43a5-a0a5-11e242daae58",
-    "title": "VBC Modeling Actuary",
-    "company": "Arcadia",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "Arcadia is the most trusted healthcare platform powering outcomes. We transform complex healthcare data into trusted intelligence, helping providers, payers, and life sciences organizations act with clarity, make confident decisions, and achieve measurable clinical, operational, and financial…",
-    "requirements": [
-      "Built on a comprehensive data foundation spanning tens of millions of patient lives, Arcadia combines advanced analytics and responsible AI…",
-      "Our approach to AI and automation is governed and transparent — designed to strengthen human expertise, not replace judgment or obscure…",
-      "Hundreds of organizations rely on Arcadia to improve cost, quality, and outcomes."
-    ],
-    "apply_url": "https://jobs.lever.co/arcadia/fa263cef-d502-43a5-a0a5-11e242daae58",
-    "posted_at": "2026-12-02T20:02:52Z"
-  },
-  {
-    "id": "gh-datadog-8268065",
-    "title": "Technical Program Manager, Technical Solutions",
-    "company": "Datadog",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "We are seeking a motivated and experienced Technical Program Manager to join Datadog’s Technical Solutions organization. This organization is made up of 1,200+ customer-facing technical experts around the world — including Sales Engineers, Technical Account Managers, Support Engineers, and Solution…",
-    "requirements": [
-      "Depending on the needs of the organization, this could include programs related to internal tooling, process improvement, knowledge and…",
-      "Who You Are Program Management Experience: 3-5 years of experience leading technical programs in a SaaS or technical environment, ideally…",
-      "Experience supporting customer-facing or technical support functions is a plus.",
-      "Solid foundation in project scoping, timeline management, and risk management; PMP, Agile training, or equivalent certification preferred.",
-      "Growth-Oriented: Developing skill in giving constructive, empathetic feedback; may support the onboarding or mentorship of newer team…"
-    ],
-    "apply_url": "https://careers.datadoghq.com/detail/8268065/?gh_jid=8268065",
-    "posted_at": "2026-12-02T20:01:36Z"
-  },
-  {
-    "id": "ashby-americanoperator-d5de330d-dfc0-4ea8-8f89-9a15a8b07f20",
-    "title": "Vice President, Investments",
-    "company": "Americanoperator",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "American Operator is seeking a Vice President of Investments to lead the end-to-end acquisition of small- to medium-sized businesses, shaping American Operator’s portfolio for long-term growth and operational excellence. This is a senior individual contributor role where you will own deal…",
-    "requirements": [
-      "You will be the primary point-of-contact for the retiring owners we partner with as well as the operators we back, requiring strong…",
-      "The ideal candidate for this role has a strong mix of EQ and IQ, are familiar with small business owners, and have experience with closing…",
-      "MINIMUM QUALIFICATIONS - 8+ years of relevant experience in private equity and/or investment banking.",
-      "- Bachelor's degree in Finance, Economics, or related field.",
-      "- Demonstrated experience owning transaction execution from sourcing through close."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/americanoperator/d5de330d-dfc0-4ea8-8f89-9a15a8b07f20",
-    "posted_at": "2026-12-02T19:56:56Z"
-  },
-  {
-    "id": "gh-octave-8414740002",
-    "title": "Mental Health Therapist, 1099 - Massachusetts, Boston Area",
-    "company": "Octave",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "About the Company: Octave is a modern behavioral health practice creating a new standard for care delivery that’s both high-quality and accessible. With in-person and virtual clinics in multiple states, the company offers evidence-based individual, couples, and family therapy, while pioneering…",
-    "requirements": [
-      "Candidates must be licensed in Massachusetts at the master's or doctoral level, well-versed in evidence-based therapies, like CBT or DBT…",
-      "Qualifications: LMFT, LMHC, LICSW, PsyD Current License in Massachusetts.",
-      "Master’s Degree or higher from an accredited school of Social Work, Psychology, Counseling or Marriage, or Family and Child Counseling.",
-      "Must be licensed and in good standing with your governing licensing board.",
-      "Preferred 1 year of related post-license clinical experience required."
-    ],
-    "apply_url": "https://boards.greenhouse.io/octave/jobs/8414740002?gh_jid=8414740002",
-    "posted_at": "2026-12-02T19:50:06Z"
-  },
-  {
-    "id": "gh-newleafenergy-5309312007",
-    "title": "Project Developer, Mid-Atlantic",
-    "company": "New Leaf Energy, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "New Leaf Energy is an experienced clean energy developer that partners with landowners, policymakers, and other stakeholders to accelerate the transition to a world powered by renewable energy. We identify high-value sites, work with landowners and local communities to develop them, and partner…",
-    "requirements": [
-      "You will work closely with our Policy and Business Development lead for the region, you will be a primary regional expert in the company…",
-      "Those volume targets will be the result of a project development plan on which you and your manager will collaborate, but the general…",
-      "If you’re unsure of whether you meet enough of the qualifications below but believe that your experience and skill set is a good match for…",
-      "Bachelor’s degree required; MBA or other advanced degree preferred; Strong knowledge of the solar industry, or a similar and/or adjacent…",
-      "By “complex sales” we mean large, technical, construction and/or financial products with long sales cycles that require relationship…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newleafenergy/jobs/5309312007",
-    "posted_at": "2026-12-02T19:30:26Z"
-  },
-  {
-    "id": "gh-realchemistry-5498392008",
-    "title": "Associate Account Director (Healthcare Communications)",
-    "company": "Real Chemistry",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
-    "requirements": [
-      "Experience #LifeatRealChem.",
-      "Manage internal teams to ensure technical and operational excellence in all executions Act as a gate-keeper in identifying red flags and…",
-      "You are proactive, driven, and resourceful with strong prioritization skills and a desire to dive into the data.",
-      "Bachelor’s degree in communications, marketing or a related field or equivalent experience is required (6-8+ years) Must have healthcare PR…",
-      "Consistent with applicable law, compensation will be determined based on job-related, non-discriminatory factors including but not limited…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5498392008",
-    "posted_at": "2026-12-02T19:17:58Z"
-  },
-  {
-    "id": "gh-nttdatausa-8957665002",
-    "title": "Senior Program Coordinator – AML Integration",
-    "company": "NTT DATA, Europe & LATAM, Branch in USA, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Contract",
-    "summary": "Location: Hybrid (2-3 days/week) in Boston, MA. Contract Length: 1 year, with potential for extension.",
-    "requirements": [
-      "Final rate will be determined based on relevant experience and overall fit for the position.",
-      "Use AML knowledge to spot issues that cut across initiatives.",
-      "Required Experience: 5+ years of experience in program or project coordination on multi-workstream initiatives, ideally in a bank or…",
-      "Experience building integrated master plans and roadmaps, including milestone integration.",
-      "Experience with cross-project dependency mapping and critical-path analysis."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nttdatausa/jobs/8957665002",
-    "posted_at": "2026-12-02T19:11:17Z"
-  },
-  {
-    "id": "gh-klaviyo-8221275003",
-    "title": "Sales Open House! Customer Growth Account Executives - 12/17",
-    "company": "Klaviyo",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
-    "requirements": [
-      "We enable our customers to take ownership of their growth by controlling the entire customer experience.",
-      "Have tech sales experience and are motivated to help ecommerce customers?",
-      "The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant…"
-    ],
-    "apply_url": "https://www.klaviyo.com/careers/jobs/8221275003?gh_jid=8221275003",
-    "posted_at": "2026-12-02T19:10:26Z"
-  },
-  {
-    "id": "gh-klaviyo-7583994003",
-    "title": "Customer Growth Account Executive, Commercial",
-    "company": "Klaviyo",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
-    "requirements": [
-      "Partner with Customer Success, Renewals, Solution Architects, Partnerships, and Marketing to coordinate customer engagement, accelerate…",
-      "Multi-product platform experience is preferred.",
-      "Martech experience is a plus.",
-      "Confidence running a methodology-driven, time-bound, value-led sales process with strong discovery and consultative selling skills…",
-      "Proven ability to engage a range of stakeholders, from day-to-day partners to executive sponsors and economic buyers."
-    ],
-    "apply_url": "https://www.klaviyo.com/careers/jobs/7583994003?gh_jid=7583994003",
-    "posted_at": "2026-12-02T19:09:50Z"
-  },
-  {
-    "id": "gh-himarley-8222593003",
-    "title": "Customer Success Manager",
-    "company": "Hi Marley",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Insurance plays an important role in people’s lives, providing protection and peace of mind through life’s adventures and unexpected turns. In the moments that matter, people want to know their insurer is there for them.",
-    "requirements": [
-      "At Hi Marley, we help insurers deliver on that promise through communication that brings greater clarity and connection to the policyholder…",
-      "About You 4+ years of relevant experience, including 2+ in a customer-facing role A consultative, proactive approach to customers and a…",
-      "The annual base salary for this role is expected to fall within the range of $73,500–$115,500, depending on experience, skills…",
-      "We are committed to building an inclusive work environment representing a variety of backgrounds, perspectives, and skills, where all…"
-    ],
-    "apply_url": "https://www.himarley.com/job-openings?gh_jid=8222593003",
-    "posted_at": "2026-12-02T19:06:49Z"
-  },
-  {
-    "id": "gh-nttdatausa-8957668002",
-    "title": "Senior AML Business Analyst – Functional SME",
-    "company": "NTT DATA, Europe & LATAM, Branch in USA, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Contract",
-    "summary": "Location: Hybrid (2-3 days/week) in Boston, MA. Contract Length: 1 year, with potential for extension.",
-    "requirements": [
-      "Final rate will be determined based on relevant experience and overall fit for the position.",
-      "Required Experience: 5+ years of AML / Financial Crime experience within a bank or financial institution.",
-      "Hands-on experience in several of these areas: KYC/CDD, Sanctions & Screening, Transaction Monitoring, CTR / regulatory reporting, and AML…",
-      "Experience assessing a current-state AML environment and defining the target state.",
-      "Experience working directly with senior business stakeholders and translating business needs into requirements for technical teams."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nttdatausa/jobs/8957668002",
-    "posted_at": "2026-12-02T19:05:41Z"
-  },
-  {
-    "id": "gh-realchemistry-5498322008",
-    "title": "Account Manager (Healthcare Communications)",
-    "company": "Real Chemistry",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
-    "requirements": [
-      "Experience #LifeatRealChem.",
-      "We are currently seeking an Account Manager with client services experience in healthcare.",
-      "What You’ll Do: Responsible for exceptional client service and account management activities for 3-4 accounts In collaboration with account…",
-      "You are proactive, driven, and resourceful with strong prioritization skills and a desire to dive into the data.",
-      "What You Should Have: Highly organized with a mindfulness of deadlines, the ability to manage multiple tasks based on priorities and a…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5498322008",
-    "posted_at": "2026-12-02T19:02:59Z"
-  },
-  {
-    "id": "gh-realchemistry-5498320008",
-    "title": "Account Manager (Healthcare Communications)",
-    "company": "Real Chemistry",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
-    "requirements": [
-      "Experience #LifeatRealChem.",
-      "We are currently seeking an Account Manager with client services experience in healthcare.",
-      "What You’ll Do: Responsible for exceptional client service and account management activities for 3-4 accounts In collaboration with account…",
-      "You are proactive, driven, and resourceful with strong prioritization skills and a desire to dive into the data.",
-      "What You Should Have: Highly organized with a mindfulness of deadlines, the ability to manage multiple tasks based on priorities and a…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5498320008",
-    "posted_at": "2026-12-02T19:02:25Z"
-  },
-  {
-    "id": "gh-queracomputinginc-5369462008",
-    "title": "Scientific Software Engineer - Developer Experience",
-    "company": "QuEra Computing, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Summary QuEra is building the software stack for neutral-atom quantum computers, spanning four abstraction levels — logical, physical, atom shuttling, and pulse — each with its own compiler dialect and execution environment. The core language and compiler architecture are still taking shape, and…",
-    "requirements": [
-      "Qualifications Experience building developer-facing tooling: compiler frontends, LSP servers, linters, SDK APIs, or notebook tooling.",
-      "No compiler background required, but willing to work in the IR layer.",
-      "Preferred Qualifications Visualization experience in technical domains (signal processing, compiler IR, timing diagrams).",
-      "We determine base compensation decisions on several factors, including as geographic placement, role-specific knowledge, skills, and/or…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5369462008",
-    "posted_at": "2026-12-02T19:02:16Z"
-  },
-  {
-    "id": "gh-alpha9oncology-5499299008",
-    "title": "Associate Director/Director, Clinical Scientist",
-    "company": "Alpha-9 Oncology",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Your Impact Alpha-9 Oncology is seeking an Associate Director/Director, Clinical Science to join our growing clinical team. Reporting to the Senior Director, Clinical Scientist, this individual will play a key role in the execution and scientific oversight of Alpha-9's clinical programs.",
-    "requirements": [
-      "The Skills You Bring BS with 7+ years of related experience, including at least 6 years in industry or an adjacent industry, or an advanced…",
-      "Experience in clinical research or clinical development, ideally supporting oncology clinical trials.",
-      "Hands-on experience reviewing and interpreting oncology clinical trial data, including safety and efficacy assessments.",
-      "Experience developing and reviewing clinical protocols, informed consent forms, Investigator's Brochures, clinical study reports, and…",
-      "Experience working with CROs, investigators, and cross-functional clinical development teams."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alpha9oncology/jobs/5499299008",
-    "posted_at": "2026-12-02T19:00:10Z"
-  },
-  {
-    "id": "gh-himarley-8219919003",
-    "title": "Enablement Trainer",
-    "company": "Hi Marley",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Insurance plays an important role in people’s lives, providing protection and peace of mind through life’s adventures and unexpected turns. In the moments that matter, people want to know their insurer is there for them.",
-    "requirements": [
-      "At Hi Marley, we help insurers deliver on that promise through communication that brings greater clarity and connection to the policyholder…",
-      "By month 4: You're running training engagements on your own, from prep through follow-up, with skill checks built in.",
-      "About You 4+ years in training, facilitation, or customer enablement, including preparing and delivering training for external audiences on…",
-      "The annual base salary for this role is expected to fall within the range of $62,300–$97,900, depending on experience, skills…",
-      "We are committed to building an inclusive work environment representing a variety of backgrounds, perspectives, and skills, where all…"
-    ],
-    "apply_url": "https://www.himarley.com/job-openings?gh_jid=8219919003",
-    "posted_at": "2026-12-02T18:56:41Z"
-  },
-  {
-    "id": "gh-nttdatausa-8956775002",
-    "title": "Business Consulting Manager – Strategy & Transformation",
-    "company": "NTT DATA, Europe & LATAM, Branch in USA, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Contract",
-    "summary": "Location: 100% onsite in Boston, MA Contract Length: 1 year, with potential for extension. Contract Rate: $100-120 per hour in USD.",
-    "requirements": [
-      "Final rate will be determined based on relevant experience and overall fit for the position.",
-      "Contribute to internal practice development, knowledge sharing, methodologies, and reusable assets.",
-      "Required Experience: Minimum 5 years of demonstrated Business Consulting experience.",
-      "Experience delivering consulting engagements for external clients, with clear ownership of analyses, recommendations, and client-facing…",
-      "Strong experience in at least one of these areas: Operations, Talent & Organization, Advanced Analytics, or Business Strategy."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nttdatausa/jobs/8956775002",
-    "posted_at": "2026-12-02T18:46:11Z"
-  },
-  {
-    "id": "gh-motional-8030642003",
-    "title": "Director, Onboard Core Software",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Motional is at the forefront of the driverless revolution. We are looking for a Director of Onboard Core Software to lead the teams that deliver the software foundation Motional's products are built on: embedded firmware, the operating system, the runtime, and middleware on the vehicle's various…",
-    "requirements": [
-      "The ideal candidate has hands-on experience with systems software on physical hardware and has led engineering organizations with several…",
-      "You will own cross-cutting system behaviors such as startup sequencing, storage lifecycle, compute, ECU bring-up, and cross-layer latency…",
-      "What We're Looking For: Education: BS or MS in Computer Science, Electrical Engineering, or equivalent knowledge and work experience.",
-      "Experience: 12+ years of software engineering experience, including 5+ years leading organizations of 40 or more engineers as a manager of…",
-      "Systems Software Depth: Hands-on experience building, or leading teams that built, embedded firmware, Linux kernel or BSP software…"
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8030642003#/8030642003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8081593003",
-    "title": "Perception Engineer",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "What You’ll Do: Develop computer vision and machine learning solutions for autonomous vehicle perception systems for object and signal recognition (ex. emergency vehicles, school buses, authority figures, and traffic-light states).",
-    "requirements": [
-      "What You Bring: Requires Bachelor’s in Computer Science, Electrical Engineering, or a closely related technical field Two years of industry…",
-      "Experience must include: production-level software development, model deployment, integration and validation for robotics…",
-      "N322 The salary range for this role is an estimate based on a wide range of compensation factors including but not limited to specific…",
-      "To do so successfully, we must design for everyone in our cities and on our roads."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8081593003#/8081593003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8200663003",
-    "title": "Principal Engineer, Autonomy Systems Engineering, ODD Definition & Risk",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Motional is a leading autonomous driving company on a mission to make driverless vehicles a safe, reliable, and accessible reality. Backed by Hyundai Motor Group, Motional is at the forefront of the physical AI revolution.",
-    "requirements": [
-      "What We're Looking For: Bachelor's degree in Systems Engineering, Computer Science, Aerospace Engineering, Robotics, or a related field; a…",
-      "7+ years of engineering experience; experience with an ADAS or automated driving system is preferred.",
-      "Experience with database querying and visualization such as SQL, Looker.",
-      "Experience with agentic based software development and data analysis Strong analytical and problem-solving skills, particularly in the…",
-      "Proficient with Git and standard version control workflows."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8200663003#/8200663003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8209264003",
-    "title": "Principal Engineer - Autonomy Systems Engineering, Vehicle Platform & Control Interfaces",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Motional is a leading autonomous driving company on a mission to make driverless vehicles a safe, reliable, and accessible reality. Backed by Hyundai Motor Group, Motional is at the forefront of the physical AI revolution.",
-    "requirements": [
-      "You will draw on that experience and on what we learned deploying our current fleet, drive the key architecture trade-offs to a decision…",
-      "10+ years of engineering experience, including at least one full vehicle platform bring-up for an ADAS or automated driving system…",
-      "Hands-on experience with vehicle motion control or drive-by-wire systems (propulsion, braking, steering), and with writing and negotiating…",
-      "Working knowledge of automotive functional safety (ISO 26262) applied to vehicle control: safety goals, ASIL allocation, fault handling…",
-      "Strong analytical skills across vehicle dynamics, data analysis, and systems analysis."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8209264003#/8209264003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8033700003",
-    "title": "Principal Engineer Team Lead, Simulation Infrastructure",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Mission Summary: Motional is at the forefront of the driverless revolution. An autonomous driving company backed by Hyundai Motor Group, we are making autonomous vehicles a safe, reliable, and accessible reality.",
-    "requirements": [
-      "What We're Looking For: Education: Bachelor’s or Master’s degree in Computer Science, Computer Engineering, Robotics, Mechatronics, or a…",
-      "Experience: 7+ years of professional software engineering experience (or 5+ years with a Master’s degree) in autonomous vehicles, robotics…",
-      "Technical Leadership: 4+ years of experience leading engineering teams, defining technical roadmaps, and mentoring junior/senior engineers.",
-      "Programming Proficiency: Strong production-level engineering skills in Python and C++ in Linux environments.",
-      "Cloud & Infrastructure Expertise: Deep experience with AWS Cloud scaling, EC2 configuration, spot instances, cluster load balancing, and…"
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8033700003#/8033700003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8037130003",
-    "title": "Principal Software Engineer, Team Lead - Perception Platforms",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Mission Summary: On our Perception team, you have the opportunity to work with world-class ML engineers and research scientists to make self-driving vehicles a reality. The Perception Platform team is central to this mission, operating at the intersection of ML Infrastructure and Perception.",
-    "requirements": [
-      "What We’re Looking for: 7+ years of professional software engineering experience, with at least 3+ years in a formal or informal leadership…",
-      "2+ years of experience developing, operating, or supporting distributed machine learning training across clusters of GPU nodes.",
-      "A passion for remaining hands-on and a proven ability to contribute high-quality, production-level code to a shared codebase.",
-      "Fluency in Python and familiarity with data processing libraries (e.g., NumPy, Pandas) Proven experience in backend development and leading…",
-      "Demonstrated experience in designing and delivering data visualization tools or internal engineering dashboards that drive insights and…"
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8037130003#/8037130003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8039499003",
-    "title": "Project Manager",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Motional’s global headquarters are located at 100 Northern Avenue in Boston, MA. Nestled in the bustling Seaport district with sweeping views of Boston Harbor and downtown Boston, the office is located close to major transit lines and a quick walk to various restaurants and popular attractions.",
-    "requirements": [
-      "You will help align cross-functional teams, help resolve roadblocks, and ensure executives have the information they need to make decisions…",
-      "What we’re looking for: Required: Experience: 3-5 years of experience in a fast-moving environment, ideally within a strategy consulting…",
-      "Project Coordination Acumen: Proven ability to manage complex projects, shepherd multiple stakeholders and competing priorities, and keep…",
-      "Technical Fluency: Demonstrated understanding of technical concepts, engineering workflows, or data analysis (e.g., a degree in…",
-      "Analytical & Communication Skills: Exceptional ability to think analytically, structure complex arguments, clearly communicate (written and…"
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8039499003#/8039499003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8016984003",
-    "title": "Senior Data Scientist, Systems Performance",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Mission Summary: The Systems Readiness and Performance team is the crucial bridge between software development and real-world deployment. We are responsible for driving system design, for verifying and validating the autonomy stack, and for defining, measuring, and validating system performance…",
-    "requirements": [
-      "What You Bring: 5+ years of industry experience solving complex problems with large datasets, with a track record of framing ambiguous…",
-      "Bachelor's or higher degree in Computer Science, Computer Engineering, Data Science, Robotics, Physics, Mathematics, or a related…",
-      "Strong problem-solving skills: ability to break down complex performance and evaluation challenges, think logically, and remove bias from…",
-      "Strong Python and SQL skills, with demonstrated experience using data analysis libraries to work with large, complex datasets.",
-      "Experience applying advanced statistical and ML methods to drive insights from large and complex data sets."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8016984003#/8016984003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8209236003",
-    "title": "Senior Engineer - Autonomy Systems Engineering, Vehicle Control",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Motional is a leading autonomous driving company on a mission to make driverless vehicles a safe, reliable, and accessible reality. Backed by Hyundai Motor Group, Motional is at the forefront of the physical AI revolution.",
-    "requirements": [
-      "5+ years of engineering experience on safety-critical systems, including hands-on work bringing up or integrating a vehicle platform for an…",
-      "End-to-end systems engineering experience: requirements, analysis, and verification and validation, including building test plans and…",
-      "Software or hardware test development experience.",
-      "Strong analytical skills across vehicle dynamics, data analysis, and systems analysis.",
-      "Python or similar, and SQL, for analyzing test and fleet data; ability to read C++."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8209236003#/8209236003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8202777003",
-    "title": "Senior HR Business Partner",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Mission Summary: As a Senior HR Business Partner (HRBP) at Motional, you will play a key role in shaping our workforce strategy and fostering a culture of excellence. This position directly contributes to Motional’s mission of redefining safe, driverless transportation by partnering with leaders to…",
-    "requirements": [
-      "What We're Looking For: To be successful in this role, you should have: At least 5 years of experience as an HR Business Partner or in a…",
-      "Proven ability to influence, coach, and build relationships across all levels of an organization.",
-      "Strong knowledge of employee relations, investigations, compensation, benefits, employment law, and HR program administration.",
-      "Experience working in multi-state and global business environments.",
-      "Proficiency in HR systems, Google Suite, and a willingness to learn new tools quickly."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8202777003#/8202777003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8035932003",
-    "title": "Senior Motion Planning Engineer - Safety-Layer",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Mission Summary: The Safety-Layer Team is responsible for ensuring the Motional Autonomous Vehicle executes appropriate dynamic trajectories in both nominal and safety-critical scenarios. This team focuses on refining upstream motion plans to guarantee compliance with safety-driven requirements…",
-    "requirements": [
-      "Desired Background: MS, PhD preferred, in one of Control Theory / Robotics / Computer Science / Applied Math or a related field 3+ years of…",
-      "Familiarity with vehicle dynamics modeling, including standard longitudinal/lateral vehicle dynamics models Publications in…",
-      "To do so successfully, we must design for everyone in our cities and on our roads."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8035932003#/8035932003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-motional-8033974003",
-    "title": "Senior Onboard Vehicle Network Engineer",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Mission Summary: Motional's Platform Infrastructure organization builds and operates the foundational onboard software systems that power our autonomous vehicles. Our responsibilities include system communications and IPC, networking, Linux operating system development and maintenance, high-speed…",
-    "requirements": [
-      "What We’re Looking For: Strong background as a Software Engineer with demonstrated ability to write, debug, and maintain production code.",
-      "Hands-on experience with networking protocols and standards (e.g., Ethernet, TCP/IP, UDP, CAN/CAN-FD, etc).",
-      "Proficiency in a modern programming language (C++ is preferred, but experience in any modern language is acceptable).",
-      "Experience designing network security policies, traffic shaping/prioritization, QoS, and logical network isolation.",
-      "Ability to design and build software tools for network telemetry, packet inspection, and automated system diagnostics."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8033974003#/8033974003",
-    "posted_at": "2026-12-02T18:38:57Z"
-  },
-  {
-    "id": "gh-superluminalrx-5494996008",
-    "title": "Staff Accountant",
-    "company": "Superluminal Medicines, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "About Superluminal Medicines: Superluminal Medicines is a generative biology and chemistry company revolutionizing the speed and accuracy of how small molecule medicines are created. The Company’s platform aims to create candidate-ready compounds with unprecedented speed using a combination of deep",
-    "requirements": [
-      "Proactively take on ad-hoc financial analysis, budgeting support, and higher-level general ledger duties as your skills and bandwidth expand",
-      "Minimum Qualifications Bachelor’s degree in Accounting, Finance, or a related field (or an Associate’s degree paired with relevant accountin",
-      "1-3+ years of experience in Accounts Payable or general accounting",
-      "Experience in Microsoft Excel and hands-on experience with modern ERP/accounting software (e.g., NetSuite, Sage Intacct, SAP)",
-      "Experience working with automated AP tools (e.g., Bill.com, Ramp) Pay Range $85,388-98,150 The annual base salary range listed above represe"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/superluminalrx/jobs/5494996008",
-    "posted_at": "2026-12-02T14:31:17Z"
-  },
-  {
-    "id": "gh-unframe-5057213101",
-    "title": "Enterprise Account Executive - Boston (Remote)",
-    "company": "Unframe",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Enterprise Account Executive at Unframe Location: Boston, MA (Remote) About Unframe Unframe is an AI-first startup helping the world’s largest enterprises bring LLM-powered applications to life in days - not months. We combine the speed of a product company with the flexibility of a consultancy, hel",
-    "requirements": [
-      "Collaborate directly with the VP of Sales and founders to refine the enterprise strategy and influence the product roadmap What we are looki",
-      "With over $100M in TCV secured within 12 months, and a new $50M Series B led by Highland Europe, Unframe is rapidly scaling globally alongsi",
-      "About the role: We’re looking for an Enterprise Account Executive to drive our go-to-market motion in the Boston region"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/unframe/jobs/5057213101",
-    "posted_at": "2026-12-02T14:27:07Z"
-  },
-  {
-    "id": "gh-bondvet-6261079004",
-    "title": "Area Lead Nurse - Boston",
-    "company": "Bond Vet",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Bond Vet is on a mission to strengthen the human-animal bond through better pet care. We offer primary and urgent care, so we’re there for pets when they need us most.",
-    "requirements": [
-      "We balance this design with a strong focus on technology, all built in-house, which means we can easily innovate our systems to improve the",
-      "In July 2026, Bond Vet and Small Door Veterinary merged to build a more connected, accessible, and compassionate veterinary care experience",
-      "Our clinics are designed so you can practice at the top of your license , focus on patient care, and work alongside a supportive team",
-      "What You’ll Get Competitive Pay : $65,000 - $80,000 Annually (based on experience) Additional Compensation: Team-Based Profit Sharing Bonus",
-      "Interested in advancing your dentistry skills?"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bondvet/jobs/6261079004",
-    "posted_at": "2026-12-02T14:21:09Z"
-  },
-  {
-    "id": "gh-pathai-8863668002",
-    "title": "Clinical Trial Associate",
-    "company": "PathAI",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Who We Are PathAI's mission is to improve patient outcomes with AI-powered pathology. We are transforming traditional pathology methods into powerful, new technologies.",
-    "requirements": [
-      "Study and Activity Monitoring: Bring a strong understanding of GCP, ICH, and knowledge of regulatory requirements in support of successful c",
-      "Project Documentation and Deliverables: Assist in reviewing study start up project deliverable schedule, milestones and required tasks Suppo",
-      "Oversee and/or lead Project Close-out procedures as required",
-      "Who You Are: (Required) You have 3+ years of clinical research experience in medical device and/or drug development clinical trials and a BS",
-      "You have good organizational skills, attention to details, and ability to multitask"
-    ],
-    "apply_url": "https://www.pathai.com/careers/8863668002?gh_jid=8863668002",
-    "posted_at": "2026-12-02T14:17:07Z"
-  },
-  {
-    "id": "gh-recordedfuture-8946511002",
-    "title": "Financial Analyst (FP&A)",
-    "company": "Recorded Future",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! The Financial Analyst of FP&A is responsible for delivering high-quality and accurate financial reporting and analysis for assigned teams glob",
-    "requirements": [
-      "What You'll Bring: FP&A experience, preferably at a SaaS company Bachelor’s degree or equivalent work experience Business partner experience",
-      "Within the range, individual pay is determined by state, work location and additional factors, including job-related skills, experience, and",
-      "Agencies must have a valid written agreement in place with Recorded Future's recruitment team and must receive written authorization before"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8946511002",
-    "posted_at": "2026-12-02T14:06:34Z"
-  },
-  {
-    "id": "gh-bondvet-6276058004",
-    "title": "Veterinary Assistant - Boston - Seaport",
-    "company": "Bond Vet",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Bond Vet is on a mission to strengthen the human-animal bond through better pet care. We offer primary and urgent care, so we’re there for pets when they need us most.",
-    "requirements": [
-      "We balance this design with a strong focus on technology, all built in-house, which means we can easily innovate our systems to improve the",
-      "In July 2026, Bond Vet and Small Door Veterinary merged to build a more connected, accessible, and compassionate veterinary care experience",
-      "What You’ll Get Competitive Pay : $17-$26 per hour (based on experience) Additional Compensation: Team-Based Profit Sharing Bonus When your",
-      "We’ve designed our clinics and team experience to make everyday work life more comfortable, supportive, and fun",
-      "What You'll Do: Scribe for our Veterinarians during visits Support medical team members with surgeries, x-rays, treatments, and other proced"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bondvet/jobs/6276058004",
-    "posted_at": "2026-12-02T14:06:25Z"
-  },
-  {
-    "id": "gh-axon-7783423003",
-    "title": "Staff Software Engineer",
-    "company": "Axon",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "What You Bring 8+ years of professional software development experience Proven track record of designing and building complex, highly-availa",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business needs",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification liste",
-      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, ski",
-      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7783423003",
-    "posted_at": "2026-12-02T14:05:51Z"
-  },
-  {
-    "id": "gh-bondvet-6276046004",
-    "title": "Credentialed Veterinary Technician - Boston - Seaport",
-    "company": "Bond Vet",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Bond Vet is on a mission to strengthen the human-animal bond through better pet care. We offer primary and urgent care, so we’re there for pets when they need us most.",
-    "requirements": [
-      "We balance this design with a strong focus on technology, all built in-house, which means we can easily innovate our systems to improve the",
-      "In July 2026, Bond Vet and Small Door Veterinary merged to build a more connected, accessible, and compassionate veterinary care experience",
-      "Our clinics are designed so you can practice at the top of your license , focus on patient care, and work alongside a supportive team",
-      "What You’ll Get Competitive Pay : $25 - $36 /hour (based on experience) Additional Compensation: Up to $8/hour Shift Differential!",
-      "We’ve designed our clinics and team experience to make everyday work life more comfortable, supportive, and fun"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bondvet/jobs/6276046004",
-    "posted_at": "2026-12-02T14:05:45Z"
-  },
-  {
-    "id": "gh-datadog-8306557",
-    "title": "Manager, Business Recruiting - GTM",
-    "company": "Datadog",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "As a Manager on our Business Recruiting team, you’ll lead a team of recruiters responsible for hiring across Americas GTM. You’ll operate as a coach—developing your team, driving recruiting strategy and execution against ambitious growth goals, and directly supporting strategic and leadership-level",
-    "requirements": [
-      "Develop and evolve sourcing strategies, candidate messaging, job descriptions, events, and other talent initiatives to strengthen our abilit",
-      "Who You Are Experienced with 6+ years of full-cycle recruiting, including experience recruiting Sales talent, preferably within a high-growt",
-      "An experienced people leader with 1+ years of direct management experience leading a team of 2+ recruiters and a track record of coaching an",
-      "If you’re passionate about technology and want to grow your skills, we encourage you to apply",
-      "Actual compensation is based on factors such as the candidate's skills, qualifications, and experience"
-    ],
-    "apply_url": "https://careers.datadoghq.com/detail/8306557/?gh_jid=8306557",
-    "posted_at": "2026-12-02T13:59:35Z"
-  },
-  {
-    "id": "gh-harrowhealth-4733317006",
-    "title": "Ocular Surface Sales Specialist-Boston S.",
-    "company": "Harrow, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Before reading the job post, we encourage you to watch this video about our company. It gives you an inside look at how we started, the team and culture that made us successful, and where we're going.",
-    "requirements": [
-      "Harrow is an incredible entrepreneurial company – where we celebrate the ability of every member of the Harrow Family to be the CEO of their",
-      "Manage expenses in a thoughtful, responsible, and ethical manner, and submit all required reports, including monthly expense reports, on tim",
-      "Qualifications & Requirements Bachelor’s degree in a related field",
-      "3+ years of pharmaceutical or medical device sales experience (ophthalmic experience is beneficial)",
-      "Ability to build, develop, and foster longstanding relationships with customers"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/harrowhealth/jobs/4733317006",
-    "posted_at": "2026-12-02T13:36:14Z"
-  },
-  {
-    "id": "gh-harrowhealth-4733314006",
-    "title": "Ocular Surface Sales Specialist-Boston N.",
-    "company": "Harrow, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Before reading the job post, we encourage you to watch this video about our company. It gives you an inside look at how we started, the team and culture that made us successful, and where we're going.",
-    "requirements": [
-      "Harrow is an incredible entrepreneurial company – where we celebrate the ability of every member of the Harrow Family to be the CEO of their",
-      "Manage expenses in a thoughtful, responsible, and ethical manner, and submit all required reports, including monthly expense reports, on tim",
-      "Qualifications & Requirements Bachelor’s degree in a related field",
-      "3+ years of pharmaceutical or medical device sales experience (ophthalmic experience is beneficial)",
-      "Ability to build, develop, and foster longstanding relationships with customers"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/harrowhealth/jobs/4733314006",
-    "posted_at": "2026-12-02T13:34:06Z"
-  },
-  {
-    "id": "lever-jobgether-b2be2ba5-a5ef-4c5a-a576-fcff09d22147",
-    "title": "Senior Director of Product Marketing Remote (Boston)",
-    "company": "Jobgether",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Director of Product Marketing based in Boston.",
-    "requirements": [
-      "The Senior Director of Product Marketing will define and lead the go-to-market strategy for an emerging AI-powered network security category",
-      "This senior leadership role will shape the market narrative, position innovative AI solutions, and establish a strong competitive presence",
-      "The successful candidate will take ownership of product messaging, launches, thought leadership, and market education while building a high-"
-    ],
-    "apply_url": "https://jobs.lever.co/jobgether/b2be2ba5-a5ef-4c5a-a576-fcff09d22147",
-    "posted_at": "2026-12-02T13:12:51Z"
-  },
-  {
-    "id": "lever-jobgether-e8fa5bc5-1ddc-47cb-a6e5-ecdaed079484",
-    "title": "Product Specialist Sales (HVAC- Ductless) Remote (Boston)",
-    "company": "Jobgether",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Product Specialist Sales (HVAC – Ductless) based in Boston.",
-    "requirements": [
-      "This role focuses on coordinating sales objectives, strengthening product knowledge, and supporting the successful promotion of specialized",
-      "The Product Specialist will drive sales growth and product development initiatives within the ductless HVAC market, serving as a key technic",
-      "Working closely with company-owned distribution teams, independent distributors, and internal product and technical departments, the special"
-    ],
-    "apply_url": "https://jobs.lever.co/jobgether/e8fa5bc5-1ddc-47cb-a6e5-ecdaed079484",
-    "posted_at": "2026-12-02T13:00:50Z"
-  },
-  {
-    "id": "gh-kao-4722739006",
-    "title": "Area Sales Manager (Professional Salon)",
-    "company": "Kao Corporation",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "We are Kao , listed as one of the world’s most ethical companies for the last 19 years. Our brand portfolio spans across three sectors; Consumer Care ( John Frieda, Bondi Sands, Bioré, Jergens, Curél), Professional Hair ( Goldwell, Oribe, KMS Hair, Kerasilk ), and Molton Brown.",
-    "requirements": [
-      "We are Kao , listed as one of the world’s most ethical companies for the last 19 years",
-      "Manage activities of sales team to maximize efforts in attaining established goals within assigned District and increase market share and br",
-      "What you will need: Bachelors Degree preferred",
-      "3-5 years of Salon Sales experience Field Sales Management At Kao, we believe the diversity of our teams strengthens our global mission"
-    ],
-    "apply_url": "https://kao.voyse.io/gh-job/4722739006?gh_jid=4722739006",
-    "posted_at": "2026-12-02T12:45:55Z"
-  },
-  {
-    "id": "lever-jobgether-8676bae5-aa98-4f94-acba-06bf1c483920",
-    "title": "Software Quality Assurance Engineer Remote (Boston)",
-    "company": "Jobgether",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Software Quality Assurance Engineer based in Boston.",
-    "requirements": [
-      "We are seeking an experienced Software QA Engineer to ensure the quality, reliability, and performance of integrated software systems suppor",
-      "In this remote role, you will plan and execute comprehensive testing activities across applications, APIs, and interconnected partner system",
-      "You will work closely with developers, Business Analysts, system architects, and clients to validate functionality, interoperability, data a"
-    ],
-    "apply_url": "https://jobs.lever.co/jobgether/8676bae5-aa98-4f94-acba-06bf1c483920",
-    "posted_at": "2026-12-02T12:30:42Z"
-  },
-  {
-    "id": "gh-doordashusa-8433209",
-    "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
-    "company": "DoorDash USA",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "About the Team DoorDash’s mission is to grow and empower local economies. By building intelligent, last-mile delivery technology for local cities, DoorDash connects people with the local businesses they care about — helping grow businesses and the communities that support those businesses.",
-    "requirements": [
-      "They have experience building consensus with large cross-functional teams, mentoring others, and tracking and communicating campaign perform",
-      "We’re excited about you because you have… Bachelor’s degree or higher; MBA a plus [7]+ years as a Marketer spanning integrated marketing or",
-      "Excellent verbal / written communication and presentation skills and are able to organize critical info both to senior leaders, external par",
-      "A love for collaborating and working on a team with extensive cross-functional experience partnering with groups across (both internal and e",
-      "Must be competent in interacting with AI tools (e.g., Claude, ChatGPT, etc.) and the ability to learn new tools quickly"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8433209",
-    "posted_at": "2026-12-02T12:27:32Z"
-  },
-  {
-    "id": "gh-bevicareers-4530320009",
-    "title": "Senior Quality Engineer",
-    "company": "Bevi",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Bevi is on a mission to transform how beverages are delivered and consumed. Our connected beverage platform eliminates the need for single-use bottles and cans, making it easy, fun, and sustainable to stay hydrated.",
-    "requirements": [
-      "The ideal candidate will embrace the Bevi core values, learning new skills, working across disciplines, and driving issues to completion",
-      "Requirements Passionate about delivering best-in-class quality to customers and stakeholders 5-7 years minimum work experience as Quality En",
-      "Sustaining engineering experience is preferred",
-      "Strong communicator able to facilitate discussion and present data to all levels of the internal and external organization Strong analytical",
-      "Travel will mainly be domestic, but some international travel will be required if needed #LI-CK1 #LI-HYBRID At Bevi, we believe compensation"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bevicareers/jobs/4530320009",
-    "posted_at": "2026-12-02T11:58:37Z"
-  },
-  {
-    "id": "lever-jobgether-39556ea6-baea-4572-bd4f-2a19996e6f6d",
-    "title": "Head of Talent Acquisition Remote (Boston)",
-    "company": "Jobgether",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Head of Talent Acquisition based in Boston.",
-    "requirements": [
-      "As Head of Talent Acquisition, you will take ownership of building and scaling a best-in-class recruitment function within a fast-growing co",
-      "You will shape the entire talent acquisition strategy, combining hands-on executive recruiting with innovative, AI-powered hiring processes",
-      "Working closely with founders, executives, and department leaders, you will establish efficient recruitment practices that support ambitious"
-    ],
-    "apply_url": "https://jobs.lever.co/jobgether/39556ea6-baea-4572-bd4f-2a19996e6f6d",
-    "posted_at": "2026-12-02T11:39:05Z"
-  },
-  {
-    "id": "gh-ashfieldadvisory-8324231",
-    "title": "VP of Global Strategic Accounts, Inizio Ignite",
-    "company": "Inizio Ignite",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Vice President of Global Strategic Accounts Role Location: US East Coast – Boston, New York, Philadelphia areas preferred About Inizio Inizio is a global partner with over 10,500 experts operating in more than 50 countries. We support health and life science companies by turning science into strateg",
-    "requirements": [
-      "This role requires a deep understanding of the life sciences and healthcare landscape, strong client relationship development skills, and th",
-      "Here’s what you’ll need: Demonstrated experience in sales or business development within life sciences, healthcare consulting, or related se",
-      "Demonstrated experience with one or more sales methodologies that involve pipeline filling / prospecting, advancing existing deals, closing",
-      "Knowledge and familiarity with Ignite services and solutions (may be limited to one Ignite business today)",
-      "Ability to tailor Ignite services and solutions in a way that delivers optimal client value, even if there is internal ambiguity or uncertai"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ashfieldadvisory/jobs/8324231",
-    "posted_at": "2026-12-02T10:40:36Z"
-  },
-  {
-    "id": "gh-putnamassociatesllc-8285006",
-    "title": "Consultant",
-    "company": "Inizio Ignite | Putnam",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Consultant (Case Team Leader) Position Summary As a Consultant at Putnam you will help lead and manage a team of Associate & Life Sciences Consultants to complete projects across all our practice areas. Working with Managers and Partners you will: Interact with clients to understand problems, and de",
-    "requirements": [
-      "Desired Skills and Experience The ideal candidate for the Consultant position will have demonstrated excellence during both her / his academ",
-      "Proven analytic abilities, presentation skills, team management experience and a team-oriented attitude are essential",
-      "A working knowledge of the pharmaceutical or biotechnology industry is also a prerequisite",
-      "We believe that to create real, lasting change on human health, we must bring out the best in our people, in every way and at every level",
-      "We strive to create a culture and environment that fosters belonging and authenticity across all levels and values individuals for their ski"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/putnamassociatesllc/jobs/8285006",
-    "posted_at": "2026-12-02T10:40:35Z"
   }
 ]
