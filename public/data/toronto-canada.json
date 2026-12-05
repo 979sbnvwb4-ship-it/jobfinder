@@ -1,5 +1,139 @@
 [
   {
+    "id": "gh-movableink-8365279",
+    "title": "Senior Technical Product Manager, Integrations",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "You’ll collaborate daily with an in-house engineering team, cross-functional partners including partnerships, sales and customer…",
+      "Responsibilities: Maintain subject matter expertise on Movable Ink's capabilities as they relate to upcoming and existing third-party…",
+      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.",
+      "We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy…"
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=8365279",
+    "posted_at": "2026-12-05T03:09:42Z"
+  },
+  {
+    "id": "gh-movableink-8365288",
+    "title": "Senior Product Manager, Data Interfaces",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "This is a role for a customer-first product thinker who is energized by data, cares deeply about user experience, and takes pride in tools…",
+      "Responsibilities: Own the product strategy and roadmap for the Data Interfaces team, with a focus on self-service data transformation and…",
+      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.",
+      "We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy…"
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=8365288",
+    "posted_at": "2026-12-05T03:07:42Z"
+  },
+  {
+    "id": "gh-movableink-8365324",
+    "title": "Lead Product Manager",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "Responsibilities: Own the product strategy and roadmap for Movable Ink's Behavioral decisioning layer across Da Vinci and Studio Partner…",
+      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.",
+      "We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy…"
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=8365324",
+    "posted_at": "2026-12-05T03:05:51Z"
+  },
+  {
+    "id": "gh-movableink-8318136",
+    "title": "Senior Backend Developer, Campaigns Team (Remote)",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "What You Bring: 5+ years of software engineering experience Experience building and maintaining large distributed systems at scale that are…",
+      "- we mostly use Python alongside other languages and frameworks) Strong experience with relational databases, schema design, and query…",
+      "AWS, Azure, GCP (we use Google Cloud Platform) Experience with modern distributed and microservice technologies (we use Kubernetes, Kafka…",
+      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger."
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=8318136",
+    "posted_at": "2026-12-05T03:02:19Z"
+  },
+  {
+    "id": "gh-movableink-8306266",
+    "title": "Lead Backend Developer, Distributed Systems (Remote)",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "Responsibilities: Set the Technical Direction: lead the architecture, design, and critical implementation decisions that take the…",
+      "Experience with Erlang, Scala/Akka, Go, or Clojure also transfers well Practical experience evaluating and designing for distributed…",
+      "Prefect, Airflow, Dagster, Temporal) (Nice to have) Experience building, operating, or integrating with ML-driven decisioning or scoring…",
+      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger."
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=8306266",
+    "posted_at": "2026-12-05T03:00:07Z"
+  },
+  {
+    "id": "gh-movableink-8303583",
+    "title": "Engineering Manager, Orchestration (Remote)",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "Foster a culture of ownership, curiosity, and continuous improvement Shape the Technical Direction: partner with the Lead Engineer and…",
+      "Experience with Erlang, Scala/Akka, Go, or Clojure also transfers well Practical experience evaluating and designing for distributed…",
+      "Prefect, Airflow, Dagster, Temporal) (Nice to have) Experience building, operating, or integrating with ML-driven decisioning or scoring…",
+      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger."
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=8303583",
+    "posted_at": "2026-12-05T02:58:39Z"
+  },
+  {
+    "id": "gh-movableink-8188477",
+    "title": "Data Engineer",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "Responsibilities: Design, build, test, deploy, and maintain end-to-end multi-source ELT pipelines while optimizing for costs and meeting…",
+      "Airflow, Dagster) Deep, technical understanding of Kimball and medallion architectures Experience with one or more high level programming…",
+      "Python, Java, and SQL) Experience with Agile software development Experience working with version control tools (e.g.",
+      "git) Experience working within the Continuous Integration / Continuous Delivery (CI/CD) paradigm Experience with Infrastructure-as-Code…",
+      "Tableau) Experience with managing data lakes with open-source file formats (e.g."
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=8188477",
+    "posted_at": "2026-12-05T02:56:50Z"
+  },
+  {
+    "id": "gh-movableink-7776323",
+    "title": "Senior Data Engineer, Event Data",
+    "company": "Movable Ink",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
+    "requirements": [
+      "Responsibilities: Design, build, and maintain event streaming pipelines that ingest data from client systems, internal services, and…",
+      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.",
+      "We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy…"
+    ],
+    "apply_url": "https://movableink.com/job-listing?gh_jid=7776323",
+    "posted_at": "2026-12-05T02:55:30Z"
+  },
+  {
     "id": "gh-opentable-8973423002",
     "title": "Bilingual Customer Support Representative (French Canadian)",
     "company": "OpenTable",
@@ -259,6 +393,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/pagerduty/jobs/6268690004",
     "posted_at": "2026-12-04T20:55:04Z"
+  },
+  {
+    "id": "gh-leagueinc-6104019004",
+    "title": "Director, Growth Marketing",
+    "company": "League Inc.",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About League League is one of the fastest-growing technology companies in Canada and the leading healthcare experience platform. Getting healthcare is often the easy part — finishing it is where things fall apart: people book the appointment and skip the follow-up, fill the prescription and stop…",
+    "requirements": [
+      "About League League is one of the fastest-growing technology companies in Canada and the leading healthcare experience platform.",
+      "You'll be marketing into two of the most sought-after B2B buyer groups in health tech: payers with long procurement cycles and multiple…",
+      "What You'll Do: Own and optimize our tech stack and website Own pipeline generation across paid search, paid social (LinkedIn), SEO…",
+      "The salary range is intentional to account for the performance and career progressions a Leaguer will experience in the role throughout…",
+      "Where in the band you may land is determined by job-related skills/experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/leagueinc/jobs/6104019004",
+    "posted_at": "2026-12-04T20:52:28Z"
   },
   {
     "id": "gh-okta-8359953",
@@ -991,6 +1142,857 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5190766007",
     "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5227784007",
+    "title": "Sr. In-House Counsel",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "A JD and active state bar membership, with 5+ years of experience in a law firm or in-house legal department.",
+      "Experience in a technology, semiconductor, hardware, chip manufacturing, or supplier environment is strongly preferred.",
+      "Experience drafting, structuring, negotiating, executing, and managing complex commercial agreements across the full contract lifecycle…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5227784007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5281555007",
+    "title": "Sr. Software Engineer, Systems Framework & Infrastructure",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "You will gain experience with state-of-the-art ML processor architecture, board design, and debugging.",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are Bachelor’s or Master’s degree in computer science, computer engineering, electrical engineering or related field with 3+ years…",
+      "Ability to read schematics and RTL and experience debugging using lab tools (oscilloscopes and logic/ protocol analyzers) or pre-silicon…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5281555007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5290380007",
+    "title": "Sr. Staff Engineer, AI Datacenter Thermal Management & Control Plane",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are You have a BS, MS, or PhD in Electrical, Mechanical, Computer, or Controls Engineering, or a related technical discipline, and…",
+      "You bring deep knowledge of liquid-cooling systems, including CDUs, coolant distribution networks, pumps, heat exchangers, valves, and…",
+      "Experience, skills, education, background and location all impact the actual offer made."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5290380007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5262689007",
+    "title": "Sr. Staff Engineer, IP Runtime",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Experience, skills, education, background and location all impact the actual offer made.",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…",
+      "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5262689007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5290390007",
+    "title": "Sr. Staff High-Speed Communication Architect – AI Systems",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are You hold a BS, MS, or PhD in Electrical Engineering, Computer Engineering, or a related field, and have 15+ years of experience…",
+      "You have architected systems using 112G, 224G, or higher-rate SerDes and bring deep knowledge of PAM4 signaling, channel behavior, link…",
+      "You have hands-on experience with 224G-class electrical channels, flyover cable technology, and near-package optics, optical engines, or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5290390007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5227927007",
+    "title": "Sr. Strategic Sourcing Manager, Engineering Infrastructure",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are A strategic negotiator with 5+ years of experience sourcing complex technology (IP, design tools, or semiconductor components)…",
+      "Experience, skills, education, background and location all impact the actual offer made.",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5227927007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-4118635007",
+    "title": "Staff Design Verification Engineer, AI HW",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are Experienced in modern verification methodologies with strong SystemVerilog skills and exposure to structured testbench…",
+      "Proficient in Linux environments with Python, or Bash scripting for automate builds, parse logs, manage CI pipelines.",
+      "Experience, skills, education, background and location all impact the actual offer made."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4118635007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5221720007",
+    "title": "Staff Engineer, Diagnostic Development",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are You have a bachelor’s or master’s degree in Computer Engineering, Computer Science, or a related field, plus 5+ years of…",
+      "You’re proficient in C/C++, Python, and shell scripting, with experience developing firmware for hardware platforms and automating…",
+      "You have practical knowledge of embedded systems, including hardware interfaces, real-time operating systems, low-level programming, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5221720007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-4723400007",
+    "title": "Staff Engineer, PCIe Silicon Enablement",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are You bring extensive PCIe experience across hardware, software, and systems, with a strong grasp of architecture and protocol…",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…",
+      "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4723400007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-4553078007",
+    "title": "Staff Engineer, SoC RTL Design",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Prior experience in on-chip fabric and interconnect designs is an asset.",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…",
+      "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4553078007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5249598007",
+    "title": "Staff Technical Program Manager, Data Center Deployment",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are A technically hands-on program leader with direct experience in data center infrastructure, systems deployment, SRE, or…",
+      "What We Need Bachelor’s degree or higher in Computer Engineering, Electrical Engineering, Computer Science, or a related technical field…",
+      "Direct data center infrastructure or systems operations experience, including an understanding of deployment, hardware and software…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5249598007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5066409007",
+    "title": "System Hardware Technician",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Knowledgeable in computer architecture, operating systems, and hardware diagnostics, with strong problem-solving skills.",
+      "What You Will Learn Gain hands-on experience supporting cutting-edge AI hardware platforms from prototype development through commercial…",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5066409007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5143663007",
+    "title": "Systems Engineer, Data Center Debug",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Collaborative team player with experience partnering across ASIC, firmware, software, and validation teams.",
+      "What You Will Learn Gain hands-on experience bringing next-generation AI accelerator silicon from prototype through production.",
+      "Deepen your knowledge of high-speed interfaces, including GDDR/DDR, PCIe, Ethernet/SerDes, power management, and system validation."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5143663007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5265014007",
+    "title": "Technical Program Manager, Platform & Runtime Engineering",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are Technically grounded, with experience in software engineering, systems engineering, or technical program management in a…",
+      "Hands-on and resourceful, with strong communication skills and an interest in using code, automation, dashboards, and AI-powered tools to…",
+      "Experience, skills, education, background and location all impact the actual offer made."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5265014007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5302697007",
+    "title": "Technical Program Manager, Silicon Enablement and System Software",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are Bachelor’s degree or higher in Electrical Engineering, Computer Engineering, Computer Science, or a related field, with 4+…",
+      "Curious and adaptable mindset with practical experience in areas such as multi-die/chiplet bring-up, FPGA/emulation, Linux/RTOS firmware…",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5302697007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5303225007",
+    "title": "Technical Program Manager, Systems Enablement - AI Systems",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "In this role, you will support the AI Systems organization, the teams responsible for system validation, qualification, reliability…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are You’re a technically fluent program leader with experience driving complex hardware or systems programs in fast-moving…",
+      "You bring a bachelor’s degree or higher in electrical, computer, mechanical, or a related engineering field, at least four years of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5303225007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-tenstorrent-5270577007",
+    "title": "Technical Program Manager, Systems Engineering",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "Success will depend on your ability to build strong partnerships across product management, hardware, software, supply chain…",
+      "We welcome candidates at various experience levels for this role.",
+      "An engineer with a bachelor’s degree or higher in electrical engineering, mechanical engineering, or a related technical field, with at…",
+      "Coordinate module-level and system-level validation, including compliance, reliability, life testing, and other activities required to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5270577007",
+    "posted_at": "2026-12-04T19:19:24Z"
+  },
+  {
+    "id": "gh-okta-8440095",
+    "title": "Staff Software Engineer",
+    "company": "Okta",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "What you’ll bring to the role Education & Experience: 8+ years of experience as a software engineer working on production systems, backed…",
+      "Backend & API Development: Strong background in backend engineering (Go preferred, or deep expertise in another modern systems language)…",
+      "Databases & Cloud Infrastructure: Hands-on experience with relational databases (PostgreSQL or similar RDBMS) and major cloud providers…",
+      "Engineering Ownership: Ability to think in terms of systems, services, and APIs while thriving in a collaborative environment built on…",
+      "And extra credit if you have experience in any of the following!"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8440095?gh_jid=8440095",
+    "posted_at": "2026-12-04T19:16:17Z"
+  },
+  {
+    "id": "gh-capco-8447744",
+    "title": "Solution Engineer – AI & Digital Innovation",
+    "company": "Capco",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Bring ideas to life through innovative digital solutions, rapid prototyping and AI-enabled engineering. The Role Join Capco as a Solution Engineer – AI & Digital Innovation, where you will combine hands-on software engineering, business analysis, solution architecture and user experience design to…",
+    "requirements": [
+      "The Role Join Capco as a Solution Engineer – AI & Digital Innovation, where you will combine hands-on software engineering, business…",
+      "What We’re Looking For A hands-on engineering mindset with the ability to take ownership of assigned solution components from concept…",
+      "Strong analytical and problem-solving capabilities, with the ability to translate complex business requirements into intuitive, practical…",
+      "Sound technical judgement, with the ability to assess implementation options, identify potential risks and balance development speed with…",
+      "Strong communication and collaboration skills, with the ability to explain technical concepts to both technical and non-technical audiences."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8447744",
+    "posted_at": "2026-12-04T19:13:41Z"
+  },
+  {
+    "id": "gh-capco-8447673",
+    "title": "Lead Solution Engineer – AI & Digital Innovation",
+    "company": "Capco",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Turn complex financial services challenges into intelligent, interactive technology solutions that bring innovation to life. The Role Join Capco as a Lead Solution Engineer – AI & Digital Innovation, where you will combine hands-on software engineering, solution architecture, business analysis and…",
+    "requirements": [
+      "The Role Join Capco as a Lead Solution Engineer – AI & Digital Innovation, where you will combine hands-on software engineering, solution…",
+      "What We’re Looking For A hands-on engineering mindset with the ability to take ownership of solutions from initial concept through design…",
+      "Strong analytical and problem-solving capabilities, with the ability to translate complex business requirements into intuitive, practical…",
+      "Sound technical judgement, with the ability to evaluate design decisions, manage trade-offs and balance delivery speed with engineering…",
+      "Strong communication and stakeholder engagement skills, with the ability to explain technical concepts to both technical and non-technical…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8447673",
+    "posted_at": "2026-12-04T19:04:31Z"
+  },
+  {
+    "id": "ashby-jobber-e1911c8d-139f-433e-90f3-c99ebfb802b2",
+    "title": "Incident Response Manager",
+    "company": "Jobber",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "DO YOU ENJOY SOLVING PROBLEMS AND MAKING THINGS RUN MORE SMOOTHLY? Then Jobber might be the place for you.",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers, while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience of leading the way, we’ve come a long way from our first customer…",
+      "We’re looking for an Incident Response Manager to be part of our Security department."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/e1911c8d-139f-433e-90f3-c99ebfb802b2",
+    "posted_at": "2026-12-04T19:02:52Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5188895007",
+    "title": "AIOS Engagement Lead",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Must haves 5+ years of experience in client delivery, consulting, or business transformation roles, scaled to level.",
+      "Experience delivering Digital assistant, Chatbot, Conversational AI, or Voice programs (IVR or Voice assistants), ideally in Banking or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5188895007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5257329007",
+    "title": "Cloud Architect",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Must Haves Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field, combined with 8+ years of hands-on…",
+      "Demonstrated ownership of production-grade systems, with the ability to operate effectively in complex, high-availability environments.",
+      "Azure, Kubernetes, and Networking Expertise Strong hands-on experience with Azure, particularly Azure Kubernetes Service (AKS), and deep…",
+      "Deep expertise in Azure networking and secure connectivity patterns, with the ability to diagnose complex multi-layer issues across AKS…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5257329007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5272368007",
+    "title": "Cloud Operations Engineer II",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Perform periodic infrastructure and application maintenance, including rolling updates, patch management, AKS upgrades, certificate…",
+      "Act as a subject matter expert for Zafin's SaaS environments, providing technical guidance and supporting knowledge sharing across teams.",
+      "Maintain operational documentation, deployment procedures, incident resolution records, technical runbooks, and knowledge repositories.",
+      "Must have Bachelor's degree or postgraduate qualification in Computer Science, Information Technology, Engineering, or related discipline…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5272368007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5143350007",
+    "title": "Cloud Support Analyst II/III",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "It also strengthens team capability by identifying knowledge gaps, leading regular knowledge reviews, and ensuring support documentation…",
+      "Build and maintain deep knowledge of assigned products, including their functions, features, integrations, configurations, and dependencies.",
+      "Identify knowledge gaps through incident trends, case reviews, and operational feedback; coordinate knowledge-sharing sessions and keep…",
+      "Lead complex investigations, coordinate support engagements, and mentor analysts through technical guidance and knowledge transfer."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5143350007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5185690007",
+    "title": "Delivery Executive",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Championing the customer experience by anticipating challenges, resolving issues proactively, and ensuring smooth execution through all…",
+      "Customer Experience & Engagement Serve as a trusted advisor to customer stakeholders, ensuring their priorities are clearly understood and…",
+      "Partner with support and operations teams to ensure rapid issue resolution and a seamless customer experience.",
+      "Encourage innovation and knowledge-sharing across teams to enhance delivery capability."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5185690007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5215132007",
+    "title": "Director, FinOps",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Must Haves Relevant experience: 10+ years in cloud infrastructure, platform operations, technology finance, financial planning and analysis…",
+      "Azure expertise: Strong knowledge of Microsoft Azure and the cost drivers for compute, storage, networking, Kubernetes/AKS, and…",
+      "Financial insight: Ability to translate complex cloud architecture and infrastructure decisions into clear financial implications and…",
+      "Governance and accountability: Experience establishing financial governance practices, cost allocation models, accountability frameworks…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5215132007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5274637007",
+    "title": "Manager, Global Events",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "This role converts approved event briefs into detailed delivery plans, owns day-to-day execution and stakeholder coordination, and ensures…",
+      "Manage venue, hotel, production, catering, registration, freight, exhibit, promotional, and other suppliers for assigned events; confirm…",
+      "Onsite event execution and attendee experience Lead onsite delivery for assigned events, including registration desk coverage, vendor…",
+      "Event performance and continuous improvement Coordinate lead-capture readiness and post-event handoff with sales and marketing operations…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5274637007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5188867007",
+    "title": "Principal Architect",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Must Haves 15+ years of experience in enterprise technology delivery, including senior leadership or executive client-facing roles.",
+      "Experience designing enterprise-scale AI platforms incorporating agentic AI, retrieval-augmented generation (RAG), orchestration…",
+      "Experience providing technical leadership across multiple enterprise transformations simultaneously.",
+      "Deep expertise in agent orchestration frameworks, integration architecture, API design, and enterprise software architecture patterns…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5188867007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5262955007",
+    "title": "Product Marketing Manager",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Help shape and maintain the AIOS digital experience, including product pages, deep dives, use-case pages and supporting content as the…",
+      "Must Have: 5-7+ years of experience in B2B enterprise technology product marketing, solutions marketing or a closely related role, with…",
+      "Experience developing and executing go-to-market strategies for complex enterprise technology products or solutions.",
+      "Excellent writing, storytelling and presentation skills, with the ability to move confidently between executive-level narratives and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5262955007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5264895007",
+    "title": "QA Engineer II",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "This role requires strong functional testing skills, good backend and data validation experience, and the ability to work independently in…",
+      "Familiarity or hands-on experience with AI tools is a plus, as the product is evolving toward AI-enabled capabilities.",
+      "Prepare and manage test data required for test execution.",
+      "Support UAT and validation activities by providing test evidence, defect updates, and scenario clarification when required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5264895007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5260473007",
+    "title": "Technical Consultant I",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "You will gain hands-on experience across solution configuration, development, integration, testing, troubleshooting, deployment readiness…",
+      "Investigate and troubleshoot technical issues related to application functionality, configuration, databases, APIs, batch processes, and…",
+      "Prepare and maintain technical documentation, configuration records, implementation notes, test results, and knowledge-sharing materials.",
+      "Build technical skills through hands-on project delivery, mentoring, training, and continuous learning."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5260473007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5197586007",
+    "title": "Technical Consultant II/III",
+    "company": "Zafin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
+    "requirements": [
+      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
+      "Customer-focused and consultative, with the ability to understand business outcomes and translate them into practical technical solutions.",
+      "Ability to balance delivery speed with quality, scalability, maintainability, security, auditability, and operational supportability.",
+      "Clear communication with internal teams and client stakeholders, including the ability to explain complex technical topics in…",
+      "Must have : Bachelor’s degree in computer science, Software Engineering, Information Technology, or a related discipline, or equivalent…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5197586007",
+    "posted_at": "2026-12-04T18:48:54Z"
+  },
+  {
+    "id": "gh-monks-6251504004",
+    "title": "Associate Director, Paid Social (Remote)",
+    "company": "Monks",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "The ideal candidate is confident in their ability to drive improvements in account performance, successfully build and oversee client…",
+      "Responsibilities: Client & Revenue Oversight: Serve as the paid social lead for our top clients, for which you will direct strategy and…",
+      "Focus on personnel development through ongoing feedback, performance reviews and weekly 1-on-1s with direct reports Motivate and guide team…",
+      "The specific details, including the number of required office days, will be in accordance with the company’s then-current RTO policy, which…"
+    ],
+    "apply_url": "https://www.monks.com/careers/6251504004/job?gh_jid=6251504004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "gh-monks-6220027004",
+    "title": "Group Director, SEM",
+    "company": "Monks",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "This role will serve as a Search thought leader prepared to respond to the changing landscape in paid search Responsible for revenue driven…",
+      "The specific details, including the number of required office days, will be in accordance with the company’s then-current RTO policy, which…"
+    ],
+    "apply_url": "https://www.monks.com/careers/6220027004/job?gh_jid=6220027004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "gh-monks-6194780004",
+    "title": "Producer - Experience",
+    "company": "Monks",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "About the Role Monks’ Experience Center of Excellence (CoE) is looking for a Producer based in Toronto to join our North American…",
+      "The desired candidate can operate in an integrated fashion and has experience in multiple of these areas.",
+      "You’ll execute productions from kick-off to delivery using your leadership, communication and time management skills, owning the earlier…",
+      "About You The essentials: 5-7 years of experience in a production role."
+    ],
+    "apply_url": "https://www.monks.com/careers/6194780004/job?gh_jid=6194780004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "gh-monks-6263415004",
+    "title": "Senior Account Manager, Digital Investment",
+    "company": "Monks",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "About You The essentials: 3+ years of experience in programmatic and/or digital media management, including hands-on campaign execution.",
+      "Experience working with at least one of the following: DV360, The Trade Desk and Amazon DSP.",
+      "Experience working with or familiarity with DCM and digital ad serving and tracking concepts.",
+      "Experience with one or more digital media channels such as CTV/OTT, digital audio, native, high-impact, video, or direct publisher buys."
+    ],
+    "apply_url": "https://www.monks.com/careers/6263415004/job?gh_jid=6263415004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "gh-monks-6264147004",
+    "title": "Senior Manager, Digital Investment",
+    "company": "Monks",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "Provide guidance, mentorship, and quality oversight to Account Managers and other digital investment team members, helping strengthen…",
+      "About You The essentials: 3–5 years of experience in digital media, with at least 2 years of hands-on programmatic media buying and/or…",
+      "Experience working with at least one major DSP, such as DV360, The Trade Desk and Amazon DSP with a strong understanding of campaign setup…",
+      "Experience presenting digital media performance, insights, and strategy in a client-facing setting."
+    ],
+    "apply_url": "https://www.monks.com/careers/6264147004/job?gh_jid=6264147004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "gh-monks-6134028004",
+    "title": "Sr Manager, Media Strategy",
+    "company": "Monks",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "The team you'll support demonstrates expertise in: World-class communication and relationship skills, with the confidence to lead strategic…",
+      "Be the internal champion for your client's goals, coordinating closely with Activation, Investment and Data & Measurement teams on…",
+      "About You The essentials: 3+ years of experience in media planning, digital media or client service, ideally within complex organizational…",
+      "Strong written and verbal communication skills, bringing energy and enthusiasm to client conversations while simplifying complex strategies…"
+    ],
+    "apply_url": "https://www.monks.com/careers/6134028004/job?gh_jid=6134028004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "gh-stripe-8113100",
+    "title": "Data Scientist, Fraud",
+    "company": "Stripe",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
+    "requirements": [
+      "Minimum requirements PhD with 1-3 years, MS or MA with 2-6 years, or BS or BA with 4-8 years of data science or quantitative modeling…",
+      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead.",
+      "That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of…"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8113100",
+    "posted_at": "2026-12-04T18:46:13Z"
+  },
+  {
+    "id": "gh-stripe-8346778",
+    "title": "Data Scientist, FX Quantitative Research",
+    "company": "Stripe",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
+    "requirements": [
+      "Minimum requirements BS/BA with 8+ years, MS/MA with 6+ years, or PhD with 3+ years of full-time experience in quantitative finance, risk…",
+      "Experience taking models or analytical systems from research into production Business acumen and the ability to turn complex analyses into…",
+      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead."
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8346778",
+    "posted_at": "2026-12-04T18:46:03Z"
+  },
+  {
+    "id": "lever-magnetforensics-3fdd6971-3461-478c-ba35-b0a51f9a26ce",
+    "title": "Graphic Design Lead (17 Month Contract Opportunity)",
+    "company": "Magnetforensics",
+    "city": "Toronto, Canada",
+    "job_type": "Contract",
+    "summary": "Who We Are; What We Do; Where We’re Going Magnet Forensics is a global leader in the development of digital investigative software that acquires, analyzes, and shares evidence from computers, smartphones, tablets, and IoT-related devices. We are continually innovating so our customers can deploy…",
+    "requirements": [
+      "Serving thousands of customers globally, our solutions are playing a crucial role in modernizing digital investigations, helping…",
+      "With employees based around the world, Magnet Forensics has been expanding our global presence.",
+      "As a part of Magnet Forensics, you can expect to make a difference in the world, no matter what role you play."
+    ],
+    "apply_url": "https://jobs.lever.co/magnetforensics/3fdd6971-3461-478c-ba35-b0a51f9a26ce",
+    "posted_at": "2026-12-04T18:40:35Z"
+  },
+  {
+    "id": "ashby-riveron-a5cbe53e-fc99-4966-be6a-4451093dd261",
+    "title": "Senior Associate - Functional Consultant, NetSuite",
+    "company": "Riveron",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Riveron is looking for a Solution Consultant focused on NetSuite to join our Technology Enablement practice. The Senior Solution Consultant will work side-by-side our Strategy team members in executing client projects ranging from software selection, NetSuite implementations or optimizations…",
+    "requirements": [
+      "The successful candidate must demonstrate a proven implementation background and the willingness to assist in NetSuite practice development.",
+      "Who You Are: - Bachelor’s degree, preferably in Accounting, Finance, or Management Information Systems (MIS) - 3-5 years of NetSuite…",
+      "is a plus - Software as a Service (SaaS) or Cloud experience is a plus - Certified NetSuite ERP Consultant a plus - Mastery of Microsoft…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/riveron/a5cbe53e-fc99-4966-be6a-4451093dd261",
+    "posted_at": "2026-12-04T18:38:43Z"
+  },
+  {
+    "id": "ashby-riveron-ea19467e-bc16-445a-88df-8b2e6bdc59d6",
+    "title": "Manager - NetSuite Project Manager",
+    "company": "Riveron",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Riveron's NetSuite team is growing, and we're looking for an experienced NetSuite Project Manager to lead client engagements from kickoff through go-live and beyond. You will plan, run, and deliver NetSuite new implementations, optimization projects, and managed services engagements, managing a…",
+    "requirements": [
+      "WHO YOU ARE - 5+ years of hands-on NetSuite experience, including leading NetSuite implementations as a project manager.",
+      "- Proven ability to manage multiple concurrent projects and stakeholders, delivering on time, within scope, and within budget.",
+      "- Experience in a client-facing consulting or professional services environment.",
+      "- Excellent communication, presentation, and stakeholder management skills, including the ability to manage client expectations and…",
+      "- Strong knowledge of NetSuite modules and the finance, operations, supply chain, inventory, and CRM processes they support."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/riveron/ea19467e-bc16-445a-88df-8b2e6bdc59d6",
+    "posted_at": "2026-12-04T18:30:38Z"
+  },
+  {
+    "id": "gh-goremutualinsurance-4722153006",
+    "title": "Lead Data Engineer",
+    "company": "Gore Mutual Insurance",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "At Gore Mutual, we’ve always set ourselves apart as a modern mutual that does good. Now, we’re proudly building on that legacy to transform our company—and our industry—for the better.",
+    "requirements": [
+      "Keep the data platform and engineering practices up to date with the latest technologies and security patches, including AI-assisted…",
+      "This can involve regular backups, redundancy measures, and disaster recovery plan What you need to succeed in this role: Bachelor’s or…",
+      "A minimum of 5-8 years of relevant experience as a data engineer is required",
+      "This includes experience in data engineering, data system development, or related roles, with demonstrated ownership of initiatives end to…",
+      "Deep, hands-on knowledge of Azure Databricks (Unity Catalog, Delta Lake, Lakeflow /Jobs, compute and cost optimization) and related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/goremutualinsurance/jobs/4722153006",
+    "posted_at": "2026-12-04T18:25:46Z"
+  },
+  {
+    "id": "gh-lyft-8952093002",
+    "title": "Senior Technical Program Manager, Finance (Quote to Cash)",
+    "company": "Lyft",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
+    "requirements": [
+      "We are looking for Technical Program Managers who bring exceptional technical and analytical skills to drive execution.",
+      "Technical Program Managers at Lyft drive cross-functional initiatives, leveraging strong leadership, planning, communication, and…",
+      "Responsibilities: Lead iterative delivery of strategic cross-functional initiatives from concept to ship, through focus, transparency…",
+      "Experience with Zuora, Salesforce CRM, Oracle, and Hubspot Experience leading cross-functional teams to deliver complex projects…",
+      "Excellent organization, planning skills, and attention to detail Experience compiling and presenting business & technology options, backed…"
+    ],
+    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8952093002?gh_jid=8952093002",
+    "posted_at": "2026-12-04T18:04:49Z"
+  },
+  {
+    "id": "gh-stripe-8386608",
+    "title": "People Process Optimization Specialist",
+    "company": "Stripe",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
+    "requirements": [
+      "What you’ll do You’ll apply process improvement expertise and technical fluency to assess and improve processes that shape the experience…",
+      "Your work will span the full process lifecycle, with a focus on using artificial intelligence (AI) and automation to simplify the user…",
+      "Minimum requirements 8+ years of experience in process optimization or business process reengineering Deep expertise in Define, Measure…"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8386608",
+    "posted_at": "2026-12-04T17:55:46Z"
+  },
+  {
+    "id": "gh-thetradedesk-5311354007",
+    "title": "Senior Software Engineer - Features",
+    "company": "The Trade Desk",
+    "city": "Toronto, Canada",
+    "job_type": "Internship",
+    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
+    "requirements": [
+      "We are a platform team that created a highly customisable experience that other engineering teams onboard to for delivering their reporting…",
+      "You have experience working with distributed systems.",
+      "You have 7+ years of software development engineering experience.",
+      "You have a Bachelor’s/Master’s level degree in computer science or relevant engineering-related field or equivalent experience.",
+      "You are proficient in one or more of the following programming languages: C#, Python, SQL, or Scala (and willing to learn those you do not…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5311354007",
+    "posted_at": "2026-12-04T17:47:37Z"
+  },
+  {
+    "id": "gh-reformation-8442218",
+    "title": "Sales Supervisor, Full-Time - Yorkdale",
+    "company": "Reformation",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Who we are: Since 2009, we've been on a mission to bring sustainable fashion to everyone. Named one of Fast Company’s Brands That Matter and winning a Best Carbon Footprint award, we have big goals like being Climate Positive by 2025 , Circular by 2030 , and pushing the whole industry forward along…",
+    "requirements": [
+      "Work Location/ Schedule: Available to work a minimum of 30 hours per week, but up to 40 hours per week Daily open availability across a…",
+      "The Sales Supervisor will help lead and execute all efforts required to achieve individual store goals.",
+      "Reporting to the Store Manager, essential responsibilities include but are not limited to: What You’ll Do: Consistently meet and exceed…",
+      "Support merchandising presentation strategy and concept standards, lead and train staff as needed Provide real-time and weekly feedback on…",
+      "Experience working with a sales or retail organization and/or operationally intensive business."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reformation/jobs/8442218",
+    "posted_at": "2026-12-04T17:46:32Z"
+  },
+  {
+    "id": "gh-okta-8329646",
+    "title": "Senior Software Engineer, Platform Scalability ( Toronto)",
+    "company": "Okta",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "Minimum Required Knowledge, Skills, and Abilities 5+ years of experience as a software developer with strong knowledge of Java or a similar…",
+      "Strong experience with relational databases - preferably MySQL and Hibernate - including query optimization, indexing, execution plan…",
+      "Proven experience diagnosing and resolving latency, throughput, and scaling bottlenecks in high-availability, multi-tenant SaaS…",
+      "Hands-on experience with profiling and observability tools (e.g., Java Flight Recorder, async-profiler, thread/heap dump analysis, Datadog…",
+      "Working knowledge of cloud infrastructure (AWS preferred, or GCP/Azure) and modern container ecosystems (Docker, Kubernetes)."
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8329646?gh_jid=8329646",
+    "posted_at": "2026-12-04T17:46:06Z"
+  },
+  {
+    "id": "gh-autotradercanada-8225594003",
+    "title": "Senior Legal Counsel",
+    "company": "AutoTrader.ca",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "We are a Canadian leader in digital automotive solutions. Our flagship brands — AutoTrader.ca , AutoSync , Dealertrack Canada and CMS — help Canadians buy, sell, and finance vehicles with confidence.",
+    "requirements": [
+      "We are looking for an effective and confident negotiator, with strong drafting skills and excellent attention to detail.",
+      "The position reports into the Canadian Head of Legal What you'll bring Juris Doctor (JD), Bachelor of Laws (LL.B.) or equivalent law…",
+      "5+ years’ relevant commercial legal experience, ideally including experience at a top-tier law firm, followed by in-house experience.",
+      "Strong drafting, negotiation and analytical skills, with the ability to translate complex legal issues into practical business…",
+      "Experience leading and managing projects, and managing multiple priorities, stakeholders and deadlines."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/autotradercanada/jobs/8225594003",
+    "posted_at": "2026-12-04T17:35:01Z"
   },
   {
     "id": "lever-ion-81e37153-e6bc-4725-9261-f5ed28e15787",
@@ -2037,928 +3039,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4361751007",
     "posted_at": "2026-12-03T21:46:22Z"
-  },
-  {
-    "id": "gh-tenstorrent-5198712007",
-    "title": "Cost Accounting Lead",
-    "company": "Tenstorrent",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Cost Accounting Lead position at Tenstorrent in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5198712007",
-    "posted_at": "2026-12-03T21:46:22Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5259347007",
-    "title": "AI Software Intern (Canada)",
-    "company": "Tenstorrent University Jobs",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "AI Software Intern (Canada) position at Tenstorrent University Jobs in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
-    "posted_at": "2026-12-03T21:46:21Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5256579007",
-    "title": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
-    "company": "Tenstorrent University Jobs",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada) position at Tenstorrent University Jobs in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
-    "posted_at": "2026-12-03T21:46:21Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5271796007",
-    "title": "Business Operations & Program Management Intern",
-    "company": "Tenstorrent University Jobs",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "Business Operations & Program Management Intern position at Tenstorrent University Jobs in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5271796007",
-    "posted_at": "2026-12-03T21:46:21Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5274249007",
-    "title": "GTM (FAE & Customer Success) and Product Intern",
-    "company": "Tenstorrent University Jobs",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "GTM (FAE & Customer Success) and Product Intern position at Tenstorrent University Jobs in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5274249007",
-    "posted_at": "2026-12-03T21:46:21Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5256568007",
-    "title": "Hardware Intern - AI HW & SoC (Canada)",
-    "company": "Tenstorrent University Jobs",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "Hardware Intern - AI HW & SoC (Canada) position at Tenstorrent University Jobs in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007",
-    "posted_at": "2026-12-03T21:46:21Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5273589007",
-    "title": "IT Systems Administrator Co-Op",
-    "company": "Tenstorrent University Jobs",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "IT Systems Administrator Co-Op position at Tenstorrent University Jobs in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007",
-    "posted_at": "2026-12-03T21:46:21Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5264407007",
-    "title": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
-    "company": "Tenstorrent University Jobs",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada) position at Tenstorrent University Jobs in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007",
-    "posted_at": "2026-12-03T21:46:21Z"
-  },
-  {
-    "id": "lever-ciandt-2c68be86-09c3-45d4-bfd7-a315296e3262",
-    "title": "[Job - 32877] Technical Business Analyst, Canada",
-    "company": "Ciandt",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions. With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC…",
-    "requirements": [
-      "With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application…",
-      "What you bring 5+ years as a Business Analyst, Business Systems Analyst or Technical BA on enterprise programs.",
-      "Experience with large implementations (ERP/SAP, CRM/Salesforce, MDM or data platforms).",
-      "PMO or portfolio management experience (risks, dependencies, reporting)."
-    ],
-    "apply_url": "https://jobs.lever.co/ciandt/2c68be86-09c3-45d4-bfd7-a315296e3262",
-    "posted_at": "2026-12-03T21:44:07Z"
-  },
-  {
-    "id": "gh-lush-7838977",
-    "title": "Millwright (433A Licensed)",
-    "company": "Lush Handmade Cosmetics",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Millwright (433A Licensed) position at Lush Handmade Cosmetics in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lush/jobs/7838977",
-    "posted_at": "2026-12-03T21:36:07Z"
-  },
-  {
-    "id": "gh-wppmedia-5501453008",
-    "title": "Director, Media Planning",
-    "company": "WPP Media",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Director, Media Planning position at WPP Media in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5501453008",
-    "posted_at": "2026-12-03T21:31:18Z"
-  },
-  {
-    "id": "gh-qualtrics-8384735",
-    "title": "Analyst, Technical Customer Manager - FSI",
-    "company": "Qualtrics",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Analyst, Technical Customer Manager - FSI position at Qualtrics in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8384735?gh_jid=8384735",
-    "posted_at": "2026-12-03T21:26:51Z"
-  },
-  {
-    "id": "gh-qualtrics-8384744",
-    "title": "Principal Technical Customer Manager - FSI",
-    "company": "Qualtrics",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Principal Technical Customer Manager - FSI position at Qualtrics in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8384744?gh_jid=8384744",
-    "posted_at": "2026-12-03T21:26:51Z"
-  },
-  {
-    "id": "gh-konradgroup-8223905003",
-    "title": "Senior Java Developer",
-    "company": "Konrad",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Senior Java Developer position at Konrad in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.konrad.com/careers/job/8223905003?gh_jid=8223905003",
-    "posted_at": "2026-12-03T21:22:43Z"
-  },
-  {
-    "id": "gh-konradgroup-8223900003",
-    "title": "Java Developer",
-    "company": "Konrad",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Java Developer position at Konrad in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.konrad.com/careers/job/8223900003?gh_jid=8223900003",
-    "posted_at": "2026-12-03T21:22:03Z"
-  },
-  {
-    "id": "gh-ionq-5809795004",
-    "title": "Quantum Applications Scientist - Life Sciences",
-    "company": "IonQ",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Quantum Applications Scientist - Life Sciences position at IonQ in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://ionq.com/job?gh_jid=5809795004",
-    "posted_at": "2026-12-03T21:15:10Z"
-  },
-  {
-    "id": "gh-ionq-5809815004",
-    "title": "Staff Quantum Applications Scientist - Life Sciences",
-    "company": "IonQ",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Staff Quantum Applications Scientist - Life Sciences position at IonQ in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://ionq.com/job?gh_jid=5809815004",
-    "posted_at": "2026-12-03T21:15:10Z"
-  },
-  {
-    "id": "lever-thinkingbox-fb11dee9-03f0-4572-8ce9-1df41ba05a3a",
-    "title": "Designer - Thinkingbox",
-    "company": "Thinkingbox",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "We’re Thinkingbox, the brief to built agency. Creating innovative digital, experiential, social, and content, we partner with leading brands across industries like sports, gaming, entertainment, and technology.",
-    "requirements": [
-      "Working closely with producers, creatives, strategists, developers, and senior designers, you'll contribute to projects from concept…",
-      "We believe the hands that carefully craft the work should belong to the minds that dreamed it.",
-      "So while others pass the buck, we’re already building."
-    ],
-    "apply_url": "https://jobs.lever.co/thinkingbox/fb11dee9-03f0-4572-8ce9-1df41ba05a3a",
-    "posted_at": "2026-12-03T21:05:18Z"
-  },
-  {
-    "id": "lever-thinkingbox-f0b775be-913b-4511-b86a-735106213c3b",
-    "title": "Junior Designer - Thinkingbox",
-    "company": "Thinkingbox",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "We’re Thinkingbox, the brief to built agency. Creating innovative digital, experiential, social, and content, we partner with leading brands across industries like sports, gaming, entertainment, and technology.",
-    "requirements": [
-      "You’ll collaborate closely with multidisciplinary teams including strategy, motion, development, and production, gaining hands-on…",
-      "We believe the hands that carefully craft the work should belong to the minds that dreamed it.",
-      "So while others pass the buck, we’re already building."
-    ],
-    "apply_url": "https://jobs.lever.co/thinkingbox/f0b775be-913b-4511-b86a-735106213c3b",
-    "posted_at": "2026-12-03T21:02:44Z"
-  },
-  {
-    "id": "gh-lush-8174314",
-    "title": "Seasonal Ambassador - Toronto Eaton Centre",
-    "company": "Lush Handmade Cosmetics",
-    "city": "Toronto, Canada",
-    "job_type": "Contract",
-    "summary": "Position: Seasonal Ambassador 0-39 hours/week Contract Role Seasonal Ambassador Seasonal Ambassadors at Lush are experts in product and brand knowledge, as well as providing exceptional customer consultations and product demonstrations. Seasonal Ambassadors cultivate strong team relationships and…",
-    "requirements": [
-      "Position: Seasonal Ambassador 0-39 hours/week Contract Role Seasonal Ambassador Seasonal Ambassadors at Lush are experts in product and…",
-      "Whether it's providing personalized product recommendations or sharing your knowledge and expertise, you have the power to create a unique…",
-      "Responsibilities: Sales and Customer Experience: Driving Sales: Utilize StoreForce dashboard results and seek feedback to exceed sales…",
-      "Customer Experience: Consistently deliver a world-class customer experience to every customer who walks through our doors.",
-      "Product Passion: Continually expand your product knowledge with ongoing learning and diving deep into all things Lush."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lush/jobs/8174314",
-    "posted_at": "2026-12-03T20:52:25Z"
-  },
-  {
-    "id": "ashby-relayfi-70c8a4fc-beac-4280-8a0e-9223b474e01a",
-    "title": "Senior Software Engineer, Multiple Teams",
-    "company": "Relayfi",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "Relay is a digital banking platform that gives self-made business owners the tools and know-how to be great with money—bringing clarity, confidence, and control to every dollar earned, so they can turn hard work into lasting success. We do this by replacing financial guesswork with real visibility…",
-    "requirements": [
-      "What You’ll Be Doing - End-to-End Development: Own features across the full development lifecycle – from design and development to testing…",
-      "Our Engineering team is at the heart of building banking products that help millions of small businesses succeed.",
-      "We’re on a journey to reinvent banking, and we’re looking for a curious, impact-driven Senior Software Engineer to join our growing team –…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/relayfi/70c8a4fc-beac-4280-8a0e-9223b474e01a",
-    "posted_at": "2026-12-03T20:35:38Z"
-  },
-  {
-    "id": "ashby-relayfi-2e055eb4-9445-49cd-9980-7bbe4f2e0837",
-    "title": "Senior Software Engineer II, Multiple Teams",
-    "company": "Relayfi",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "Relay is a digital banking platform that gives self-made business owners the tools and know-how to be great with money—bringing clarity, confidence, and control to every dollar earned, so they can turn hard work into lasting success. We do this by replacing financial guesswork with real visibility…",
-    "requirements": [
-      "Our Engineering team is at the heart of building banking products that help millions of small businesses succeed.",
-      "We're on a journey to reinvent banking, and we're looking for Senior Software Engineer IIs.",
-      "Our ideal profile is someone that will be hands-on in code while also setting the technical direction for how we get there."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/relayfi/2e055eb4-9445-49cd-9980-7bbe4f2e0837",
-    "posted_at": "2026-12-03T20:34:46Z"
-  },
-  {
-    "id": "gh-contactmonkey-4731590006",
-    "title": "Senior Site Reliability Engineer - Platform",
-    "company": "ContactMonkey",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Join our Engineering team, where you'll own one of our main production applications and set the bar for how the platform is built, deployed, observed and secured. Our Senior SREs don't just keep the lights on.",
-    "requirements": [
-      "What you bring to the table 💪 5+ years in SRE, DevOps, platform or infrastructure engineering, with at least a few years owning production…",
-      "Equivalent experience welcome.",
-      "GitOps experience with Argo CD (or Flux) and Helm, plus CI/CD on GitHub Actions.",
-      "Production experience with PostgreSQL and at least one of ClickHouse, Redis/Valkey or a message queue (SQS, Kafka).",
-      "Working knowledge of SOC 2 controls and GDPR principles as they apply to engineering."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/contactmonkey/jobs/4731590006",
-    "posted_at": "2026-12-03T20:27:58Z"
-  },
-  {
-    "id": "gh-dept-8393467",
-    "title": "Digital Project Manager - 6 month FTC",
-    "company": "DEPT®",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Digital Project Manager Toronto, hybrid DEPT® is a Growth Invention company built to help the world’s most ambitious brands grow faster. Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention services across Brand & Media, Experience, Commerce…",
-    "requirements": [
-      "Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention services across Brand & Media…",
-      "We have been certified B Corp and Climate Neutral since 2021.",
-      "Activities will include launching products, support of marketing initiatives and innovative digital experience.",
-      "WHAT YOU’LL DO: Strategic: The ability to communicate high-level concepts and overall business direction Innovative: Putting forth new…",
-      "Salary is based on relevant experience, expertise, and organizational impact."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8393467",
-    "posted_at": "2026-12-03T20:27:44Z"
-  },
-  {
-    "id": "gh-contactmonkey-4719230006",
-    "title": "Site Reliability Engineer - Application Security",
-    "company": "ContactMonkey",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Join us as we push engineering forward in a world that’s changing fast. You’ll help us evolve how we build, deploy, and secure software.",
-    "requirements": [
-      "Deployments & developer experience: Improve CI/CD pipelines, deployment automation, release checks, and rollback procedures.",
-      "About you Around 5+ years of experience in SRE, DevOps, platform engineering, cloud operations, or a related engineering role.",
-      "Equivalent practical experience is welcome.",
-      "Hands-on experience supporting production workloads in AWS.",
-      "Experience writing and maintaining Terraform modules and Terragrunt configuration, including reviewing plans and working with remote state."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/contactmonkey/jobs/4719230006",
-    "posted_at": "2026-12-03T20:27:24Z"
-  },
-  {
-    "id": "gh-contactmonkey-4732656006",
-    "title": "Customer Success Manager, SMB",
-    "company": "ContactMonkey",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Join our Customer Success team, where you'll help a large, fast-moving book of small and growing businesses get up and running with ContactMonkey, and love it. Our SMB CSMs don't just answer questions and wait for renewal.",
-    "requirements": [
-      "What you won't own 🙅 First-line technical support tickets (our Support team has those covered) New-logo prospecting and closing net-new…",
-      "You're always looking for a smarter way to work, and you already use AI tools like ChatGPT, Claude or Gemini to automate repetitive tasks…",
-      "Where you land depends on your experience, skills and our internal compensation framework, so pay stays fair across the team.",
-      "We want every candidate to have a great, accessible experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/contactmonkey/jobs/4732656006",
-    "posted_at": "2026-12-03T20:26:41Z"
-  },
-  {
-    "id": "gh-opentable-8769568002",
-    "title": "Applied Machine Learning Scientist II",
-    "company": "OpenTable",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "This hybrid role requires working in the office two days per week. With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc.",
-    "requirements": [
-      "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc.",
-      "OpenTable seats 25 million diners each month across 70 000+ restaurants and taps into more than 20 years of booking data—an ideal launchpad…",
-      "Minimum Qualifications Bachelor's, Master's, or PhD degree in Computer Science, Statistics, Mathematics, or a related technical field, with…",
-      "Proficiency in Python and foundational machine learning frameworks (e.g., PyTorch, TensorFlow, scikit-learn, XGBoost).",
-      "Hands-on experience training, tuning, evaluating, and debugging classical machine learning and deep learning models, including Transformers."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/opentable/jobs/8769568002",
-    "posted_at": "2026-12-03T20:26:05Z"
-  },
-  {
-    "id": "gh-contactmonkey-4727121006",
-    "title": "Customer & Community Marketing Manager",
-    "company": "ContactMonkey",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Join our Marketing team, where you'll build our customer marketing motion from the ground up. As our Customer & Community Marketing Manager, you won’t just run campaigns behind the scenes.",
-    "requirements": [
-      "What you bring to the table 💪 You have 3+ years of experience in customer marketing, growth marketing, or community at a B2B SaaS company…",
-      "You are a team player and able to confidently work cross-functionally with sales reps, CS and GTM leadership You’re excited about the…",
-      "Where you land depends on your experience, skills and our internal compensation framework, so pay stays fair across the team.",
-      "We want every candidate to have a great, accessible experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/contactmonkey/jobs/4727121006",
-    "posted_at": "2026-12-03T20:23:40Z"
-  },
-  {
-    "id": "gh-contactmonkey-4717437006",
-    "title": "Software Engineer - Fullstack/AI",
-    "company": "ContactMonkey",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Join our Engineering team, where you'll help build our agentic future. Our Software Engineers don't just call an LLM and hope it works.",
-    "requirements": [
-      "What you bring to the table 💪 A Bachelor's degree (or higher) in Computer Science, Statistics, Mathematics or Engineering, or equivalent…",
-      "Hands-on infrastructure as code experience, with Terraform preferred.",
-      "Terragrunt, CloudFormation or CDK experience transfers.",
-      "Working knowledge of AWS beyond the console, including IAM and least privilege, VPC and networking basics, secrets management, and how…",
-      "You know how to structure LLM calls for reliability, using function calling and structured outputs, testing responses systematically and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/contactmonkey/jobs/4717437006",
-    "posted_at": "2026-12-03T20:23:11Z"
-  },
-  {
-    "id": "ashby-omnea-b771e90c-cf5e-457d-a333-cd0c087a60a0",
-    "title": "Founding Commercial Associate - Canada",
-    "company": "Omnea",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "OUR MISSION: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes.",
-    "requirements": [
-      "Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal…",
-      "Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual…",
-      "Companies like Spotify, PayPal, T."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Omnea/b771e90c-cf5e-457d-a333-cd0c087a60a0",
-    "posted_at": "2026-12-03T20:14:06Z"
-  },
-  {
-    "id": "ashby-loopio-c2231475-06af-492c-956e-ec3af5f30313",
-    "title": "Senior Customer Success Manager, Enterprise",
-    "company": "Loopio",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "TAKE YOUR CAREER TO NEW HEIGHTS WITH LOOPIO! 🚀✨ We are looking for an experienced relationship-focused Senior Customer Success Manager to join our Enterprise Customer Success team.",
-    "requirements": [
-      "Note: This is an existing vacancy on the team 💻WHAT YOU’LL BE DOING - Build meaningful relationships with Loopio's Enterprise customers…",
-      "- Confidence in judgment; you can identify & forecast potential risks with your customers and communicate those in high-level detail for…",
-      "This is an ideal opportunity for someone who wants to take their Customer Success career to the next level!"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/loopio/c2231475-06af-492c-956e-ec3af5f30313",
-    "posted_at": "2026-12-03T20:13:06Z"
-  },
-  {
-    "id": "gh-movableink-8396583",
-    "title": "Senior Backend Developer, Distributed Systems (Remote)",
-    "company": "Movable Ink",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
-    "requirements": [
-      "Responsibilities: Build the Platform: design and build a scalable, event-driven, fault-tolerant distributed system that processes…",
-      "Experience with Erlang, Scala/Akka, Go, or Clojure also transfers well Practical experience evaluating and designing for distributed…",
-      "Prefect, Airflow, Dagster, Temporal) (Nice to have) Experience building, operating, or integrating with ML-driven decisioning or scoring…",
-      "The base pay offered may vary depending on job-related knowledge, skills, and experience.",
-      "Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger."
-    ],
-    "apply_url": "https://movableink.com/job-listing?gh_jid=8396583",
-    "posted_at": "2026-12-03T20:10:46Z"
-  },
-  {
-    "id": "gh-later-8726004002",
-    "title": "VP, User Experience",
-    "company": "Later",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "About this position We're looking for a Vice President, User Experience to lead design across Later's product portfolio, spanning Later…",
-      "Reporting to the Chief Product Officer, you'll be the systems thinker who connects design decisions across teams into one coherent product…",
-      "This is a high-visibility role with regular exposure to senior leadership and direct influence over how brands and creators experience…",
-      "Travel is required 1-2 times per quarter.",
-      "Act as the ultimate safeguard for user experience on flagship launches, jumping in with the team to unblock strategic initiatives through…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8726004002",
-    "posted_at": "2026-12-03T19:56:36Z"
-  },
-  {
-    "id": "gh-bursonglobalcareers-5492841008",
-    "title": "Assistant Consultant, Health & Wellness Communications",
-    "company": "Burson",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can…",
-    "requirements": [
-      "We are looking for someone who brings a great attitude, energy, curiosity and strong communications skills to support our clients at a…",
-      "Opportunities to develop your skills across media relations, storytelling, integrated communications, digital engagement and health-sector…",
-      "What you’ll need to get here 1 to 2 years of experience in communications, public relations, media relations, health communications or a…",
-      "Experience in health care, pharmaceuticals, life sciences or an agency environment is an asset.",
-      "An undergraduate degree in communications, public relations, journalism, health sciences, political science or a related field."
-    ],
-    "apply_url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5492841008",
-    "posted_at": "2026-12-03T19:50:54Z"
-  },
-  {
-    "id": "gh-bursonglobalcareers-5367650008",
-    "title": "Consultant – Digital Specialist, Paid Media",
-    "company": "Burson",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can…",
-    "requirements": [
-      "More about the role: We’re looking for a digital specialist with experience in paid media.",
-      "The role is perfect for a digital marketing native, someone who has 2-4 years’ experience working hands-on within the social advertising…",
-      "They will have a proven ability to manage the end-to-end planning and optimization process.",
-      "Experience in SEO and GEO are a bonus.",
-      "Here’s what you’ll be doing: You will be responsible for supporting our sector teams and clients throughout the end-to-end campaign…"
-    ],
-    "apply_url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5367650008",
-    "posted_at": "2026-12-03T19:50:54Z"
-  },
-  {
-    "id": "gh-bursonglobalcareers-5474161008",
-    "title": "Corporate Communications Intern",
-    "company": "Burson",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "Who we are: Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can…",
-    "requirements": [
-      "From monitoring and analysis and media relations to stakeholder engagement and thought leadership, you'll gain hands-on experience helping…",
-      "What makes you a great fit: You’re a recent graduate in public relations, journalism, business, political science, or a related field You…",
-      "We provide a dynamic environment where ambitious colleagues come to elevate their skills, expand their networks, and ultimately, produce…"
-    ],
-    "apply_url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5474161008",
-    "posted_at": "2026-12-03T19:50:54Z"
-  },
-  {
-    "id": "gh-hellofresh-8443563",
-    "title": "Senior Sourcing Specialist",
-    "company": "HelloFresh",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "We’re hiring a Senior Sourcing Specialist to join our Sourcing Enablement Team within Supply Chain Enablement & Insights at HelloFresh. In this role, you will partner closely with purchasing leaders, using data analytics, project management, and strategic communication to support high-impact…",
-    "requirements": [
-      "You will … Partner with Procurement category leaders on high-impact sourcing events and spend analyses, including $100M+ in RFP spend…",
-      "Detail-oriented – You possess strong organizational skills and consistently demonstrate a methodical approach to all your work.",
-      "You have… 2-4 years of relevant work experience in an advanced analytical capacity (preparing complex reports, presentations, and data…",
-      "Work Hard & Have Fun - From team socials to engaging company days, you’ll have plenty of opportunity to experience the fun!",
-      "Offering remote work flexibility, along with the opportunity to interact and collaborate in the office are all a part of creating a great…"
-    ],
-    "apply_url": "https://careers.hellofresh.com/global/en/job/8443563?gh_jid=8443563",
-    "posted_at": "2026-12-03T19:49:33Z"
-  },
-  {
-    "id": "lever-eqbank-b606d164-e90d-4c2a-95e2-4a7d242403b0",
-    "title": "Operations Officer, Digital Banking (6 Months Contract)",
-    "company": "Eqbank",
-    "city": "Toronto, Canada",
-    "job_type": "Contract",
-    "summary": "Join a Challenger At EQ, we're remaking banking so every Canadian gets ahead, every day. Serving nearly 4 million Canadians from coast to coast, we offer a wide variety of financial services from banking and lending, to trust and credit union solutions.",
-    "requirements": [
-      "The Officer is responsible for performing the role with a high degree of accuracy and with a superb level of customer service and…",
-      "We've been at this since 1970, challenging the conventions of traditional banking with smarter, faster, and more connected financial…",
-      "What's kept us moving?"
-    ],
-    "apply_url": "https://jobs.lever.co/eqbank/b606d164-e90d-4c2a-95e2-4a7d242403b0",
-    "posted_at": "2026-12-03T19:40:02Z"
-  },
-  {
-    "id": "ashby-hopper-0a28c6dd-a141-4f83-96f6-bb153087860b",
-    "title": "Senior Technical Account Manager - Travel Supply",
-    "company": "Hopper",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "About the Role Hopper's travel supply inventory, hotels, homes and cars, reaches our global partners through a wide range of connectivity providers, from brand new integrations still being certified to long established feeds. As Senior Technical Account Manager for Travel Supply, you will own those…",
-    "requirements": [
-      "About the Role Hopper's travel supply inventory, hotels, homes and cars, reaches our global partners through a wide range of connectivity…",
-      "What would your day-to-day look like - Serve as the primary technical point of contact for a portfolio of connectivity providers across…",
-      "Reporting into senior commercial leadership, it is a hands on role at the intersection of partners, data and technology, where you will…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hopper/0a28c6dd-a141-4f83-96f6-bb153087860b",
-    "posted_at": "2026-12-03T19:35:17Z"
-  },
-  {
-    "id": "ashby-paddle-b442873f-9ca4-47e2-8aa2-826c1d43a3ec",
-    "title": "Senior Brand Designer, Systems & AI",
-    "company": "Paddle",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers.",
-    "requirements": [
-      "That means we take away 100% of the pain of payment fragmentation.",
-      "It’s faster, safer, cheaper, and, above all, way better.",
-      "We’re backed by investors including KKR, FTV Capital, Kindred, Notion, and 83North and serve over 10,000 software sellers in 245…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/paddle/b442873f-9ca4-47e2-8aa2-826c1d43a3ec",
-    "posted_at": "2026-12-03T19:34:24Z"
-  },
-  {
-    "id": "gh-nitrosoftwareinc-8438388",
-    "title": "Business Development Representative NAMER (Hybrid)",
-    "company": "Nitro",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Us: A global SaaS leader for seamless digital document workflows, Nitro offers a suite of solutions for PDF, eSigning, identity verification and analytics supported by a best-in-class customer success and change management team. With more than 3 million licensed users and 13,000+ business…",
-    "requirements": [
-      "What we’re looking for: Based in Toronto with the ability to come into the office 3 days per week Minimum 1 year experience in a sales…",
-      "Positive and energetic phone skills, excellent listening skills, strong writing skills Someone who takes ownership of their career, thrives…",
-      "We provide an accessible candidate experience and invite you to request any accommodations or adjustments throughout the interview process…"
-    ],
-    "apply_url": "https://www.gonitro.com/about/careers/8438388?gh_jid=8438388",
-    "posted_at": "2026-12-03T19:32:23Z"
-  },
-  {
-    "id": "gh-nitrosoftwareinc-8442308",
-    "title": "Strategic Business Development Representative NAMER (Hybrid)",
-    "company": "Nitro",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Us: A global SaaS leader for seamless digital document workflows, Nitro offers a suite of solutions for PDF, eSigning, identity verification and analytics supported by a best-in-class customer success and change management team. With more than 3 million licensed users and 13,000+ business…",
-    "requirements": [
-      "This is a great opportunity for someone who wants to think like an Account Executive, develop enterprise sales skills, and build a path…",
-      "What You’ll be Doing Generate qualified Sales Accepted Opportunities (SAOs) and high-value pipeline within named strategic and enterprise…",
-      "We provide an accessible candidate experience and invite you to request any accommodations or adjustments throughout the interview process…"
-    ],
-    "apply_url": "https://www.gonitro.com/about/careers/8442308?gh_jid=8442308",
-    "posted_at": "2026-12-03T19:32:03Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4711633006",
-    "title": "Team Lead, Retail Operations Order Management",
-    "company": "SharkNinja",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Us SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven track record of…",
-    "requirements": [
-      "Manage carrier compliance by sending required data to retailers on a weekly basis.",
-      "ATTRIBUTES, SKILLS, & REQUIREMENTS: Experience in order processing or customer service in a B2B retail environment Experience with Oracle…",
-      "Using your knowledge of our consumer, understand that “ DETAILS MAKE THE DIFFERENCE” : Brings order to an array of information and gets to…",
-      "Factors which may affect starting pay within this range may include geography/market, skills, education, experience and other…",
-      "Valuing each unique voice and blending all of our diverse skills strengthens SharkNinja’s innovation every day."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4711633006",
-    "posted_at": "2026-12-03T19:18:54Z"
-  },
-  {
-    "id": "gh-capco-8443258",
-    "title": "Senior Technical Business Analyst – Product & Delivery",
-    "company": "Capco",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Turn complex business challenges into smarter technology solutions, shaping products from discovery through delivery. The Role Join Capco as a Senior Technical Business Analyst – Product & Delivery, combining business analysis, technical problem-solving and product ownership to deliver impactful…",
-    "requirements": [
-      "Strong analytical and problem-solving capabilities, with the ability to evaluate complex information and translate it into practical…",
-      "Excellent communication, presentation and influencing skills, with the ability to explain complex concepts to technical and non-technical…",
-      "Technical Skills & Experience 6–10 years of experience in business analysis or systems analysis, including the design and enhancement of…",
-      "Strong SQL capabilities, with experience producing Business Requirement Documents (BRDs), Functional Requirement Documents (FRDs), workflow…",
-      "Experience with product roadmaps, development and governance, alongside proficiency in presentation and planning tools."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8443258",
-    "posted_at": "2026-12-03T19:15:35Z"
-  },
-  {
-    "id": "ashby-docebo-40865672-5af2-4742-a4e8-39578562fc13",
-    "title": "Lifecycle & Marketing Operations Manager",
-    "company": "Docebo",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "Artificial Intelligence. At Docebo, we’re using AI to change how people learn at work—and we mean actually change it.",
-    "requirements": [
-      "We’re an AI-powered learning platform that helps organizations create, deliver, and manage training all in one place.",
-      "But our real mission goes deeper: we help teams move faster, work smarter, and focus on the work that truly matters.",
-      "Our platform is built with intelligent, time-saving tools that personalize learning, eliminate busywork, and turn training from a checkbox…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/docebo/40865672-5af2-4742-a4e8-39578562fc13",
-    "posted_at": "2026-12-03T19:11:21Z"
-  },
-  {
-    "id": "gh-lightmatter-5324053008",
-    "title": "Principal Analog/Mixed Signal Architect",
-    "company": "Lightmatter",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Lightmatter is leading the revolution in AI data center infrastructure, enabling the next giant leaps in human progress. The company invented the world’s first 3D-stacked photonics engine, Passage™, capable of connecting thousands to millions of processors at the speed of light in extreme-scale…",
-    "requirements": [
-      "Success in this role requires expertise in advanced CMOS, SerDes, silicon photonics, and high-speed (40+ GHz) electro-optic interfaces…",
-      "Your level and compensation will be determined by your experience, education, and location.",
-      "or Master’s degree in Electrical Engineering or a related field with at least 8 years of relevant experience.",
-      "Minimum 8+ years of experience in Analog/Mixed-Signal circuit design and architecture.",
-      "Minimum 8 years of hands-on experience designing and integrating AMS circuits, including PLLs, ADCs, DACs, SERDES, amplifiers, and…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5324053008?gh_jid=5324053008",
-    "posted_at": "2026-12-03T19:08:42Z"
-  },
-  {
-    "id": "gh-wppmedia-5489677008",
-    "title": "Associate Director, Programmatic Solutions",
-    "company": "WPP Media",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and…",
-    "requirements": [
-      "Support campaign troubleshooting, pacing discussions, and optimization decisions when Solutions involvement is required.",
-      "Innovation and Capability Development Maintain strong knowledge of major DSPs and the evolving ad-tech ecosystem, including DV360, Amazon…",
-      "Anticipates problems and establishes the process required to solve them.",
-      "Creates reusable processes and shares knowledge across the Solutions team.",
-      "Individual compensation varies based on job-related factors, including location, business needs, level of responsibility, experience, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5489677008",
-    "posted_at": "2026-12-03T18:53:26Z"
-  },
-  {
-    "id": "gh-okta-8262963",
-    "title": "Staff Software Engineer - Core Identity",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "We engineer the end-to-end device experience—from our flagship FastPass , Okta Device Access (ODA), and Device Assurance",
-      "The ideal candidate will leverage their deep Java experience to architect, build, and scale the critical server-side software and services…",
-      "Create and maintain high-quality technical documentation and foster a culture of knowledge sharing within the team and the broader…",
-      "What you’ll bring to the role 7+ years of software development experience, with a proven track record of designing and building scalable…",
-      "Extensive experience designing, building, and securing RESTful APIs for large-scale systems."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-okta-8239382",
-    "title": "Staff Software Engineer, Data Platform",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "In this role, you will get to work with engineers throughout the organization to build foundational infrastructure that allows Okta to…",
-      "Job Duties and Responsibilities: Design, implement and own data-intensive, high-performance, scalable platform components Work with…",
-      "Contributed to the development of distributed systems or used one or more at high volume or criticality such as Kafka or Hadoop Experience…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $160,000 — $220,000 CAD The Okta Experience…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8239382?gh_jid=8239382",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-okta-7233187",
-    "title": "Staff Software Engineer - Identity and Threat Protection",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "We seek a candidate who has not just experience, but a proven record of designing, building, launching, and scaling world-class security…",
-      "What you’ll bring to the role 8+ years of professional software development experience, with a demonstrated history of technical leadership…",
-      "Proven experience designing, building, and operating complex, large-scale distributed systems in a cloud environment (e.g., AWS, GCP…",
-      "A strong grasp of architectural patterns for scalability, reliability, and security, with the ability to lead technical design discussions…",
-      "Excellent problem-solving skills, with the ability to independently debug and remediate issues in complex, unfamiliar codebases and systems."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/7233187?gh_jid=7233187",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-okta-8356592",
-    "title": "Staff Software Engineer, Integration Network (OIN)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "What you’ll bring to the role 8+ years of professional software development experience, with a demonstrated history of technical leadership…",
-      "Deep proficiency in Java (our primary backend language) or a comparable strongly-typed backend language/framework, with the judgment to…",
-      "Proven experience designing, building, and operating complex, large-scale distributed systems in a cloud environment (AWS, GCP, or Azure)…",
-      "Experience designing and evolving APIs and integration frameworks that external developers or partners build on, not just internal…",
-      "You think about backward compatibility, versioning, and developer experience as first-class concerns."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8356592?gh_jid=8356592",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-okta-8404661",
-    "title": "Staff Software Engineer in Test - Okta Secures AI Team",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Champion a quality-first culture and act as a strong advocate for customer experience and continuous improvement.",
-      "Requirements: Minimum of a Bachelor's degree in software engineering (or related) 10+ years of QE/SDET experience, preferably in an…",
-      "Experience with Amazon Web Services Stack (Elastic Cloud Compute instances, Security Groups; Lambda) is a plus Expertise in test planning…",
-      "Experience with continuous integration/continuous deployment (CI/CD) practices.",
-      "Expertise using logs and monitoring (Splunk or equivalent) to debug failures in test and production The ability to write and review designs…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8404661?gh_jid=8404661",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-okta-8396146",
-    "title": "Staff Software Engineer - Privileged Access Management (PAM)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Build reusable and performant UI components for a best-in-class no-code builder experience.",
-      "Immense passion for doing the right thing to help Okta's technology stay ahead of its anticipated business growth, Extensive experience…",
-      "Solid technology chops in architecting, implementing, tuning, and debugging some of the largest cloud deployments in the enterprise world A…",
-      "9+ years of extensive programming experience in a modern programming language like Go, Java, or C++ especially in backend services.",
-      "Good knowledge of modern frontend javascript frameworks such as React, Angular, Vue etc."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8396146?gh_jid=8396146",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-okta-8211380",
-    "title": "Staff Software Engineer - UI Platform",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Shape a culture of continuous learning by proactively sharing knowledge, mentoring Senior Engineers, and establishing best practices.",
-      "Minimum Requirements 5+ years of software development experience Expertise in software architecture and implementation, with a strong…",
-      "You have strong communication skills and can distill complex concepts into simple, easy to understand narratives Nice to have Experience…",
-      "Familiarity with UI build tooling, CLIs and design systems Experience being part of a platform team treating developers as customers…",
-      "soil status - the employee must be on U.S."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8211380?gh_jid=8211380",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-okta-8229326",
-    "title": "Staff UX Researcher",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Cultivate Empathy: Design mechanisms to build up customer empathy and deep knowledge of our partners, end users, consumers, administrators…",
-      "You could be a fit if you have: Staff-Level Expertise: 7+ years of hands-on UX research experience in complex B2B, developer, or enterprise…",
-      "Mixed-Methods Research Knowledge: Demonstrated equal mastery across Qualitative and Quantitative research methodologies.",
-      "Domain Experience: Experience with products made for developers, administrators, or other technical audiences; experience working on…",
-      "Strategic Problem Solving: Strong ability to plan, prioritize, organize, and solve complex problems independently while working with…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8229326?gh_jid=8229326",
-    "posted_at": "2026-12-03T18:25:39Z"
-  },
-  {
-    "id": "gh-wppmedia-5498919008",
-    "title": "Manager, Media Planning",
-    "company": "WPP Media",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and…",
-    "requirements": [
-      "BCRs, with a high degree of accuracy Your Skills & Behaviour: Experience with full cycle development and planning – high proficiency…",
-      "Strong presentation skills Ability to work in a team environment Excellent written and verbal communication skills Demonstrated strong…",
-      "WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5498919008",
-    "posted_at": "2026-12-03T18:23:10Z"
-  },
-  {
-    "id": "gh-momentumfinancialservicesgroup-5495653008",
-    "title": "Manager, Compensation",
-    "company": "Momentum Financial Services Group",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Who We Are At Momentum Financial Services Group, we help people move forward by reimagining how money works for those who need it most. With more than 40 years of experience, we’re the team behind Money Mart—Canada’s largest non-bank branch network—and a leader in financial solutions for…",
-    "requirements": [
-      "With more than 40 years of experience, we’re the team behind Money Mart—Canada’s largest non-bank branch network—and a leader in financial…",
-      "Hybrid Work Environment: Experience the best of both worlds with our hybrid work model, allowing you to balance remote work with in-office.",
-      "What You’ll Bring to the Table Required 7+ years of progressive experience in compensation or Total Rewards, including managing…",
-      "Demonstrated program implementation, financial modeling, project management and stakeholder advisory experience.",
-      "Experience supporting hourly and salaried populations, ideally in retail, financial services or complex multi-location organizations."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/momentumfinancialservicesgroup/jobs/5495653008",
-    "posted_at": "2026-12-03T18:20:30Z"
-  },
-  {
-    "id": "lever-thinkingbox-31262bfd-9980-41da-88d5-3b9bb6667965",
-    "title": "Influencer Strategist - AntiSocial",
-    "company": "Thinkingbox",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "We’re AntiSocial, a social-first digital marketing agency powered by people who love to create. Our work spans industries and disciplines, from conceptual campaigns and strategic media plans to creator partnerships, influencer strategies, and content production for leading brands around the world.",
-    "requirements": [
-      "As part of the Thinkingbox family, we bring creativity, collaboration, and innovation to everything we do.",
-      "At AntiSocial, you’ll join a diverse and talented team that delivers bold campaigns and innovative solutions for some of the world’s top…",
-      "Our culture is one of collaboration, creativity, and connection."
-    ],
-    "apply_url": "https://jobs.lever.co/thinkingbox/31262bfd-9980-41da-88d5-3b9bb6667965",
-    "posted_at": "2026-12-03T18:17:45Z"
-  },
-  {
-    "id": "gh-momentumfinancialservicesgroup-5361058008",
-    "title": "Director, Data Architecture & Information Management",
-    "company": "Momentum Financial Services Group",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Who We Are At Momentum Financial Services Group, we help people move forward by reimagining how money works for those who need it most. With more than 40 years of experience, we’re the team behind Money Mart—Canada’s largest non-bank branch network—and a leader in financial solutions for…",
-    "requirements": [
-      "With more than 40 years of experience, we’re the team behind Money Mart—Canada’s largest non-bank branch network—and a leader in financial…",
-      "Hybrid Work Environment: Experience the best of both worlds with our hybrid work model, allowing you to balance remote work with in-office.",
-      "What You’ll Bring Required Qualifications Bachelor's degree in computer science, Information Systems, Engineering, Data Management, or a…",
-      "10+ years of progressive experience in enterprise data architecture, information architecture, data modeling, and information management.",
-      "Experience partnering with Enterprise, Solution, and Cloud Architects to establish end-to-end architecture strategies."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/momentumfinancialservicesgroup/jobs/5361058008",
-    "posted_at": "2026-12-03T18:15:51Z"
-  },
-  {
-    "id": "gh-kaseya-6240044004",
-    "title": "Account Manager",
-    "company": "Kaseya Careers",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments…",
-    "requirements": [
-      "Cross-Functional Collaboration: Partner closely with Customer Success, Sales, and other internal teams to deliver a seamless customer…",
-      "Required Qualifications 2-5+ years of experience in an account management or relationship-focused sales role.",
-      "Proven ability to meet or exceed sales targets.",
-      "Excellent communication, organizational and interpersonal skills.",
-      "Preferred Qualifications Experience in B2B sales managing or working with Small to Mid-Sized Businesses or Managed Service Provider (MSP)…"
-    ],
-    "apply_url": "https://www.kaseya.com/careers/jobs/id/6240044004/?gh_jid=6240044004",
-    "posted_at": "2026-12-03T18:07:54Z"
   }
 ]

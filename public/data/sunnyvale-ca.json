@@ -51,6 +51,23 @@
     "posted_at": "2026-12-04T22:54:47Z"
   },
   {
+    "id": "gh-apptronik-6111750004",
+    "title": "Staff Electrical Engineer - Compute",
+    "company": "Apptronik",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
+    "requirements": [
+      "Knowledge of compute and processor power requirements, power trees, PMICs, and power sequencing.",
+      "SKILLS AND REQUIREMENTS Proven experience in architecting and shipping complex, high-performance compute solutions for robotics, autonomous…",
+      "IEC 61508) and experience with safety-critical design.",
+      "Strong knowledge of real-time operating systems (RTOS), multi-core processing, and communication protocols (e.g., Ethernet, CAN).",
+      "Experience with sensor bandwidth management and high-speed data transfer."
+    ],
+    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6111750004?gh_jid=6111750004",
+    "posted_at": "2026-12-04T22:48:55Z"
+  },
+  {
     "id": "gh-coreweave-4734112006",
     "title": "Hardware Engineering Manager",
     "company": "CoreWeave",
@@ -246,6 +263,23 @@
     ],
     "apply_url": "https://coreweave.com/careers/job?4734012006&board=coreweave&gh_jid=4734012006",
     "posted_at": "2026-12-04T17:36:42Z"
+  },
+  {
+    "id": "gh-apptronik-6280476004",
+    "title": "Staff Robotics Engineer - Humanoid Controls",
+    "company": "Apptronik",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
+    "requirements": [
+      "SKILLS AND REQUIREMENTS Deep robotics fundamentals: kinematics, dynamics, state estimation, and optimization/control theory.",
+      "Hands-on experience with learning-based control / reinforcement learning applied to robotics (training in simulation).",
+      "Industry experience developing production-grade controllers, including hands-on experience validating or deploying algorithms on physical…",
+      "Preferred: shipping controllers to a production fleet or to market at scale; dexterous / in-hand manipulation; legged locomotion; or…",
+      "EDUCATION and/or EXPERIENCE MS or PhD in Robotics, CS, EE, ME, or a related field (or equivalent experience)."
+    ],
+    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6280476004?gh_jid=6280476004",
+    "posted_at": "2026-12-04T17:20:57Z"
   },
   {
     "id": "gh-doordashusa-8444929",
@@ -2930,40 +2964,6 @@
       "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
     ],
     "apply_url": "https://coreweave.com/careers/job?4729255006&board=coreweave&gh_jid=4729255006",
-    "posted_at": "2026-12-01T19:45:44Z"
-  },
-  {
-    "id": "gh-coreweave-4726736006",
-    "title": "Executive Assistant",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are You have 2–5 years of experience providing executive or administrative support, ideally to Director- or VP-level leaders.",
-      "You have demonstrated experience managing complex calendars and scheduling across time zones.",
-      "You have supported meetings and events, with some light project management experience.",
-      "You bring strong written communication skills, including drafting and editing documents, and provide proactive status updates.",
-      "You’re proficient with Google Suite, Google Calendar, Slack, and Microsoft Office."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4726736006&board=coreweave&gh_jid=4726736006",
-    "posted_at": "2026-12-01T19:45:44Z"
-  },
-  {
-    "id": "gh-coreweave-4730264006",
-    "title": "Executive Assistant",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Travel with the EVP is required as needed, about 10% of the time.",
-      "Proven ability to manage and prioritize day-to-day work, while proactively planning for future needs.",
-      "Qualifications: 5+ years of experience providing executive assistance Highly motivated, organized individual who is able to work…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4730264006&board=coreweave&gh_jid=4730264006",
     "posted_at": "2026-12-01T19:45:44Z"
   }
 ]

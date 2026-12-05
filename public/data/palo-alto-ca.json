@@ -79,6 +79,55 @@
     "posted_at": "2026-12-04T22:33:03Z"
   },
   {
+    "id": "gh-mongodb-8393141",
+    "title": "Senior Financial Analyst",
+    "company": "MongoDB",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "MongoDB is seeking a Senior Financial Analyst to grow our GTM FP&A team. You will be responsible for financial planning, forecasting, reporting, and partnering with the business to drive decision-making and resource planning.",
+    "requirements": [
+      "actuals analysis and financial reporting Operational Effectiveness: Improve and scale business, operational, and financial processes…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "The Senior Analyst is expected to make significant contributions to the success of MongoDB by working with executives and team leaders to…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8393141",
+    "posted_at": "2026-12-04T21:50:51Z"
+  },
+  {
+    "id": "gh-pinterest-8055266",
+    "title": "Staff Software Engineer, Serving Infrastructure",
+    "company": "Pinterest",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
+    "requirements": [
+      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
+      "What we’re looking for: 8+ years of software engineering experience building and operating production backend or distributed systems.",
+      "Experience leading complex technical initiatives across teams or organizations.",
+      "Demonstrated ability to make sound tradeoffs across latency, reliability, scalability, cost, and developer experience.",
+      "Strong communication and collaboration skills with technical and cross-functional partners."
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8055266",
+    "posted_at": "2026-12-04T19:41:55Z"
+  },
+  {
+    "id": "gh-pinterest-8336944",
+    "title": "Staff Software Engineer, Delivery Infrastructure",
+    "company": "Pinterest",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
+    "requirements": [
+      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
+      "What we’re looking for: Experience designing and operating production data infrastructure or distributed backend systems.",
+      "Experience with data modeling, consistency and correctness, reliability, observability, capacity planning and safe migrations.",
+      "Ability to design platform interfaces and production workflows with clear service objectives.",
+      "Experience leading incremental technical delivery across teams with differing needs."
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
+    "posted_at": "2026-12-04T19:40:31Z"
+  },
+  {
     "id": "gh-spacex-8967464002",
     "title": "Software Engineer, Network (C++)",
     "company": "SpaceX",
@@ -2905,44 +2954,5 @@
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002",
     "posted_at": "2026-12-01T00:12:01Z"
-  },
-  {
-    "id": "gh-spacex-8965853002",
-    "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr. Wireless Firmware Engineer (Starlink Mobile) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8965853002?gh_jid=8965853002",
-    "posted_at": "2026-12-01T00:03:27Z"
-  },
-  {
-    "id": "gh-spacex-8946373002",
-    "title": "KYC Analyst",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "KYC Analyst position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946373002?gh_jid=8946373002",
-    "posted_at": "2026-11-30T23:57:30Z"
-  },
-  {
-    "id": "gh-spacex-8946348002",
-    "title": "Mobile Android Engineer",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Mobile Android Engineer position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
-    "posted_at": "2026-11-30T23:09:09Z"
   }
 ]
