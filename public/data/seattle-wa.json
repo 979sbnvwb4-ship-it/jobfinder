@@ -1,5 +1,981 @@
 [
   {
+    "id": "gh-anthropic-5498587008",
+    "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "You'll draw on your knowledge of how misuse happens in the real world to test how our models behave before and after model and product…",
+      "Minimum qualifications Experience in enforcement, trust and safety, investigations, or policy addressing child sexual exploitation and…",
+      "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering…",
+      "Preferred qualifications Experience developing evals or red-teaming AI systems, particularly for harmful content or policy enforcement use…",
+      "Experience developing or applying content policies, including translating policy into clear decision criteria."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+    "posted_at": "2026-12-05T01:12:56Z"
+  },
+  {
+    "id": "gh-anthropic-5503213008",
+    "title": "Safeguards Enforcement Analyst, Elections",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Key responsibilities Design and architect automated enforcement systems and review workflows that scale effectively while maintaining high…",
+      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008",
+    "posted_at": "2026-12-05T01:03:24Z"
+  },
+  {
+    "id": "gh-anthropic-5503211008",
+    "title": "Safeguards Enforcement Lead, Integrity & Authenticity",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Design and operationalize review pipelines and enforcement workflows that scale, deciding what is automated and what stays with human…",
+      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008",
+    "posted_at": "2026-12-05T01:01:07Z"
+  },
+  {
+    "id": "gh-day1academies-8904355002",
+    "title": "Curriculum and Learning Manager (12 month limited-term)",
+    "company": "Bezos Academy",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "ABOUT BEZOS ACADEMY At Bezos Academy, we believe all children deserve the great start that excellent early education provides, including in under-resourced communities. Our mission is to nurture the potential in every child to become a creative leader, original thinker, and lifelong learner by…",
+    "requirements": [
+      "The upper third of the salary range is typically reserved for employees who have been in the role for multiple years and have demonstrated…",
+      "Starting salary will vary by qualifications and prior experience.",
+      "This role includes an annual accrual of 15 paid days of vacation, 4 days of paid personal time off, 9 paid days of sick (care) time, 9 paid…",
+      "MINIMUM QUALIFICATIONS Bachelor’s degree or equivalent experience Five or more years of relevant experience, with at least two years of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/day1academies/jobs/8904355002",
+    "posted_at": "2026-12-05T00:23:10Z"
+  },
+  {
+    "id": "gh-doordashusa-8447195",
+    "title": "SMB Business Development Executive II, Retention",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team Our SMB Business Development team partners with the highest-value small and medium-sized restaurant businesses in the U.S., from standout independents to growing multi-location and franchise operators. We step in at key moments in the partnership, such as renewals, major partnership…",
+    "requirements": [
+      "What We're Looking For 4-6 years in business development, account management, strategic sales or a similar role involving complex…",
+      "Proven negotiation and objection-handling skills, especially in renewal or partnership-focused deals.",
+      "A data-driven mindset, with the ability to turn insights into clear, commercially sound recommendations.",
+      "Experience using data, AI-informed insights and emerging AI tools to make better decisions and improve outcomes in complex business…",
+      "Willingness to travel up to ~20% to support market launches and close strategic deals Applications for this position are accepted on an…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447195",
+    "posted_at": "2026-12-05T00:16:36Z"
+  },
+  {
+    "id": "gh-anthropic-5499871008",
+    "title": "Product Policy Manager, Technical Policy",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Key responsibilities Own the policy for your area: write the definitions, requirements, and evidence standards, and keep them current as…",
+      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
+    "posted_at": "2026-12-05T00:06:20Z"
+  },
+  {
+    "id": "gh-anthropic-5501536008",
+    "title": "Offensive Hardware Security Engineer, Platform Security",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "This role requires expertise in low-level systems security and the ability to audit the most security-critical platform elements.",
+      "Key responsibilities Audit secure boot chains from firmware through OS initialization for diverse hardware platforms (CPUs, BMCs, switches…",
+      "Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
+    "posted_at": "2026-12-04T23:59:45Z"
+  },
+  {
+    "id": "gh-pitchbookdata-4730402006",
+    "title": "AI Enablement Specialist",
+    "company": "PitchBook Data",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At PitchBook, a Morningstar company, we are always looking forward. We continue to innovate, evolve, and invest in ourselves to bring out the best in everyone.",
+    "requirements": [
+      "Working primarily with non-technical teams, this role teaches practical AI skills, helps employees build agents, prompts, and workflows…",
+      "Primary Job Responsibilities: Provide hands-on AI support to primarily non-technical employees using Copilot, Claude, and ChatGPT Help…",
+      "Limited corporate travel may be required to remote offices or other business meetings and events."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006",
+    "posted_at": "2026-12-04T23:43:53Z"
+  },
+  {
+    "id": "gh-pitchbookdata-4725336006",
+    "title": "Associate Analyst, GTM",
+    "company": "PitchBook Data",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At PitchBook, a Morningstar company, we are always looking forward. We continue to innovate, evolve, and invest in ourselves to bring out the best in everyone.",
+    "requirements": [
+      "The ideal candidate is a strong collaborator and self-starter who is comfortable asking clarifying questions, juggling competing…",
+      "Primary Job Responsibilities: Assist with lightweight ad hoc data pulls and formatting requests from Sales, Marketing, Customer Success…",
+      "Analysts Escalate ambiguous/unclear requests to senior analysts for clarification and assistance Maintain the Revenue Operations request…",
+      "Limited corporate travel may be required to remote offices or other business meetings and events."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4725336006",
+    "posted_at": "2026-12-04T23:36:16Z"
+  },
+  {
+    "id": "gh-axsometherapeutics-6277952004",
+    "title": "Specialty Account Manager, AUVELITY (Seattle, WA)",
+    "company": "Axsome Therapeutics",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Axsome Therapeutics is a biopharmaceutical company leading a new era in the treatment of central nervous system (CNS) conditions. We deliver scientific breakthroughs by identifying critical gaps in care and develop differentiated products with a focus on novel mechanisms of action that enable…",
+    "requirements": [
+      "This role is field-based and will require gaining access to customers in a clinic or hospital setting while also maximizing the ability to…",
+      "The SAM will provide account management support and exhibit business knowledge of the local landscape to assess key stakeholders plus…",
+      "Job Responsibilities and Duties include, but are not limited to, the following: Proficient in both virtual and live customer engagements…",
+      "Minimum of 3 years Healthcare Professional experience with relevant CNS experience will also meet the qualifications for this role 5 years…",
+      "Driving is an essential duty of this job; must have a valid driver’s license in good standing."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277952004",
+    "posted_at": "2026-12-04T23:32:51Z"
+  },
+  {
+    "id": "gh-axon-8038248003",
+    "title": "Senior Product Manager, TASER Fleet",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "For over 30 years we've made TASER energy weapons, transforming the policing landscape, but a TASER is more like an iPhone than a firearm…",
+      "Your impact You'll own the Evidence.com experience agencies use to register, update, and maintain a fleet of hundreds of thousands of TASER…",
+      "Instrument the fielded experience, choose the metrics that matter, and show progress against them.",
+      "What you bring 5+ years in a product management role.",
+      "Product experience tied to hardware."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8038248003",
+    "posted_at": "2026-12-04T22:31:27Z"
+  },
+  {
+    "id": "gh-axon-6672318003",
+    "title": "Staff Software Engineer, Justice & Corrections",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Using your experience building large-scale cloud services, you will collaborate with other Staff and Senior Engineers to shape and drive…",
+      "Your strong system design skills will aid you in taking a holistic approach to ensuring our products meet high standards including…",
+      "Reports to: Director of Engineering Lead by example, drive major projects from design to production Set a high bar on standards of…",
+      "Frontend experience with JavaScript, Typescript, React, Angular or similar technologies.",
+      "Experience working directly with end users or customers to understand their needs and user journey."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6672318003",
+    "posted_at": "2026-12-04T22:31:17Z"
+  },
+  {
+    "id": "ashby-baseten-d36c259a-84b0-4122-bba8-8a053d5e8184",
+    "title": "Workplace Manager - Bellevue",
+    "company": "Baseten",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASETEN Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer. By uniting applied AI research, flexible infrastructure, and seamless developer tooling, we enable companies operating at the…",
+    "requirements": [
+      "You'll report to the Workplace Experience Manager and partner with IT, People Ops, and our San Francisco Workplace team to solve problems…",
+      "We're growing quickly and recently raised our $3B Series G https://www.baseten.co/blog/announcing-our-series-g/, led by Sands Capital and…",
+      "Join us and help build the platform engineers turn to ship AI products."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/baseten/d36c259a-84b0-4122-bba8-8a053d5e8184",
+    "posted_at": "2026-12-04T22:31:03Z"
+  },
+  {
+    "id": "gh-doordashusa-8447177",
+    "title": "SMB Business Development Executive II - New Bets",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Contract",
+    "summary": "About the Team The SMB Business Development team is responsible for managing key partnership moments with our most strategic restaurant partners. Our team steps in at pivotal times—such as contract renewals, exclusivity negotiations, and high-impact strategic initiatives—to ensure long-term success…",
+    "requirements": [
+      "In addition, this role will require the ability to travel as needed for in-person collaboration through training, offsites, team-building…",
+      "You’re excited about this opportunity because you will… Own complex deals: Lead high-touch, consultative conversations with strategic…",
+      "We collaborate cross-functionally with Product, Strategic Finance, Selection, US Local Markets, and Legal to drive retention, exclusivity…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447177",
+    "posted_at": "2026-12-04T22:20:49Z"
+  },
+  {
+    "id": "gh-teague-4734162006",
+    "title": "Senior Manager, Finance",
+    "company": "Teague",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "WHO WE ARE: Teague is an independent design consultancy that combines technology expertise with a deep understanding of human behavior to design what’s next for companies in automotive, commercial aviation, smart cities and infrastructure, advanced mobility, technology, space, and defense. On any…",
+    "requirements": [
+      "You exercise sound judgment, take initiative and trust your ability to work through challenges without needing answers or decisions handed…",
+      "Experience in design, consulting, or other professional services environments are especially valuable.",
+      "You understand the balance between financial discipline and the flexibility required to support a creative, evolving business.",
+      "WHAT YOU BRING: 3-5+ years of people management experience, with a track record of coaching team members and growing them into larger roles.",
+      "8-10+ years of progressive finance and accounting experience, with increasing scope and responsibility."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/teague/jobs/4734162006",
+    "posted_at": "2026-12-04T22:20:20Z"
+  },
+  {
+    "id": "gh-braze-8448408",
+    "title": "Technical Architect",
+    "company": "Braze",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
+    "requirements": [
+      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
+      "Data-Driven Maximize customer adoption, retention, and time-to-value by ensuring the most effective and efficient technical implementation…",
+      "You're driven to continuously improve our processes and help build a stronger, more efficient business Exceptional technical depth with the…",
+      "Your exact offer may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and…",
+      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8448408",
+    "posted_at": "2026-12-04T22:19:36Z"
+  },
+  {
+    "id": "gh-nebius-5027834101",
+    "title": "Customer Marketing Content Creator Lead",
+    "company": "Nebius",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "You’re proficient in AI workloads, both training and inference, and you understand the AI ecosystem, including what matters to AI-native…",
+      "8+ years of progressive content leadership experience in a senior role at a B2B company, leading or building a creative, content or…",
+      "Hands-on experience filming, directing and editing, including true documentary or observational shooting, not only studio or talking-head…",
+      "Experience hiring, briefing and managing external agencies or freelance crews.",
+      "Bonus: Experience scaling a one-person creative function into a small team that works through agencies."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5027834101",
+    "posted_at": "2026-12-04T22:09:05Z"
+  },
+  {
+    "id": "gh-eositsolutions-8969950002",
+    "title": "Network Engineer Tier 2",
+    "company": "EOS",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "OUR COMPANY: EOS IT Solutions is a Global Technology and Logistics company, providing Collaboration and Business IT Support services to some of the world’s largest industry leaders, delivering forward-thinking solutions based on multi-domain architecture. Customer satisfaction and commitment to…",
+    "requirements": [
+      "The successful candidate will possess strong enterprise networking expertise, experience with large-scale infrastructure deployments, and…",
+      "Promote knowledge sharing and technical best practices across the engineering team.",
+      "ESSENTIAL CRITERIA: 4+ years of experience deploying and supporting enterprise networking environments.",
+      "Hands-on experience with enterprise networking platforms, including Cisco, Juniper, Arista, Aruba/HPE, and BlueCat solutions.",
+      "Strong understanding of: TCP/IP and IPv6 OSPF and BGP routing protocols VLANs and network segmentation Wireless networking technologies…"
+    ],
+    "apply_url": "https://eosits.com/company/careers/?gh_jid=8969950002",
+    "posted_at": "2026-12-04T22:05:48Z"
+  },
+  {
+    "id": "gh-extrahopnetworks-6266476004",
+    "title": "Sr. Manager, Engineering | Middleware",
+    "company": "ExtraHop",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes.",
+    "requirements": [
+      "Lead cross-functional initiatives serving as a key technical advisor, working closely with QA and Performance teams to ensure the product…",
+      "Provide mentorship, define clear career goals, and create opportunities for skill development and advancement.",
+      "Define clear career development paths, succession plans and create opportunities for skill development and advancement that align with both…",
+      "Required Qualifications Bachelor’s degree or equivalent experience in Computer Science, Engineering, or Information Technology 7+ years…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6266476004",
+    "posted_at": "2026-12-04T22:00:12Z"
+  },
+  {
+    "id": "gh-kallesgroup-8973237002",
+    "title": "Project Manager Consultant - Role Based Access Controls (RBAC)",
+    "company": "Kalles Group",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "ABOUT KALLES GROUP: Everyone deserves to be secure. Our mission at Kalles Group is to help secure the future for companies of all shapes and sizes.",
+    "requirements": [
+      "YOUR EXPERIENCE: Required Qualifications 7+ years of project management experience on IT, security, or technology programs, including at…",
+      "Direct experience managing an RBAC, role modeling, role mining, or access governance project.",
+      "Working knowledge of IAM concepts such as entitlements, provisioning, group memberships, and least privilege—enough to follow the analysts'…",
+      "Proven ability to drive results through busy teams that don't report to you, keeping stakeholders engaged without straining relationships.",
+      "Preferred Qualifications Experience in financial services or another regulated industry, such as banking, insurance, or healthcare."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kallesgroup/jobs/8973237002",
+    "posted_at": "2026-12-04T21:53:40Z"
+  },
+  {
+    "id": "gh-purestorage-8414918",
+    "title": "Senior Pre-Sales Systems Engineer, Commercial - Seattle",
+    "company": "Everpure",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI…",
+    "requirements": [
+      "WHAT YOU’LL DO: Develop an exhaustive understanding of what drives a customer’s business and what motivates their decision making Connect…",
+      "whitepaper, web presentations) that support overall alliance plans and objectives Stay current with the competition and ensure that…",
+      "Experience supporting the sales of enterprise storage, networking, systems, cloud, or software to enterprise accounts preferred Deep…",
+      "Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location.",
+      "We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8414918",
+    "posted_at": "2026-12-04T21:52:49Z"
+  },
+  {
+    "id": "gh-kallesgroup-8973115002",
+    "title": "Consultant - Security Awareness & GRC Analyst",
+    "company": "Kalles Group",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "ABOUT KALLES GROUP: Everyone deserves to be secure. Our mission at Kalles Group is to help secure the future for companies of all shapes and sizes.",
+    "requirements": [
+      "YOUR EXPERIENCE: Required Qualifications Working knowledge of information security, ideally with exposure to governance, risk, and…",
+      "Ability to explain technical security concepts clearly to audiences at every level of an organization.",
+      "Experience creating training content and interactive learning modules.",
+      "Hands-on experience running a phishing simulation platform (any platform).",
+      "Experience collecting security metrics and building dashboards."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kallesgroup/jobs/8973115002",
+    "posted_at": "2026-12-04T21:24:49Z"
+  },
+  {
+    "id": "gh-onemedical-8319973",
+    "title": "Primary Care Physician (14+) - Virtual (Washington Licensed)",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "What You'll Be Working On Conducting virtual visits across a broad spectrum of primary care needs including acute, chronic, preventive, and…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8319973?gh_jid=8319973",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-onemedical-8316409",
+    "title": "Primary Care Physician - All Ages - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8316409?gh_jid=8316409",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-onemedical-8241431",
+    "title": "Primary Care Physician - All Ages - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241431?gh_jid=8241431",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-onemedical-8241433",
+    "title": "Primary Care Physician, All Ages - Sign-On Bonus Available, 4 days in clinic, 1 day remote -Fremont",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241433?gh_jid=8241433",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-onemedical-8316546",
+    "title": "Primary Care Physician, All Ages - Sign-On Bonus Available, 4 days in clinic, 1 day remote -Fremont",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8316546?gh_jid=8316546",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-onemedical-8319169",
+    "title": "Primary Care Physician - Capitol Hill - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "Employment type : Full time What you'll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8319169?gh_jid=8319169",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-onemedical-8324707",
+    "title": "Primary Care Physician - Downtown Seattle - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "Employment type : Full time What you'll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8324707?gh_jid=8324707",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-onemedical-8324715",
+    "title": "Primary Care Physician - South Lake Union - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
+    "requirements": [
+      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
+      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
+      "Employment type : Full time What you'll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
+      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
+      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8324715?gh_jid=8324715",
+    "posted_at": "2026-12-04T21:23:57Z"
+  },
+  {
+    "id": "gh-extrahopnetworks-6103130004",
+    "title": "Senior Software Engineer | Middleware",
+    "company": "ExtraHop",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes.",
+    "requirements": [
+      "Living in the Seattle, WA area is preferred but not required.",
+      "Provide technical leadership to junior team members and leverage design and mentorship experience to help enable the team Act as a…",
+      "Address technical debt proactively, continually improving our codebase and technical stack Required Qualifications Bachelor’s degree in…",
+      "Effective communication and collaboration skills, with experience working in fast-paced, agile environments.",
+      "Preferred Qualifications Experience with Django, FastAPI or another Python web framework Experience with cloud services on AWS or Azure…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6103130004",
+    "posted_at": "2026-12-04T21:13:00Z"
+  },
+  {
+    "id": "ashby-baseten-3911c239-deab-42e3-b435-eb983ffa11b4",
+    "title": "Systems Engineer, Fleet Infrastructure",
+    "company": "Baseten",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASETEN Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer. By uniting applied AI research, flexible infrastructure, and seamless developer tooling, we enable companies operating at the…",
+    "requirements": [
+      "REQUIREMENTS - Experience administering and troubleshooting production Linux servers.",
+      "- Experience with hardware diagnostics and out-of-band management tools such as BMC, Redfish, or IPMI.",
+      "- Ability to automate operational workflows using Python, Bash, or similar tools.",
+      "- Experience driving vendor investigations, evaluating diagnoses, and verifying repairs."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4",
+    "posted_at": "2026-12-04T21:05:50Z"
+  },
+  {
+    "id": "ashby-baseten-96cde354-585d-4e6b-87c6-ba8ce86c7a8c",
+    "title": "Fleet Operations Engineer",
+    "company": "Baseten",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASETEN Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer. By uniting applied AI research, flexible infrastructure, and seamless developer tooling, we enable companies operating at the…",
+    "requirements": [
+      "Working across 100+ sites and 30+ providers, you’ll gain practical experience with GPU infrastructure while helping deliver reliable…",
+      "REQUIREMENTS - Working knowledge of the Linux command line, logs, processes, and services.",
+      "- Relevant experience through employment, internships, coursework, or personal projects.",
+      "GPU experience is welcome but not required."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/baseten/96cde354-585d-4e6b-87c6-ba8ce86c7a8c",
+    "posted_at": "2026-12-04T21:05:02Z"
+  },
+  {
+    "id": "gh-anthropic-5498210008",
+    "title": "Product Policy Manager, Access Programs",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Key Responsibilities Write and own the access policy for an assigned program: eligibility and tiering criteria, conditions of access…",
+      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498210008",
+    "posted_at": "2026-12-04T20:46:55Z"
+  },
+  {
+    "id": "gh-anthropic-5498228008",
+    "title": "Product Policy Manager, Product Risk",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Craft policy recommendations that strike a balance between enabling innovation and ensuring responsible AI deployment Stay current on…",
+      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498228008",
+    "posted_at": "2026-12-04T20:46:49Z"
+  },
+  {
+    "id": "gh-brex-8973058002",
+    "title": "Finance Manager, Commissions",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "We are seeking an individual who is passionate about our business, possesses strong analytical skills, and demonstrates strategic thinking…",
+      "The ideal candidate should thrive in tackling challenges and be adept at addressing complex problems with a high degree of organization and…",
+      "Requirements BA/BS degree, preferably in Business, Finance, or Accounting 4+ years of relevant finance, commissions, revenue operations, or…",
+      "Experience with implementing and/or maintaining a commissions tool Proven track record of leading a team in a distributed work environment…",
+      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8973058002?gh_jid=8973058002",
+    "posted_at": "2026-12-04T20:42:05Z"
+  },
+  {
+    "id": "gh-frontierdermatologyprovidercareers-5502950008",
+    "title": "Dermatologist - Shape the Future of Our Expanding Practice",
+    "company": "Frontier Dermatology Provider Careers",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization on Seattle's Eastside (Bothell/Woodinville, WA) . Location Seattle’s Eastside, including Bothell and Woodinville, offers a welcoming blend of suburban charm, natural…",
+    "requirements": [
+      "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization on…",
+      "Our in-house, CAP/CLIA-certified labs, and separate practice administration company ensure physicians can focus on what matters…",
+      "Explore historic downtown Bothell, enjoy Woodinville’s renowned wineries and tasting rooms, or discover the area's locally-owned…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/frontierdermatologyprovidercareers/jobs/5502950008",
+    "posted_at": "2026-12-04T20:23:31Z"
+  },
+  {
+    "id": "gh-frontierdermatologyprovidercareers-5502944008",
+    "title": "Dermatologist - Be a Founding Provider at Our New Location",
+    "company": "Frontier Dermatology Provider Careers",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization in our Seattle-Capitol Hill, WA location. Location Capitol Hill is one of Seattle’s most vibrant and eclectic neighborhoods, known for its lively atmosphere…",
+    "requirements": [
+      "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization in…",
+      "Our in-house, CAP/CLIA-certified labs, and separate practice administration company ensure physicians can focus on what matters…",
+      "The area is filled with locally-owned boutiques, independent coffee shops, popular restaurants, and lively nightlife."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/frontierdermatologyprovidercareers/jobs/5502944008",
+    "posted_at": "2026-12-04T20:19:44Z"
+  },
+  {
+    "id": "ashby-rowan-85e52a2d-66c7-4638-b4ef-d3b9ea823658",
+    "title": "Senior Director, Gas Strategy and Contracting",
+    "company": "Rowan",
+    "city": "Seattle, WA",
+    "job_type": "Contract",
+    "summary": "At Rowan Digital Infrastructure, we are transforming data center delivery for speed and scale. Our mission is to deliver best-in-class data center solutions to hyperscale customers who share our commitment to sustainability, and to do so with an unwavering focus on efficiency, quality, and…",
+    "requirements": [
+      "Our data center solutions are tailored to our customers’ needs and delivered by our exceptional end-to-end team.",
+      "Rowan is assembling a strategic portfolio of data center sites in Tier 1 markets across the United States at various stages of development…",
+      "Rowan is backed by Quinbrook, a leading investor in the energy transition, and Blackstone, the world’s largest alternative asset manager."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658",
+    "posted_at": "2026-12-04T20:19:05Z"
+  },
+  {
+    "id": "gh-brex-8972921002",
+    "title": "GTM Systems Lead",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "Responsibilities Own the architecture, multi-quarter roadmap, and operational health of your GTM systems domain Build and scale the systems…",
+      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…",
+      "Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8972921002?gh_jid=8972921002",
+    "posted_at": "2026-12-04T19:41:05Z"
+  },
+  {
+    "id": "gh-singlestore-7867732",
+    "title": "Sr./Principal Software Engineer",
+    "company": "SingleStore",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "SingleStore engineers build the real-time data platform powering some of the world’s most demanding applications. Our cloud-native architecture enables high-performance transactional and analytical workloads at scale, and our teams ship production code continuously throughout the year.",
+    "requirements": [
+      "Final leveling (Senior, Staff, or Principal) will be determined based on experience, scope of impact, and demonstrated technical leadership…",
+      "Your Experience 6+ years of experience developing and debugging system-level software in Golang or similar language Familiarity with…",
+      "Demonstrated ability to design and build highly reliable, high-performance system software.",
+      "Experience working in environments where performance, scalability, and reliability are critical.",
+      "Bachelor’s degree in Computer Science or equivalent practical experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/singlestore/jobs/7867732",
+    "posted_at": "2026-12-04T19:37:02Z"
+  },
+  {
+    "id": "gh-doordashusa-8259297",
+    "title": "Senior Associate, Merchant Strategy & Operations",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team On the Merchant Strategy & Operations team, our mission is to have best-in-class restaurant selection for Consumers and build products and services for our Merchants to grow their businesses profitably on DoorDash. We work on problems ranging from acquiring and onboarding new…",
+    "requirements": [
+      "We work on problems ranging from acquiring and onboarding new merchants to building a positive experience and solving pain points for…",
+      "We have two openings, each with a distinct focus Merchant Support: You will lead the support experience for our merchants, owning both the…",
+      "You'll be responsible for transforming support into a tech-first, scalable, and seamless experience that drives merchant satisfaction…",
+      "You're excited about this opportunity because you will… Strategize – Build the strategy for helping merchants succeed once they’re live on…",
+      "You’re gritty – You roll up your sleeves and do whatever it takes to make things successful You’re persuasive and a relationship-builder –…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8259297",
+    "posted_at": "2026-12-04T19:22:36Z"
+  },
+  {
+    "id": "gh-brex-8963006002",
+    "title": "Revenue Operations Senior Analyst",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "The ability to translate data into insights is critical as you will work closely with the Revenue Operations business partners, enablement…",
+      "Requirements 2+ years of experience in revenue operations, sales operations, business operations, sales finance, or similar; preferably at…",
+      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8963006002?gh_jid=8963006002",
+    "posted_at": "2026-12-04T19:17:36Z"
+  },
+  {
+    "id": "gh-doordashusa-8447752",
+    "title": "Manager, Strategic Sourcing - Marketing",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Marketing Sourcing team partners with Marketing to build and manage a high-performing supplier ecosystem across DoorDash, Wolt, and Deliveroo. We use smart sourcing, strong partnerships, and practical governance to deliver speed, quality, innovation, risk reduction, and…",
+    "requirements": [
+      "We’re excited about you because… You have 5+ years of strategic sourcing or category management experience across Marketing categories…",
+      "You have direct experience leading complex sourcing processes and negotiating commercial agreements for Media (Offline + Digital)…",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447752",
+    "posted_at": "2026-12-04T19:15:09Z"
+  },
+  {
+    "id": "gh-databricks-8948858002",
+    "title": "Named Hunter Account Executive",
+    "company": "Databricks",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "SLSQ128R251 As a Digital Native Account Executive at Databricks, you have a strong command of the SaaS sales process. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decision cycles.",
+    "requirements": [
+      "Sales experience within big data, Cloud, or SaaS sales Prior customer relationships with CIOs and important decision-makers Simply…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
+      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002",
+    "posted_at": "2026-12-04T19:07:25Z"
+  },
+  {
+    "id": "gh-parsebiosciences-8225742003",
+    "title": "Genomics Lab Technician (Single Cell Sequencing)",
+    "company": "Parse Biosciences",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "WHO WE ARE Parse Biosciences, a QIAGEN company, is a global life sciences company whose mission is to accelerate progress in human health and scientific research. Empowering researchers to perform single cell sequencing with unprecedented scale and ease, its pioneering approach has enabled…",
+    "requirements": [
+      "IN THIS POSITION, YOU WILL Maintain a safe, clean, and efficient work environment Receive, inspect, and log lab specimens, handling all…",
+      "in a relevant field with 3+ years of hands-on wet lab experience in industry or a technician role, or Associate’s degree with 5+ years of…",
+      "Experience using Lab Automation such as Hamilton platforms preferred Meticulous adherence to policies, procedures, and established…",
+      "Market Pay Range - Exact compensation offered will be determined based on the candidate’s education, experience, and skills."
+    ],
+    "apply_url": "https://boards.greenhouse.io/parsebiosciences/jobs/8225742003?gh_jid=8225742003",
+    "posted_at": "2026-12-04T19:02:05Z"
+  },
+  {
+    "id": "gh-monks-6240543004",
+    "title": "Content Strategist, Amazon & Marketplace",
+    "company": "Monks",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "About You The essentials: 3+ years of hands-on Amazon content and SEO work at an agency, brand or marketplace service provider.",
+      "Experience with Helium 10 (Cerebro, Scribbles, Frankenstein), Pacvue Commerce and Amazon Brand Analytics.",
+      "Experience with retail analytics platforms for rank and market share reporting is a plus.",
+      "Not a must, but a plus: AEO/GEO experience, A+ Content, Premium A+ and Brand Store experience; content work on Walmart or Target…"
+    ],
+    "apply_url": "https://www.monks.com/careers/6240543004/job?gh_jid=6240543004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "lever-sqaservices-24b1804f-ddb0-4521-a545-95c1305ff7f9",
+    "title": "Quality Inspector - Mechanical Level 2 (Aerospace)",
+    "company": "Sqaservices",
+    "city": "Seattle, WA",
+    "job_type": "Contract",
+    "summary": "For nearly 30 years, SQA Services has been a leading provider of managed supplier quality services, offering audits, assessments, remote surveillance, corrective actions, remediation, inspections, and engineering solutions to manufacturers across all industries. We deliver these services by…",
+    "requirements": [
+      "For nearly 30 years, SQA Services has been a leading provider of managed supplier quality services, offering audits, assessments, remote…",
+      "Our associates are expert quality assurance professionals with extensive experience and local expertise, enabling us to represent our…",
+      "We’re hiring for a Quality Mechanical Inspector position in Seattle, WA."
+    ],
+    "apply_url": "https://jobs.lever.co/sqaservices/24b1804f-ddb0-4521-a545-95c1305ff7f9",
+    "posted_at": "2026-12-04T18:44:46Z"
+  },
+  {
+    "id": "gh-anthropic-5497209008",
+    "title": "Manager, Customer Success",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "This role demands exceptional people leadership combined with deep product knowledge and customer success acumen to guide your team in…",
+      "Responsibilities: Directly manage and develop a team of 5-10 Customer Success Managers supporting strategic enterprise accounts across all…",
+      "Annual Salary: $320,000 — $350,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008",
+    "posted_at": "2026-12-04T18:20:40Z"
+  },
+  {
+    "id": "gh-databricks-8461163002",
+    "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
+    "company": "Databricks",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "CSQ127R318 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform.",
+    "requirements": [
+      "What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in…",
+      "Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
+    "posted_at": "2026-12-04T18:16:23Z"
+  },
+  {
+    "id": "gh-brex-8536526002",
+    "title": "Solutions Consultant",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "Requirements 3 - 6+ years of experience in Solutions Consulting, Sales Engineering, or similar customer-facing roles in SaaS Strong…",
+      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…",
+      "Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8536526002?gh_jid=8536526002",
+    "posted_at": "2026-12-04T17:55:47Z"
+  },
+  {
+    "id": "gh-brex-8968805002",
+    "title": "Solutions Consultant, Banking",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "You'll partner with Account Executives to shape customer evaluations, demonstrate value, and provide specialized Banking guidance…",
+      "What we're looking for Experience in Solutions Consulting, Sales Engineering, consultative sales, or a similar customer-facing role Strong…",
+      "We'll support the development of specialized Banking expertise and required licensing.",
+      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+    "posted_at": "2026-12-04T17:55:27Z"
+  },
+  {
+    "id": "gh-kyocare-2706991",
+    "title": "Licensed Assistant Behavior Analyst (LABA) / Program Supervisor",
+    "company": "Kyo",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Kyo is a leading provider of Applied Behavior Analysis (ABA), an evidence-based therapy for individuals with autism. Kyo serves thousands of children and teens across 11 states.",
+    "requirements": [
+      "Train, mentor, and coach Behavior Therapists and caregivers through observation, feedback, and modeling to maintain treatment integrity and…",
+      "A Gateway to Much More: Acquire skills that open doors across healthcare and beyond.",
+      "JOB REQUIREMENTS Education: Bachelor’s degree (BA/BS required).",
+      "Must hold a LABA certification.",
+      "Enrollment in a BACB-verified course sequence and 12+ semester units in ABA with one year of ABA experience OR Two years of experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kyocare/jobs/2706991",
+    "posted_at": "2026-12-04T17:54:11Z"
+  },
+  {
+    "id": "ashby-hadrian-automation-2a92e015-66b8-4f1a-b20f-06cd598651c5",
+    "title": "Security Engineer, Full Stack",
+    "company": "Hadrian Automation",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "HADRIAN - MANUFACTURING THE FUTURE Hadrian is building autonomous factories to reindustrialize America. By combining AI, advanced software, robotics, and full-stack manufacturing, we help aerospace and defense companies build rockets, satellites, aircraft, ships, and other mission-critical systems…",
+    "requirements": [
+      "Following our $1.37B Series D at a $7.87B valuation, Hadrian is rapidly expanding our manufacturing footprint, launching new capabilities…",
+      "Backed by leading investors including JPMorgan Chase, Valor Equity Partners, Andreessen Horowitz, Founders Fund, 137 Ventures, Lux Capital…",
+      "Rowe Price, and Morgan Stanley, we’re building the future of American manufacturing—and looking for exceptional people to help make it…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/hadrian-automation/2a92e015-66b8-4f1a-b20f-06cd598651c5",
+    "posted_at": "2026-12-04T17:53:58Z"
+  },
+  {
+    "id": "gh-kyocare-2790144",
+    "title": "Licensed Assistant Behavior Analyst (LABA) / Program Supervisor",
+    "company": "Kyo",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Kyo is a leading provider of Applied Behavior Analysis (ABA), an evidence-based therapy for individuals with autism. Kyo serves thousands of children and teens across 11 states.",
+    "requirements": [
+      "Train, mentor, and coach Behavior Therapists and caregivers through observation, feedback, and modeling to maintain treatment integrity and…",
+      "A Gateway to Much More: Acquire skills that open doors across healthcare and beyond.",
+      "JOB REQUIREMENTS Education: Bachelor’s degree (BA/BS required).",
+      "Willingness to obtain/maintain RBT certification or applicable state ABA license.",
+      "Enrollment in a BACB-verified course sequence and 12+ semester units in ABA with one year of ABA experience OR Two years of experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kyocare/jobs/2790144",
+    "posted_at": "2026-12-04T17:53:27Z"
+  },
+  {
+    "id": "gh-axon-7761541003",
+    "title": "Senior Computer Vision and Machine Learning Research Scientist",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "What You Bring PhD and 3+ years experience in Computer Science or a related field with a focus on computer vision, machine learning…",
+      "Experience driving the ML development lifecycle and leveraging state-of-the-art research to deliver high quality models at scale.",
+      "Excellent problem-solving skills, analytical thinking, and the ability to work independently as well as collaboratively in a team…",
+      "Proficiency in Python and frameworks such as PyTorch, TensorFlow or Keras."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7761541003",
+    "posted_at": "2026-12-04T17:45:06Z"
+  },
+  {
+    "id": "gh-axon-7976602003",
+    "title": "AI Research Scientist II",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "What You Bring PhD (or equivalent research experience) plus at least 1 year industry experience in Computer Science or a related field with…",
+      "Experience owning and driving the ML development lifecycle from problem definition and data strategy through model development, evaluation…",
+      "Strong computer vision fundamentals such as image processing, feature extractions, object detection, semantic segmentation, ability to…",
+      "Strong data-centric ML experience, including dataset curation, labeling strategies, metric design, and analysis of long-tail and edge cases."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7976602003",
+    "posted_at": "2026-12-04T17:43:05Z"
+  },
+  {
+    "id": "gh-northmarq-5140954008",
+    "title": "2027 Internship Pipeline",
+    "company": "Northmarq",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "**This is not an actual open position(s), please submit your application to join our talent pipeline for Summer 2027 Internships!** At Northmarq, you can be part of something special. Northmarq is a unique capital markets resource for commercial real estate investors, providing our clients access…",
+    "requirements": [
+      "Gain meaningful experience, learn from senior leaders, receive personalized training, and explore future career possibilities.",
+      "Investment Sales Internships: **This is not an actual open position(s), please submit your application to join our talent pipeline for…",
+      "Production Debt/Equity Internships: **This is not an actual open position(s), please submit your application to join our talent pipeline…",
+      "We have an expansive network of investor relationships and market knowledge to structure the right capital stack for our client’s…",
+      "Summer Rotational Internship Experience (available only in Dallas): During this 8-week rotational program, you'll work alongside our team…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
+    "posted_at": "2026-12-04T17:38:21Z"
+  },
+  {
+    "id": "gh-hackerrank-8393739",
+    "title": "Account Executive - Enterprise - West",
+    "company": "HackerRank Careers",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next.",
+    "requirements": [
+      "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not…",
+      "We give companies better ways to identify and invest in next-generation skills.",
+      "Candidates based in the San Francisco Bay Area are required to follow a hybrid schedule",
+      "What you’ll do Drive outbound motion - identify, target, and engage with customers that need HackerRank’s Developer Skills Platform…",
+      "Product & Market Knowledge - Maintain full functional and process knowledge of HackerRank products and services, market awareness, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8393739",
+    "posted_at": "2026-12-04T17:32:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4224655009",
+    "title": "Business Strategist",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Responsibilities Build the financial and analytical models that underpin portfolio strategy, release planning, and investment…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4224655009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
     "id": "gh-samsara-8435457",
     "title": "Implementation Consultant",
     "company": "Samsara",
@@ -2317,1014 +3293,5 @@
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8971235002?gh_jid=8971235002",
     "posted_at": "2026-12-03T19:36:12Z"
-  },
-  {
-    "id": "gh-anthropic-5457716008",
-    "title": "Staff Software Engineer, Finance Engineering",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Responsibilities Design and build the front door into finance and its governed contracts: APIs for apps and agents, an event bus for…",
-      "Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5457716008",
-    "posted_at": "2026-12-03T19:32:31Z"
-  },
-  {
-    "id": "gh-waymo-8047200",
-    "title": "External Operations Audit- Remediation Program Manager",
-    "company": "Waymo",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
-    "requirements": [
-      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
-      "Provide regular updates to leadership about partner remediation performance You have: Bachelor's degree in Business Administration, Safety…",
-      "Benefits for this role include: Health, dental, vision, life, disability insurance Retirement Benefits: 401(k) with company match Paid Time…",
-      "Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and…"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8047200",
-    "posted_at": "2026-12-03T19:31:41Z"
-  },
-  {
-    "id": "gh-axon-8037931003",
-    "title": "Corporate Recruiter",
-    "company": "Axon",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "Create a positive candidate experience; reinforce exceptional standards and provide timely feedback and follow up status for both…",
-      "What You Bring Bachelor's degree; equivalent years of demonstrated experience will also be considered Minimum of 5 years of experience as a…",
-      "Superb customer service focus, attention to detail and organization skills Benefits that Benefit You Competitive salary and 401k with…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8037931003",
-    "posted_at": "2026-12-03T19:28:47Z"
-  },
-  {
-    "id": "gh-traegergrills-8435488",
-    "title": "Retail Sales Specialist",
-    "company": "Traeger Grills",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Welcome to the Traegerhood: Our business is BBQ, and business tastes good. Traeger invented the wood pellet grill over 30 years ago, and we’ve been revolutionizing outdoor cooking ever since.",
-    "requirements": [
-      "Traeger invented the wood pellet grill over 30 years ago, and we’ve been revolutionizing outdoor cooking ever since.",
-      "From our headquarters in Salt Lake City and beyond, we work tirelessly to provide a world-class experience to our customers, retailers, and…",
-      "How You'll Make an Impact Your time will be split across four core activities: Merchandising, Fixtures & POP (35%) — Ensure Traeger…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/traegergrills/jobs/8435488",
-    "posted_at": "2026-12-03T19:19:54Z"
-  },
-  {
-    "id": "gh-scaleai-4760481005",
-    "title": "NeurIPS 2026 - Job Application",
-    "company": "Scale AI",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "This posting is for candidates who attended NeurIPS '26 and met with a member of our team. It was great meeting you at NeurIPS 2026!",
-    "requirements": [
-      "For 9 years, Scale has been the leading AI data foundry, helping fuel the most exciting advancements in AI, including: generative AI…",
-      "The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive…",
-      "Whether we chatted at our booth, during a poster session, or one of the workshops – we’re thrilled to connect with people who are…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4760481005",
-    "posted_at": "2026-12-03T19:09:12Z"
-  },
-  {
-    "id": "gh-doordashusa-8443194",
-    "title": "Senior Counsel, Employment",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Team DoorDash’s Legal team has built a strong reputation within the company for our highly collaborative and supportive approach to counseling, always with a bias for action. We are a diverse group of lawyers and legal professionals with a shared passion for providing creative…",
-    "requirements": [
-      "and are licensed to practice law in at least one US state (bar admission required).",
-      "You have 8+ years of labor and employment experience at a leading law firm and/or in-house legal department, with significant experience…",
-      "You have deep, practical knowledge of wage and hour law, including state-specific rules in jurisdictions such as California, New York…",
-      "You use your critical thinking skills to support your partners even beyond your legal expertise.",
-      "You’re clear about both what is required and what is recommended."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8443194",
-    "posted_at": "2026-12-03T19:04:33Z"
-  },
-  {
-    "id": "gh-mcghealth-8853790002",
-    "title": "Principal Machine Learning Architect",
-    "company": "MCG Health",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "At MCG, we lead the healthcare community to deliver patient-focused care. We have a mission-driven team of talented physicians and technical experts developing our evidence-based content and innovating our products to accelerate improvements in healthcare.",
-    "requirements": [
-      "Plus, you'll enjoy world-class benefits and the security, stability, and resources of our parent company, Hearst, with over 100 years of…",
-      "The data science team at MCG combines AI with expert knowledge from our editors and guidelines to increase the efficiency and accuracy of…",
-      "We have years of experience applying NLP to the clinical domain and are expanding the boundary of what can be done with agentic workflows…",
-      "Our Tech Stack Python, Go, C# Azure, AWS What We’re Looking For At least 10+ years of experience in a ML Engineer role or a related field.",
-      "Demonstrated experience designing and shipping large-scale AI solutions with a focus on reliability and scalability."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/mcghealth/jobs/8853790002",
-    "posted_at": "2026-12-03T18:51:45Z"
-  },
-  {
-    "id": "gh-mcghealth-8883936002",
-    "title": "Associate Vice President, Marketing Strategy & Growth",
-    "company": "MCG Health",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "At MCG, we lead the healthcare community to deliver patient-focused care. We have a mission-driven team of talented physicians and technical experts developing our evidence-based content and innovating our products to accelerate improvements in healthcare.",
-    "requirements": [
-      "Plus, you'll enjoy world-class benefits and the security, stability, and resources of our parent company, Hearst, with over 100 years of…",
-      "• Establish enterprise brand governance, ensuring consistency of messaging, customer experience, visual identity, and market presence…",
-      "What We're Looking For: • Bachelor's degree in Marketing, Business Administration, Communications, or a related field, or equivalent…",
-      "• At least 15 years of progressive experience leading enterprise marketing organizations with responsibility for marketing strategy, demand…",
-      "• Demonstrated experience leading leaders across multiple marketing disciplines, including strategy, demand generation, digital marketing…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/mcghealth/jobs/8883936002",
-    "posted_at": "2026-12-03T18:51:32Z"
-  },
-  {
-    "id": "gh-andurilindustries-5271826007",
-    "title": "2027 Business Operations Intern - Connected Warfare",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing a bachelor’s or master’s degree in Business Operations, Business Analytics, or a related field.",
-      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5271811007",
-    "title": "2027 Early Career Business Operations Analyst",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing or have recently completed a bachelor’s or master’s degree in Business Operations, Business…",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program.",
-      "PREFERRED QUALIFICATIONS Experience with Business Analytics and Data Visualization: Ability to structure ambiguous operational problems…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007?gh_jid=5271811007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5136925007",
-    "title": "2027 Early Career Electrical Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Troubleshoot issues that span the electrical and software boundaries, with solid skills using both lab equipment (Oscilloscopes, DMM, etc.)…",
-      "Concurrently manage involvement in multiple projects at various stages REQUIRED QUALIFICATIONS Must be pursuing or have recently completed…",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5136970007",
-    "title": "2027 Early Career Manufacturing Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Write documentation required for successfully manufacturing their hardware at scale, such as work instructions, quality plans, inspection…",
-      "Contribute to end-customer hardware mechanical or electrical design, including interconnects, board fabrication and inspection, etc…",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5136970007?gh_jid=5136970007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5136984007",
-    "title": "2027 Early Career Mechanical Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing or have recently completed a bachelor’s or master’s degree in Mechanical Engineering, Computer…",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program.",
-      "PREFERRED QUALIFICATIONS Demonstrated hands-on fabrication or laboratory skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5162263007",
-    "title": "2027 Early Career Software Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing or have recently completed a bachelor’s or master’s degree in Computer Science, Computer/Software…",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program.",
-      "Proficiency in a variety of programming languages such as C++, Go, Rust, Java, and Python."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5262340007",
-    "title": "2027 Early Career Systems Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU’LL DO Assist the systems engineer team in building out new products to satisfy customer requirements in new and challenging…",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program.",
-      "PREFERRED QUALIFICATIONS Strong technical communication skills, providing the ability to deliver critical technical briefings and…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5268883007",
-    "title": "2027 Early Career Technical Program Manager",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing or have recently completed a bachelor’s or master’s degree in Electrical Engineering, Computer…",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program.",
-      "PREFERRED QUALIFICATIONS Exposure to the deployment and integration of sophisticated hardware and software systems Experience with building…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5268883007?gh_jid=5268883007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5148101007",
-    "title": "2027 Electrical Engineer Intern",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Troubleshoot issues that span the electrical and software boundaries, with solid skills using both lab equipment (Oscilloscopes, DMM, etc.)…",
-      "Concurrently manage involvement in multiple projects at various stages REQUIRED QUALIFICATIONS Must be pursuing a bachelor’s or master’s…",
-      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
-      "Person due to required access to U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5153218007",
-    "title": "2027 Manufacturing Engineer Intern",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU’LL DO Receive problem statements guidelines, requirements, and reporting milestones Independently perform trade studies, designs…",
-      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5153187007",
-    "title": "2027 Mechanical Engineer Intern",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing a bachelor’s or master’s degree in Mechanical Engineering, Mathematics, Physics, or any related…",
-      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5148079007",
-    "title": "2027 Software Engineer Intern",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing a bachelor’s or master’s degree in Computer Science, Computer/Software Engineering, Mathematics…",
-      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5257690007",
-    "title": "2027 Systems Engineer Intern",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU’LL DO Assist the systems engineer team in building out new products to satisfy customer requirements in new and challenging…",
-      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5268864007",
-    "title": "2027 Technical Program Manager Intern",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Must be pursuing a bachelor’s or master’s degree in Electrical Engineering, Computer Science, Aerospace…",
-      "Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.",
-      "Person due to required access to U.S.",
-      "clearance eligibility may be required depending on program."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5268864007?gh_jid=5268864007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5213194007",
-    "title": "Business Operations Analyst, Connected Warfare",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS 2–5 years of professional experience in Business Operations, Business Analytics, Strategy & Operations, Management…",
-      "Enterprise Data Tooling: Hands-on experience querying and working within modern data and analytics platforms (e.g., Salesforce, Oracle…",
-      "Communication & Stakeholder Management: Exceptional written and verbal communication skills, with the ability to distill sophisticated…",
-      "Security & Compliance: Must be a U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5213194007?gh_jid=5213194007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5256522007",
-    "title": "CAD Administrator",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Your expertise will directly contribute to our ability to design, iterate, and deliver cutting-edge defense solutions at speed and scale.",
-      "Create, organize, and maintain user-facing self-service documentation and internal IT knowledge base articles.",
-      "Required Qualifications Education: Associate degree or Bachelor’s degree in Information Technology, Computer Science, Engineering…",
-      "Experience: 2–4 years of experience in an IT helpdesk/technical support role."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5256522007?gh_jid=5256522007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5248044007",
-    "title": "Chief Engineer, Air Defense, Middle East Programs",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Direct commercial sales and foreign military sales create engineering requirements beyond those of domestic programs, including…",
-      "REQUIRED QUALIFICATIONS Engineering, science, or other technical degree, or equivalent practical experience 10+ years of systems or…",
-      "Secret security clearance PREFERRED QUALIFICATIONS Prior experience delivering to Middle East defense customers, with foreign military or…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5248044007?gh_jid=5248044007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5158222007",
-    "title": "Chief Engineer, Autonomous Flight",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Required Qualifications: Proven track record directing technical architecture and guiding individual contributors as a lead engineer…",
-      "Strong hardware/software integration skills, including robotics software architectures and tactical mission systems.",
-      "Experience with autonomous systems, mission-critical Department of Defense systems, or tactical edge technologies.",
-      "Travel: Ability to travel up to 25% to customer sites and field testing locations."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5158222007?gh_jid=5158222007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5284445007",
-    "title": "Chief Engineer, USMC, Air Defense",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Engineering, science, or other technical degree, or equivalent practical experience 10+ years of systems or…",
-      "defense customer Ability to carry technical authority across teams that don't report to you, and to brief senior technical leadership and…",
-      "Secret security clearance PREFERRED QUALIFICATIONS Experience delivering counter-UAS, ground-based air defense, or force protection…",
-      "Marine Corps Experience running recovery at a fielded site under time pressure, working from real hardware and real data Experience…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5284445007?gh_jid=5284445007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5287580007",
-    "title": "Contracts Manager",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Contract",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Requires active clearance and experience with Other Transaction Agreements (OTAs).",
-      "Requires a Top Secret clearance and experience with Special Access Programs (SAP).",
-      "The ideal candidate will combine deep knowledge of commercial and defense contracting with strong negotiation skills and a passion for…",
-      "REQUIRED QUALIFICATIONS Bachelor’s Degree in business administration, government, or a related field."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5287580007?gh_jid=5287580007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5260092007",
-    "title": "Division Talent, Planning & Strategy",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "This role may be filled at the IC4 (Senior) or IC5 (Staff) level, depending on the selected candidate's experience, skills, and…",
-      "Final level, title, and compensation will be determined based on the candidate's demonstrated experience and the specific needs of the…",
-      "Partner With Planning & Analytics for Your Division: Be the divisional counterpart on recruiting and delivery analytics (funnel velocity…",
-      "Required Qualifications 6+ years of professional experience with a foundation in talent acquisition (minimum 3 years as a practicing…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5260092007?gh_jid=5260092007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5277421007",
-    "title": "Emerging Talent Recruiter",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS : 5+ years of experience in talent acquisition, preferably in university recruiting and tech.",
-      "Strong cross-functional collaboration skills and a track record of influencing organizational best practices.",
-      "Ability to travel to execute university recruiting trips and events as needed PREFERRED QUALIFICATIONS: Experience in startups, tech, and…",
-      "Ability to work independently with little supervision."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5277421007?gh_jid=5277421007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-4263030007",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Drive software solutions end-to-end, partnering closely with end-users to translate complex needs into features while balancing user…",
-      "REQUIRED QUALIFICATIONS Currently possesses and is able to maintain an active U.S.",
-      "Secret Clearance Strong engineering background from industry or school, ideally in areas/fields such as Computer Science, Software…",
-      "Experience building software solutions involving significant amounts of data processing and analysis Ability to quickly understand and…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5159698007",
-    "title": "GNC Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS Bachelor’s degree in Robotics, Aerospace Engineering, Electrical Engineering, Computer Science, Physics, or a…",
-      "8+ years of professional experience in GNC, localization, or advanced state estimation roles, preferably in demanding real-world…",
-      "Proficiency in C++ (preferred) and/or Python for algorithm development and real-time embedded systems implementation.",
-      "Extensive experience with vision-based navigation (VBN) techniques (e.g., VIO, VSLAM, feature tracking, optical flow) or robust map…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5159698007?gh_jid=5159698007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5199325007",
-    "title": "International Deployment Manager, Middle East",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Mission expertise : Develop a deep knowledge of your customer’s mission requirements, including the nature of the threats they face…",
-      "REQUIRED QUALIFICATIONS Advanced STEM degree or 4+ years of technical work experience, preferably in the defense, national security, or…",
-      "PREFERRED QUALIFICATIONS Prior experience working in the Middle East with foreign military or civilian partners Arabic speaking a plus US…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5199325007?gh_jid=5199325007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-4672911007",
-    "title": "Mission Software Engineer, Vehicle Software, Frontend",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU'LL DO Design, build, and deploy a real-time, map-based interface for displaying and interacting with sensor data and commanding…",
-      "Partner with end-users to turn needs into features while balancing user experience with engineering constraints Travel up to 15% of time to…",
-      "Top Secret security clearance Degree in Computer Science, Operations Research, Electrical Engineering, related technical degree, or…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4672911007?gh_jid=4672911007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5134069007",
-    "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS 5+ years of experience in full-stack software engineering or systems integration.",
-      "Strong proficiency in frontend development (e.g., React, Angular, or Vue.js) and backend development (e.g., Python, Go, Node.js, or similar…",
-      "Experience with systems engineering, including networking, security, and edge/cloud system integrations.",
-      "Hands-on experience with at least one cloud platform (e.g., AWS, Azure, or GCP), ideally focused on secure or classified environments."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5134069007?gh_jid=5134069007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5256511007",
-    "title": "NX Developer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "The antiquated IT concept of “system availability” is abhorrent to the ideal candidate, they care about if the business actually got value…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5256511007?gh_jid=5256511007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5286782007",
-    "title": "Operations Manager, Internal Mobility",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU’LL DO Mobility Operations & Process Infrastructure Own the end-to-end processing of internal moves, from eligibility verification…",
-      "Systems, Tooling & Automation Own systems infrastructure across Greenhouse, Foundry/Jira, and internal systems so they are operationally…",
-      "Analytics & Reporting Build and maintain the mobility analytics stack: internal hire rates by division, time-to-fill for internal…",
-      "REQUIRED QUALIFICATIONS 5+ years of experience in People Operations, HR Operations, Talent Operations, or a related function, ideally in a…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5286782007?gh_jid=5286782007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5142847007",
-    "title": "Program Manager - SkillBridge",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "If qualified for the role, you will interview with a team that best matches your background/experience and location preference.",
-      "ABOUT THE JOB Lead cross-functional efforts, building project roadmaps, getting alignment from different parties, and working through…",
-      "A sincere commitment to a positive, inclusive, and collaborative culture Ability to build relationships and collaborate with internal and…",
-      "Ability to relocate as needed Eligible for DoW SkillBridge Program PREFERRED QUALIFICATIONS A track record of proactively identifying…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5142847007?gh_jid=5142847007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5203460007",
-    "title": "Recruiting Coordinator (Contractor)",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Contract",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Excellent candidate experience will be your goal, and you'll be our invaluable partner in helping guide candidates through Anduril's…",
-      "You possess excellent communication skills.",
-      "WHAT YOU’LL DO Manage all logistics related to interview scheduling from receipt of scheduling request to conclusion of interview process…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5203460007?gh_jid=5203460007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5298878007",
-    "title": "Senior Corporate Recruiter",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "You will partner directly with senior business leaders, and your ability to translate their needs into a defensible search strategy is what…",
-      "You will operate within our matrixed model, aligned to a Functional Lead who sets your day-to-day priorities and provides the business…",
-      "WHAT YOU'LL DO End-to-End Hiring Execution Own the full recruiting lifecycle for senior corporate roles across one or more SG&A functions…",
-      "REQUIRED QUALIFICATIONS 5-8+ years of full-cycle recruiting experience in a fast-paced, high-growth environment."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5298878007?gh_jid=5298878007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "lever-magnetforensics-45690530-9a03-4bcf-8b3e-ad9a5372d3f6",
-    "title": "Enterprise Account Executive",
-    "company": "Magnetforensics",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Who We Are; What We Do; Where We’re Going Magnet Forensics is a global leader in the development of digital investigative software that acquires, analyzes, and shares evidence from computers, smartphones, tablets, and IoT-related devices. We are continually innovating so our customers can deploy…",
-    "requirements": [
-      "Serving thousands of customers globally, our solutions are playing a crucial role in modernizing digital investigations, helping…",
-      "With employees based around the world, Magnet Forensics has been expanding our global presence.",
-      "As a part of Magnet Forensics, you can expect to make a difference in the world, no matter what role you play."
-    ],
-    "apply_url": "https://jobs.lever.co/magnetforensics/45690530-9a03-4bcf-8b3e-ad9a5372d3f6",
-    "posted_at": "2026-12-03T14:06:06Z"
-  },
-  {
-    "id": "gh-onemedical-8250203",
-    "title": "Early Career - Family Medicine Physician - 4 days in clinic, 1 day remote",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8250203?gh_jid=8250203",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8250187",
-    "title": "Early Career - Primary Care Physician - 4 days in clinic, 1 day remote",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8250187?gh_jid=8250187",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8240175",
-    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full-time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "The salary range for this role is $146,100 to $174,700 Final determination of starting pay may vary based on factors such as practice…",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8240175?gh_jid=8240175",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8312584",
-    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full-time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "The salary range for this role is $146,100 to $174,700 Final determination of starting pay may vary based on factors such as practice…",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8312584?gh_jid=8312584",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8240655",
-    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Fremont",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full-time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8240655?gh_jid=8240655",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8314139",
-    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Fremont",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full-time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8314139?gh_jid=8314139",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8319880",
-    "title": "Nurse Practitioner or Physician Assistant - Capitol Hill - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8319880?gh_jid=8319880",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8324757",
-    "title": "Nurse Practitioner or Physician Assistant - Downtown Seattle - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8324757?gh_jid=8324757",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241457",
-    "title": "Per Diem Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Ballard",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week Location: Seeing patients in Ballard…",
-      "Currently licensed or ability to obtain licensure in the state of Washington.",
-      "The ability to build successful relationships with team members and communicate effectively both 1-on-1 and in groups."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241457?gh_jid=8241457",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241462",
-    "title": "Per Diem Family Physician - Ballard",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week What you'll be working on: Seeing…",
-      "If not yet Board Certified, must presently be a Board Eligible Family Medicine or Internal Medicine/Pediatrics Resident, or have completed…",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241462?gh_jid=8241462",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241474",
-    "title": "Per Diem Nurse Practitioner or Physician Assistant - Capitol Hill",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week Location: Seeing patients in Capitol…",
-      "Currently licensed or ability to obtain licensure in the state of Washington.",
-      "The ability to build successful relationships with team members and communicate effectively both 1-on-1 and in groups."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241474?gh_jid=8241474",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241478",
-    "title": "Per Diem Nurse Practitioner or Physician Assistant - Downtown Seattle",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week Location: Seeing patients in…",
-      "Currently licensed or ability to obtain licensure in the state of Washington.",
-      "The ability to build successful relationships with team members and communicate effectively both 1-on-1 and in groups."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241478?gh_jid=8241478",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241479",
-    "title": "Per Diem Nurse Practitioner or Physician Assistant - South Lake Union",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week Location: Seeing patients in South…",
-      "Currently licensed or ability to obtain licensure in the state of Washington.",
-      "The ability to build successful relationships with team members and communicate effectively both 1-on-1 and in groups."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241479?gh_jid=8241479",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241491",
-    "title": "Per Diem Physician - Capitol Hill",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week Location: Seeing patients in Capitol…",
-      "Currently licensed or ability to obtain licensure in the state of Washington.",
-      "The ability to build successful relationships with team members and communicate effectively both 1-on-1 and in groups."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241491?gh_jid=8241491",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241494",
-    "title": "Per Diem Physician - Downtown Seattle",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week Location: Seeing patients in…",
-      "Currently licensed or ability to obtain licensure in the state of Washington.",
-      "The ability to build successful relationships with team members and communicate effectively both 1-on-1 and in groups."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241494?gh_jid=8241494",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8241496",
-    "title": "Per Diem Physician - South Lake Union",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week Location: Seeing patients in South…",
-      "Currently licensed or ability to obtain licensure in the state of Washington.",
-      "The ability to build successful relationships with team members and communicate effectively both 1-on-1 and in groups."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8241496?gh_jid=8241496",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8312067",
-    "title": "Per Diem Primary Care Physician (Adult Only) - Capitol Hill",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: “Casual Employee” (per diem, hourly clinician role) 16-24 patient care hours per week What you'll be working on: Seeing…",
-      "If not yet Board Certified, must presently be a Board Eligible Family Medicine or Internal Medicine/Pediatrics Resident, or have completed…",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8312067?gh_jid=8312067",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8430529",
-    "title": "Phlebotomist (Ballard)",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "The Opportunity As a One Medical Phlebotomist (internally knowns as a Lab Services Specialist), you’ll provide an exceptional experience…",
-      "You’ll utilize the highest quality standards to perform specimen collections and processing, while providing a personalized and calming…",
-      "You are a strong team player and use your innovative problem solving skills to tackle various tasks and challenges."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8430529?gh_jid=8430529",
-    "posted_at": "2026-12-03T12:44:01Z"
-  },
-  {
-    "id": "gh-onemedical-8393684",
-    "title": "Phlebotomist (Capitol Hill)",
-    "company": "One Medical",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "The Opportunity As a One Medical Phlebotomist (internally knowns as a Lab Services Specialist), you’ll provide an exceptional experience…",
-      "You’ll utilize the highest quality standards to perform specimen collections and processing, while providing a personalized and calming…",
-      "You are a strong team player and use your innovative problem solving skills to tackle various tasks and challenges."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8393684?gh_jid=8393684",
-    "posted_at": "2026-12-03T12:44:01Z"
   }
 ]

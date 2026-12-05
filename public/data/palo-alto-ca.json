@@ -1,5 +1,697 @@
 [
   {
+    "id": "gh-tripactions-8404651",
+    "title": "People Analyst",
+    "company": "Navan",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Help transform how Navan uses people data to make business decisions. You’ll strengthen our dashboards, reporting, and data foundation, and explore how AI can make trusted workforce insights easier to access and act on.",
+    "requirements": [
+      "You’ll connect the numbers to the processes behind them, own work that leaders use, and partner with Data Engineering to grow your…",
+      "Partner with your manager to configure people systems, resolve day-to-day issues, and improve workflows for reliable data and a better user…",
+      "What We’re Looking For: 2+ years of experience in People, workforce, recruiting, or related analytics, with strong SQL and clear…",
+      "Experience building dashboards in BI tools, ideally ThoughtSpot, and Workday reports with filters and calculated fields.",
+      "Nice to have: Python, dbt, experience applying AI to analytics, or experience configuring people systems such as Greenhouse."
+    ],
+    "apply_url": "https://navan.com/careers/openings?gh_jid=8404651",
+    "posted_at": "2026-12-05T01:07:49Z"
+  },
+  {
+    "id": "ashby-parallel-b73a7d23-9901-4c28-aefc-67bca23e88e1",
+    "title": "GTM Data Engineer",
+    "company": "Parallel",
+    "city": "Palo Alto, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT US Parallel is a web infrastructure company. Our products are used by leading businesses in sales, marketing, insurance, and coding to build best-in-class AI agents with flexible and powerful programmatic access to the web.",
+    "requirements": [
+      "You: Have 6+ years in data or analytics engineering and have been the senior-most or only data person somewhere before.",
+      "You have deep production experience with a modern cloud data stack, from managed ingestion to warehouse modeling, and you know when to…",
+      "You’ve modeled revenue for usage-based or hybrid pricing, including run-rate, commits, overages, expansion and renewals; experience with…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1",
+    "posted_at": "2026-12-04T23:47:59Z"
+  },
+  {
+    "id": "ashby-parallel-c058f590-8aea-46a6-af6e-055630c659f8",
+    "title": "Sales Compensation",
+    "company": "Parallel",
+    "city": "Palo Alto, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT US Parallel is a web infrastructure company. Our products are used by leading businesses in sales, marketing, insurance, and coding to build best-in-class AI agents with flexible and powerful programmatic access to the web.",
+    "requirements": [
+      "You: Have 7+ years in sales compensation, FP&A or RevOps, and have built incentive plans at companies going through rapid scale, ideally…",
+      "We've raised $230 million from Kleiner Perkins, Sequoia, Index Ventures, Spark Capital, Khosla Ventures, First Round, and Terrain to build…",
+      "We're currently valued at $2 billion and we're forming a world-class team of engineers, designers, marketers, sellers, researchers, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/parallel/c058f590-8aea-46a6-af6e-055630c659f8",
+    "posted_at": "2026-12-04T23:46:06Z"
+  },
+  {
+    "id": "gh-acryldata-5317686007",
+    "title": "Senior Product Manager - Context for AI",
+    "company": "DataHub",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "DataHub is an AI & Data Context Platform adopted by over 3,000 enterprises, including Apple, CVS Health, Netflix, and Visa. Innovated jointly with a thriving open-source community of 13,000+ members, DataHub's metadata graph provides in-depth context of AI and data assets with best-in-class…",
+    "requirements": [
+      "In this role, you can expect to: Define the vision, goals, strategy, tactics, and roadmap for our suite of products Study, research, and…",
+      "Competitive compensation We offer salaries that reflect your skills, experience, and the impact you make.",
+      "The context platform market is expected to grow from $1B to $9B in the next five years—and we’re leading the way."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/acryldata/jobs/5317686007",
+    "posted_at": "2026-12-04T23:04:44Z"
+  },
+  {
+    "id": "gh-spacex-8973346002",
+    "title": "Sr. Design Verification Engineer (Silicon Engineering)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "ASIC DESIGN VERIFICATION ENGINEER (SILICON ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to…",
+      "RESPONSIBILITIES: Responsible for digital ASIC verification at block and system level Write and review test plans, develop test harnesses…",
+      "Python for automation RTL design, chip bring-up, and post-silicon validation experience Ability to work in a dynamic environment with…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8973346002?gh_jid=8973346002",
+    "posted_at": "2026-12-04T22:33:03Z"
+  },
+  {
+    "id": "gh-spacex-8967464002",
+    "title": "Software Engineer, Network (C++)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Develop routing and traffic-engineering algorithms for the Colossus high-performance datacenter network Develop highly…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967464002?gh_jid=8967464002",
+    "posted_at": "2026-12-04T18:53:38Z"
+  },
+  {
+    "id": "gh-wing-8872473002",
+    "title": "Aerodynamics Engineering Intern, Summer 2027",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Internship",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "Eligible candidates must be a current student enrolled in a degree program and intend to return to the program after the completion of the…",
+      "You'll work closely with experienced engineers, gaining hands-on experience in a fast-paced, innovative environment.",
+      "In this role you will: Perform analyses of aerodynamics, flight dynamics, propulsion, and aircraft performance using both experimental and…"
+    ],
+    "apply_url": "https://wing.com/careers/8872473002?gh_jid=8872473002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8909093002",
+    "title": "Business Operations Lead",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 12+ years of experience in Business Operations, Management Consulting, or equivalent roles, with a proven track record of…",
+      "Bachelor's degree in Engineering, Computer Science, Mathematics, Economics, Finance, Business, or a related field (MBA a bonus) or…",
+      "Proven ability to thrive in high-ambiguity environments, creating structure out of chaos and defining the path forward where none exists."
+    ],
+    "apply_url": "https://wing.com/careers/8909093002?gh_jid=8909093002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8872482002",
+    "title": "Data Scientist Intern, Summer 2027",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Internship",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "Eligible candidates must be a current student enrolled in a degree program and intend to return to the program after the completion of the…",
+      "What You’ll Need: Currently pursuing a Bachelor's or Master's degree in Computer Science, Engineering, or related field, graduating between…",
+      "Solid foundational knowledge of statistical methods including experimental design, hypothesis testing, regression modeling, and causal…",
+      "Strong communication skills with the ability to explain mathematical or technical findings clearly to business partners.",
+      "High degree of curiosity with a strong desire to learn, collaborate, and tackle quantitative projects from raw data to structured insights."
+    ],
+    "apply_url": "https://wing.com/careers/8872482002?gh_jid=8872482002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8606961002",
+    "title": "Data Scientist Manager, Engineering",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "To accelerate R&D, while maintaining our ability to operate reliability at scale, we are looking for a Data Scientist Manager, Engineering…",
+      "What You’ll Need: 8+ years of experience in data analytics, data science, or operational analysis, including 3+ years of experience…",
+      "B.S or M.S degree or equivalent practical experience in Data Science, Statistics, Mathematics, Computer Science, or a related quantitative…",
+      "Proven experience analyzing complex hardware/software systems, robotics, or massive simulation environments.",
+      "Proven ability to design and implement robust data pipelines, dashboards, and automated alerting systems from the ground up."
+    ],
+    "apply_url": "https://wing.com/careers/8606961002?gh_jid=8606961002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882220002",
+    "title": "Electrical Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "You will also use your solid hardware design skills coupled with your knowledge of system architecture and software considerations for…",
+      "Collaborate across diverse teams to meet safety, reliability and certification requirements.",
+      "What You’ll Need: Bachelor's degree in Electrical Engineering/Embedded/Computer Hardware Engineering or equivalent experience.",
+      "5+ years of design experience in an electronics production environment, including experience with packaging, integration, cost reduction…",
+      "Applied experience with interface technologies: CAN, USB, I2C, RS232, Ethernet and aircraft system technologies: GPS, IMUs, Air Data…"
+    ],
+    "apply_url": "https://wing.com/careers/8882220002?gh_jid=8882220002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8616738002",
+    "title": "Electrical Engineering Lead",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "The ideal candidate can demonstrate hands-on experience in driving innovative products from concept, through prototyping and design, all…",
+      "What You’ll Do: Manage, mentor, and guide a team of electrical engineers with diverse backgrounds who drive the development of Wing’s…",
+      "Wing’s fleet of highly automated delivery drones can transport small packages directly from businesses to homes on-demand, in minutes."
+    ],
+    "apply_url": "https://wing.com/careers/8616738002?gh_jid=8616738002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8614956002",
+    "title": "Hardware-in-the-loop Simulation Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 3+ years of experience developing and designing autonomous systems; including 3+ years of developing embedded test…",
+      "B.S or M.S degree or equivalent practical experience in Electrical/Embedded/Computer Hardware/Aerospace Engineering or a related field.",
+      "Proficient programming with C/C++ and Python in a Linux environment.",
+      "Hands-on experience with embedded operating systems and their integration within HIL setups.",
+      "In-depth knowledge of hardware communication protocols and experience interfacing with sensors, actuators, and other hardware components."
+    ],
+    "apply_url": "https://wing.com/careers/8614956002?gh_jid=8614956002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8658090002",
+    "title": "Head of Flight Test Engineering",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "Drive high-integrity test planning, rigorous execution, and standardized data analysis to generate the traceability and objective evidence…",
+      "What You’ll Need 15+ years in flight test engineering, with extensive experience in complex or autonomous system development.",
+      "3+ years of hands-on experience flight testing Small Uncrewed Aerial Systems (sUAS), eVTOL, or autonomous aircraft.",
+      "Bachelor’s degree in Aerospace, Mechanical, Electrical, Systems Engineering, or a related technical discipline from an accredited…",
+      "Deep, end-to-end domain knowledge across autonomous aircraft systems and their integration into a real-world operational environment."
+    ],
+    "apply_url": "https://wing.com/careers/8658090002?gh_jid=8658090002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8872479002",
+    "title": "Machine Learning Engineering Intern, Summer 2027",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Internship",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "Eligible candidates must be a current student enrolled in a degree program and intend to return to the program after the completion of the…",
+      "At Wing, you aren’t just building models in a vacuum; you have access to tens of thousands of hours of flight data from a diverse sensor…",
+      "Make a measurable impact on Wing's ability to scale our operations more rapidly, at the forefront of the rapidly growing drone delivery…",
+      "What You’ll Need: Currently pursuing a Master's, or PhD degree in Aerospace Engineering, Mechanical Engineering, Computer Science, Computer…",
+      "Strong grasp of basic physics and engineering fundamentals in Computer vision Strong grasp of modern computer vision technologies such as…"
+    ],
+    "apply_url": "https://wing.com/careers/8872479002?gh_jid=8872479002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8604818002",
+    "title": "Machine Learning Engineer, Perception",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 3+ years of experience in ML, deep learning, or computer vision, ideally within robotics or autonomous systems.",
+      "MS degree in Computer Science, Robotics, Aerospace, Mechanical Engineering or 2 years of experience working on problems involving above…",
+      "Hands-on experience with JAX, PyTorch, or TensorFlow, building training/inference/validation pipelines.",
+      "Domain Expertise: Hands on experience in one or more of the following domains: Multi-view Geometry & 3D Reconstruction.",
+      "Local and global image features Vision foundation models, VLMs, VLAs Ability to design and implement well thought-out simple solutions to…"
+    ],
+    "apply_url": "https://wing.com/careers/8604818002?gh_jid=8604818002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8949077002",
+    "title": "People Operations and Compliance Lead",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "Employee Lifecycle & Scalable People Operations Design and optimize a seamless, automated employee lifecycle experience.",
+      "People Systems, Data Infrastructure & Automation Drive the architecture, integration, and data integrity of Wing’s People and Compliance…",
+      "What You’ll Need: 12+ years of relevant experience in People Operations, People Compliance, Employment/Aviation Regulatory Compliance, or…",
+      "Proven experience scaling, operationalizing, or commercializing People Operations and Compliance programs in a high-growth technology…",
+      "Hands-on systems and data proficiency across enterprise HRIS and compliance platforms (e.g., Workday, Greenhouse, Air Maestro, ServiceNow)…"
+    ],
+    "apply_url": "https://wing.com/careers/8949077002?gh_jid=8949077002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882299002",
+    "title": "Policy Communications Lead",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You'll Do Own Wing's policy and regulatory communications strategy across federal, state, and local audiences Advise senior leaders…",
+      "Wing’s fleet of highly automated delivery drones can transport small packages directly from businesses to homes on-demand, in minutes.",
+      "We design, build, and operate our aircraft, and offer drone delivery services on two continents."
+    ],
+    "apply_url": "https://wing.com/careers/8882299002?gh_jid=8882299002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8731894002",
+    "title": "Senior Aerodynamics Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "You bring superb technical, research and analytical capabilities with a demonstrated ability to get the right work done quickly and…",
+      "Perform analyses of aerodynamics, flight dynamics, propulsion, and aircraft performance using both experimental and computational methods…",
+      "Wing’s fleet of highly automated delivery drones can transport small packages directly from businesses to homes on-demand, in minutes."
+    ],
+    "apply_url": "https://wing.com/careers/8731894002?gh_jid=8731894002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882408002",
+    "title": "Senior Backend Software Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 8+ years of experience designing and developing backend software.",
+      "A Bachelor's Degree in Computer Science, Software Engineering, or equivalent experience.",
+      "Excellent written and verbal skills and experience working in a collaborative team.",
+      "Ability to identify challenging problems and potential solutions with limited guidance, launch and successfully land the solution without…",
+      "Experience developing backend systems involving database schema design, and synchronous/asynchronous systems."
+    ],
+    "apply_url": "https://wing.com/careers/8882408002?gh_jid=8882408002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8544725002",
+    "title": "Senior Hardware Validation Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "You will contribute your experience in system hardware design and verification, as well as your knowledge of the overall system…",
+      "Additionally, you will define the hardware system quality and validation strategy for new products regarding high-speed interfaces…",
+      "What You’ll Need: 8+ years of experience in consumer electronics/embedded system design engineering, including CPU/SoC, memory, high speed…",
+      "Bachelor's degree in Electrical Engineering, System Engineering, related technical field, or equivalent practical experience.",
+      "Experience managing OEM/ODM/JDM/CM partners and working with CPU/chipset, memory vendors."
+    ],
+    "apply_url": "https://wing.com/careers/8544725002?gh_jid=8544725002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882200002",
+    "title": "Senior Mechanical Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "The successful candidate is able to demonstrate a broad mechanical design, prototyping, and analysis skill set based on experience with…",
+      "What You’ll Need: 8+ years of professional hardware engineering experience designing, validating, and commercializing electromechanical…",
+      "BS or MS in Mechanical Engineering or equivalent practical experience.",
+      "High proficiency in 3D CAD (SolidWorks preferred), top-level assembly integration, standard GD&T application, tolerance stack-up analysis…",
+      "Ability to apply hand calculations and FEA to establish safety and reliability margins for field-critical hardware."
+    ],
+    "apply_url": "https://wing.com/careers/8882200002?gh_jid=8882200002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8649811002",
+    "title": "Senior Motor Architect",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 8+ years of hands-on experience in the design, development, and testing of electric motors (such as brushless DC (BLDC)…",
+      "Bachelor's degree in Electrical Engineering, Mechanical Engineering, Aerospace Engineering, Electromagnetics, or equivalent practical…",
+      "Applied experience with electric motor topologies, magnetic circuit design, electromagnetics, and the integration of motors with Electronic…",
+      "Proficiency with electromagnetic Finite Element Analysis (FEA) and thermal simulation tools (such as Ansys Maxwell, Motor-CAD, JMAG, or…",
+      "Deep knowledge of motor manufacturing and assembly processes (e.g., stator winding, stator laminations, potting/encapsulation, magnet…"
+    ],
+    "apply_url": "https://wing.com/careers/8649811002?gh_jid=8649811002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8957270002",
+    "title": "Senior RF & Antenna Hardware Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "Collaborate with policy and regulatory stakeholders to ensure product compliance and drive certification processes.",
+      "What You’ll Need: 8+ years of experience designing RF solutions with hands-on antenna integration experience.",
+      "Bachelor's degree in Electrical Engineering specializing in RF or electromagnetics, or equivalent practical experience.",
+      "Demonstrated experience designing and integrating RF electronics and antennas in tightly packed electromechanical assemblies.",
+      "Strong hands-on laboratory experience with common RF test equipment (spectrum analyzers, network analyzers, oscilloscopes, protocol and…"
+    ],
+    "apply_url": "https://wing.com/careers/8957270002?gh_jid=8957270002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882257002",
+    "title": "Senior Staff UX Designer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Do: Lead end-to-end design across the full product lifecycle—from early discovery, user journeys, and information architecture…",
+      "Wing’s fleet of highly automated delivery drones can transport small packages directly from businesses to homes on-demand, in minutes.",
+      "We design, build, and operate our aircraft, and offer drone delivery services on two continents."
+    ],
+    "apply_url": "https://wing.com/careers/8882257002?gh_jid=8882257002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8935924002",
+    "title": "Senior Strategic Finance Manager",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "Partner with Product on roadmap and feature decisions: Work with Product teams to evaluate which new product features, customer experience…",
+      "What You’ll Need: 12+ years of experience in strategic finance, corporate strategy, management consulting, investment banking, private…",
+      "Experience serving as a trusted advisor to senior business, marketing, product, or operations leaders.",
+      "Clear, concise communication skills.",
+      "Experience helping scale or commercialize a growing product, marketplace, or business line."
+    ],
+    "apply_url": "https://wing.com/careers/8935924002?gh_jid=8935924002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8698305002",
+    "title": "Senior Supplier Development Engineer, Electro-Mechanical",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "The ideal candidate will have a strong background in supplier quality engineering, CM/JDM, tier 1, 2 supply chain management (from Quality…",
+      "Facilitate knowledge transfer between our engineering teams and new suppliers to ensure seamless integration and understanding of technical…",
+      "What You’ll Need: 8+ years of experience qualifying complex Electro-Mechanical Test fixtures/Equipment using industry standard…",
+      "Strong experience working with CMs and suppliers in a Joint Design Manufacturing (JDM) model.",
+      "Bachelor's degree in Engineering (Electrical, Mechanical, Industrial, Manufacturing, Mechatronics, or a related field), or equivalent…"
+    ],
+    "apply_url": "https://wing.com/careers/8698305002?gh_jid=8698305002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8949075002",
+    "title": "Social Media Manager",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 8+ years of marketing experience, including at least 5 years dedicated to social media management, brand content, and…",
+      "Demonstrated experience managing multi-channel brand social accounts with proven success such as YouTube channel growth, LinkedIn thought…",
+      "Strong strategic acumen: ability to understand complex aviation technology, and B2B partner dynamics and the end customers they care about…",
+      "Excellent communication, copywriting, and presentation skills, with comfort pitching ideas to senior leadership and collaborating with…",
+      "BA/BS degree in Marketing, Communications, Journalism, Film/Media, or equivalent practical experience."
+    ],
+    "apply_url": "https://wing.com/careers/8949075002?gh_jid=8949075002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882303002",
+    "title": "Sourcing Lead, Direct",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Do: Lead commercial engagement and sourcing strategy for our full hardware supply chain across both aircraft and ground…",
+      "Wing’s fleet of highly automated delivery drones can transport small packages directly from businesses to homes on-demand, in minutes.",
+      "We design, build, and operate our aircraft, and offer drone delivery services on two continents."
+    ],
+    "apply_url": "https://wing.com/careers/8882303002?gh_jid=8882303002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8929330002",
+    "title": "Sourcing Manager",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 5+ years of experience in strategic sourcing, indirect procurement or professional services management (preferred) or…",
+      "Bachelor's degree in Business Administration, Supply Chain, Finance, or equivalent practical experience.",
+      "Hands-on experience creating procurement tools and spend analytics dashboards.",
+      "Excellent cross-functional communication and stakeholder management skills with the ability to influence and align diverse teams."
+    ],
+    "apply_url": "https://wing.com/careers/8929330002?gh_jid=8929330002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8607033002",
+    "title": "Staff Machine Learning Engineer, Simulation",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 12+ years of experience developing and designing machine learning applications, autonomous systems, or simulation…",
+      "degree or equivalent practical experience in Computer Science, Machine Learning, Robotics, or a related field.",
+      "Demonstrated ability to lead technical ML projects of significant scope and complexity, driving initiatives from research to…",
+      "In-depth knowledge of generative AI, predictive world models, autoregressive models, or self-supervised learning from multi-modal sensor…",
+      "Hands-on experience with sim-to-real transfer, domain adaptation, and world models."
+    ],
+    "apply_url": "https://wing.com/careers/8607033002?gh_jid=8607033002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8617189002",
+    "title": "Staff Sourcing Manager",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Do: Lead commercial engagement and sourcing strategy for parts and/or assembly of our aircraft and ground infrastructure…",
+      "Wing’s fleet of highly automated delivery drones can transport small packages directly from businesses to homes on-demand, in minutes.",
+      "We design, build, and operate our aircraft, and offer drone delivery services on two continents."
+    ],
+    "apply_url": "https://wing.com/careers/8617189002?gh_jid=8617189002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882134002",
+    "title": "Staff Technical Program Manager, NPI",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 12+ years of technical program management experience, with a proven track record operating at executive level visibility…",
+      "Bachelor’s or Master’s degree in Computer Science, Electrical Engineering, Systems Engineering, or a related technical discipline (or…",
+      "Process Leadership : Proven experience designing, rolling out, and governing a formal Product Development Process (PDP) or Stage-Gate…",
+      "Experience operating in regulated, mission-critical, or hardware-software integrated product environments."
+    ],
+    "apply_url": "https://wing.com/careers/8882134002?gh_jid=8882134002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8935915002",
+    "title": "Strategy Lead",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "What You’ll Need: 12+ years of experience in corporate strategy, top-tier management consulting, strategic finance, or equivalent roles…",
+      "Exceptional executive storytelling and communication skills, with a proven track record of authoring compelling, data-backed narratives and…",
+      "Quantitative and analytical rigor, with deep experience in market sizing, unit economics, business case modeling, and structured…"
+    ],
+    "apply_url": "https://wing.com/careers/8935915002?gh_jid=8935915002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-wing-8882259002",
+    "title": "Technical Writer, Fleet Operations",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
+    "requirements": [
+      "In this role, you will lead the development and lifecycle management of technical manuals, maintenance procedures, web knowledge bases, and…",
+      "Administer online web tools and content management systems used to publish and distribute maintenance manuals, knowledge base articles, and…",
+      "Minimum Qualifications 3+ years of experience developing maintenance work instructions, technical manuals, or training materials for…",
+      "Bachelor's degree in a technical field, professional aviation/maintenance certification, or equivalent practical experience (e.g., Active…",
+      "Practical experience assembling, troubleshooting, or repairing electromechanical, aviation, or robotic systems, with the ability to read…"
+    ],
+    "apply_url": "https://wing.com/careers/8882259002?gh_jid=8882259002",
+    "posted_at": "2026-12-04T16:17:22Z"
+  },
+  {
+    "id": "gh-klaviyo-8215589003",
+    "title": "Senior Lead Machine Learning Engineer",
+    "company": "Klaviyo",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "You will be a technical leader within the organization, helping to set the standard for excellence and amplifying your own impact by…",
+      "You should have broad and in-depth experience in machine learning or data science, especially in the domain of deep learning, recommender…",
+      "What we are looking for: Advanced degree in Computer Science, Artificial Intelligence, Machine Learning, or a related field.",
+      "7+ years of experience in AI, machine learning, or related fields, with a track record of successfully leading large-scale AI / machine…",
+      "Experience with machine learning frameworks such as Huggingface, PyTorch, Tensorflow, Keras; Experience with distributed training with…"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8215589003?gh_jid=8215589003",
+    "posted_at": "2026-12-04T16:17:03Z"
+  },
+  {
+    "id": "gh-spsnorthamerica-5501595008",
+    "title": "Front Desk Receptionist",
+    "company": "SPS North America",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Reports To: Client Services Supervisor, Client Services Manager, or equivalent leadership Schedule: Monday–Friday | 8:00 AM – 5:00 PM Be the First Impression That Sets the Standard If you’re polished, proactive, and thrive in a people-facing role, this is your moment. As a Receptionist , you are…",
+    "requirements": [
+      "As a Receptionist , you are more than the front desk—you are the first connection guests and employees experience.",
+      "Your presence helps create a seamless and elevated workplace experience.",
+      "Your ability to manage interactions, maintain organization, and support daily operations ensures a professional, efficient, and welcoming…",
+      "What You’ll Do Front Desk & Guest Experience Welcome visitors with a professional and friendly approach",
+      "What You Bring Strong communication and interpersonal skills A professional, polished presence and calm demeanor Ability to stay organized…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/spsnorthamerica/jobs/5501595008",
+    "posted_at": "2026-12-04T16:15:25Z"
+  },
+  {
+    "id": "gh-spacex-8970818002",
+    "title": "Sales Manager (SLED)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970818002?gh_jid=8970818002",
+    "posted_at": "2026-12-04T15:17:39Z"
+  },
+  {
+    "id": "gh-spacex-8970846002",
+    "title": "Sales Manager (Retail)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970846002?gh_jid=8970846002",
+    "posted_at": "2026-12-04T15:16:34Z"
+  },
+  {
+    "id": "gh-spacex-8970880002",
+    "title": "Sales Manager (Manufacturing)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970880002?gh_jid=8970880002",
+    "posted_at": "2026-12-04T15:14:53Z"
+  },
+  {
+    "id": "gh-spacex-8970927002",
+    "title": "Sales Manager (Land Mobility)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970927002?gh_jid=8970927002",
+    "posted_at": "2026-12-04T15:12:35Z"
+  },
+  {
+    "id": "gh-spacex-8970867002",
+    "title": "Sales Manager (HCLS)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970867002?gh_jid=8970867002",
+    "posted_at": "2026-12-04T15:11:05Z"
+  },
+  {
+    "id": "gh-spacex-8970900002",
+    "title": "Sales Manager (CPG)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970900002?gh_jid=8970900002",
+    "posted_at": "2026-12-04T15:10:47Z"
+  },
+  {
     "id": "gh-typeface-4846965007",
     "title": "Staff Platform Engineer",
     "company": "Typeface",
@@ -2252,304 +2944,5 @@
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
     "posted_at": "2026-11-30T23:09:09Z"
-  },
-  {
-    "id": "gh-spacex-8946350002",
-    "title": "Mobile iOS Engineer",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Mobile iOS Engineer position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
-    "posted_at": "2026-11-30T22:59:21Z"
-  },
-  {
-    "id": "gh-spacex-8946298002",
-    "title": "Model Engineer, RL Training Framework",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Model Engineer, RL Training Framework position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946298002?gh_jid=8946298002",
-    "posted_at": "2026-11-30T22:53:01Z"
-  },
-  {
-    "id": "gh-spacex-8946296002",
-    "title": "Model Engineer, RL Inference",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Model Engineer, RL Inference position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946296002?gh_jid=8946296002",
-    "posted_at": "2026-11-30T22:52:59Z"
-  },
-  {
-    "id": "gh-spacex-8946307002",
-    "title": "Model Engineer, Voice",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Model Engineer, Voice position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946307002?gh_jid=8946307002",
-    "posted_at": "2026-11-30T22:50:20Z"
-  },
-  {
-    "id": "gh-spacex-8959339002",
-    "title": "Network Operations Engineer (SpaceXSI/Starlink)",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Network Operations Engineer (SpaceXSI/Starlink) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8959339002?gh_jid=8959339002",
-    "posted_at": "2026-11-30T22:47:04Z"
-  },
-  {
-    "id": "gh-endorlabs-4746734005",
-    "title": "Senior Platform Engineer - Infrastructure / MongoDB",
-    "company": "Endor Labs",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Platform Engineer - Infrastructure / MongoDB position at Endor Labs in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/endorlabs/jobs/4746734005",
-    "posted_at": "2026-11-30T22:45:41Z"
-  },
-  {
-    "id": "gh-spacex-8966178002",
-    "title": "Infrastructure Engineer (Starlink)",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Infrastructure Engineer (Starlink) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002",
-    "posted_at": "2026-11-30T22:29:01Z"
-  },
-  {
-    "id": "gh-spacex-8966188002",
-    "title": "Sr. Infrastructure Engineer (Starlink)",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr. Infrastructure Engineer (Starlink) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966188002?gh_jid=8966188002",
-    "posted_at": "2026-11-30T22:28:48Z"
-  },
-  {
-    "id": "gh-spacex-8946251002",
-    "title": "Product Counsel",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Product Counsel position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946251002?gh_jid=8946251002",
-    "posted_at": "2026-11-30T22:22:05Z"
-  },
-  {
-    "id": "gh-spacex-8946329002",
-    "title": "Recruiting Coordinator",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Recruiting Coordinator position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946329002?gh_jid=8946329002",
-    "posted_at": "2026-11-30T21:57:11Z"
-  },
-  {
-    "id": "gh-psiquantum-7767551003",
-    "title": "Staff Optomechanical / Photonics Packaging Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Optomechanical / Photonics Packaging Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/apply?gh_jid=7767551003",
-    "posted_at": "2026-11-30T21:56:21Z"
-  },
-  {
-    "id": "gh-spacex-8957061002",
-    "title": "Security Engineer, GRC Federal Frameworks",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Security Engineer, GRC Federal Frameworks position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002",
-    "posted_at": "2026-11-30T21:42:50Z"
-  },
-  {
-    "id": "gh-spacex-8946179002",
-    "title": "Security Engineer, GRC Fintech & Financial Services",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Security Engineer, GRC Fintech & Financial Services position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946179002?gh_jid=8946179002",
-    "posted_at": "2026-11-30T21:37:32Z"
-  },
-  {
-    "id": "gh-spacex-8946304002",
-    "title": "Model Engineer, Post-Training & RL",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Model Engineer, Post-Training & RL position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946304002?gh_jid=8946304002",
-    "posted_at": "2026-11-30T21:37:00Z"
-  },
-  {
-    "id": "gh-spacex-8946181002",
-    "title": "Security Engineer, GRC Frameworks & AI Governance",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Security Engineer, GRC Frameworks & AI Governance position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946181002?gh_jid=8946181002",
-    "posted_at": "2026-11-30T21:33:48Z"
-  },
-  {
-    "id": "gh-spacex-8946026002",
-    "title": "Security Engineer, GRC Sales",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Security Engineer, GRC Sales position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946026002?gh_jid=8946026002",
-    "posted_at": "2026-11-30T21:31:08Z"
-  },
-  {
-    "id": "gh-spacex-8957282002",
-    "title": "Security Engineer, Kubernetes",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Security Engineer, Kubernetes position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002",
-    "posted_at": "2026-11-30T21:25:13Z"
-  },
-  {
-    "id": "gh-spacex-8946195002",
-    "title": "Software Engineer, Platform Security",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer, Platform Security position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946195002?gh_jid=8946195002",
-    "posted_at": "2026-11-30T21:21:27Z"
-  },
-  {
-    "id": "gh-spacex-8946065002",
-    "title": "Senior Product Manager, Commerce Platform",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Product Manager, Commerce Platform position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946065002?gh_jid=8946065002",
-    "posted_at": "2026-11-30T21:12:58Z"
-  },
-  {
-    "id": "gh-spacex-8946067002",
-    "title": "Software Engineer, Ads Product",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer, Ads Product position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002",
-    "posted_at": "2026-11-30T21:01:03Z"
-  },
-  {
-    "id": "gh-spacex-8946069002",
-    "title": "Software Engineer, Data Engineering (X)",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer, Data Engineering (X) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946069002?gh_jid=8946069002",
-    "posted_at": "2026-11-30T20:56:25Z"
-  },
-  {
-    "id": "gh-spacex-8946075002",
-    "title": "Software Engineer, Evaluation Infrastructure",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer, Evaluation Infrastructure position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002",
-    "posted_at": "2026-11-30T20:53:58Z"
-  },
-  {
-    "id": "gh-spacex-8946226002",
-    "title": "Software Engineer, Kernels/CUDA (C++)",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer, Kernels/CUDA (C++) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002",
-    "posted_at": "2026-11-30T20:50:09Z"
   }
 ]
