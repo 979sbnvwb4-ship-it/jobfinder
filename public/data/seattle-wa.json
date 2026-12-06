@@ -1,5 +1,39 @@
 [
   {
+    "id": "gh-airbnb-8438314",
+    "title": "Senior Integration Engineer",
+    "company": "Airbnb",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible…",
+    "requirements": [
+      "Our teams work on everything from driving improvements for the end-to-end Host and Guest experience to launching new product verticals from…",
+      "Onboard and certify new partners, and use AI to automate parts of the process.",
+      "Your Expertise : 5+ years in a technical, partner-facing role working with REST APIs, such as technical support engineering, solutions…",
+      "Experience finding root-cause by debugging logs and traces with tools such as Grafana.",
+      "Preferred: the ability to read code (writing code is not required), and experience in travel, hospitality, or property management software."
+    ],
+    "apply_url": "https://careers.airbnb.com/positions/8438314?gh_jid=8438314",
+    "posted_at": "2026-12-06T00:52:59Z"
+  },
+  {
+    "id": "gh-metropolis-7738229003",
+    "title": "Senior Machine Learning Engineer, Computer Vision",
+    "company": "Metropolis",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are The real world is the next frontier, and at Metropolis, we are creating artificial intelligence to make it responsive. We are pioneering the Recognition Economy — a future where mundane repetition disappears and being known unlocks access, comfort, and belonging everywhere you go.",
+    "requirements": [
+      "From transforming parking into a seamless drive-in, drive-out experience for millions of Members to expanding our intelligence layer across…",
+      "What you'll do Design, develop, and deploy advanced computer vision models for real-world applications, including object detection…",
+      "The actual base salary offered is determined by a number of variables, including, as appropriate, the applicant's qualifications for the…",
+      "AEDTs are used to assist in assessing a candidate’s application relative to the required job qualifications and responsibilities listed in…",
+      "We are committed to providing a welcoming, accessible hiring experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/metropolis/jobs/7738229003",
+    "posted_at": "2026-12-05T21:42:53Z"
+  },
+  {
     "id": "gh-pinterest-7718015",
     "title": "Senior Product Manager, Deceptive Content",
     "company": "Pinterest",
@@ -272,6 +306,23 @@
     "posted_at": "2026-12-04T23:32:51Z"
   },
   {
+    "id": "gh-qualtrics-8328278",
+    "title": "Senior IT Program Manager - Customer Services Optimization",
+    "company": "Qualtrics",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients…",
+    "requirements": [
+      "But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally.",
+      "What We’re Looking For On Your Resume 5+ years of experience leading IT programs with multiple workstreams, external vendors, and…",
+      "Experience leading customer service or support transformation initiatives (e.g., support operations redesign, case management…",
+      "Hands-on experience delivering programs on the ServiceNow platform (e.g., CSM, ITSM, or related modules).",
+      "Strong command of program/project management tools and methodologies (Agile, Waterfall, Jira, Smartsheet, etc.) Experience managing risk…"
+    ],
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8328278?gh_jid=8328278",
+    "posted_at": "2026-12-04T22:52:05Z"
+  },
+  {
     "id": "gh-axon-8038248003",
     "title": "Senior Product Manager, TASER Fleet",
     "company": "Axon",
@@ -452,6 +503,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6266476004",
     "posted_at": "2026-12-04T22:00:12Z"
+  },
+  {
+    "id": "gh-orchard-8971535002",
+    "title": "Growth Marketing Lead, Organic & Discovery",
+    "company": "Orchard",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Orchard Orchard is transforming the way people buy and sell their homes. Simplifying it, to the way it should have always been; fair and true to market, straightforward, easy.",
+    "requirements": [
+      "Orchard is headquartered in New York City, has 120+ employees, a network of 600 agents and has grown nearly 2x year over the last 2 years.",
+      "What You'll Do Here: Channel strategy and goals: Own Orchard's organic lead volume and quality end to end, setting the strategy across SEO…",
+      "You prioritize well, move without waiting for direction, and can turn results into a clear narrative for stakeholders and executive…",
+      "Real estate or home services experience is a plus Local SEO at scale, including multi-location Google Business Profile management…",
+      "The actual base pay offered may vary within the range provided depending on job-related knowledge, skills, and experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/8971535002",
+    "posted_at": "2026-12-04T21:55:46Z"
   },
   {
     "id": "gh-kallesgroup-8973237002",
@@ -1013,6 +1081,21 @@
     "posted_at": "2026-12-04T21:05:02Z"
   },
   {
+    "id": "gh-brex-8971519002",
+    "title": "Sales Manager, Small Business",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "Requirements 5+ years of B2B SaaS sales experience, ideally within fintech, travel, or spend management industries 2+ years of experience…",
+      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…",
+      "Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what…"
+    ],
+    "apply_url": "https://www.brex.com/careers/8971519002?gh_jid=8971519002",
+    "posted_at": "2026-12-04T20:48:30Z"
+  },
+  {
     "id": "gh-anthropic-5498210008",
     "title": "Product Policy Manager, Access Programs",
     "company": "Anthropic",
@@ -1251,6 +1334,89 @@
     "posted_at": "2026-12-04T19:02:05Z"
   },
   {
+    "id": "gh-urpt-5261527007",
+    "title": "Licensed Massage Therapist",
+    "company": "Upstream Rehabilitation",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
+    "requirements": [
+      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
+      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
+      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
+      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
+      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
+    ],
+    "apply_url": "https://yourfuture.urpt.com/job/5261527007/?gh_jid=5261527007",
+    "posted_at": "2026-12-04T19:00:31Z"
+  },
+  {
+    "id": "gh-urpt-5294109007",
+    "title": "Licensed Massage Therapist",
+    "company": "Upstream Rehabilitation",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
+    "requirements": [
+      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
+      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
+      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
+      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
+      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
+    ],
+    "apply_url": "https://yourfuture.urpt.com/job/5294109007/?gh_jid=5294109007",
+    "posted_at": "2026-12-04T19:00:31Z"
+  },
+  {
+    "id": "gh-urpt-5246603007",
+    "title": "Licensed Massage Therapist",
+    "company": "Upstream Rehabilitation",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Peoples Injury Network Northwest – Industrial Rehabilitation Grow Your Career with Us! Seattle, WA People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team!",
+    "requirements": [
+      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
+      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
+      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
+      "Company Benefits: Learn from Industry Leading Therapists Competitive wages $25.00-$45.00 Generous PTO Medical, dental, vision and 401K with…",
+      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
+    ],
+    "apply_url": "https://yourfuture.urpt.com/job/5246603007/?gh_jid=5246603007",
+    "posted_at": "2026-12-04T19:00:31Z"
+  },
+  {
+    "id": "gh-urpt-5282184007",
+    "title": "Licensed Massage Therapist",
+    "company": "Upstream Rehabilitation",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
+    "requirements": [
+      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
+      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
+      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
+      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
+      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
+    ],
+    "apply_url": "https://yourfuture.urpt.com/job/5282184007/?gh_jid=5282184007",
+    "posted_at": "2026-12-04T19:00:31Z"
+  },
+  {
+    "id": "gh-urpt-5279337007",
+    "title": "Physical Therapist - National Traveler",
+    "company": "Upstream Rehabilitation",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Physical Therapist – National Traveler (Journey by Upstream) Range: $120k - $145K Nationwide - Competitive salary + housing stipend & bonuses - Adventure + Stability Take Your PT Career on the Road — with the Security of Upstream Rehabilitation Tired of choosing between travel freedom and career…",
+    "requirements": [
+      "With over 1,200 outpatient clinics across 28 states, and 26+ respected regional brands like BenchMark, Results, and Drayer, Upstream offers…",
+      "Why PTs Choose Journey by Upstream Exceptional total compensation package: Competitive compensation + monthly non-taxed housing stipend &…",
+      "Estimated pay ranges listed above are based on several factors including but not limited to your pay class, experience, background, and…"
+    ],
+    "apply_url": "https://yourfuture.urpt.com/job/5279337007/?gh_jid=5279337007",
+    "posted_at": "2026-12-04T19:00:31Z"
+  },
+  {
     "id": "gh-monks-6240543004",
     "title": "Content Strategist, Amazon & Marketplace",
     "company": "Monks",
@@ -1480,6 +1646,275 @@
     "posted_at": "2026-12-04T17:10:21Z"
   },
   {
+    "id": "gh-fanaticscollectibles-4309487009",
+    "title": "Concept Artist - Trading Card Game",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "Strength in one or more areas such as character design, creature design, or environment design , with the ability to contribute broadly.",
+      "Ability to explore multiple directions and converge on clear, compelling solutions"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4309487009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4414184009",
+    "title": "Director, Product Strategy and Operations",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "Set standards for core product practices, including planning, roadmaps, prioritization, decision records, and knowledge management.",
+      "What We're Looking For Extensive experience in product operations, program management, product management, business operations, or a…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4414184009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4426010009",
+    "title": "Engineering Manager, Client Platform (iOS, Android, and Web) REMOTE",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Qualifications Required 8+ years of professional software engineering experience 2+ years of experience managing and developing engineers…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4426010009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4291988009",
+    "title": "Game Designer - TCG",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "Responsibilities Contribute to the design of core game systems, rules, and card mechanics across one or more trading card game franchises…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4291988009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4237884009",
+    "title": "General Interest - Trading Card Games",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "This General Interest posting is for candidates with trading card game experience who want to be considered for future opportunities as the…",
+      "Areas of Interest May Include Game Design (Systems, Set, Play Design) Narrative design and worldbuilding Art Direction, Illustration, or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4237884009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4309540009",
+    "title": "Narrative Designer - Trading Card Game",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "It is a role about building worlds — establishing the underlying logic, tone, and emotional core of new universes, and ensuring that every…",
+      "Define factions, cultures, characters, and conflicts that can evolve over many sets and years."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4309540009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4470826009",
+    "title": "Office Coordinator",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "This role will oversee the daily office experience, including welcoming visitors, supporting meetings and events, managing office supplies…",
+      "Essential Duties and Responsibilities Office Experience and Administration Serve as the welcoming first point of contact for employees…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4470826009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4405225009",
+    "title": "Senior Art Director, Trading Card Game",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "Responsibilities Own and evolve visual style guides and art systems Lead art direction for sets, expansions, and major releases Provide…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4405225009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4287768009",
+    "title": "Senior Game Designer",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Responsibilities Lead set-level and mechanic design for major releases, including prototyping, playtesting, iteration, balance, and final…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4287768009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4516670009",
+    "title": "Senior QA Engineer (Remote)",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "What You Bring Five or more years of professional experience in software test automation, SDET, or quality engineering roles.",
+      "Strong hands-on experience designing, building, and maintaining web automation frameworks and suites."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4516670009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4507814009",
+    "title": "Summer 2027 Internship - Creative & Illustration Intern",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "As an intern, you'll gain hands-on experience creating art for trading card games inside a newly formed studio, working alongside…",
+      "What You Bring Required Qualifications Currently pursuing an illustration major in an art school or art program."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4507816009",
+    "title": "Summer 2027 Internship - Game Design Intern",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "What You Bring Required Qualifications Currently pursuing a bachelor's or master's degree; a STEM major is a plus.",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507816009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4507819009",
+    "title": "Summer 2027 Internship - Product Management Intern",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "As an intern, you'll gain hands-on experience in how trading card products are planned and managed, owning the documentation that keeps…",
+      "What You Bring Required Qualifications Currently pursuing a bachelor's degree in Business, Marketing, or a related field."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4256995009",
+    "title": "VP, Commercial - Trading Card Games",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "The ideal candidate combines deep commercial experience in gaming, collectibles, or entertainment with a strong strategic mindset and the…",
+      "Establish the processes, partnerships, and infrastructure required to support global growth.",
+      "WHAT YOU BRING Qualifications 12+ years of experience in gaming, trading cards, collectibles, licensing, entertainment, or related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4256995009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4257643009",
+    "title": "VP, Publishing - Trading Card Games",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Qualifications 12-18+ years in senior publishing, product, or operating leadership roles, ideally in TCG, gaming, or closely adjacent hobby…",
+      "Holds their own with digital product leaders on roadmap, prioritization, and what makes a companion product loved versus tolerated A…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4257643009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4455390009",
+    "title": "VP, Trading Card Games",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "Responsibilities Own the creative and product vision for a game franchise, from core game design and world-building through set…",
+      "You're joining a studio that is still defining itself, and you'll be drawing boundaries with peers in real time and making calls without…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4455390009",
+    "posted_at": "2026-12-04T17:10:21Z"
+  },
+  {
     "id": "ashby-aurelian-13bf41fd-fa8c-4b06-86bf-322e40ee87eb",
     "title": "Recruiter",
     "company": "Aurelian",
@@ -1624,6 +2059,23 @@
       "Experience with LLMs, RAG systems, or AI agents."
     ],
     "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8351527?gh_jid=8351527",
+    "posted_at": "2026-12-04T15:23:40Z"
+  },
+  {
+    "id": "gh-coupang-8351526",
+    "title": "Staff AI Engineer",
+    "company": "Coupang",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "is a Fortune 150 global technology company headquartered in Seattle and listed on the New York Stock Exchange (NYSE: CPNG). Operating across more than 190 countries and territories with offices worldwide, we are redefining how people shop, eat, stream and pay.",
+    "requirements": [
+      "Build agent-based systems that interact with internal tools, data sources, and knowledge repositories.",
+      "Basic Qualifications Bachelor's degree in computer science, electrical engineering, mathematics, statistics or closely related fields 4…",
+      "Experience designing APIs and scalable services.",
+      "Ability to independently drive projects from requirements through production deployment.",
+      "Experience with LLMs, RAG systems, or AI agents."
+    ],
+    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8351526",
     "posted_at": "2026-12-04T15:23:40Z"
   },
   {
@@ -2868,452 +3320,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5294149007",
     "posted_at": "2026-12-04T02:41:34Z"
-  },
-  {
-    "id": "gh-anthropic-5257689008",
-    "title": "Platform Hardware Security",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "This role requires expertise in low-level systems security and the ability to architect solutions that balance security requirements with…",
-      "Key responsibilities Design and implement secure boot chains from firmware through OS initialization for diverse hardware platforms (CPUs…",
-      "Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008",
-    "posted_at": "2026-12-04T02:36:34Z"
-  },
-  {
-    "id": "gh-stripe-8181022",
-    "title": "Manager, Customer Success Platforms",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Ideal candidates will have management and leadership experience scaling a technology Customer Success team, superior communication skills…",
-      "Coach, mentor, and guide the team in developing consultative customer success and sales skills Effectively work cross-functionally across…",
-      "We’re looking for someone who has: 12+ years of customer-facing experience in customer success, account management, or sales with 3-5 years…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8181022",
-    "posted_at": "2026-12-04T02:18:50Z"
-  },
-  {
-    "id": "lever-cscgeneration-2-8600c85f-6611-4362-82ed-8ae154a1e37d",
-    "title": "Visual Merchandising and Procurement Manager",
-    "company": "Cscgeneration 2",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Welcome to the Table. At Sur La Table, community, culinary joy, and celebration are at the heart of who we are.",
-    "requirements": [
-      "From monthly spotlights to the Golden Whisk awards and cooking class perks, our culture blends recognition with hands-on experiences.",
-      "New team members are welcomed with care and inspired by wellness events, inclusive stories, and a personal touch that makes you feel right…",
-      "Reports to: Head of Visual Merchandising Location: Seattle, WA (Hybrid)"
-    ],
-    "apply_url": "https://jobs.lever.co/cscgeneration-2/8600c85f-6611-4362-82ed-8ae154a1e37d",
-    "posted_at": "2026-12-04T01:58:38Z"
-  },
-  {
-    "id": "gh-anthropic-5498585008",
-    "title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "You'll draw on your knowledge of how misuse happens in the real world to test how our models behave before and after model and product…",
-      "Minimum qualifications Experience in enforcement, trust and safety, threat intelligence, investigations, or policy addressing deceptive…",
-      "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering…",
-      "Preferred qualifications Experience developing evals or red-teaming AI systems, particularly for harmful content or policy enforcement use…",
-      "Experience developing or applying content policies, including translating policy into clear decision criteria."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008",
-    "posted_at": "2026-12-04T01:54:17Z"
-  },
-  {
-    "id": "gh-anthropic-5498583008",
-    "title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "You'll draw on your knowledge of how misuse happens in the real world to test how our models behave before and after model and product…",
-      "Bring scientific judgment to eval design and grading, assessing the technical plausibility of model responses and where they cross from…",
-      "Minimum qualifications Substantial hands-on scientific or technical experience in a relevant field, such as the life sciences, chemistry…",
-      "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering…",
-      "Preferred qualifications Experience developing evals or red-teaming AI systems, particularly for harmful content or policy enforcement use…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008",
-    "posted_at": "2026-12-04T01:50:46Z"
-  },
-  {
-    "id": "gh-coupang-8416349",
-    "title": "Data Governance Operations Analyst",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle.",
-    "requirements": [
-      "The ideal candidate has experience in technology operations, compliance coordination, or data governance and is comfortable working across…",
-      "Maintain procedures, process documentation, and operational knowledge repositories.",
-      "Basic Qualifications Bachelor's degree in Information Systems, Business, Computer Science, or equivalent practical experience.",
-      "4+ years of experience in IT operations, data governance, compliance operations, risk management, or a related field.",
-      "Experience coordinating technical and operational activities across multiple teams."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8416349",
-    "posted_at": "2026-12-04T01:27:00Z"
-  },
-  {
-    "id": "gh-coupang-8416336",
-    "title": "Senior Enterprise Data Governance Platform Engineer",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle.",
-    "requirements": [
-      "You will need a proven track record of building successful programs, inspiring and developing teams, with the ability to work across levels…",
-      "The ideal candidate combines strong platform and security engineering experience with deep technical knowledge of Microsoft Purview…",
-      "Basic Qualifications Bachelor's degree in Computer Science, Information Security, Engineering, or equivalent practical experience.",
-      "4+ years of experience in platform engineering, security engineering, infrastructure engineering, or related technical disciplines.",
-      "Experience designing, implementing, and operating enterprise governance, security, or lifecycle management platforms."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8416336",
-    "posted_at": "2026-12-04T01:26:56Z"
-  },
-  {
-    "id": "gh-coupang-8416347",
-    "title": "Senior Enterprise Data Governance Operations Engineer",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle.",
-    "requirements": [
-      "What You Will Do The ideal candidate combines strong infrastructure and platform engineering experience with an understanding of data…",
-      "Basic Qualifications Bachelor's degree in Computer Science, Information Systems, Engineering, or equivalent practical experience.",
-      "4+ years of experience in infrastructure engineering, platform operations, systems engineering, or related technical disciplines.",
-      "Experience administering enterprise infrastructure, cloud platforms, or large-scale SaaS environments.",
-      "Strong scripting or automation experience using Python, PowerShell, or similar technologies."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8416347",
-    "posted_at": "2026-12-04T01:26:52Z"
-  },
-  {
-    "id": "gh-coupanginternal-8335708",
-    "title": "Corporate Counsel – Corporate Securities, M&A and Governance",
-    "company": "Coupang Internal",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Please complete the attached Internal Transfer Request Form and submit. Please make sure to apply with your Coupang e-mail address",
-    "requirements": [
-      "The person must possess strong self-starting qualities.",
-      "What You Will Do Be a trusted legal advisor to the organization on sensitive and wide-ranging global corporate and SEC regulatory matters…",
-      "law firm 3-6 years of relevant experience Active license to practice law in at least one U.S.",
-      "jurisdiction Demonstrated legal experience advising corporate clients Strong interpersonal skills, including effective verbal and written…",
-      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8335708?gh_jid=8335708",
-    "posted_at": "2026-12-04T01:26:42Z"
-  },
-  {
-    "id": "gh-coupang-8335707",
-    "title": "Corporate Counsel – Corporate Securities, M&A and Governance",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "is a Fortune 150 global technology company headquartered in Seattle and listed on the New York Stock Exchange (NYSE: CPNG). Operating across more than 190 countries and territories with offices worldwide, we are redefining how people shop, eat, stream and pay.",
-    "requirements": [
-      "The person must possess strong self-starting qualities.",
-      "What You Will Do Be a trusted legal advisor to the organization on sensitive and wide-ranging global corporate and SEC regulatory matters…",
-      "law firm 3-6 years of relevant experience Active license to practice law in at least one U.S.",
-      "jurisdiction Demonstrated legal experience advising corporate clients Strong interpersonal skills, including effective verbal and written…",
-      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8335707",
-    "posted_at": "2026-12-04T01:26:42Z"
-  },
-  {
-    "id": "gh-coupanginternal-8275830",
-    "title": "Sr. Staff Backend Engineer",
-    "company": "Coupang Internal",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Please complete the attached Internal Transfer Request Form and submit. Please make sure to apply with your Coupang e-mail address",
-    "requirements": [
-      "We create the tools, services, and data platforms that form the backbone of the seller experience, from intuitive user interfaces to…",
-      "The ideal candidate is a backend engineering expert with extensive experience in building scalable data systems, excellent problem-solving…",
-      "This role offers the opportunity to make a significant impact on Coupang’s seller ecosystem, delivering solutions that scale with our…",
-      "Basic Qualifications Bachelor's degree in computer science, Electrical Engineering, Math, or a closely related field 8 years of experience…",
-      "5+ years of experience building data-related products with proficiency in Spark, Flink, Spring, and Java."
-    ],
-    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8275830?gh_jid=8275830",
-    "posted_at": "2026-12-04T01:26:30Z"
-  },
-  {
-    "id": "gh-coupang-8275829",
-    "title": "Sr. Staff Backend Engineer",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "is a Fortune 150 global technology company headquartered in Seattle and listed on the New York Stock Exchange (NYSE: CPNG). Operating across more than 190 countries and territories with offices worldwide, we are redefining how people shop, eat, stream and pay.",
-    "requirements": [
-      "We create the tools, services, and data platforms that form the backbone of the seller experience, from intuitive user interfaces to…",
-      "The ideal candidate is a backend engineering expert with extensive experience in building scalable data systems, excellent problem-solving…",
-      "This role offers the opportunity to make a significant impact on Coupang’s seller ecosystem, delivering solutions that scale with our…",
-      "Basic Qualifications Bachelor's degree in computer science, Electrical Engineering, Math, or a closely related field 8 years of experience…",
-      "5+ years of experience building data-related products with proficiency in Spark, Flink, Spring, and Java."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8275829",
-    "posted_at": "2026-12-04T01:26:30Z"
-  },
-  {
-    "id": "gh-coupanginternal-8274426",
-    "title": "Principal HR Business Partner",
-    "company": "Coupang Internal",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Please complete the attached Internal Transfer Request Form and submit. Please make sure to apply with your Coupang e-mail address",
-    "requirements": [
-      "Organizational Effectiveness & Capabilities: Assess organizational structures, skill gaps, and team dynamics to build high-performing teams…",
-      "Basic Qualifications Experience: 6+ years of progressive HR Business Partner experience supporting high-growth tech or matrixed corporate…",
-      "Coaching & Influence: Strong interpersonal skills with demonstrated success coaching stakeholders from frontline managers to senior…",
-      "Problem-Solving & Agility: Ability to proactively spot trends, analyze organizational dynamics, and implement preventive solutions.",
-      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8274426?gh_jid=8274426",
-    "posted_at": "2026-12-04T01:26:27Z"
-  },
-  {
-    "id": "gh-coupang-8274425",
-    "title": "Principal HR Business Partner",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle.",
-    "requirements": [
-      "Organizational Effectiveness & Capabilities: Assess organizational structures, skill gaps, and team dynamics to build high-performing teams…",
-      "Basic Qualifications Experience: 6+ years of progressive HR Business Partner experience supporting high-growth tech or matrixed corporate…",
-      "Coaching & Influence: Strong interpersonal skills with demonstrated success coaching stakeholders from frontline managers to senior…",
-      "Problem-Solving & Agility: Ability to proactively spot trends, analyze organizational dynamics, and implement preventive solutions.",
-      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8274425",
-    "posted_at": "2026-12-04T01:26:27Z"
-  },
-  {
-    "id": "gh-coupanginternal-8211751",
-    "title": "Law Clerk (US Legal)",
-    "company": "Coupang Internal",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Please complete the attached Internal Transfer Request Form and submit. Please make sure to apply with your Coupang e-mail address",
-    "requirements": [
-      "Join Coupang now to create an epic experience in this always-on, high-tech, and hyper-connected world.",
-      "The ideal candidate has strong judgment, a keen interest in contract law, exceptional attention to detail, and the ability to balance legal…",
-      "with 1+ years of legal experience, which may include law school experience Strong interpersonal skills, including effective verbal and…",
-      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8211751?gh_jid=8211751",
-    "posted_at": "2026-12-04T01:26:15Z"
-  },
-  {
-    "id": "gh-coupang-8124210",
-    "title": "Senior Staff, Security Engineer",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Company Introduction We exist to wow our customers. We know we’re doing the right thing when we hear our customers say, “How did I ever live without Coupang?” Born out of an obsession to make shopping, eating, and living easier than ever, we are collectively disrupting the multi-billion-dollar…",
-    "requirements": [
-      "Join Coupang now to create an epic experience in this always-on, high-tech, and hyper-connected world.",
-      "Basic Qualifications 12+ years of hands-on experience in Identity and Access Management, Directory Services, or Infrastructure Security…",
-      "Experience designing, migrating, or modernizing complex multi-domain Active Directoryenvironments.",
-      "Experience supporting highly available, mission-critical identity infrastructure at scale.",
-      "Strong experience in building continuous controls around AD, Entra and IAM platforms."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8124210",
-    "posted_at": "2026-12-04T01:25:55Z"
-  },
-  {
-    "id": "gh-signifyd95-7586185",
-    "title": "Senior Machine Learning Engineer I // II",
-    "company": "Signifyd",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "At Signifyd, we help merchants confidently grow their businesses by building trusted relationships with their customers. Our advanced technology, combined with a team genuinely invested in our clients’ success, creates frictionless shopping experiences, approving more good orders, protecting…",
-    "requirements": [
-      "Requirements: Education: A degree in Computer Science, Statistics, or a comparable quantitative field.",
-      "Experience: 4-6+ years of post-undergrad work experience in a production-grade ML environment.",
-      "Technical Depth: Strong foundation in machine learning theory, statistical evaluation, and experience with supervised/unsupervised learning…",
-      "Communication: Ability to communicate technical findings clearly to both technical peers and non-technical stakeholders.",
-      "Tech Stack: Proficiency in Python , SQL, key ML libraries, and Spark Mindset: A strong outcome-oriented mindset—you care about the \"why\"…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/7586185",
-    "posted_at": "2026-12-04T01:20:56Z"
-  },
-  {
-    "id": "gh-veterinaryemergencygroupst-6272922004",
-    "title": "Emergency Credentialed Veterinary Technician- Seattle, WA",
-    "company": "Veterinary Emergency Group (VEG)",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "ABOUT VEG In 2014, VEG was born with a mission to help people and their pets when they need it most. This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-    "requirements": [
-      "This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-      "Since then, we’ve expanded rapidly, with hospitals nationwide open 24/7, 365 days a year, and created a better emergency experience—not…",
-      "This means transforming how ER works, from our open-concept hospitals, where you can handle emergency cases of every kind (even exotics!)…",
-      "This also means saying yes to creating the greatest experience possible for our VEGgies.",
-      "VEG is a 2025 and 2026 certified Great Place to Work®."
-    ],
-    "apply_url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6272922004?gh_jid=6272922004",
-    "posted_at": "2026-12-04T01:01:43Z"
-  },
-  {
-    "id": "gh-stanley1913-us-5478349008",
-    "title": "IT Operations Analyst II",
-    "company": "Stanley 1913",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About us: Stanley 1913 - Built for Life® since 1913. The Stanley 1913 brand has fueled the human experience since the iconic Stanley vacuum bottle revolutionized the way people enjoyed food and beverage.",
-    "requirements": [
-      "The Stanley 1913 brand has fueled the human experience since the iconic Stanley vacuum bottle revolutionized the way people enjoyed food…",
-      "Serve as an escalation resource for the service desk; provide technical guidance, case review, and knowledge transfer that improves…",
-      "Create and maintain technical procedures, support playbooks, knowledge articles, and end-user guidance; ensure documentation is accurate…",
-      "Use service-management data and recurring issue patterns to recommend improvements in reliability, supportability, security, and employee…",
-      "Who You Are 3+ years of experience supporting enterprise IT operations, end-user computing, or service desk environments, including…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/stanley1913-us/jobs/5478349008",
-    "posted_at": "2026-12-04T00:44:28Z"
-  },
-  {
-    "id": "ashby-openai-98f65aa5-0f19-4942-9296-63382883dc55",
-    "title": "Site Selection Lead",
-    "company": "Openai",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "About the Team OpenAI is building the world’s most advanced AI infrastructure ecosystem. The Site Readiness & Development team owns the upstream diligence and development work required to convert powered-land opportunities into executable infrastructure options.",
-    "requirements": [
-      "The Site Readiness & Development team owns the upstream diligence and development work required to convert powered-land opportunities into…",
-      "Qualifications - 6+ years in site selection, infrastructure development, data center development, energy development, commercial real…",
-      "- Demonstrated ability to lead cross-functional organizations thro"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/98f65aa5-0f19-4942-9296-63382883dc55",
-    "posted_at": "2026-12-04T00:32:42Z"
-  },
-  {
-    "id": "ashby-openai-bf1a20b9-f034-4c48-ae0b-f27139654ce0",
-    "title": "Executive Sourcer",
-    "company": "Openai",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "About the Team OpenAI’s Strategic Initiatives Recruiting team partners with Executive Recruiting and hiring leaders to build our leadership teams as OpenAI grows. Our work spans functions: we study how other organizations have tackled similar challenges and get to know the people who led that work.",
-    "requirements": [
-      "You might thrive in this role if you: - Bring 5+ years of progressively responsible experience in executive recruiting or partnering…",
-      "Experience at an executive search firm is a plus.",
-      "About the Role As an Executive Sourcer, you’ll help OpenAI find and engage leaders across technical and non-technical functions."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/bf1a20b9-f034-4c48-ae0b-f27139654ce0",
-    "posted_at": "2026-12-04T00:11:43Z"
-  },
-  {
-    "id": "gh-pinterest-7940537",
-    "title": "Staff Product Manager, App Install",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "Partner closely with engineering, sales, design, ad operations, partnerships, and data science to deliver products that improve advertiser…",
-      "Champion privacy-centric and user-first performance ad solutions, keeping Pinterest’s high bar for user trust and experience at the center…",
-      "We’re looking for someone who has: Minimum 7 years of Product Management experience, with a proven track record of launching and scaling…",
-      "Experience building ML grounded optimization features that deliver scaled performance outcomes for advertisers; AI/ML product feature…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7940537",
-    "posted_at": "2026-12-04T00:01:53Z"
-  },
-  {
-    "id": "gh-veterinaryemergencygroupst-6279249004",
-    "title": "Emergency Veterinary Assistant - Seattle, WA",
-    "company": "Veterinary Emergency Group (VEG)",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "ABOUT VEG In 2014, VEG was born with a mission to help people and their pets when they need it most. This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-    "requirements": [
-      "This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-      "Since then, we’ve expanded rapidly, with hospitals nationwide open 24/7, 365 days a year, and created a better emergency experience—not…",
-      "This means transforming how ER works, from our open-concept hospitals, where you can handle emergency cases of every kind (even exotics!)…",
-      "This also means saying yes to creating the best experience possible for our VEGgies.",
-      "VEG is a 2025 and 2026 certified Great Place to Work®."
-    ],
-    "apply_url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6279249004?gh_jid=6279249004",
-    "posted_at": "2026-12-03T23:47:53Z"
-  },
-  {
-    "id": "gh-pinterest-8234555",
-    "title": "Director, Machine Learning Engineering, Ads Measurement",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What we’re looking for: 10+ years of experience in leading an engineering organization through managers and senior technical leaders with a…",
-      "Demonstrated ability to define and execute technical strategy across multiple teams.",
-      "Experience operating systems with demanding scale, reliability, privacy, and data-quality requirements.",
-      "Exceptional analytical thinking and ability to move from ambiguous business problems to measurable technical outcomes."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234555",
-    "posted_at": "2026-12-03T23:29:24Z"
-  },
-  {
-    "id": "ashby-fluidstack-b79d8339-325d-46d5-aa98-7f0f57eec412",
-    "title": "Director, IT",
-    "company": "Fluidstack",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "ABOUT FLUIDSTACK We exist to make humanity more free. For most of human history, you farmed or you starved.",
-    "requirements": [
-      "Own things end to end, take on scope without being asked, no permission required to operate outside your core role.",
-      "Technology gave people more time for the things they wanted to do, instead of things they had to do.",
-      "Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/fluidstack/b79d8339-325d-46d5-aa98-7f0f57eec412",
-    "posted_at": "2026-12-03T23:17:03Z"
-  },
-  {
-    "id": "gh-digitalocean98-7782728",
-    "title": "Senior Software Engineer, Identity & Access Management",
-    "company": "DigitalOcean",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
-    "requirements": [
-      "What You’ll Add to DigitalOcean Experience: 5+ years of software engineering experience, with at least 2+ years focused on Identity…",
-      "Language Expert: Expert-level proficiency in Go and a strong understanding of gRPC microservices architecture.",
-      "Identity Specialist: Deep knowledge of identity protocols ( OIDC, OAuth2, SAML ) and access control models ( RBAC, ABAC, PBAC ).",
-      "Distributed Systems Guru: Proven ability to build systems that handle consensus, replication, and partitioning at cloud scale.",
-      "Cloud Native: Working experience with container orchestration (Kubernetes ) , SQL (MySQL), and Infrastructure as Code (Terraform)."
-    ],
-    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=7782728",
-    "posted_at": "2026-12-03T23:16:04Z"
-  },
-  {
-    "id": "gh-kallesgroup-8971734002",
-    "title": "Consultant - Identity Operations Engineer",
-    "company": "Kalles Group",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "ABOUT KALLES GROUP: Everyone deserves to be secure. Our mission at Kalles Group is to help secure the future for companies of all shapes and sizes.",
-    "requirements": [
-      "Author runbooks and knowledge base articles, and act as an escalation resource for the service desk.",
-      "YOUR EXPERIENCE: Required Qualifications Bachelor's degree in Computer Science, Cybersecurity, Information Technology, or a related field…",
-      "5+ years of experience in IAM operations or systems/security engineering, with direct, hands-on involvement in JML processes.",
-      "Hands-on administration experience with Microsoft Entra ID, plus a working understanding of Conditional Access, PIM, and Entra ID…",
-      "Practical experience running an enterprise Identity Governance and Administration (IGA) platform, ideally SailPoint ISC / IdentityNow…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/kallesgroup/jobs/8971734002",
-    "posted_at": "2026-12-03T22:35:08Z"
   }
 ]

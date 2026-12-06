@@ -97,6 +97,23 @@
     "posted_at": "2026-12-04T20:03:26Z"
   },
   {
+    "id": "gh-woolpert-4525518009",
+    "title": "Legal Counsel",
+    "company": "Woolpert",
+    "city": "Sydney, Australia",
+    "job_type": "Other",
+    "summary": "At Woolpert, you’ll do work that matters. As a leading global architecture, engineering, and geospatial firm, we help clients solve complex challenges that shape communities, strengthen critical infrastructure, advance technology, and improve the world around us.",
+    "requirements": [
+      "We’re proud to be certified as a Great Place to Work® for the 10th time!",
+      "We’re looking for someone who has: Law degree and admission to practice in at least one Australian jurisdiction.",
+      "3-5 years of experience of post-qualification legal experience, preferably gained in a multinational organisation, in-house legal team, or…",
+      "Broad experience across corporate, commercial, employment, regulatory, and dispute-related matters.",
+      "Working knowledge of data privacy and protection frameworks relevant to business operations in APAC."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/woolpert/jobs/4525518009",
+    "posted_at": "2026-12-04T19:02:28Z"
+  },
+  {
     "id": "gh-monks-6275157004",
     "title": "Data Specialist",
     "company": "Monks",
@@ -1177,6 +1194,36 @@
       "You will share what you learn by writing knowledge base articles, delivering training and workshops, and mentoring new team members."
     ],
     "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8194603",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8187896",
+    "title": "Account Development Representative",
+    "company": "MongoDB",
+    "city": "Sydney, Australia",
+    "job_type": "Other",
+    "summary": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales. This role is the foundation of our sales organization.",
+    "requirements": [
+      "We believe skill development accelerates when teams collaborate in person.",
+      "What you’ll do Own outbound prospecting within a defined set of strategic accounts, working closely with your aligned Account Executives…",
+      "You will partner closely with Account Executives to identify new opportunities within strategic accounts, helping drive meaningful pipeline…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8187896",
+    "posted_at": "2026-12-03T21:49:09Z"
+  },
+  {
+    "id": "gh-mongodb-8205437",
+    "title": "Principal Partner Specialist",
+    "company": "MongoDB",
+    "city": "Sydney, Australia",
+    "job_type": "Other",
+    "summary": "About the role We’re looking for a driven, results-oriented professional with the passion and initiative to grow our business through strategic partner relationships. The Principal Partner Specialist focuses on executing high-impact Cloud and System Integrators (SI) partner strategies across…",
+    "requirements": [
+      "What you will be doing Develop and execute strategic Cloud (i.e., AWS, Microsoft Azure, Google Cloud) and SI Partner strategy across the…",
+      "You’ll work closely with leading partners and our sales teams to accelerate deals, expand partner capabilities, and strengthen MongoDB’s…",
+      "We are looking to speak to candidates who are based in Sydney for our hybrid working model."
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8205437",
     "posted_at": "2026-12-03T21:49:09Z"
   },
   {
@@ -3029,54 +3076,5 @@
     ],
     "apply_url": "http://block.xyz/careers/jobs/5423707008?gh_jid=5423707008",
     "posted_at": "2026-12-02T20:35:50Z"
-  },
-  {
-    "id": "gh-block-5467707008",
-    "title": "SMB Account Executive",
-    "company": "Block",
-    "city": "Sydney, Australia",
-    "job_type": "Other",
-    "summary": "Since we opened our doors in 2009, the world of commerce has evolved immensely, and so has Square. After enabling anyone to take payments and never miss a sale, we saw sellers stymied by disparate, outmoded products and tools that wouldn’t work together.",
-    "requirements": [
-      "You Have 1-2 years of full-cycle B2B sales experience with consistent quota achievement.",
-      "Experience closing complex, multi-threaded deals Ability to build pipeline from scratch using targeted, strategic outreach.",
-      "Exceptional communication, presentation, and negotiation skills across phone, video, and written channels.",
-      "Strong consultative selling skills — diagnose business challenges and map tailored solutions.",
-      "Ability to work independently while contributing to a team-first environment."
-    ],
-    "apply_url": "http://block.xyz/careers/jobs/5467707008?gh_jid=5467707008",
-    "posted_at": "2026-12-02T20:35:28Z"
-  },
-  {
-    "id": "gh-ogilvyaus-4748712005",
-    "title": "Braze Solution Architect",
-    "company": "Ogilvy Australia",
-    "city": "Sydney, Australia",
-    "job_type": "Contract",
-    "summary": "WPP Enterprise Solutions is looking for an experienced Braze Solution Architect to lead the architecture and implementation of a new Braze instance for a major client migration. This is a hands-on contract role with end-to-end technical ownership, from discovery and solution design through…",
-    "requirements": [
-      "Explain technical decisions clearly and manage risks, dependencies and trade-offs What You'll Bring Proven experience migrating a CRM…",
-      "Hands-on experience establishing a new Braze instance through to production.",
-      "Strong knowledge of Braze data structures, identity management, segmentation, Canvas, campaigns and personalisation.",
-      "Practical experience with REST APIs, JSON, SDKs and customer data pipelines.",
-      "Experience preserving consent, preferences and suppression rules during migration."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ogilvyaus/jobs/4748712005",
-    "posted_at": "2026-12-02T20:27:22Z"
-  },
-  {
-    "id": "gh-ogilvyaus-4753525005",
-    "title": "Content Producer",
-    "company": "Ogilvy Australia",
-    "city": "Sydney, Australia",
-    "job_type": "Contract",
-    "summary": "Contract: Fixed-term until May 2027 Start date: ASAP About The Role: Ogilvy is looking for a highly organised and detail-oriented Content Producer to join its Digital Experience team on a fixed-term contract until May 2027, commencing ASAP. In this role, you'll play an important part in bringing…",
-    "requirements": [
-      "Contract: Fixed-term until May 2027 Start date: ASAP About The Role: Ogilvy is looking for a highly organised and detail-oriented Content…",
-      "What You'll Bring: Proven experience in content production and publishing, with hands-on experience using a CMS Working knowledge of SEO…",
-      "Working closely with writers, designers and developers, you'll manage the publishing process from draft through to live, ensuring content…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ogilvyaus/jobs/4753525005",
-    "posted_at": "2026-12-02T20:27:22Z"
   }
 ]
