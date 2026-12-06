@@ -1,5 +1,22 @@
 [
   {
+    "id": "gh-la28careers-8218972003",
+    "title": "Associate, Event and Venue Management",
+    "company": "LA28 (Web)",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
+    "requirements": [
+      "Required Competencies 3+ years of relevant experience in project coordination, data management or operational support within events, sport…",
+      "Working knowledge of data-driven decision-making, including identifying trends and using dashboards and reporting tools to monitor…",
+      "Exceptional attention to detail, with strong organizational and program execution skills and sound discretion when handling sensitive…",
+      "Strong communication, teamwork and problem-solving skills, with the ability to work independently, prioritize under pressure and meet tight…",
+      "Valued Experience Familiarity with data visualization tools such as Power BI or Tableau."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8218972003",
+    "posted_at": "2026-12-06T00:24:11Z"
+  },
+  {
     "id": "gh-reddit-8049518",
     "title": "Client Account Manager, Large Customer Sales (Tech)",
     "company": "Reddit",
@@ -802,6 +819,40 @@
     "posted_at": "2026-12-04T20:24:30Z"
   },
   {
+    "id": "gh-zoo-4759555005",
+    "title": "Senior Software Engineer, Design for Manufacturing",
+    "company": "Zoo",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About Us Zoo is building the AI-native foundation for hardware engineering, bringing together design software, developer infrastructure, and manufacturing to help engineers and designers turn ideas into physical products. Zoo Design Studio brings AI into the CAD workflow, while our APIs and MCP…",
+    "requirements": [
+      "You’ll draw on designers’ needs and the CAM team’s knowledge of tools and setups to decide what the software should check, then work with…",
+      "in Computer Science or a related field, or equivalent professional experience.",
+      "Experience building, testing, and shipping production software.",
+      "Experience developing 3D geometry software, whether CAD, CAM, simulation, robotics, or a related field.",
+      "Knowledge of computational geometry such as boundary representations (B-reps), CAD topology, feature recognition, and/or STEP files."
+    ],
+    "apply_url": "https://zoo.dev/jobs/4759555005?gh_jid=4759555005",
+    "posted_at": "2026-12-04T20:19:35Z"
+  },
+  {
+    "id": "gh-generalmatter-5309830008",
+    "title": "Lead Mechanical Engineer, Plant Systems & Layout",
+    "company": "General Matter",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About the Company General Matter is enriching uranium in America. Our mission is to restore our country’s ability to make nuclear fuel.",
+    "requirements": [
+      "Our mission is to restore our country’s ability to make nuclear fuel.",
+      "Basic Qualifications Bachelor's degree in Mechanical, Chemical, Nuclear, or Aerospace Engineering, Engineering Physics, or a related field.",
+      "7+ years of experience in industrial plant design, mechanical or fluid systems engineering, large-scale test or facility infrastructure, or…",
+      "3+ years of leadership experience, including building and managing multidisciplinary engineering and design teams.",
+      "Experience developing and implementing design processes, documentation frameworks, and configuration management."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5309830008",
+    "posted_at": "2026-12-04T20:11:50Z"
+  },
+  {
     "id": "gh-sonyinteractiveentertainmentglobal-6277269004",
     "title": "IT Support Specialist (Contract)",
     "company": "PlayStation Global",
@@ -1298,6 +1349,23 @@
       "Strong analytical and problem-solving skills, with demonstrated expertise in conducting comprehensive assessments and providing actionable…"
     ],
     "apply_url": "https://www.monks.com/careers/6190494004/job?gh_jid=6190494004",
+    "posted_at": "2026-12-04T18:46:46Z"
+  },
+  {
+    "id": "gh-monks-6254540004",
+    "title": "Office Manager",
+    "company": "Monks",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
+    "requirements": [
+      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
+      "You will own office services, hospitality, facilities coordination, and employee experience, partnering with HR, IT, building management…",
+      "Employee Experience and Team Coordination Organize office lunches, team engagement activities, client hospitality, and event logistics…",
+      "About You The essentials: Experience in workplace management or coordination, including facilities, vendor relationships, hospitality, and…",
+      "Strong organizational skills and follow-through, with the ability to anticipate needs, manage competing requests, and shift priorities as…"
+    ],
+    "apply_url": "https://www.monks.com/careers/6254540004/job?gh_jid=6254540004",
     "posted_at": "2026-12-04T18:46:46Z"
   },
   {
@@ -2049,6 +2117,22 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8446790",
     "posted_at": "2026-12-04T16:34:18Z"
+  },
+  {
+    "id": "gh-accordion-8412578",
+    "title": "Associate",
+    "company": "Accordion",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "You will provide extensive financial and operational support on client engagements across a variety of industries and markets; utilize…",
+      "What You’ll Do: Perform analysis of current and historical business performance and capital structure Develop 13-week cash flow forecasts…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
+      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8412578",
+    "posted_at": "2026-12-04T16:25:21Z"
   },
   {
     "id": "gh-sonymusicentertainment-8860340002",
@@ -3207,86 +3291,5 @@
     ],
     "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8304146",
     "posted_at": "2026-12-03T21:49:09Z"
-  },
-  {
-    "id": "gh-mongodb-8173399",
-    "title": "Senior Network Engineer",
-    "company": "MongoDB",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "We are looking for a Senior Network Engineer to take ownership of key areas of MongoDB's global network infrastructure. You'll design, deploy, and troubleshoot network and VPN solutions, including Palo Alto Prisma Access at global scale, partner with InfoSec to harden network security, and mentor…",
-    "requirements": [
-      "What You’ll Do Own the design, deployment, and operation of MongoDB's global network infrastructure Cisco Meraki, including routers…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "This role combines deep hands-on networking expertise with the judgment to prioritize and communicate risk and strategy to stakeholders."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8173399",
-    "posted_at": "2026-12-03T21:49:09Z"
-  },
-  {
-    "id": "gh-mongodb-8397699",
-    "title": "Senior Software Engineer, Cloud Payments",
-    "company": "MongoDB",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "MongoDB’s mission is to empower innovators to create, transform and disrupt industries by unleashing the power of software and data. Cloud Payments helps make that possible by ensuring that usage of MongoDB Atlas and our growing suite of products becomes accurate, reliable revenue every day.",
-    "requirements": [
-      "What you’ll do Lead the technical design and delivery of substantial backend capabilities, from problem definition and requirements through…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "Our systems support the financial foundation of MongoDB’s cloud business, processing large volumes of usage and billing data where…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
-    "posted_at": "2026-12-03T21:49:09Z"
-  },
-  {
-    "id": "gh-mongodb-8406130",
-    "title": "Senior Solutions Architect - Application Modernization",
-    "company": "MongoDB",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "MongoDB's Application Modernization Platform (AMP) team aims to grow the adoption of MongoDB by accelerating the rate at which legacy applications built on RDBMS can be modernized to MongoDB. The AMP team uses modernization methodologies defined as agentic playbooks and skills for AI Coding…",
-    "requirements": [
-      "The AMP team uses modernization methodologies defined as agentic playbooks and skills for AI Coding harnesses along with AMP deterministic…",
-      "Roles Responsibilities At least 5 years of related experience in a customer facing role including experience in pre-sales with enterprise…",
-      "C/C++, Java, C#) in a professional capacity Experience with modern software development processes and application architectures including…",
-      "Experience with software development using Agentic AI solutions, such as Claude Code, Cursor, Github Copilot, Cognition Devin, etc.",
-      "Experience designing with scalable and highly available distributed systems in the cloud and on-prem Ability to facilitate technical…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8406130",
-    "posted_at": "2026-12-03T21:49:09Z"
-  },
-  {
-    "id": "gh-riotgames-8415169",
-    "title": "Senior Live Events Merchandise Manager",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Riot Games is seeking an experienced merchandise professional to translate our global esports and live events merchandise strategy into clear plans, coordinated execution, and strong player experience. This is a global role with ownership and execution of assigned merchandise programs, events…",
-    "requirements": [
-      "Riot Games is seeking an experienced merchandise professional to translate our global esports and live events merchandise strategy into…",
-      "Build the plans, timelines, briefs, decisions, and cross-functional alignment required to move work forward.",
-      "Maintain visibility across dependencies, risks, decisions, and required approvals.",
-      "Go-to-market Work with marketing and brand teams to create go-to-market campaigns that connect esports product storytelling with broader…",
-      "Ensure the onsite experience reflects the intended product story, event brand, fan journey, and commercial objectives."
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8415169?gh_jid=8415169",
-    "posted_at": "2026-12-03T21:40:32Z"
-  },
-  {
-    "id": "gh-riotgames-8415160",
-    "title": "Principal Product Data Scientist",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "The Insights discipline helps empower Rioters' decision-making to be more data-informed. We're an interdisciplinary group of scientists, consultants, and strategists from all sorts of backgrounds who join together to represent and advocate for gamers around the world.",
-    "requirements": [
-      "Responsibilities: Player LifeTime Value and Lifecycle Modeling Build and deploy ML tools and products that model player lifetime value and…",
-      "Consult on existing Insights efforts and programs that use predictive modeling or causal inference methods Ensure advanced techniques…",
-      "with 5+ years of industry experience (including Postdoc) M.S.",
-      "with 6-10 years of relevant experience B.S.",
-      "with 8-12 years of relevant experience Industry Experience in Life Time Value (LTV), Lifecycle Modeling, customer spending habits, and per…"
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8415160?gh_jid=8415160",
-    "posted_at": "2026-12-03T21:38:58Z"
   }
 ]
