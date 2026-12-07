@@ -1,5 +1,97 @@
 [
   {
+    "id": "gh-nintex-8259947",
+    "title": "Platform Security Engineer",
+    "company": "Nintex",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "About Nintex: At Nintex, we are transforming the way people work, everywhere. As the global standard for process intelligence and automation, we're trusted by over 10,000 public and private sector organizations across 90 countries.",
+    "requirements": [
+      "You implement and maintain security controls, build standardized security processes for engineering teams (vulnerability management…",
+      "To be successful , we think you need: Bachelor’s degree in Computer Science, Cybersecurity, Information Technology, Engineering, or related…",
+      "2+ years of professional experience in security engineering, infrastructure security, DevSecOps, application security, or related field.",
+      "Hands-on experience with at least one major cloud platform (Azure or AWS).",
+      "Working knowledge of container orchestration security concepts in Kubernetes: pod security, role-based access control, network policies…"
+    ],
+    "apply_url": "https://www.nintex.com/careers/jobs/?gh_jid=8259947",
+    "posted_at": "2026-12-07T11:11:42Z"
+  },
+  {
+    "id": "gh-nintex-8250156",
+    "title": "Senior Software Engineer, Site Reliability Engineering",
+    "company": "Nintex",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "About Nintex: At Nintex, we are transforming the way people work, everywhere. As the global standard for process intelligence and automation, we're trusted by over 10,000 public and private sector organizations across 90 countries.",
+    "requirements": [
+      "The work spans developer experience, platform reliability, automation, performance testing and internal tooling.",
+      "One quarter you might build AI agents with SRE skills, or an API for our delivery teams’ pipelines.",
+      "Your contribution will be: Design, build and own internal tools, automation and platform capabilities that improve engineer productivity…"
+    ],
+    "apply_url": "https://www.nintex.com/careers/jobs/?gh_jid=8250156",
+    "posted_at": "2026-12-07T11:11:42Z"
+  },
+  {
+    "id": "lever-mable-cc88736c-c1a8-49a0-92d3-c1931eef23ea",
+    "title": "Service Coordinator",
+    "company": "Mable",
+    "city": "Melbourne, Australia",
+    "job_type": "Full-time",
+    "summary": "HomeMade, Mable, Leap in! and Mable Direct are entities under the Attain Healthtech Group of companies.",
+    "requirements": [
+      "While our companies are diverse, three similarities bind us: 1.",
+      "We exist to create lasting, positive change across the entire care and support sector - impacting more lives, elevating standards and…",
+      "We believe in technology as an enabler 3."
+    ],
+    "apply_url": "https://jobs.lever.co/mable/cc88736c-c1a8-49a0-92d3-c1931eef23ea",
+    "posted_at": "2026-12-07T02:36:47Z"
+  },
+  {
+    "id": "gh-purestorage-8440359",
+    "title": "Account Executive, Portworx",
+    "company": "Everpure",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI…",
+    "requirements": [
+      "WHAT YOU'LL DO Develop an exhaustive understanding of what drives a customer’s business and what motivates their decision making, doing…",
+      "A strong technical understanding of the Enterprise software, Container, cloud native, and storage domains Ability to present Portworx’s…",
+      "We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8440359",
+    "posted_at": "2026-12-07T02:09:07Z"
+  },
+  {
+    "id": "lever-recordpoint-3f37b841-7e5f-4497-956a-21df74f584d0",
+    "title": "Account Executive",
+    "company": "Recordpoint",
+    "city": "Melbourne, Australia",
+    "job_type": "Full-time",
+    "summary": "RecordPoint is a data and information lifecycle management SaaS product designed to give highly-regulated organizations a competitive edge through safer, more secure, and better-managed data. We're a disruptor in our industry, set apart from competitors by our cutting-edge technology and…",
+    "requirements": [
+      "Our global customer list includes top-tier brands and government agencies like the City of New York, Westpac, National Australia Bank…",
+      "But there's more to us than the what we do — like the who behind it all.",
+      "Team RecordPoint is made up of 120+ tech-driven professionals at the top of their respective fields."
+    ],
+    "apply_url": "https://jobs.lever.co/recordpoint/3f37b841-7e5f-4497-956a-21df74f584d0",
+    "posted_at": "2026-12-07T02:05:51Z"
+  },
+  {
+    "id": "ashby-xero-0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
+    "title": "Principal Engineer - Data & AI Platforms",
+    "company": "Xero",
+    "city": "Melbourne, Australia",
+    "job_type": "Full-time",
+    "summary": "THE ROLE & IMPACT Every company is working out how to make its data usable by AI agents. Here, you'll get to do it hands-on, at scale, on the platform that sits underneath AI and analytics for the whole of Xero.",
+    "requirements": [
+      "It's a highly collaborative group that loves learning together, sharing knowledge through AMAs, fireside chats, retros and shareback…",
+      "As Principal Engineer for our Data & AI Platform, you'll set the technical direction over a two to three year horizon and shape it by…",
+      "There's very little legacy to unwind and a business keen to move fast, so you'll be shaping something close to a clean slate."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
+    "posted_at": "2026-12-07T01:29:14Z"
+  },
+  {
     "id": "ashby-xero-a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
     "title": "Principal ML and AI Engineer - AI Products",
     "company": "Xero",
@@ -3034,103 +3126,6 @@
       "Communication skills: Excellent interpersonal skills and a demonstrated ability to manage, influence, and align diverse stakeholders across…"
     ],
     "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4917475101",
-    "posted_at": "2026-11-26T11:55:51Z"
-  },
-  {
-    "id": "gh-feverup-5024123101",
-    "title": "Growth Strategy Manager - Mandarin speaker (Madrid based)",
-    "company": "FeverUp",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re Fever , the world’s leading tech platform for culture and live entertainment. To democratize access to culture and entertainment.",
-    "requirements": [
-      "Ready to be part of the experience?",
-      "What You´ll Do Enhance the overall company performance across different business units Own full responsibility for the decisions taken by…",
-      "Proven experience in building trust to effectively lead teams or key projects You have an Engineering bachelor's (Civil, Industrial…",
-      "Data-driven person who brings numbers to strategic and business decisions Excellent interpersonal skills with the ability to work…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5024123101",
-    "posted_at": "2026-11-26T11:55:51Z"
-  },
-  {
-    "id": "gh-feverup-4965426101",
-    "title": "Institutional Relations Senior Manager",
-    "company": "FeverUp",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re Fever , the world’s leading tech platform for culture and live entertainment. To democratize access to culture and entertainment.",
-    "requirements": [
-      "Ready to be part of the experience?",
-      "What You’ll Do Develop and execute institutional engagement strategies that support Fever’s business goals across public access, subsidies…",
-      "With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment."
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4965426101",
-    "posted_at": "2026-11-26T11:55:51Z"
-  },
-  {
-    "id": "gh-feverup-5042202101",
-    "title": "Legal Counsel - Australia/New Zealand Qualified",
-    "company": "FeverUp",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re Fever , the world’s leading tech platform for culture and live entertainment. To democratize access to culture and entertainment.",
-    "requirements": [
-      "Ready to be part of the experience?",
-      "What You’ll Do: Provide general legal support by adapting company legal strategy to regional business needs in APAC and common law markets…",
-      "Speak fluent English, with working proficiency in another language relevant to the market.",
-      "Have a keen eye for strategy and business, with an ability to translate complex legal issues into business outcomes and opportunities…",
-      "We welcome applications with unusual backgrounds with the expectation that the applicant will have acquired hard or soft skills and…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5042202101",
-    "posted_at": "2026-11-26T11:55:51Z"
-  },
-  {
-    "id": "gh-feverup-4967729101",
-    "title": "Media Buying Manager",
-    "company": "FeverUp",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re Fever , the world’s leading tech platform for culture and live entertainment. To democratize access to culture and entertainment.",
-    "requirements": [
-      "Ready to be part of the experience?",
-      "Join us if you want to drive global impact , master data-driven creativity , and help millions of people discover their next unforgettable…",
-      "Who You Are 7+ years in traditional media ( OOH, TV, Radio ), ideally with event or time-bound campaigns.",
-      "Bachelor’s preferably in a Marketing/Communications related field."
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4967729101",
-    "posted_at": "2026-11-26T11:55:51Z"
-  },
-  {
-    "id": "gh-feverup-4756849101",
-    "title": "Media Manager (based in Melbourne)",
-    "company": "FeverUp",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re Fever , the world’s leading tech platform for culture and live entertainment. To democratize access to culture and entertainment.",
-    "requirements": [
-      "Ready to be part of the experience?",
-      "Join us if you want to drive global impact , master data-driven creativity , and help millions of people discover their next unforgettable…",
-      "Who You Are 5+ years in traditional media ( OOH, TV, Radio ), ideally with event or time-bound campaigns.",
-      "Bachelor’s preferably in a Marketing/Communications related field."
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4756849101",
-    "posted_at": "2026-11-26T11:55:51Z"
-  },
-  {
-    "id": "gh-feverup-4578325101",
-    "title": "Onsite Operations Specialist",
-    "company": "FeverUp",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re Fever , the world’s leading tech platform for culture and live entertainment. To democratize access to culture and entertainment.",
-    "requirements": [
-      "Ready to be part of the experience?",
-      "As the Operations team, our goal is to help Fever grow, increasing the efficiency in our ways of working and maintaining a best-in-class…",
-      "Lead the necessary analysis for the completion of multiple projects, identifying the best solutions in each scenario taking into account…",
-      "You have experience in Excel/Google Sheets, SQL, and data visualization.",
-      "You have a strong analytical and problem-solving skills, with the ability to make data-driven decisions You have excellent interpersonal…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4578325101",
     "posted_at": "2026-11-26T11:55:51Z"
   }
 ]

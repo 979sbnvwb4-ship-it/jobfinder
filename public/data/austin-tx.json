@@ -1,5 +1,69 @@
 [
   {
+    "id": "gh-boxinc-8439175",
+    "title": "Product Support Specialist",
+    "company": "Box",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI.",
+    "requirements": [
+      "WHAT YOU'LL DO Become a technical expert on a product domain of the Box product suite and rapidly grow technical and product knowledge…",
+      "WHO YOU ARE You have a BA/BS degree or equivalent work experience.",
+      "1+ years experience in Product Support, Admin Experience Support, or a similar role a plus.",
+      "You're a team player that collaborates well with other support tiers and cross-functional colleagues of varying experience.",
+      "You possess a strong desire to learn and grow with the ability to apply those learnings on customer cases."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8439175",
+    "posted_at": "2026-12-07T10:05:42Z"
+  },
+  {
+    "id": "gh-boxinc-8360570",
+    "title": "Director, Small Medium Business Sales",
+    "company": "Box",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI.",
+    "requirements": [
+      "8+ years closing experience selling to large, complex enterprise organizations 2+ years managing and leading a successful sales team Prior…",
+      "Inclusiveness is core to our culture at Box, and we strive to ensure you get the most from your interview experience.",
+      "Actual base salary (or OTE if commissionable role) is dependent upon factors such as: knowledge, skill level, experience, and work location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8360570",
+    "posted_at": "2026-12-07T09:55:01Z"
+  },
+  {
+    "id": "ashby-lavendo-f9c7286b-c98e-4041-9260-b30b8c114b42",
+    "title": "Freelance Recruiter, AI & Tech Startups (Remote)",
+    "company": "Lavendo",
+    "city": "Austin, TX",
+    "job_type": "Contract",
+    "summary": "Lavendo partners with startups and high‑growth companies to help them hire top‑tier sales, GTM, and technical talent. This role is with one of our clients; we’ll share full details about the company and interview process as we get to know you and confirm mutual fit.",
+    "requirements": [
+      "ABOUT LAVENDO Lavendo is a San Francisco recruiting agency for venture-backed AI and tech startups, Seed through Series D.",
+      "We help founders hire the people who build, sell, and deploy their products: forward deployed engineers, solutions architects, sales…",
+      "THE ROLE We work with experienced freelance recruiters who run full-cycle searches with us."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lavendo/f9c7286b-c98e-4041-9260-b30b8c114b42",
+    "posted_at": "2026-12-07T05:41:40Z"
+  },
+  {
+    "id": "gh-avride-4536841009",
+    "title": "Data Quality Analyst- Autonomous Vehicles",
+    "company": "Avride",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About the team Avride builds and operates self-driving cars and sidewalk delivery robots. Every ride produces lidar, camera, and log data that trains and evaluates our models.",
+    "requirements": [
+      "What you'll need A degree in Computer Science, Data Analytics, Engineering, Mathematics, or another technical field, or equivalent…",
+      "Ability to work on-site in Austin, TX.",
+      "Nice to have Hands-on experience with lidar point clouds or 3D annotation.",
+      "Experience writing annotation or labeling guidelines, or working with labeling vendors.",
+      "Experience with ClickHouse, dataset versioning, or semi-automated / active-learning labeling tools."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4536841009",
+    "posted_at": "2026-12-07T02:16:34Z"
+  },
+  {
     "id": "gh-noxgroup-5123986008",
     "title": "Electrical Project Superintendent",
     "company": "Nox Group",
@@ -3192,69 +3256,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/loenbro/jobs/4398579009",
     "posted_at": "2026-12-04T17:51:57Z"
-  },
-  {
-    "id": "gh-loenbro-4514411009",
-    "title": "Senior Human Resources Generalist",
-    "company": "Loenbro",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Human Resources Generalist position at Loenbro in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/loenbro/jobs/4514411009",
-    "posted_at": "2026-12-04T17:51:57Z"
-  },
-  {
-    "id": "gh-graphcore-8972626002",
-    "title": "Principal System Tests & Diagnostics Engineer",
-    "company": "Graphcore",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
-    "requirements": [
-      "Candidate Profile Essential Bachelor's or Master's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related…",
-      "Must have a minimum of 10+ years’ experience developing hardware diagnostics, system validation software, firmware validation tools, or…",
-      "Strong experience developing hardware diagnostics, system validation software, firmware validation tools, or low-level systems software.",
-      "Strong software development skills in Python and C/C++.",
-      "Strong Linux systems experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8972626002",
-    "posted_at": "2026-12-04T17:51:21Z"
-  },
-  {
-    "id": "gh-graphcore-8972613002",
-    "title": "Technical Lead - System Tests & Diagnostics Engineer",
-    "company": "Graphcore",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
-    "requirements": [
-      "Candidate Profile Essential Bachelor's or Master's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related…",
-      "Must have a minimum of 12 years’ experience developing hardware diagnostics, system validation software, firmware validation tools, or…",
-      "Experience developing hardware diagnostics, system validation software, firmware validation tools, or low-level systems software.",
-      "Strong software development skills in Python and C/C++.",
-      "Strong Linux systems experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8972613002",
-    "posted_at": "2026-12-04T17:50:31Z"
-  },
-  {
-    "id": "gh-filescom-4042097005",
-    "title": "Account Manager (Scottsdale, AZ or Austin, TX)",
-    "company": "Files.com",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "📍 Location: Old Town Scottsdale, AZ or Downtown Austin, TX - No Remote Candidates 💼 Type: Full-time 💰 Compensation: 110,000 - $250,000 OTE, split 50/50 between salary and commissions (subject to qualifications and experience) + equity + premium benefits The most valuable relationships in enterprise…",
-    "requirements": [
-      "📍 Location: Old Town Scottsdale, AZ or Downtown Austin, TX - No Remote Candidates 💼 Type: Full-time 💰 Compensation: 110,000 - $250,000 OTE…",
-      "This is where you turn renewals into growth engines — and build the kind of skills and track record that set elite sellers apart.",
-      "Build Career-Lasting Skills : From renewal strategy to expansion selling, you’ll sharpen the abilities that define elite sellers — skills…",
-      "Customers renew not just because they must, but because they see Files.com as indispensable.",
-      "If you want to build lasting sales skills, be part of an elite team, and fuel the growth of a profitable SaaS company, this is your…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/filescom/jobs/4042097005",
-    "posted_at": "2026-12-04T17:48:43Z"
   }
 ]

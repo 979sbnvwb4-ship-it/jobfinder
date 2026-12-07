@@ -1,5 +1,39 @@
 [
   {
+    "id": "gh-anthropic-5499347008",
+    "title": "Staff+ Software Engineer, ML Infrastructure",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Experience with the observability stack, including Prometheus, PromQL and Grafana.",
+      "Preferred qualifications Scheduling and packing efficiency experience, or profiling-driven optimization of large distributed workloads.",
+      "Accelerator infrastructure familiarity: GPU metrics (DCGM), TPU utilization, Trainium power and utilization metrics, or experience with…",
+      "Performance engineering and benchmarking experience: building benchmark harnesses and establishing baselines.",
+      "Experience with capacity planning or resource management at a hyperscaler or in a large-scale machine learning environment."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
+    "posted_at": "2026-12-07T06:33:22Z"
+  },
+  {
+    "id": "gh-dlrgroup-5501023008",
+    "title": "Architect",
+    "company": "DLR Group",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "DLR Group is an integrated design firm with a promise to elevate the human experience through design. This fuels the work we do around the world and inspires our mission to improve the lives of our clients, our communities, and our planet.",
+    "requirements": [
+      "DLR Group is an integrated design firm with a promise to elevate the human experience through design.",
+      "At DLR Group, we're looking for an Architect with 6–10 years of professional experience who is ready to design with purpose, and influence…",
+      "As part of our integrated design team, you create buildings that elevate the human experience through design.",
+      "What you will do: Develop creative and technically sound solutions to design challenges, ensuring high standards of design excellence…",
+      "Compensation considerations are based on location, experience, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5501023008",
+    "posted_at": "2026-12-07T05:56:13Z"
+  },
+  {
     "id": "ashby-liquid-ai-6d2abd69-48aa-4e2f-86cc-f9ff16e2b8a6",
     "title": "Member of Technical Staff - Multi-Modal Research & Engineering",
     "company": "Liquid Ai",
@@ -3289,35 +3323,5 @@
     ],
     "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8439983",
     "posted_at": "2026-12-04T03:42:17Z"
-  },
-  {
-    "id": "ashby-brinc-66451e15-6fa1-4902-b69d-759868a7555c",
-    "title": "Senior Design Verification Engineer",
-    "company": "Brinc",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "ABOUT BRINC: At BRINC, we are building the technology that will define the future of emergency response. As a vertically integrated U.S.",
-    "requirements": [
-      "drone technology company, BRINC designs and manufactures unmanned aircraft systems, autonomous drone stations, command-and-control…",
-      "Today, BRINC deploys Drone as First Responder (DFR) networks that dispatch drones directly to 911 calls, providing real-time aerial…",
-      "BRINC serves more than 1,000 public safety customers across all 50 states, is the sole drone supplier to Motorola Solutions, and has raised…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/brinc/66451e15-6fa1-4902-b69d-759868a7555c",
-    "posted_at": "2026-12-04T03:34:29Z"
-  },
-  {
-    "id": "ashby-brinc-cbee2d54-123c-40b4-84a5-2e0d60b4831d",
-    "title": "Senior Applied Reliability Engineer",
-    "company": "Brinc",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "ABOUT BRINC: At BRINC, we are building the technology that will define the future of emergency response. As a vertically integrated U.S.",
-    "requirements": [
-      "drone technology company, BRINC designs and manufactures unmanned aircraft systems, autonomous drone stations, command-and-control…",
-      "Today, BRINC deploys Drone as First Responder (DFR) networks that dispatch drones directly to 911 calls, providing real-time aerial…",
-      "BRINC serves more than 1,000 public safety customers across all 50 states, is the sole drone supplier to Motorola Solutions, and has raised…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/brinc/cbee2d54-123c-40b4-84a5-2e0d60b4831d",
-    "posted_at": "2026-12-04T03:21:48Z"
   }
 ]

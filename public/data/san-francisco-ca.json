@@ -1,5 +1,292 @@
 [
   {
+    "id": "gh-thunes-8218354003",
+    "title": "Account Manager",
+    "company": "Thunes",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Thunes Thunes is the Smart Superhighway to move money around the world. Thunes’ proprietary Direct Global Network allows Members to make payments in real-time in over 130 countries and more than 80 currencies.",
+    "requirements": [
+      "Taking a hands-on approach to day-to-day execution alongside our seasoned Account Management team, you will deliver a world-class customer…",
+      "Requirements Payments & AM Track Record: 3+ years of B2B Account Management, Relationship Management, or Commercial Customer Success…",
+      "Commercial Hunter Mindset: Proven ability to expand live accounts, negotiate volume-tiered pricing, and displace incumbent payment…",
+      "Stakeholder Fluency: Strong executive presence with the ability to navigate technical, compliance, treasury, and commercial conversations…",
+      "Data-Driven & Analytical Mindset: Strong ability to leverage data, transaction metrics, and reporting to uncover growth opportunities…"
+    ],
+    "apply_url": "https://www.thunes.com/jobs/8218354003?gh_jid=8218354003",
+    "posted_at": "2026-12-07T11:54:11Z"
+  },
+  {
+    "id": "gh-paveakatroveinformationtechnologies-4760384005",
+    "title": "Senior Software Engineer, Fullstack, Compensation Planning",
+    "company": "Pave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Who We Are At Pave, we're building the industry’s leading compensation platform, combining the world's largest real-time compensation dataset with deep expertise in AI and machine learning. Our platform is perfecting the art and science of pay to give 9,000+ companies unparalleled confidence in…",
+    "requirements": [
+      "What You'll Bring 5+ years of full-stack, frontend leaning engineering experience, ideally with modern web technologies such as TypeScript…",
+      "Strong product intuition: you translate customer needs and feedback into sound technical decisions, and know when to move fast versus…",
+      "Your level and compensation are determined by your experience and how you show up throughout the interview process.",
+      "Room to Keep Growing: A quarterly education stipend to invest in the skills and knowledge that matter most to you."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4760384005",
+    "posted_at": "2026-12-07T11:41:19Z"
+  },
+  {
+    "id": "gh-togetherai-5238468007",
+    "title": "Research Intern, Frontier Agents (Summer 2027)",
+    "company": "Together AI",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "About the Role The Agents team investigates how to build, align, and scale frontier AI systems that can tackle complex, multi-step tasks and workflows across text and speech, with a particular focus on agentic and scientific domains. Our work sits at the intersection of agent capabilities…",
+    "requirements": [
+      "degree in Computer Science, Electrical Engineering, Information Science, or a related field Publications at leading ML, NLP, or speech…",
+      "Individual compensation will be determined by experience, skills, and job-related knowledge.",
+      "As a research intern, you will work on problems at the frontier of agentic AI, where challenges in alignment, reliability, and scalability…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
+    "posted_at": "2026-12-07T10:24:06Z"
+  },
+  {
+    "id": "gh-togetherai-5238462007",
+    "title": "Research Intern, Inference (Summer 2027)",
+    "company": "Together AI",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "About The Role The Inference Research team is dedicated to building the next generation of efficient, scalable, and reliable serving systems for large foundation models, directly contributing to the mission of advancing open and transparent AI. Our work operates at the critical intersection of…",
+    "requirements": [
+      "Responsibilities Design and conduct rigorous experiments to validate hypotheses Develop optimizations and features and ship them to…",
+      "degree in Computer Science, Electrical Engineering, or a related field Experience with LLM inference engines such as vLLM, SGLang…",
+      "Strong knowledge of Machine Learning and Deep Learning fundamentals Experience with deep learning frameworks (PyTorch, JAX, etc.)…",
+      "Experience with CUDA or Triton programming (for kernel development) Understanding of model optimization techniques and hardware…",
+      "Individual compensation will be determined by experience, skills, and job-related knowledge."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+    "posted_at": "2026-12-07T10:23:57Z"
+  },
+  {
+    "id": "gh-togetherai-5238466007",
+    "title": "Research Intern, Model Shaping (Summer 2027)",
+    "company": "Together AI",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "About the Role As a Research Intern in the Model Shaping team, you will work on one or more of the following areas: Advanced post-training methods across supervised learning, preference optimization, and reinforcement learning New techniques and systems for efficient training of neural networks…",
+    "requirements": [
+      "Past research led by Model Shaping interns resulted in the following publications: Escaping the Verifier: Learning to Reason via…",
+      "degree in Computer Science, Electrical Engineering, or a related field Strong knowledge of Machine Learning and Deep Learning fundamentals…",
+      "Individual compensation will be determined by experience, skills, and job-related knowledge."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5238466007",
+    "posted_at": "2026-12-07T10:23:51Z"
+  },
+  {
+    "id": "gh-togetherai-5238460007",
+    "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",
+    "company": "Together AI",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "Role Overview As a Systems Research Engineer Intern specialized in GPU Programming, you will play a crucial role in developing and optimizing GPU-accelerated kernels and algorithms for ML/AI applications. Working closely with the modeling and algorithm team, you will co-design GPU kernels and model…",
+    "requirements": [
+      "Your research skills will be vital in staying up-to-date with the latest advancements in GPU programming techniques, ensuring that our AI…",
+      "Knowledge of ML/AI applications and models Knowledge of performance profiling and optimization tools for GPU programming Excellent…",
+      "Individual compensation will be determined by experience, skills, and job-related knowledge."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
+    "posted_at": "2026-12-07T10:23:44Z"
+  },
+  {
+    "id": "gh-opswat-4757756005",
+    "title": "IT Intern",
+    "company": "OPSWAT",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over…",
+    "requirements": [
+      "Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and…",
+      "Reporting to the Director of IT Operations, this role offers hands-on experience across end-user support, endpoint management…",
+      "Create and maintain technical documentation, support procedures, and knowledge base articles.",
+      "Assist in developing AI-powered knowledge management and support resources.",
+      "Required Qualifications Currently pursuing a Bachelor's degree in Information Technology, Computer Science, Cybersecurity, Information…"
+    ],
+    "apply_url": "https://www.opswat.com/jobs/4757756005?gh_jid=4757756005",
+    "posted_at": "2026-12-07T10:16:32Z"
+  },
+  {
+    "id": "gh-boxinc-8232285",
+    "title": "Manager, Sales Development",
+    "company": "Box",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI.",
+    "requirements": [
+      "WHAT YOU'LL DO Hire, train, manage a team of Business Development Representatives Develop and execute career development plans for growth…",
+      "Inclusiveness is core to our culture at Box, and we strive to ensure you get the most from your interview experience.",
+      "Actual base salary (or OTE if commissionable role) is dependent upon factors such as: knowledge, skill level, experience, and work location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8232285",
+    "posted_at": "2026-12-07T10:03:58Z"
+  },
+  {
+    "id": "gh-boxinc-8262078",
+    "title": "Enterprise Customer Success Manager - West",
+    "company": "Box",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI.",
+    "requirements": [
+      "You approach your work with a growth mindset and actively look for ways to leverage AI to drive smarter decisions, unlock new use cases…",
+      "Inclusiveness is core to our culture at Box, and we strive to ensure you get the most from your interview experience.",
+      "Actual base salary (or OTE if commissionable role) is dependent upon factors such as: knowledge, skill level, experience, and work location.",
+      "Actual base salary (or OTE if commissionable role) is dependent upon factors such as: knowledge, skill level, experience, and work location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8262078",
+    "posted_at": "2026-12-07T09:59:33Z"
+  },
+  {
+    "id": "gh-boxinc-8137990",
+    "title": "Associate Technical Consultant",
+    "company": "Box",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI.",
+    "requirements": [
+      "Drive Cross-Functional Impact: Collaborate cross-functionally with Box Product, GTM, and Sales teams to advocate for customer needs…",
+      "Required Skills: You have 2+ years technical experience as well as 2+ years customer-facing, preferably in a consultative role You have 2+…",
+      "Inclusiveness is core to our culture at Box, and we strive to ensure you get the most from your interview experience.",
+      "Actual base salary (or OTE if commissionable role) is dependent upon factors such as: knowledge, skill level, experience, and work location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8137990",
+    "posted_at": "2026-12-07T09:50:59Z"
+  },
+  {
+    "id": "gh-chime-8929305002",
+    "title": "Lead Product Counsel",
+    "company": "Chime Financial, Inc",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About the role We’re hiring a Lead Product Counsel to join Chime’s Legal team and advise on our lending and credit products. You’ll partner with Product, Compliance, Risk, Credit, Engineering, Design, and Operations to launch and grow products that help members access credit, while managing legal…",
+    "requirements": [
+      "To thrive in this role, you have 5+ years of combined law firm, in-house and/or government experience, ideally including time in an…",
+      "Hands-on experience counseling consumer lending or credit products at a fintech, a consumer tech company with a payments business, or a…",
+      "Working knowledge of consumer lending and credit laws, such as TILA/Reg Z, ECOA/Reg B, FCRA/Reg V and UDAAP, and how they apply to product…",
+      "#LI-Onsite #LI-LB1 Below is the base salary offered for this role and level of experience.",
+      "The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience."
+    ],
+    "apply_url": "https://boards.greenhouse.io/chime/jobs/8929305002?gh_jid=8929305002",
+    "posted_at": "2026-12-07T08:01:10Z"
+  },
+  {
+    "id": "gh-anthropic-5499347008",
+    "title": "Staff+ Software Engineer, ML Infrastructure",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Experience with the observability stack, including Prometheus, PromQL and Grafana.",
+      "Preferred qualifications Scheduling and packing efficiency experience, or profiling-driven optimization of large distributed workloads.",
+      "Accelerator infrastructure familiarity: GPU metrics (DCGM), TPU utilization, Trainium power and utilization metrics, or experience with…",
+      "Performance engineering and benchmarking experience: building benchmark harnesses and establishing baselines.",
+      "Experience with capacity planning or resource management at a hyperscaler or in a large-scale machine learning environment."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
+    "posted_at": "2026-12-07T06:33:22Z"
+  },
+  {
+    "id": "gh-gusto-8429935",
+    "title": "Senior Recruiting Manager, Product/Design & Data",
+    "company": "Gusto, Inc.",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers.",
+    "requirements": [
+      "AI experience requirements vary by role and will be assessed during the interview process.",
+      "About the Role: The people who design and build Gusto's products shape how millions of small businesses experience us.",
+      "About the Team: Gusto's Recruiting team brings world-class talent to the company through strong business partnerships, creative sourcing…",
+      "Innovation & AI: Experiment with new tools, including AI, to lift recruiter productivity and the candidate experience.",
+      "Here’s what we're looking for: 10+ years of recruiting experience, including 5+ years of people management."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8429935",
+    "posted_at": "2026-12-07T05:15:15Z"
+  },
+  {
+    "id": "gh-gusto-8319106",
+    "title": "Senior Recruiter, Product + Data",
+    "company": "Gusto, Inc.",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers.",
+    "requirements": [
+      "AI experience requirements vary by role and will be assessed during the interview process.",
+      "We move fast, default to warmth, and treat candidate experience as part of the Gusto product experience.",
+      "Partner across compensation, people partners, candidate experience, and operations to keep hires moving.",
+      "Guide candidates through a high touch, honest, and caring experience, whether or not they receive an offer.",
+      "Apply AI to top of funnel sourcing, market analysis, and interview prep, then create and share agents and skills that raise the whole…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8319106",
+    "posted_at": "2026-12-07T05:13:04Z"
+  },
+  {
+    "id": "ashby-plaud-1acedf74-314b-4d20-b1ee-cbcba7b28f63",
+    "title": "Commercial Counsel",
+    "company": "Plaud",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the intelligence generated in…",
+    "requirements": [
+      "- Plaud is a skyrocketing company, profitable since day 1, having reached $100M ARR within two years.",
+      "is a Delaware-incorporated, San Francisco-based company.",
+      "With GDPR, SOC 2 Type II, HIPAA, ISO 27001, ISO 27701, and EN 18031 compliance, Plaud is committed to the highest standards of data…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Plaud/1acedf74-314b-4d20-b1ee-cbcba7b28f63",
+    "posted_at": "2026-12-07T05:00:29Z"
+  },
+  {
+    "id": "ashby-baseten-0574212c-fbdf-49e5-a34c-164530c93170",
+    "title": "Head of Global Safety & Security",
+    "company": "Baseten",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASETEN Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer. By uniting applied AI research, flexible infrastructure, and seamless developer tooling, we enable companies operating at the…",
+    "requirements": [
+      "We're growing quickly and recently raised our $3B Series G https://www.baseten.co/blog/announcing-our-series-g/, led by Sands Capital and…",
+      "Join us and help build the platform engineers turn to ship AI products.",
+      "THE ROLE Baseten is growing fast, in headcount and in the number of places we work."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/baseten/0574212c-fbdf-49e5-a34c-164530c93170",
+    "posted_at": "2026-12-07T02:55:22Z"
+  },
+  {
+    "id": "ashby-harvey-d2aaaa58-eb59-42ba-9a62-ca6ce4cdf206",
+    "title": "Staff Product Security Engineer",
+    "company": "Harvey",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "The Harvey Security organization has an engineering-first mindset and team members bring a variety of skills and come from various…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/d2aaaa58-eb59-42ba-9a62-ca6ce4cdf206",
+    "posted_at": "2026-12-07T01:44:13Z"
+  },
+  {
+    "id": "ashby-harvey-694441dc-7637-43bb-81de-c3ac69fd8af0",
+    "title": "Staff Infrastructure Security Engineer",
+    "company": "Harvey",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "Harvey allows high-performing professionals to gain deep domain knowledge faster, understand the big picture, and tackle more complex…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/694441dc-7637-43bb-81de-c3ac69fd8af0",
+    "posted_at": "2026-12-07T01:36:51Z"
+  },
+  {
     "id": "gh-redwoodmaterials-6242475004",
     "title": "Senior Manager, Software Test & Validation",
     "company": "Redwood Materials",
@@ -2886,299 +3173,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/Crusoe/39cc39cc-2971-45bb-bb73-80d3612a8ebe",
     "posted_at": "2026-12-04T22:00:47Z"
-  },
-  {
-    "id": "gh-checkr-8443917",
-    "title": "Senior Partner Marketing Manager",
-    "company": "Checkr",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Checkr Checkr is building the data platform to power safe and fair decisions. Over 140,000 companies and millions of people rely on Checkr for AI verification in the moments that matter most: getting a new job, a new place to live, a car ride, childcare, even a date.",
-    "requirements": [
-      "About the team/role Are you ready to take your partner marketing skills to the next level?",
-      "The ideal candidate has solid experience in partner marketing programs and an intuitive understanding of demand generation and product…",
-      "email, webinars, events, in-product activations, paid social, etc.) and identify the budget and resources required Messaging : Craft…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/checkr/jobs/8443917",
-    "posted_at": "2026-12-04T21:59:54Z"
-  },
-  {
-    "id": "gh-nitricity-4757982005",
-    "title": "Accounting Assistant",
-    "company": "Nitricity",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Nitricity Nitricity is transforming how fertilizer is produced through innovative technology that makes agriculture cleaner, more sustainable, and more resilient. Backed by top-tier venture capital investors, Nitricity is entering an exciting new phase of growth as we scale our technology to…",
-    "requirements": [
-      "What We're Looking For Required Qualifications Bachelor's degree in Accounting, Finance, or a related field.",
-      "5+ years of progressive accounting experience in public accounting, corporate accounting, or both.",
-      "Strong knowledge of U.S.",
-      "Experience leading a month-end close or managing complex audit engagements, with the ability to take ownership of accounting operations.",
-      "Strong Excel skills and experience with accounting or ERP systems."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nitricity/jobs/4757982005",
-    "posted_at": "2026-12-04T21:59:32Z"
-  },
-  {
-    "id": "gh-bridgebio-5167879007",
-    "title": "Analyst/Sr. Analyst, Strategy & Operations, CMC & Supply Chain",
-    "company": "BridgeBio Pharma",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Mavericks Wanted When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement...read on In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia…",
-    "requirements": [
-      "Education, Experience & Skills Requirements Passion for getting lifesaving medicines into the hands of patients quickly, efficiently, and…",
-      ") + 0–2 years full‑time experience, with meaningful wet lab experience (academic research or professional experience) Dual background in…",
-      "Strong analytical and reasoning skills; structured thinker who can deconstruct ambiguous problems into clear analytical steps Exceptional…",
-      "The final salary offered to a successful candidate will depend on several factors that may include but are not limited to the type and…",
-      "For BridgeBio Full-Time U.S Based Roles: Financial & Rewards Market-leading compensation 401(k) with employer match Employee Stock Purchase…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bridgebio/jobs/5167879007",
-    "posted_at": "2026-12-04T21:54:24Z"
-  },
-  {
-    "id": "gh-chime-8609159002",
-    "title": "Senior Software Engineer, Cards",
-    "company": "Chime Financial, Inc",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About the role Chime’s Cards org is hiring an engineer to help scale and evolve Cards portfolio. In this role, you’ll dive into high-impact projects across our service architecture, collaborating with product, risk, and design partners to deliver resilient, secure systems.",
-    "requirements": [
-      "While your focus will be backend, we're looking for someone who’s excited to roll up their sleeves and contribute wherever it’s needed most…",
-      "The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.",
-      "In this role, you can expect to Drive technical design and architectural decisions, while mentoring engineers and fostering…",
-      "To thrive in this role, you have 5+ years of experience developing software in a production environment at scale Prior experience serving…",
-      "The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/chime/jobs/8609159002?gh_jid=8609159002",
-    "posted_at": "2026-12-04T21:49:24Z"
-  },
-  {
-    "id": "gh-astranis-4351487006",
-    "title": "PCB Librarian",
-    "company": "Astranis",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe – large enterprises, sovereign governments, and the US military.",
-    "requirements": [
-      "Requirements 1+ years experience with ECAD library management and database knowledge.",
-      "Experience creating and validating schematic symbols and footprints in e-cad tools and maintaining library in Altium Experience writing…",
-      "The actual base salary offered to a successful candidate will additionally be influenced by a variety of factors including experience…",
-      "Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required (To comply with U.S.",
-      "Government space technology export regulations, applicant must be a U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/astranis/jobs/4351487006",
-    "posted_at": "2026-12-04T21:47:37Z"
-  },
-  {
-    "id": "gh-okta-8431566",
-    "title": "Renewals Strategy and Operations Manager",
-    "company": "Okta",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Qualifications: 5+ years in Renewals, Customer Success, Revenue Operations, or Sales Enablement, with program or project ownership.",
-      "Proven ability to run cross-functional programs and influence without authority.",
-      "Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location.",
-      "The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566",
-    "posted_at": "2026-12-04T21:46:27Z"
-  },
-  {
-    "id": "gh-realchemistry-5448842008",
-    "title": "21GRAMS- Medical Copywriter",
-    "company": "Real Chemistry",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
-    "requirements": [
-      "Experience #LifeatRealChem.",
-      "We’re looking for someone with healthcare advertising experience who can concept, collaborate, and write across a range of promotional and…",
-      "The ideal candidate understands how to translate science into stories, can move fluidly between promotional copy and scientific content…",
-      "You are proactive, driven, and resourceful, with strong prioritization skills, intellectual curiosity, and a desire to leverage data to…",
-      "What you should have: 2–4+ years of experience in healthcare/pharma advertising, medical communications, or a closely related agency…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5448842008",
-    "posted_at": "2026-12-04T21:45:56Z"
-  },
-  {
-    "id": "gh-gusto-8174849",
-    "title": "Senior Compensation Manager",
-    "company": "Gusto, Inc.",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers.",
-    "requirements": [
-      "AI experience requirements vary by role and will be assessed during the interview process.",
-      "Success in this role is measured by the quality and fairness of compensation decisions, the scalability and reliability of our programs…",
-      "Here's what we're looking for: 12+ years of experience in Compensation, Total Rewards, People Operations, or a related analytical function…",
-      "AI fluency: hands-on experience using AI tools or automation to accelerate analysis or synthesis, paired with strong judgment around trust…",
-      "Hands-on experience running compensation cycles (merit, equity, benchmarking) and building scalable programs from early-stage to maturity."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8174849",
-    "posted_at": "2026-12-04T21:45:35Z"
-  },
-  {
-    "id": "ashby-crusoe-4c5de99e-87e0-4269-acf4-505c5d5b9d2b",
-    "title": "Senior Staff Technical Program Manager, Strategic Cloud Programs",
-    "company": "Crusoe",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads.",
-    "requirements": [
-      "When you join Crusoe, you join a team that is building the future, faster.",
-      "We're in the midst of the greatest industrial revolution of our time.",
-      "The demand for AI compute is boundless, and power is a bottleneck."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Crusoe/4c5de99e-87e0-4269-acf4-505c5d5b9d2b",
-    "posted_at": "2026-12-04T21:45:31Z"
-  },
-  {
-    "id": "gh-gongio-4725063006",
-    "title": "Learning Experience Designer",
-    "company": "Gong.io",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Gong harnesses the power of AI to transform how revenue teams win. The Gong Revenue AI Operating System unifies data, insights, and workflows into a single, trusted system that observes, guides, and acts alongside the world’s most successful revenue teams.",
-    "requirements": [
-      "THE OPPORTUNITY As a Learning Experience Designer within Gong’s Professional Services organization, you will design the learning…",
-      "This is a builder role for a learning designer who has experience with AI and is ready to shape how it can improve customer learning.",
-      "You should have some experience using AI tools, and be excited to deepen that experience as part of the role.",
-      "Build the system underneath it: templated, AI ready content types, a shared product and process knowledge base, and reusable skills and…",
-      "Partner with Academy to define where scaled education ends and premium begins, and design premium offerings such as certifications and paid…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/gongio/jobs/4725063006",
-    "posted_at": "2026-12-04T21:41:12Z"
-  },
-  {
-    "id": "ashby-exa-1f95a2e3-88fd-47ba-991d-f58d63dc71c8",
-    "title": "Operations Manager, Field Engineering",
-    "company": "Exa",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT EXA Exa is an applied AI research lab organizing the entire web for AI. Agents don't search like people do.",
-    "requirements": [
-      "We've grown about 10x a year for three years, to more than $100M in annualized revenue and 2B+ requests a month from 200K+ teams.",
-      "They ask long, complex questions and need clean, accurate, real-time answers.",
-      "So we train our own retrieval models and index hundreds of billions of webpages, giving agents grounded, cited answers instead of stale…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/exa/1f95a2e3-88fd-47ba-991d-f58d63dc71c8",
-    "posted_at": "2026-12-04T21:39:31Z"
-  },
-  {
-    "id": "gh-anthropic-5500970008",
-    "title": "Frontend Chip Design Engineer",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key responsibilities Own frontend delivery for the chip, its subsystems, or both; set the quality bar; and decide when the RTL and netlist…",
-      "Annual Salary: $405,000 — $485,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
-    "posted_at": "2026-12-04T21:34:52Z"
-  },
-  {
-    "id": "gh-anthropic-5501749008",
-    "title": "Security Software Engineer, Claude Code",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key responsibilities Own the security model for Claude Code across its command line, IDE, desktop and cloud surfaces, and write the…",
-      "Annual Salary: $320,000 — $485,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
-    "posted_at": "2026-12-04T21:33:50Z"
-  },
-  {
-    "id": "gh-anthropic-5501564008",
-    "title": "Red Team Engineer, Safeguards",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key responsibilities Conduct comprehensive adversarial testing across Anthropic's product surfaces, developing creative attack scenarios…",
-      "Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008",
-    "posted_at": "2026-12-04T21:26:18Z"
-  },
-  {
-    "id": "gh-onemedical-8282102",
-    "title": "Early Career - Family Medicine Physician - Sign - On Bonus Available, 4 days in clinic, 1 day remote",
-    "company": "One Medical",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8282102?gh_jid=8282102",
-    "posted_at": "2026-12-04T21:23:57Z"
-  },
-  {
-    "id": "gh-onemedical-8280369",
-    "title": "Early Career - Primary Care Physician - Internal Medicine (Adults) - Sign-On Bonus Available, 4 days in clinic, 1 remote day available",
-    "company": "One Medical",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8280369?gh_jid=8280369",
-    "posted_at": "2026-12-04T21:23:57Z"
-  },
-  {
-    "id": "gh-onemedical-8439168",
-    "title": "Family Medicine Physician (Cow Hollow) - Sign-On Bonus Available - Remote flexibility",
-    "company": "One Medical",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you'll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8439168?gh_jid=8439168",
-    "posted_at": "2026-12-04T21:23:57Z"
-  },
-  {
-    "id": "gh-onemedical-8439171",
-    "title": "Family Medicine Physician (Laurel Heights) - Sign-On Bonus Available - 3 days in-office, 2 days WFH",
-    "company": "One Medical",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you'll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8439171?gh_jid=8439171",
-    "posted_at": "2026-12-04T21:23:57Z"
   }
 ]
