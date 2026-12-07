@@ -1,5 +1,38 @@
 [
   {
+    "id": "ashby-venn-3489ce42-dd03-4b34-ae37-5ec9e64c3302",
+    "title": "Talent Partner",
+    "company": "Venn",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "About Venn Venn is building the business banking Canadian companies should already have. For decades, business owners here have banked with institutions that were slow, expensive and not built for them.",
+    "requirements": [
+      "What You'll Be Doing - Own the full cycle for GTM roles (BDR, AE, marketing and growth): sourcing, screening, scheduling, closing and…",
+      "What You'll Need - 3+ years of full-cycle recruiting, agency or in-house in a high velocity environment.",
+      "- Demonstrated experience hiring GTM roles (BDR, AE, sales, marketing), including high-volume pipelines.",
+      "- Experience recruiting for product, engineering or operations roles, and the range to switch between functions week to week."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/venn/3489ce42-dd03-4b34-ae37-5ec9e64c3302",
+    "posted_at": "2026-12-06T17:39:17Z"
+  },
+  {
+    "id": "gh-redwoodsoftware-4437482009",
+    "title": "Manager, Engineering - RMJ (AI Accelerated)",
+    "company": "Redwood Software",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "OUR MISSION At Redwood, we empower our customers with lights-out automation for their mission-critical business processes with industry leading products and platforms developed through an AI-Driven Software Development Life Cycle. ABOUT US Redwood Software is the leading orchestration platform for…",
+    "requirements": [
+      "Backed by 30 years of experience and trusted by more than 50% of the Fortune 50, Redwood helps organizations unlock human potential to…",
+      "YOUR EXPERIENCE 6+ years of software development experience , with exposure coaching and or leading software developers.",
+      "Experience leading teams building cloud-native applications on platforms like AWS, Azure, or GCP.",
+      "Experience in operationalizing DevOps , CI/CD pipelines, and continuous cloud delivery best practices.",
+      "AI Tool Fluency: Demonstrated ability to proficiently use AI-powered developer tools ( e.g., GitHub Copilot, CodeWhisperer ) in a…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4437482009",
+    "posted_at": "2026-12-06T14:46:05Z"
+  },
+  {
     "id": "gh-hellofresh-8325146",
     "title": "Senior Associate, Social & Brand Marketing (The Pets Table)",
     "company": "HelloFresh",
@@ -3307,40 +3340,6 @@
       "Have hands-on experience with Go (or Rust/C++/Java) and a pragmatic approach to using AI coding tools to explore new patterns, write clean…"
     ],
     "apply_url": "https://www.okta.com/company/careers/opportunity/8333990?gh_jid=8333990",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8398497",
-    "title": "Staff Fullstack Engineer, Okta Secures AI",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "What you'll be doing Turn ambiguous, high-priority roadmap goals into clear specs, technical designs, and scoped plans, and make the…",
-      "You can evaluate new AI tooling with good judgment, spot when AI output is wrong, and bring a team along Proven experience designing…",
-      "in Computer Science or a related field, or equivalent practical experience.",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $160,000 — $220,000 CAD The Okta Experience…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8398497?gh_jid=8398497",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8314936",
-    "title": "Staff FullStack Engineer, Secures AI",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Proven experience defining scalable backend architectures and integrating complex APIs with modern web technologies - including the ability…",
-      "Proficiency in JavaScript / TypeScript , with the ability to navigate and contribute to the frontend to unblock feature development.",
-      "Strong understanding of cloud architecture principles, with experience designing and operating large-scale services on AWS And extra credit…",
-      "Prior experience leading a team of engineers through a meaningful shift in ways of working - whether around AI adoption, developer tooling…",
-      "Experience building or maintaining publicly released SDKs used by external developers."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8314936?gh_jid=8314936",
     "posted_at": "2026-12-04T16:41:55Z"
   }
 ]

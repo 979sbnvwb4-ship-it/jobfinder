@@ -1,5 +1,208 @@
 [
   {
+    "id": "gh-applovin-4713751006",
+    "title": "Manager, Business Development",
+    "company": "AppLovin",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Manager, Business Development position at AppLovin in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/applovin/jobs/4713751006?gh_jid=4713751006",
+    "posted_at": "2026-12-07T00:50:40Z"
+  },
+  {
+    "id": "ashby-harvey-e791e8a0-10dc-4f6e-bcbd-8945c6884ed3",
+    "title": "Senior Product Security Engineer",
+    "company": "Harvey",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "The Harvey Security organization has an engineering-first mindset and team members bring a variety of skills and come from various…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884ed3",
+    "posted_at": "2026-12-06T23:32:30Z"
+  },
+  {
+    "id": "ashby-harvey-50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d",
+    "title": "Senior Product Security Engineer",
+    "company": "Harvey",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "The Harvey Security organization has an engineering-first mindset and team members bring a variety of skills and come from various…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d",
+    "posted_at": "2026-12-06T23:32:08Z"
+  },
+  {
+    "id": "gh-alloy-8783164002",
+    "title": "GTM Systems Administrator",
+    "company": "Alloy",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "GTM Systems Administrator position at Alloy in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.alloy.com/about/jobs/detail?gh_jid=8783164002&gh_jid=8783164002",
+    "posted_at": "2026-12-06T22:59:43Z"
+  },
+  {
+    "id": "ashby-liquid-ai-6d2abd69-48aa-4e2f-86cc-f9ff16e2b8a6",
+    "title": "Member of Technical Staff - Multi-Modal Research & Engineering",
+    "company": "Liquid Ai",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "ABOUT LIQUID AI Spun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, with low latency, minimal memory use, privacy, and reliability. We release our foundation models as open weights and…",
+    "requirements": [
+      "THE OPPORTUNITY We're hiring researchers, engineers, and technical leads to build our next generation of multimodal foundation models, with…",
+      "Our goal is to advance the capabilities of multimodal models in understanding, reasoning, generation, and real-time interaction, while…",
+      "Depending on your background, you could own a research problem, develop new model architectures and training methodologies, build systems…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/liquid-ai/6d2abd69-48aa-4e2f-86cc-f9ff16e2b8a6",
+    "posted_at": "2026-12-06T22:45:05Z"
+  },
+  {
+    "id": "gh-snorkelai-6009496004",
+    "title": "Research Scientist - RL Training",
+    "company": "Snorkel AI",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Research Scientist - RL Training position at Snorkel AI in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6009496004",
+    "posted_at": "2026-12-06T22:40:43Z"
+  },
+  {
+    "id": "gh-snorkelai-6260926004",
+    "title": "Research Scientist, Open Benchmarks Red Team",
+    "company": "Snorkel AI",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Research Scientist, Open Benchmarks Red Team position at Snorkel AI in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6260926004",
+    "posted_at": "2026-12-06T22:21:37Z"
+  },
+  {
+    "id": "gh-snorkelai-6208895004",
+    "title": "Research Scientist - Human-AI Systems",
+    "company": "Snorkel AI",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Research Scientist - Human-AI Systems position at Snorkel AI in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6208895004",
+    "posted_at": "2026-12-06T22:12:56Z"
+  },
+  {
+    "id": "gh-snorkelai-6009489004",
+    "title": "Research Scientist - Frontier Benchmarks",
+    "company": "Snorkel AI",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Research Scientist - Frontier Benchmarks position at Snorkel AI in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6009489004",
+    "posted_at": "2026-12-06T22:05:24Z"
+  },
+  {
+    "id": "ashby-harvey-ec3d3b54-226c-450f-ac0a-842126d91309",
+    "title": "GTM Product Enablement Manager",
+    "company": "Harvey",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "WHAT YOU'LL DO - Own enablement for new product lines from early access through GA and beyond, delivered to LEs, SAs, CSMs and AEs at the…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309",
+    "posted_at": "2026-12-06T20:53:35Z"
+  },
+  {
+    "id": "gh-celonis-8173340003",
+    "title": "Senior Deployment Engineer - Health and Life Sciences",
+    "company": "Celonis",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Senior Deployment Engineer - Health and Life Sciences position at Celonis in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003",
+    "posted_at": "2026-12-06T20:23:37Z"
+  },
+  {
+    "id": "gh-celonis-8173282003",
+    "title": "Senior Deployment Engineer - Financial Services",
+    "company": "Celonis",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Senior Deployment Engineer - Financial Services position at Celonis in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
+    "posted_at": "2026-12-06T20:23:34Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-5880880",
+    "title": "Senior Associate/Utility Regulation & Finance (Energy practice)",
+    "company": "Charles River Associates",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Senior Associate/Utility Regulation & Finance (Energy practice) position at Charles River Associates in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/5880880",
+    "posted_at": "2026-12-06T17:46:33Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-5880738",
+    "title": "Senior Associate/Transmission Strategy & Planning (Energy practice)",
+    "company": "Charles River Associates",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Senior Associate/Transmission Strategy & Planning (Energy practice) position at Charles River Associates in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/5880738",
+    "posted_at": "2026-12-06T17:43:53Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-5880720",
+    "title": "Principal/Transmission Strategy and Planning Expert (Energy practice)",
+    "company": "Charles River Associates",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Principal/Transmission Strategy and Planning Expert (Energy practice) position at Charles River Associates in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/5880720",
+    "posted_at": "2026-12-06T17:39:58Z"
+  },
+  {
     "id": "gh-thenewyorktimes-4757986005",
     "title": "Editorial Assistant, New York Times Licensing",
     "company": "The New York Times",

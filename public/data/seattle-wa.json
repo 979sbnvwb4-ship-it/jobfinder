@@ -1,5 +1,20 @@
 [
   {
+    "id": "ashby-liquid-ai-6d2abd69-48aa-4e2f-86cc-f9ff16e2b8a6",
+    "title": "Member of Technical Staff - Multi-Modal Research & Engineering",
+    "company": "Liquid Ai",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT LIQUID AI Spun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, with low latency, minimal memory use, privacy, and reliability. We release our foundation models as open weights and…",
+    "requirements": [
+      "THE OPPORTUNITY We're hiring researchers, engineers, and technical leads to build our next generation of multimodal foundation models, with…",
+      "Our goal is to advance the capabilities of multimodal models in understanding, reasoning, generation, and real-time interaction, while…",
+      "Depending on your background, you could own a research problem, develop new model architectures and training methodologies, build systems…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/liquid-ai/6d2abd69-48aa-4e2f-86cc-f9ff16e2b8a6",
+    "posted_at": "2026-12-06T22:45:05Z"
+  },
+  {
     "id": "gh-coupang-8416349",
     "title": "Data Governance Operations Analyst",
     "company": "Coupang",
@@ -3304,22 +3319,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/brinc/cbee2d54-123c-40b4-84a5-2e0d60b4831d",
     "posted_at": "2026-12-04T03:21:48Z"
-  },
-  {
-    "id": "gh-blacksky-8930117002",
-    "title": "Sr Mission Planning Engineer",
-    "company": "BlackSky",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Sr Engineer, Mission Planning About Us: BlackSky is a real-time intelligence company. We own and operate the world's most advanced space-based intelligence platform and provide customers satellite imagery, automated analytics and high-frequency monitoring of strategic locations, economic assets and…",
-    "requirements": [
-      "Strong candidates will have deep mission planning algorithm design experience, specifically for satellite or aerial imaging applications.",
-      "Prior experience with different types of image planning logic, such as point targets, strip mapping, or pushbroom scanning or equivalent…",
-      "The candidate should have solid experience in developing both prototype code and software system requirements.",
-      "While the primary responsibility of this hire will be to define system level and software requirements and prototype code, a strong…",
-      "Required Qualifications: Bachelor’s or Master’s degree or higher in one of the following fields: aerospace or mechanical engineering…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/blacksky/jobs/8930117002?gh_jid=8930117002",
-    "posted_at": "2026-12-04T02:48:23Z"
   }
 ]
