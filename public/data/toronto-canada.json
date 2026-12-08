@@ -1,5 +1,987 @@
 [
   {
+    "id": "gh-mongodb-8372137",
+    "title": "Pricing & Monetization Associate",
+    "company": "MongoDB",
+    "city": "Toronto, Canada",
+    "job_type": "Internship",
+    "summary": "MongoDB is seeking a Associate on the Pricing & Monetization team to help shape how we deliver products and drive sustainable revenue growth. In this role, you will sit at the intersection of product strategy, engineering, analytics, finance, and business operations, working closely with internal…",
+    "requirements": [
+      "revenue, margin, customer cohorting, usage models) to quantify the impact of pricing and monetization decisions and support key product…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "This position requires a driven self-starter who is able to communicate clearly and effectively with leadership and successfully juggle…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8372137",
+    "posted_at": "2026-12-08T01:08:09Z"
+  },
+  {
+    "id": "ashby-relayfi-6abb7446-5eef-4b1b-877c-61e5e18b508a",
+    "title": "Senior Data Scientist, Credit",
+    "company": "Relayfi",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Relay is a digital banking platform that gives self-made business owners the tools and know-how to be great with money—bringing clarity, confidence, and control to every dollar earned, so they can turn hard work into lasting success. We do this by replacing financial guesswork with real visibility…",
+    "requirements": [
+      "Who You Are - You have 3+ years of experience in credit risk modeling or credit data science - You have hands-on unsecured charge or credit…",
+      "The team you'll be joining and impact you'll have Relay is entering an exciting new chapter: we're building credit for tens of thousands of…",
+      "You'll join Relay's Data Science team and work hand in hand with our new Credit team, a small group building Relay's credit products from…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/relayfi/6abb7446-5eef-4b1b-877c-61e5e18b508a",
+    "posted_at": "2026-12-08T01:05:34Z"
+  },
+  {
+    "id": "gh-flexport-8460962",
+    "title": "Global Operations Associate",
+    "company": "Flexport",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
+    "requirements": [
+      "This role will focus on driving a first in class customer experience by obsessing over quality and on time performance.",
+      "If you're interested in a fast-paced career with the potential for international experience, this opportunity could offer you unmatched…",
+      "Follow standard operating procedures (SOP) Own the client experience; solving client issues quickly and ensuring smooth operations at…",
+      "Quote and invoice client shipments with responsibility to their P&L Participate in QBR and MBR presentation prep as well as hold client…",
+      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8460962",
+    "posted_at": "2026-12-08T01:04:02Z"
+  },
+  {
+    "id": "gh-hellofresh-8395233",
+    "title": "Senior Software Engineer [OPERATIONS TECHNOLOGY]",
+    "company": "HelloFresh",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer (Operations Technology) This is a hybrid position to either Toronto HelloFresh Headquarters S'more about the team We are hiring developers for the Ready-To-Eat (RTE) Manufacturing team. Our vision is to build the world’s leading, scalable, fully integrated, food supply…",
+    "requirements": [
+      "Our goal is to develop and deliver scalable supply chain solutions, rapidly with high quality, and with the features that meet the needs of…",
+      "Here's what we're looking for 5+ years of proven expertise in software development, spanning Monolithic, Microservice, and distributed…",
+      "Bachelor’s degree in Computer Science, Information Systems, Engineering, or equivalent practical experience You thrive in the opportunity…",
+      "Solid hands-on experience working with AI coding agents (e.g., Claude Code, OpenCode) beyond casual experimentation.",
+      "You have a strong awareness of how to verify, test, and set boundaries on AI-generated work Familiarity with the AWS stack, alongside the…"
+    ],
+    "apply_url": "https://careers.hellofresh.com/global/en/job/8395233?gh_jid=8395233",
+    "posted_at": "2026-12-08T00:19:21Z"
+  },
+  {
+    "id": "gh-hellofresh-8324491",
+    "title": "Senior Data Scientist, Customer Value Forecasting",
+    "company": "HelloFresh",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "S'more about the team We are hiring a Senior Data Scientist in our Customer Value Forecasting Squad inside the Customer Value Optimization Tribe to help build scalable machine learning models and predictive frameworks that drive value forecasting products at HelloFresh. As a Senior Data Scientist…",
+    "requirements": [
+      "Experience with customer lifetime value modeling or personalization is a plus.",
+      "Strong programming skills in Python and SQL, with expertise in data science libraries (e.g., pandas, NumPy, scikit-learn) and ML frameworks…",
+      "Experience processing large-scale data and working with Spark is a plus.",
+      "Hands-on experience designing, training, evaluating, and deploying large-scale predictive models and machine learning pipelines for…",
+      "Ability to communicate complex technical findings to both technical and non-technical stakeholders."
+    ],
+    "apply_url": "https://careers.hellofresh.com/global/en/job/8324491?gh_jid=8324491",
+    "posted_at": "2026-12-08T00:17:37Z"
+  },
+  {
+    "id": "gh-hellofresh-8278748",
+    "title": "Senior Product Analyst, Consumer Analytics (f/m/x)",
+    "company": "HelloFresh",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "S'more about the team We are looking for a Senior Product Analyst, with deep expertise in web and app analytics, to help drive data-informed product and growth decisions across our organization. You will join our analytics and reporting team working globally between our Berlin and New York City…",
+    "requirements": [
+      "Your insights will drive user experience design, product development, and customer journey optimization and you will provide professional…",
+      "Collaborate with cross-functional teams to gather requirements and define project objectives while utilising project management skills to…",
+      "Expert-level proficiency with Google Analytics 4 (GA4) / Snowplow, including advanced configuration, custom event tracking, and experience…",
+      "Advanced BigQuery experience required, including complex SQL queries, query optimization, data modeling, and working with large-scale…",
+      "Advanced Python programming skills for data analysis, automation, and building analytical tools (pandas, numpy, etc.)."
+    ],
+    "apply_url": "https://careers.hellofresh.com/global/en/job/8278748?gh_jid=8278748",
+    "posted_at": "2026-12-08T00:17:05Z"
+  },
+  {
+    "id": "gh-hellofresh-8265299",
+    "title": "Staff Machine Learning Product Engineer, AdTech",
+    "company": "HelloFresh",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "S'more about the team The Growth Tech Alliance's goal is to enable HelloFresh to drive smarter marketing through AI-powered automation, intelligent systems, and advanced optimization. We've pioneered cutting-edge approaches to programmatic campaign optimization using state-of-the-art AI/ML…",
+    "requirements": [
+      "Here's what we're looking for Extensive hands-on experience in Machine Learning Engineering, AI Engineering, or Backend Software…",
+      "Production proficiency in Python and SQL, with strong fundamentals in software design, API development (e.g., FastAPI), testing, and…",
+      "Hands-on experience building and deploying production LLM and agentic applications beyond simple prototypes, including agent orchestration…",
+      "Experience with A/B testing or other experimentation methods (e.g., synthetic testing) to validate changes before and after launch.",
+      "Experience with multi-agent systems (e.g., supervisor and sub-agent designs) and the ability to explain the trade-offs between single-agent…"
+    ],
+    "apply_url": "https://careers.hellofresh.com/global/en/job/8265299?gh_jid=8265299",
+    "posted_at": "2026-12-08T00:16:52Z"
+  },
+  {
+    "id": "gh-hellofresh-8066655",
+    "title": "Senior IT Engineer, MDM Tech",
+    "company": "HelloFresh",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "The role We are looking for a Senior IT Engineer to join the Mobile Device Management (MDM) Tribe at HelloFresh . As a senior individual contributor, you will play a key role in designing, optimizing, and evolving our endpoint management environment across macOS, Windows, and mobile platforms",
+    "requirements": [
+      "You will help shape our MDM strategy, drive technical improvements, and ensure a secure, scalable, and exceptional user experience.This is…",
+      "We believe there are many different ways of developing skills and we love diverse experiences!",
+      "What you’ll do Design , implement, and continuously improve scalable MDM solutions across macOS, Windows, iOS, and Android, balancing…",
+      "Mentor and coach team members, promote knowledge sharing, and contribute to cross-training and continuous improvement across the MDM Tribe.",
+      "What you’ll bring Strong enterprise MDM experience with deep hands-on and architectural expertise in Microsoft Intune and Jamf Pro/Jamf…"
+    ],
+    "apply_url": "https://careers.hellofresh.com/global/en/job/8066655?gh_jid=8066655",
+    "posted_at": "2026-12-08T00:12:26Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-8366964",
+    "title": "(2027 Graduates) Senior Associate - Management Advisory (Energy Practice) - Canada",
+    "company": "Charles River Associates",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
+    "requirements": [
+      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
+      "Successful candidates bring intellectual curiosity, strong analytical and communication skills, and an interest in understanding how energy…",
+      "Primary responsibilities for Senior Associates include: Contribute across all phases of client engagements, from defining key questions and…",
+      "Desired Qualifications We welcome candidates with different combinations of academic training and professional experience.",
+      "Strong candidates will bring analytical ability, sound judgment, and demonstrated energy industry experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8366964",
+    "posted_at": "2026-12-08T00:08:46Z"
+  },
+  {
+    "id": "ashby-creditgenie-0336e012-d51b-49a8-a1ee-d124fa4e3fdd",
+    "title": "Data Platform Engineer",
+    "company": "Creditgenie",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "COMPANY Credit Genie is a mobile-first financial wellness platform designed to help individuals take control of their financial future. We leverage artificial intelligence to provide personalized insights and are building a financial ecosystem by offering tools and services that provide instant…",
+    "requirements": [
+      "Our goal is to empower every customer to achieve long-term financial stability.",
+      "Founded in 2019 by Ed Harycki https://www.linkedin.com/in/ed-harycki/, former Swift Capital Founder (acquired by PayPal in 2017…",
+      "Backed by Khosla Ventures and led by industry pioneers from companies such as; PayPal, Square, and Cash App, we are well positioned to…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd",
+    "posted_at": "2026-12-07T23:33:17Z"
+  },
+  {
+    "id": "ashby-jobber-569cf23e-769b-4509-8aa3-d2313f4702a7",
+    "title": "Senior Software Engineer, Payroll",
+    "company": "Jobber",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "SENIOR SOFTWARE ENGINEER, PAYROLL 400K+ service pros // $100B+ invoiced using Jobber // 60+ countries Hybrid 1 day a week in office · Edmonton, Toronto, Vancouver, or Kitchener-Waterloo, or remote elsewhere in Canada. THE CUSTOMER AND THE PROBLEM Jobber runs the business.",
+    "requirements": [
+      "Payday still runs on a pencil and a calculator.",
+      "A roofing company wraps a week with three crews.",
+      "Everyone clocked in and out on the Jobber app, but payroll starts from scratch."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/569cf23e-769b-4509-8aa3-d2313f4702a7",
+    "posted_at": "2026-12-07T23:14:03Z"
+  },
+  {
+    "id": "gh-toast-8430331",
+    "title": "Engineering Manager II, International - Americas Growth",
+    "company": "Toast",
+    "city": "Toronto, Canada",
+    "job_type": "Internship",
+    "summary": "Now, more than ever, the Toast team is committed to our customers. We’re taking steps to help restaurants navigate these unprecedented times with technology, resources, and community.",
+    "requirements": [
+      "Collaborate closely with Product and UX to get actionable, valuable work defined for the team Lead the QA function for your area of…",
+      "(Requirements) 5+ years mentoring successful teams 3+ years of managing, coaching and growing successful teams Highly proficient knowledge…",
+      "Bread* puns encouraged but not required!",
+      "The starting salary will be determined based on skills, experience, and geographic location."
+    ],
+    "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8430331",
+    "posted_at": "2026-12-07T22:49:54Z"
+  },
+  {
+    "id": "lever-simpleventures-359ea055-1621-4fee-8289-1232df31f5d2",
+    "title": "Talent & Community Associate",
+    "company": "Simpleventures",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "About Simple Ventures Our thesis is simple: Canada is overlooked and under-appreciated. We identify compelling business opportunities from around the world and partner with exceptional operators to build and scale them in Canada.",
+    "requirements": [
+      "This is a high-ownership role with a mandate to strengthen two of our greatest assets: our network and our ability to identify exceptional…",
+      "Develop a deep understanding of our community and bring that knowledge to guest lists, seating arrangements, introductions and event…",
+      "We're backed by some of Canada's most successful founders and operators, including leaders behind Wealthsimple, Shopify, Ada, Knix, Felix…"
+    ],
+    "apply_url": "https://jobs.lever.co/simpleventures/359ea055-1621-4fee-8289-1232df31f5d2",
+    "posted_at": "2026-12-07T22:25:46Z"
+  },
+  {
+    "id": "ashby-cohere-9635da1d-2fb1-4738-818c-89d4d472dd15",
+    "title": "People Operations Generalist",
+    "company": "Cohere",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
+    "requirements": [
+      "We’re training and deploying frontier models for enterprises who are building AI systems.",
+      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.",
+      "We obsess over what we build."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cohere/9635da1d-2fb1-4738-818c-89d4d472dd15",
+    "posted_at": "2026-12-07T22:15:47Z"
+  },
+  {
+    "id": "ashby-uipath-b6c8f4ba-c03c-4214-87bc-8de821c4e0f3",
+    "title": "Technical Account Manager",
+    "company": "Uipath",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "LIFE AT UIPATH The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power.",
+    "requirements": [
+      "To make that happen, we need people who are curious, self-propelled, generous, and genuine.",
+      "People who love being part of a fast-moving, fast-thinking growth company.",
+      "And people who care—about each other, about UiPath, and about our larger purpose."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/uipath/b6c8f4ba-c03c-4214-87bc-8de821c4e0f3",
+    "posted_at": "2026-12-07T22:02:51Z"
+  },
+  {
+    "id": "gh-contactmonkey-4719230006",
+    "title": "Intermediate Site Reliability Engineer - Application Security",
+    "company": "ContactMonkey",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Join us as we push engineering forward in a world that’s changing fast. You’ll help us evolve how we build, deploy, and secure software.",
+    "requirements": [
+      "Deployments & developer experience: Improve CI/CD pipelines, deployment automation, release checks, and rollback procedures.",
+      "About you Around 3-5+ years of experience in SRE, DevOps, platform engineering, cloud operations, or a related engineering role.",
+      "Equivalent practical experience is welcome.",
+      "Hands-on experience supporting production workloads in AWS.",
+      "Experience writing and maintaining Terraform modules and Terragrunt configuration, including reviewing plans and working with remote state…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/contactmonkey/jobs/4719230006",
+    "posted_at": "2026-12-07T21:55:02Z"
+  },
+  {
+    "id": "gh-okta-8385692",
+    "title": "Staff Software Engineer",
+    "company": "Okta",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "What you’ll be doing Take end-to-end ownership of feature areas — from technical design through implementation, testing, deployment, and…",
+      "Proven track record of taking models from concept to production Proven track record of architecting and delivering large-scale, distributed…",
+      "Experience building identity, access management, or governance (IAM/IGA) products or platforms Familiarity with workflow engines or…",
+      "Computer Science or equivalent Must attend in-person onboarding the first week of employment in Toronto, ON.",
+      "Must go to office 2 days a week #P25891_3619301 #LI-KR3 #LI-Hybrid Below is the annual salary range for candidates located in Canada."
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8385692?gh_jid=8385692",
+    "posted_at": "2026-12-07T21:48:04Z"
+  },
+  {
+    "id": "lever-propellerhead-283d9823-ea0c-4546-a955-ece462b35540",
+    "title": "Move to New Zealand - Product Strategist",
+    "company": "Propellerhead",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Work alongside our innovative team based in Auckland, New Zealand! We are seeking talented individuals excited about the opportunity to learn, expand their skillset and support our company, while also seeking an opportunity to relocate to New Zealand.",
+    "requirements": [
+      "While you must be Auckland based, we warmly welcome applications from Product Strategists across New Zealand and internationally who are…",
+      "You will represent Propellerhead in front of stakeholders, so a professional, confident presence and the ability to communicate and…",
+      "We welcome applications from individuals located internationally looking to relocate to Auckland, New Zealand."
+    ],
+    "apply_url": "https://jobs.lever.co/propellerhead/283d9823-ea0c-4546-a955-ece462b35540",
+    "posted_at": "2026-12-07T21:38:56Z"
+  },
+  {
+    "id": "lever-propellerhead-17afb703-98a9-4409-9e72-e25f5bb180ce",
+    "title": "Move to New Zealand - Technical Strategist (Solution Architect)",
+    "company": "Propellerhead",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Work alongside our innovative team based in Auckland, New Zealand! We are seeking talented individuals excited about the opportunity to learn, expand their skillset and support our company, while also seeking an opportunity to relocate to New Zealand.",
+    "requirements": [
+      "You'll have knowledge of emerging trends and you are agentic-first where you reach for AI to rapidly prototype new ideas and judge their…",
+      "You will lead and guide the design of complex systems, and we'll depend on your extensive experience, judgement and insights to ensure that…",
+      "We welcome applications from individuals located internationally looking to relocate to Auckland, New Zealand."
+    ],
+    "apply_url": "https://jobs.lever.co/propellerhead/17afb703-98a9-4409-9e72-e25f5bb180ce",
+    "posted_at": "2026-12-07T21:37:37Z"
+  },
+  {
+    "id": "gh-capco-8443258",
+    "title": "Senior Technical Business Analyst – Product & Delivery",
+    "company": "Capco",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Turn complex business challenges into smarter technology solutions, shaping products from discovery through delivery. The Role Join Capco as a Senior Technical Business Analyst – Product & Delivery, combining business analysis, technical problem-solving and product ownership to deliver impactful…",
+    "requirements": [
+      "Strong analytical and problem-solving capabilities, with the ability to evaluate complex information and translate it into practical…",
+      "Excellent communication, presentation and influencing skills, with the ability to explain complex concepts to technical and non-technical…",
+      "Technical Skills & Experience 8+ years of experience in business analysis or systems analysis, including the design and enhancement of…",
+      "Strong SQL capabilities, with experience producing Business Requirement Documents (BRDs), Functional Requirement Documents (FRDs), workflow…",
+      "Experience with product roadmaps, development and governance, alongside proficiency in presentation and planning tools."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8443258",
+    "posted_at": "2026-12-07T21:36:49Z"
+  },
+  {
+    "id": "gh-tenstorrent-5319016007",
+    "title": "Staff Applied AI Engineer, Operations",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are 4+ years building data pipelines, integrations, or internal tools that teams depend on, with strong Python and SQL.",
+      "Forward-deployed engineering experience is a plus.",
+      "Experience, skills, education, background and location all impact the actual offer made."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5319016007",
+    "posted_at": "2026-12-07T21:13:50Z"
+  },
+  {
+    "id": "ashby-solink-ce69e00b-9f44-4df2-8f69-6d2d53590553",
+    "title": "Marketing Operations Manager",
+    "company": "Solink",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "MARKETING OPERATIONS MANAGER Level: Individual Contributor, P4 Location: Remote | Canada Reports To: Simone Whyte | Senior Manager, Marketing Operations https://www.linkedin.com/in/simonewhyte/ Type: Permanent | Full-Time ABOUT SOLINK At Solink, our mission is to safeguard what matters most. We…",
+    "requirements": [
+      "THE ROLE Solink is looking for a Marketing Operations Manager who brings strong technical skills, analytical judgment, and a practical…",
+      "Our cloud-based platform integrates seamlessly with your existing cameras and systems, turning them into intelligent sensors that detect…",
+      "This empowers teams to make data-driven decisions, enhance security, and improve operational efficiency."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/solink/ce69e00b-9f44-4df2-8f69-6d2d53590553",
+    "posted_at": "2026-12-07T20:53:53Z"
+  },
+  {
+    "id": "gh-ogilvyhealthcanada-4761455005",
+    "title": "Project Management Coordinator",
+    "company": "Ogilvy Health Canada",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Project Coordinator WHO WE ARE Grey Health is the culmination of the rich legacies of two powerhouse brands —Grey and TANK. With borderless employees spread across 20 studios in 18 countries, we all work collaboratively with one mission in mind: to deliver famously effective ideas that drive…",
+    "requirements": [
+      "This position requires a blend of problem-solving aptitude, strong interpersonal skills, and the ability to multitask effectively in a…",
+      "This role demands exceptional organizational skills, a keen eye for detail, and proactive communication to keep all internal and external…",
+      "KEY RESPONSIBILITIES Manage multiple projects to ensure smooth and accurate execution within established timeframes and budget parameters…",
+      "Provide the account director and supervisor with timely updates of project tracking against budget Continually evaluate project activity…",
+      "Individual compensation varies based on job-related factors, including location, business needs, level of responsibility, experience, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ogilvyhealthcanada/jobs/4761455005",
+    "posted_at": "2026-12-07T20:43:17Z"
+  },
+  {
+    "id": "gh-faire-8974215002",
+    "title": "Staff Security Engineer - Application Security",
+    "company": "Faire",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline.",
+    "requirements": [
+      "Shape secure-by-default code generation: the security context, rules and skills our coding agents work from, so the first draft an agent…",
+      "Hands-on experience building with coding agents (Claude Code, Cursor or similar) and their extension points, such as rules, skills, hooks…",
+      "Experience building automated remediation at scale, whether that's dependency upgrades, code-level vulnerability fixes or both.",
+      "Deep, hands-on experience integrating security into the software development lifecycle, from design through production deploy.",
+      "Experience building and operating AppSec detection tooling (AI code review, SAST, SCA or secret scanning), including tuning it until…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/faire/jobs/8974215002?gh_jid=8974215002",
+    "posted_at": "2026-12-07T20:42:20Z"
+  },
+  {
+    "id": "gh-faire-8974236002",
+    "title": "Senior Security Engineer - Infrastructure Security",
+    "company": "Faire",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline.",
+    "requirements": [
+      "We're excited about you because you have: Hands-on experience securing production cloud environments (AWS, GCP or OCI) and Kubernetes at…",
+      "Deep working knowledge of cloud IAM: roles, trust policies, permission boundaries and organization-level controls, and how to right-size…",
+      "Experience building or operating workload identity, such as OIDC federation, SPIFFE or service mesh mTLS, and cloud service accounts…",
+      "Practical experience with secrets management (Vault, AWS Secrets Manager or similar), including rotating secrets that live in many places…",
+      "Experience with container and supply chain security: minimal or hardened base images, automated patching, and image provenance."
+    ],
+    "apply_url": "https://boards.greenhouse.io/faire/jobs/8974236002?gh_jid=8974236002",
+    "posted_at": "2026-12-07T20:40:15Z"
+  },
+  {
+    "id": "gh-ogilvycanada-4756380005",
+    "title": "Project Management Coordinator",
+    "company": "Ogilvy Canada",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Welcome to Ogilvy Canada, part of WPP. Ogilvy has been creating iconic, culture-changing, value-driving ideas for clients since David Ogilvy founded the company in 1948.",
+    "requirements": [
+      "This position requires a blend of problem-solving aptitude, strong interpersonal skills, and the ability to multitask effectively in a…",
+      "This role demands exceptional organizational skills, a keen eye for detail, and proactive communication to keep all internal and external…",
+      "KEY RESPONSIBILITIES Manage multiple projects to ensure smooth and accurate execution within established timeframes and budget parameters…",
+      "Provide the account director and supervisor with timely updates of project tracking against budget Continually evaluate project activity…",
+      "Individual compensation varies based on job-related factors, including location, business needs, level of responsibility, experience, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ogilvycanada/jobs/4756380005",
+    "posted_at": "2026-12-07T20:38:06Z"
+  },
+  {
+    "id": "gh-tankww-4756378005",
+    "title": "Project Management Coordinator",
+    "company": "TANK Worldwide",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Project Coordinator WHO WE ARE Grey Health is the culmination of the rich legacies of two powerhouse brands —Grey and TANK. With borderless employees spread across 20 studios in 18 countries, we all work collaboratively with one mission in mind: to deliver famously effective ideas that drive…",
+    "requirements": [
+      "This position requires a blend of problem-solving aptitude, strong interpersonal skills, and the ability to multitask effectively in a…",
+      "This role demands exceptional organizational skills, a keen eye for detail, and proactive communication to keep all internal and external…",
+      "KEY RESPONSIBILITIES Manage multiple projects to ensure smooth and accurate execution within established timeframes and budget parameters…",
+      "Provide the account director and supervisor with timely updates of project tracking against budget Continually evaluate project activity…",
+      "Individual compensation varies based on job-related factors, including location, business needs, level of responsibility, experience, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tankww/jobs/4756378005",
+    "posted_at": "2026-12-07T20:35:12Z"
+  },
+  {
+    "id": "gh-ogilvyhealthcanada-4761448005",
+    "title": "Project Management Coordinator",
+    "company": "Ogilvy Health Canada",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Project Coordinator WHO WE ARE Grey Health is the culmination of the rich legacies of two powerhouse brands —Grey and TANK. With borderless employees spread across 20 studios in 18 countries, we all work collaboratively with one mission in mind: to deliver famously effective ideas that drive…",
+    "requirements": [
+      "This position requires a blend of problem-solving aptitude, strong interpersonal skills, and the ability to multitask effectively in a…",
+      "This role demands exceptional organizational skills, a keen eye for detail, and proactive communication to keep all internal and external…",
+      "KEY RESPONSIBILITIES Manage multiple projects to ensure smooth and accurate execution within established timeframes and budget parameters…",
+      "Provide the account director and supervisor with timely updates of project tracking against budget Continually evaluate project activity…",
+      "Individual compensation varies based on job-related factors, including location, business needs, level of responsibility, experience, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ogilvyhealthcanada/jobs/4761448005",
+    "posted_at": "2026-12-07T20:31:31Z"
+  },
+  {
+    "id": "ashby-cohere-bd998a07-8e85-47c3-a8b5-b889f4a31b86",
+    "title": "HR Business Partner",
+    "company": "Cohere",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
+    "requirements": [
+      "You will contribute across organizational design, leadership effectiveness, performance, talent strategy, employee experience, and…",
+      "- Champion employee engagement and retention, contributing to the employee experience and organizational health.",
+      "We’re training and deploying frontier models for enterprises who are building AI systems."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cohere/bd998a07-8e85-47c3-a8b5-b889f4a31b86",
+    "posted_at": "2026-12-07T20:26:44Z"
+  },
+  {
+    "id": "gh-tankww-4756375005",
+    "title": "Project Management Coordinator",
+    "company": "TANK Worldwide",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Project Coordinator WHO WE ARE Grey Health is the culmination of the rich legacies of two powerhouse brands —Grey and TANK. With borderless employees spread across 20 studios in 18 countries, we all work collaboratively with one mission in mind: to deliver famously effective ideas that drive…",
+    "requirements": [
+      "This position requires a blend of problem-solving aptitude, strong interpersonal skills, and the ability to multitask effectively in a…",
+      "This role demands exceptional organizational skills, a keen eye for detail, and proactive communication to keep all internal and external…",
+      "KEY RESPONSIBILITIES Manage multiple projects to ensure smooth and accurate execution within established timeframes and budget parameters…",
+      "Provide the account director and supervisor with timely updates of project tracking against budget Continually evaluate project activity…",
+      "Individual compensation varies based on job-related factors, including location, business needs, level of responsibility, experience, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tankww/jobs/4756375005",
+    "posted_at": "2026-12-07T20:21:25Z"
+  },
+  {
+    "id": "gh-levitate-5504231008",
+    "title": "Digital Marketing Specialist",
+    "company": "Levitate",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "At Levitate, we’re on a mission to make a real impact - for our customers, our team, and the world around us. We believe the best work comes from people who are curious, driven, and excited to grow.",
+    "requirements": [
+      "Requirements Proven experience independently managing Meta Ads campaigns (Facebook & Instagram).",
+      "Experience developing and executing lead generation and traffic campaigns.",
+      "Experience creating ad creatives using Canva, including static images and basic video editing.",
+      "Strong understanding of performance metrics and the ability to translate campaign data into actionable optimization decisions.",
+      "Experience with A/B testing, creative testing, and audience optimization."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/levitate/jobs/5504231008",
+    "posted_at": "2026-12-07T20:16:39Z"
+  },
+  {
+    "id": "gh-icapitalnetwork-8939709002",
+    "title": "Actuarial Engineering Manager - Assistant Vice President / Vice President",
+    "company": "iCapital",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About the Role iCapital is looking to hire an Assistant Vice President or Vice President Actuarial Engineering to lead team building and support the platform for the U.S. This is a U.S.-based leadership role working across teams in the U.S.",
+    "requirements": [
+      "Qualifications 10+ years of software engineering experience, including 3+ years in engineering leadership or management Hands-on experience…",
+      "Experience managing globally distributed engineering teams Strong communication, stakeholder management, and leadership skills Experience…",
+      "This individual will combine technical and actuarial domain leadership with people management and delivery ownership, partnering closely…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8939709002",
+    "posted_at": "2026-12-07T19:56:42Z"
+  },
+  {
+    "id": "gh-tenstorrent-5224517007",
+    "title": "Field Sales Engineer",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "You will collaborate closely with the sales team and enterprise customers, leveraging your deep technical knowledge in AI to drive the…",
+      "This is a customer-facing role that requires both technical expertise and excellent communication skills to convey complex technical…",
+      "We welcome candidates at various experience levels for this role.",
+      "What We Need Strong customer-facing skills with 5+ years of relevant technical, enterprise experience (such as Sales Engineer, Solutions…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5224517007",
+    "posted_at": "2026-12-07T19:55:41Z"
+  },
+  {
+    "id": "gh-tenstorrent-5121908007",
+    "title": "Sr. Staff Field Application Engineer",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "You will collaborate closely with the sales team and enterprise customers, leveraging your deep technical knowledge in AI to drive the…",
+      "This is a customer-facing role that requires both technical expertise and excellent communication skills to convey complex technical…",
+      "We welcome candidates at various experience levels for this role.",
+      "What We Need Strong customer-facing skills with 5+ years of relevant technical, enterprise experience (such as Sales Engineer, Solutions…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5121908007",
+    "posted_at": "2026-12-07T19:55:41Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-6419527",
+    "title": "Consulting Associate/Cybersecurity & Incident Response (Forensic Services practice)",
+    "company": "Charles River Associates",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
+    "requirements": [
+      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
+      "We are looking for curious, analytical, highly motivated candidates with 3-5 years of experience who have majored in Computer Science…",
+      "We value knowledge of cybersecurity concepts, research experience, quantitative ability, exceptional written and oral communication skills…",
+      "The opportunities to contribute to the Forensics team in this role may include (but are not limited to): Executing security and privacy…",
+      "Including file system forensics, memory analysis and network analysis; Experience with conducting static/dynamic malware analysis in a lab…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/6419527",
+    "posted_at": "2026-12-07T19:50:10Z"
+  },
+  {
+    "id": "gh-brainstation-8227220003",
+    "title": "Strategist, Enterprise",
+    "company": "BrainStation",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About the Role As a Strategist, Enterprise, you will work with global organizations as they transform for the AI era. Our clients are leaders in their industries, operating across markets worldwide, and we work with their C-suites and business leaders as well as the executives who run their AI…",
+    "requirements": [
+      "First, you will help these enterprises build durable, organization-wide AI capability: the skills, processes, tools, and digital operating…",
+      "Responsibilities Build relationships with C-suite executives, business leaders, and the leaders of AI, Product, Marketing, Design, and Data…",
+      "Established in 2012, BrainStation empowers professionals and leading companies to build essential skills in AI, Data, Design, Marketing…",
+      "This is an estimate and a compensation offer will vary based on the applicant's education, experience, skills, abilities, and alignment…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/brainstation/jobs/8227220003",
+    "posted_at": "2026-12-07T19:48:58Z"
+  },
+  {
+    "id": "gh-brainstation-8227219003",
+    "title": "Senior Strategist, Enterprise",
+    "company": "BrainStation",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About the Role As a Senior Strategist, Enterprise, you will work with global organizations as they transform for the AI era. Our clients are leaders in their industries, operating across markets worldwide, and we work with their C-suites and business leaders as well as the executives who run their…",
+    "requirements": [
+      "First, you will help these enterprises build durable, organization-wide AI capability: the skills, processes, tools, and digital operating…",
+      "Responsibilities Build and deepen relationships with C-suite executives, business leaders, and the leaders of AI, Product, Marketing…",
+      "Established in 2012, BrainStation empowers professionals and leading companies to build essential skills in AI, Data, Design, Marketing…",
+      "This is an estimate and a compensation offer will vary based on the applicant's education, experience, skills, abilities, and alignment…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/brainstation/jobs/8227219003",
+    "posted_at": "2026-12-07T19:48:01Z"
+  },
+  {
+    "id": "gh-brainstation-8227208003",
+    "title": "Manager, Enterprise",
+    "company": "BrainStation",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About the Role As a Manager, Enterprise, you will lead engagements with global organizations as they transform for the AI era. Our clients are leaders in their industries, operating across markets worldwide, and we work with their C-suites and business leaders as well as the executives who run…",
+    "requirements": [
+      "First, you will help these enterprises build durable, organization-wide AI capability: the skills, processes, tools, and digital operating…",
+      "Responsibilities Own and grow relationships with C-suite executives, business leaders, and the leaders of AI, Product, Marketing, Design…",
+      "Established in 2012, BrainStation empowers professionals and leading companies to build essential skills in AI, Data, Design, Marketing…",
+      "This is an estimate and a compensation offer will vary based on the applicant's education, experience, skills, abilities, and alignment…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/brainstation/jobs/8227208003",
+    "posted_at": "2026-12-07T19:40:11Z"
+  },
+  {
+    "id": "ashby-airwallex-56221f7f-09a7-4ec4-952a-e7418517e220",
+    "title": "Senior Counsel, Commercial Legal, Canada",
+    "company": "Airwallex",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize…",
+    "requirements": [
+      "You will support a complex set of fintech products that will challenge your problem solving and critical thinking skills.",
+      "We started in Melbourne in 2015 to build the infrastructure global commerce runs on.",
+      "We're the regulated backbone behind global payments: not by accident, but by design."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/airwallex/56221f7f-09a7-4ec4-952a-e7418517e220",
+    "posted_at": "2026-12-07T19:38:11Z"
+  },
+  {
+    "id": "ashby-jobber-17b5f86d-acee-4779-97de-dd2d825e56ce",
+    "title": "Account Executive, Outbound",
+    "company": "Jobber",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "ARE YOU A PERSON THAT WANTS TO EMPOWER SMALL BUSINESSES? Then Jobber might be the place for you!",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers, while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience of leading the way, we’ve come a long way from our first customer…",
+      "We’re looking for an Account Executive, Outbound to be part of our Sales department."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/17b5f86d-acee-4779-97de-dd2d825e56ce",
+    "posted_at": "2026-12-07T19:18:31Z"
+  },
+  {
+    "id": "gh-ionq-6270516004",
+    "title": "Senior Quantum Solution Engineer, Life Sciences",
+    "company": "IonQ",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About IonQ: IonQ, Inc . [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security.",
+    "requirements": [
+      "You will also take part in technical work with client teams to find, define and solve problems of real-world interest, bringing your…",
+      "Contribute knowledge of classical and quantum domain-specific algorithms and tools to evaluate and communicate pros and cons, the current…",
+      "Requirements: You will bring a completed doctorate in a theoretical or applied discipline related to the life sciences, or equivalent work…",
+      "You will have demonstrated experience using and developing computational and ML/AI tools in bioinformatics, molecular biology or the…",
+      "You will also have demonstrated experience developing, applying and validating quantum computing algorithms and solutions in the life…"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6270516004",
+    "posted_at": "2026-12-07T19:18:18Z"
+  },
+  {
+    "id": "lever-smiledigitalhealth-162c660f-7bc4-4845-ad8f-60deafee1855",
+    "title": "Sr. Brand & Visual Designer- Remote Canada",
+    "company": "Smiledigitalhealth",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Working for a company like Smile Digital Health means supporting our mandate for #BetterGlobalHealth. We strive towards this goal every day, and the results can be seen in the impact of our innovative health data platform and data management solutions, which are used in over 20 countries.",
+    "requirements": [
+      "We were #19 on Deloitte's Technology Fast 50 Ranking for 2024!",
+      "Smile Digital Health makes it easy for healthcare stakeholders to collect and exchange data with our leading FHIR-based data liberation…",
+      "At its heart, the Smile platform enables people and organizations to better manage healthcare data."
+    ],
+    "apply_url": "https://jobs.lever.co/smiledigitalhealth/162c660f-7bc4-4845-ad8f-60deafee1855",
+    "posted_at": "2026-12-07T19:06:44Z"
+  },
+  {
+    "id": "gh-levitate-5504121008",
+    "title": "Customer Success Specialist",
+    "company": "Levitate",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "At Levitate, we’re on a mission to make a real impact - for our customers, our team, and the world around us. We believe the best work comes from people who are curious, driven, and excited to grow.",
+    "requirements": [
+      "Our ideal candidate is coachable, naturally empathetic, has excellent communication and time management skills, and enjoys working in a…",
+      "Maintain a customer book of business where you're responsible for customer satisfaction and hitting monthly retention goals Ensure…",
+      "Relevant experience: Customer Success Specialist, Client Success Specialist, Customer Success Manager, Account Manager, Client Relationship…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/levitate/jobs/5504121008",
+    "posted_at": "2026-12-07T18:55:39Z"
+  },
+  {
+    "id": "gh-faire-8974243002",
+    "title": "Staff Technical Program Manager - Security",
+    "company": "Faire",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline.",
+    "requirements": [
+      "Show where the team's time goes against where the risk is, and use that to inform what we staff, what we automate, and what we stop doing…",
+      "This includes working knowledge of web application vulnerabilities, dependency and supply chain risk, cloud misconfiguration, and where…",
+      "You can explain the same risk to an engineer, an engineering director, and an exec, and each of them knows what you need from them Have a…",
+      "Bonus points if you: Have a security engineering or software engineering background Have been the first TPM on a team Have experience with…",
+      "Actual base pay will be determined based on permissible factors such as transferable skills, work experience, market demands, and primary…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/faire/jobs/8974243002?gh_jid=8974243002",
+    "posted_at": "2026-12-07T18:53:49Z"
+  },
+  {
+    "id": "gh-goremutualinsurance-4733173006",
+    "title": "Claims Operations Manager, Accident Benefits",
+    "company": "Gore Mutual Insurance",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "At Gore Mutual, we’ve always set ourselves apart as a modern mutual that does good. Now, we’re proudly building on that legacy to transform our company—and our industry—for the better.",
+    "requirements": [
+      "Minimum of 5 years of claims leadership experience required 5-10 years of claims leadership experience Minimum of 5 years’ experience of…",
+      "Depending on your relevant experience, skills, qualifications, market conditions and business needs, base compensation may vary.",
+      "Please note: This range reflects the expected base salary for this role but may not represent the full compensation range for all…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/goremutualinsurance/jobs/4733173006",
+    "posted_at": "2026-12-07T18:36:03Z"
+  },
+  {
+    "id": "gh-lyft-8965996002",
+    "title": "People Business Partner",
+    "company": "Lyft",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
+    "requirements": [
+      "The ideal candidate has experience in fast-paced, dynamic environments and can help streamline and implement operational processes across…",
+      "Cultivate a deep understanding of Lyft’s business and apply that knowledge to provide insight and drive organizational effectiveness…",
+      "Provide deep expertise in the development of scalable programs and policies that reflect hourly operational workforce needs Partner closely…",
+      "Hone your already-strong communication skills, and support good change management through open, honest, and timely communication.",
+      "Experience: 5+ years of professional HR experience, preferably as an HR Business Partner, bonus if that’s partnering with hourly operations…"
+    ],
+    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8965996002?gh_jid=8965996002",
+    "posted_at": "2026-12-07T18:27:56Z"
+  },
+  {
+    "id": "gh-hellofresh-7921470",
+    "title": "Senior Backend Product Engineer, Menu Personalization",
+    "company": "HelloFresh",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "S'more about the team We're looking for a Senior Backend Developer who will contribute to the Consumer Mega Alliance, specifically anchoring the technical direction within the Menu Personalization squad. This individual will be focused on defining and driving the technical strategy to maximize the…",
+    "requirements": [
+      "We own the Experience pillar of Menu Personalization.",
+      "Technical Authority & Knowledge Sharing: Act as the technical authority on the core product architecture, proactively simplifying code…",
+      "Here's what we're looking for Experience: 5+ years of proven expertise in backend development, spanning Monolithic, Microservice, and…",
+      "AI Fluency: Solid hands-on experience leveraging AI coding agents (e.g., Copilot, Cursor) as engineering thought partners for planning, bug…",
+      "Demonstrated ability to verify, test, and set boundaries on AI-generated work, with a practical understanding of how input context shapes…"
+    ],
+    "apply_url": "https://careers.hellofresh.com/global/en/job/7921470?gh_jid=7921470",
+    "posted_at": "2026-12-07T18:25:50Z"
+  },
+  {
+    "id": "gh-saltxc-5311588007",
+    "title": "Motion Designer",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: MOTION DESIGNER TEAM: DESIGN, SALT XC LOCATION: TORONTO (HYBRID – 2 DAYS ONSITE) COMPANY OVERVIEW SALT XC is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to “Earn the World’s Attention” and Salt is built to…",
+    "requirements": [
+      "EXPERIENCE & SKILLS 3+ years of professional experience in motion design, animation, graphic design or a related creative discipline…",
+      "A strong portfolio or motion reel demonstrating creative thinking, visual storytelling, technical proficiency and versatility across…",
+      "Strong proficiency in Adobe Creative Suite, particularly After Effects, Photoshop and Illustrator.",
+      "Working knowledge of Adobe Premiere Pro or equivalent video editing software.",
+      "Experience creating motion assets for social media, digital advertising and branded content."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5311588007",
+    "posted_at": "2026-12-07T18:23:33Z"
+  },
+  {
+    "id": "gh-saltxc-5308588007",
+    "title": "Creative Resource Director",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: CREATIVE RESOURCE DIRECTOR TEAM: CREATIVE & DESIGN LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW Salt is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to “Earn The World’s Attention” and Salt is built to find…",
+    "requirements": [
+      "CORE RESPONSIBILITIES Strategic Resource Leadership Lead the overall resourcing strategy and workforce planning for the Creative and Design…",
+      "EXPERIENCE & SKILLS 5–10 years of experience in resourcing within the advertising or creative industry.",
+      "Proficiency with resourcing and project management software such as Float, Asana or Monday.com.",
+      "Strong communication skills with an ability to clearly convey information across teams.",
+      "Proven ability to manage timelines, meet deadlines, and identify critical information and asset needs."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5308588007",
+    "posted_at": "2026-12-07T18:23:32Z"
+  },
+  {
+    "id": "gh-saltxc-5307430007",
+    "title": "Integrated Producer, Digital (6-Month Contract)",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Contract",
+    "summary": "ROLE: Integrated Producer – Digital (6 Month Contract) LOCATION: TORONTO (HYBRID) TEAM: DIGITAL EXPERIENCE COMPANY OVERVIEW SALT XC is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to “Earn The World’s Attention”…",
+    "requirements": [
+      "ROLE: Integrated Producer – Digital (6 Month Contract) LOCATION: TORONTO (HYBRID) TEAM: DIGITAL EXPERIENCE COMPANY OVERVIEW SALT XC is a…",
+      "ON-SITE EXECUTION: Oversee the deployment of digital components at events, ensuring a smooth, engaging, and technically sound experience…",
+      "ADAPTABILITY: Thrive in a fast-paced, ever-changing environment where new technologies and opportunities arise quickly, requiring agility…",
+      "SKILLS & EXPERIENCE 5+ years of experience in digital production, experiential marketing, or a related field, preferably within an agency…",
+      "Experience working with technical teams providing clarity on briefs, deliverables and specs to developers, UX designers, and digital…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5307430007",
+    "posted_at": "2026-12-07T18:23:32Z"
+  },
+  {
+    "id": "gh-saltxc-5308413007",
+    "title": "Payroll Manager",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: Payroll Manager (Tracxtion) TEAM: Finance LOCATION: Toronto – Hybrid (Onsite 3 days per week) COMPANY OVERVIEW Tracxtion is a next-generation hybrid agency network built for the evolving landscape of customer experience and brand engagement, helping brands navigate a world where traditional…",
+    "requirements": [
+      "ROLE: Payroll Manager (Tracxtion) TEAM: Finance LOCATION: Toronto – Hybrid (Onsite 3 days per week) COMPANY OVERVIEW Tracxtion is a…",
+      "Coordinate year-end payroll activities, including T4s, Records of Employment (ROEs), W-2s, and other required statutory filings.",
+      "Ensure payroll tax remittances and statutory filings are completed accurately and within required deadlines.",
+      "Support payroll-related system implementations or transitions as required.",
+      "EXPERIENCE & SKILLS Minimum 5+ years of progressive experience in payroll administration and management."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5308413007",
+    "posted_at": "2026-12-07T18:23:32Z"
+  },
+  {
+    "id": "gh-saltxc-5298069007",
+    "title": "Senior Copywriter",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: SENIOR COPYWRITER TEAM: THE KITCHEN NORTH AMERICA LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW: The Kitchen brings together a range of disciplines and capabilities. It’s a team of creatives, producers, data analysts and social experts working together to deliver remarkable ideas that live in a…",
+    "requirements": [
+      "You bring wide-ranging experience to the table to deliver unique thinking that isn’t bound by the expected or by the limits of what’s been…",
+      "For the right candidate, this job offers the best of all worlds – a chance to work with incredible brands at a world-class company, a…",
+      "Ability to turn brand data into compelling messages and create strategically-sound brand stories.",
+      "EXPERIENCE & SKILLS 5+ years relevant experience working in a creative ideation capacity with a proven track record and a diverse portfolio…",
+      "Outstanding communication skills that command the attention of an entire room (IRL or virtually) A willingness to roll-up your sleeves and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5298069007",
+    "posted_at": "2026-12-07T18:23:30Z"
+  },
+  {
+    "id": "gh-saltxc-5296441007",
+    "title": "Social Media Manager",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: SOCIAL MEDIA MANAGER TEAM: THE KITCHEN NORTH AMERICA LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW: The Kitchen brings together a range of disciplines and capabilities. It’s a team of creatives, producers, data analysts and social experts working together to deliver remarkable ideas that live…",
+    "requirements": [
+      "ROLE OVERVIEW: As a Social Media Manager in The Kitchen, you are a platform expert: you use your knowledge of social media, and the…",
+      "For the right candidate, this job offers the best of all worlds – a chance to work with incredible brands at a world-class company, a…",
+      "REPORTING: Collaborate with insights partner to create insightful and actionable social media reports EXPERIENCE & SKILLS 3+ Years…",
+      "Proficient in creating presentations (PowerPoint or Keynote).",
+      "Experience with one or more insights tools and services."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5296441007",
+    "posted_at": "2026-12-07T18:23:30Z"
+  },
+  {
+    "id": "gh-saltxc-5281759007",
+    "title": "Social Media Specialist",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: SOCIAL MEDIA SPECIALIST TEAM: CREATOR LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW Salt is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to “Earn The World’s Attention” and Salt is built to find, develop…",
+    "requirements": [
+      "ROLE OVERVIEW We’re looking for a social-first creative with great taste, a finger on the pulse of internet culture, and the skills to turn…",
+      "We’re looking for someone who moves fast, thinks creatively, has strong editing skills, and is constantly looking for ways to make brands’…",
+      "If you’re a content creator looking to bring your skills to the agency world, we’d love to hear from you.",
+      "This is currently a hybrid opportunity, with 2 days per week in office required at our Salt Toronto Head Office.",
+      "EXPERIENCE 2+ years of relevant experience in social media, content creation, social production, or digital marketing."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5281759007",
+    "posted_at": "2026-12-07T18:23:30Z"
+  },
+  {
+    "id": "gh-saltxc-5281735007",
+    "title": "Specialist, Creator Marketing",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: SPECIALIST, CREATOR MARKETING TEAM: CREATOR MARKETING LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW Salt is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to “Earn The World’s Attention” and Salt is built to…",
+    "requirements": [
+      "This role is a great fit for someone building foundational skills in creator marketing, campaign operations, and platform expertise.",
+      "Apply platform knowledge to support creator selection and content format recommendations.",
+      "Contribute to internal trend-watch updates and knowledge-sharing sessions.",
+      "EXPERIENCE & SKILLS 2–3 years of experience in influencer marketing, creator marketing, or digital/social campaign coordination.",
+      "Some hands-on experience supporting creator campaigns, ideally across sourcing, execution, or reporting."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5281735007",
+    "posted_at": "2026-12-07T18:23:30Z"
+  },
+  {
+    "id": "gh-saltxc-5275622007",
+    "title": "Manager, Creator Marketing",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: MANAGER, CREATOR MARKETING TEAM: CREATOR MARKETING LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW Salt is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to “Earn The World’s Attention” and Salt is built to find…",
+    "requirements": [
+      "Apply platform knowledge to guide creator selection, content formats, and campaign approaches.",
+      "Continuously build platform expertise and contribute to internal knowledge sharing.",
+      "EXPERIENCE & SKILLS 3–5 years of experience in influencer marketing, creator marketing, or digital/social campaign management.",
+      "Hands-on experience managing creator campaigns from strategy through execution and reporting.",
+      "Experience with influencer tools, platform ad managers, and campaign reporting."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5275622007",
+    "posted_at": "2026-12-07T18:23:29Z"
+  },
+  {
+    "id": "gh-saltxc-5269892007",
+    "title": "Senior Media Director, Media Strategy",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: SENIOR MEDIA DIRECTOR ( Financial Institution Experience) TEAM: MEDIA LOCATION: TORONTO (HYBRID 2X/WEEK) COMPANY OVERVIEW At Salt Media , we're on a mission to earn the world's attention. As the media division of Salt XC, we're building a different kind of agency where media, commerce…",
+    "requirements": [
+      "ROLE: SENIOR MEDIA DIRECTOR ( Financial Institution Experience) TEAM: MEDIA LOCATION: TORONTO (HYBRID 2X/WEEK) COMPANY OVERVIEW At Salt…",
+      "EXPERIENCE & SKILLS 8–12 years of experience in media planning, buying, or investment strategy, including 5+ years in a senior media…",
+      "Financial Institution Experience Proven track record leading cross-channel media strategy and investment across a portfolio of clients or…",
+      "Demonstrated people management experience, including direct report oversight, performance management, and career development.",
+      "Deep fluency across media platforms, tools, and measurement systems, with the ability to train and elevate a team’s capability."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5269892007",
+    "posted_at": "2026-12-07T18:23:29Z"
+  },
+  {
+    "id": "gh-saltxc-5254213007",
+    "title": "Senior Software Engineer",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ROLE: SENIOR SOFTWARE ENGINEER TEAM: PRODUCT LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW Salt is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to “Earn The World’s Attention” and Salt is built to find, develop…",
+    "requirements": [
+      "EXPERIENCE & SKILLS BSc or Bachelor's degree in Computer Science, Statistics, Software Engineering, or a related technical field.",
+      "6+ years of professional software development experience, including backend and full-stack delivery.",
+      "Working knowledge of application security, including secure coding, IAM, OAuth/SSO, secrets management, vulnerability remediation, and…",
+      "Experience developing full-stack applications and APIs using modern technologies.",
+      "Strong problem-solving and troubleshooting skills, including the ability to support production environments and improve application…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5254213007",
+    "posted_at": "2026-12-07T18:23:29Z"
+  },
+  {
+    "id": "gh-saltxc-5269912007",
+    "title": "Supervisor, Media Strategy",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "POSITION DESCRIPTION ROLE: SUPERVISOR, MEDIA STRATEGY ( Financial Institution Experience) TEAM: MEDIA LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW Salt XC is an agency driven by the philosophy of Experiential Commerce™. Our unique framework for designing better consumer experiences that earn…",
+    "requirements": [
+      "POSITION DESCRIPTION ROLE: SUPERVISOR, MEDIA STRATEGY ( Financial Institution Experience) TEAM: MEDIA LOCATION: TORONTO (HYBRID) COMPANY…",
+      "ROLE OVERVIEW The Media Supervisor is a data-driven, insights-led media strategist and platform expert with hands-on analytics, reporting…",
+      "The best candidate for this role will be a natural collaborator, with strong presentation, organizational, and strategic thinking skills.",
+      "The role will require the right candidate to be highly proficient in media planning, implementation, reporting, and analysis.",
+      "Maintain awareness of client KPIs and objectives, ensuring tracking is in place ahead of check-ins as required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5269912007",
+    "posted_at": "2026-12-07T18:23:29Z"
+  },
+  {
+    "id": "gh-saltxc-5269943007",
+    "title": "Vice President, Media",
+    "company": "SALT XC",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "POSITION DESCRIPTION ROLE: VICE PRESIDENT, MEDIA ( Financial Institution Experience) TEAM: ACCOUNTS, SALT MEDIA LOCATION: TORONTO (HYBRID) COMPANY OVERVIEW Salt is a North American marketing agency that creates connected experiences through creative, digital & media innovation. Our mission is to…",
+    "requirements": [
+      "POSITION DESCRIPTION ROLE: VICE PRESIDENT, MEDIA ( Financial Institution Experience) TEAM: ACCOUNTS, SALT MEDIA LOCATION: TORONTO (HYBRID)…",
+      "Ensure teams have access to the tools, training, and support required to deliver best-in-class media solutions.",
+      "Build a high-performing organization capable of adapting to changing client needs, technologies, and market dynamic EXPERIENCE & SKILLS 15+…",
+      "Financial Institution Experience Proven success developing and scaling media practices, driving organizational growth, and leading…",
+      "Demonstrated experience defining media investment philosophies, operating models, and strategic frameworks that drive business results."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saltxc/jobs/5269943007",
+    "posted_at": "2026-12-07T18:23:29Z"
+  },
+  {
     "id": "ashby-alan-2176f845-de37-4ad6-a464-87a1cd3a3fb7",
     "title": "Account Executive - Canada 🇨🇦",
     "company": "Alan",
@@ -2322,1018 +3304,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/riveron/ea19467e-bc16-445a-88df-8b2e6bdc59d6",
     "posted_at": "2026-12-04T18:30:38Z"
-  },
-  {
-    "id": "gh-goremutualinsurance-4722153006",
-    "title": "Lead Data Engineer",
-    "company": "Gore Mutual Insurance",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "At Gore Mutual, we’ve always set ourselves apart as a modern mutual that does good. Now, we’re proudly building on that legacy to transform our company—and our industry—for the better.",
-    "requirements": [
-      "Keep the data platform and engineering practices up to date with the latest technologies and security patches, including AI-assisted…",
-      "This can involve regular backups, redundancy measures, and disaster recovery plan What you need to succeed in this role: Bachelor’s or…",
-      "A minimum of 5-8 years of relevant experience as a data engineer is required",
-      "This includes experience in data engineering, data system development, or related roles, with demonstrated ownership of initiatives end to…",
-      "Deep, hands-on knowledge of Azure Databricks (Unity Catalog, Delta Lake, Lakeflow /Jobs, compute and cost optimization) and related…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/goremutualinsurance/jobs/4722153006",
-    "posted_at": "2026-12-04T18:25:46Z"
-  },
-  {
-    "id": "gh-lyft-8952093002",
-    "title": "Senior Technical Program Manager, Finance (Quote to Cash)",
-    "company": "Lyft",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "We are looking for Technical Program Managers who bring exceptional technical and analytical skills to drive execution.",
-      "Technical Program Managers at Lyft drive cross-functional initiatives, leveraging strong leadership, planning, communication, and…",
-      "Responsibilities: Lead iterative delivery of strategic cross-functional initiatives from concept to ship, through focus, transparency…",
-      "Experience with Zuora, Salesforce CRM, Oracle, and Hubspot Experience leading cross-functional teams to deliver complex projects…",
-      "Excellent organization, planning skills, and attention to detail Experience compiling and presenting business & technology options, backed…"
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8952093002?gh_jid=8952093002",
-    "posted_at": "2026-12-04T18:04:49Z"
-  },
-  {
-    "id": "gh-stripe-8386608",
-    "title": "People Process Optimization Specialist",
-    "company": "Stripe",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "What you’ll do You’ll apply process improvement expertise and technical fluency to assess and improve processes that shape the experience…",
-      "Your work will span the full process lifecycle, with a focus on using artificial intelligence (AI) and automation to simplify the user…",
-      "Minimum requirements 8+ years of experience in process optimization or business process reengineering Deep expertise in Define, Measure…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8386608",
-    "posted_at": "2026-12-04T17:55:46Z"
-  },
-  {
-    "id": "gh-thetradedesk-5311354007",
-    "title": "Senior Software Engineer - Features",
-    "company": "The Trade Desk",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "We are a platform team that created a highly customisable experience that other engineering teams onboard to for delivering their reporting…",
-      "You have experience working with distributed systems.",
-      "You have 7+ years of software development engineering experience.",
-      "You have a Bachelor’s/Master’s level degree in computer science or relevant engineering-related field or equivalent experience.",
-      "You are proficient in one or more of the following programming languages: C#, Python, SQL, or Scala (and willing to learn those you do not…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5311354007",
-    "posted_at": "2026-12-04T17:47:37Z"
-  },
-  {
-    "id": "gh-reformation-8442218",
-    "title": "Sales Supervisor, Full-Time - Yorkdale",
-    "company": "Reformation",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "Who we are: Since 2009, we've been on a mission to bring sustainable fashion to everyone. Named one of Fast Company’s Brands That Matter and winning a Best Carbon Footprint award, we have big goals like being Climate Positive by 2025 , Circular by 2030 , and pushing the whole industry forward along…",
-    "requirements": [
-      "Work Location/ Schedule: Available to work a minimum of 30 hours per week, but up to 40 hours per week Daily open availability across a…",
-      "The Sales Supervisor will help lead and execute all efforts required to achieve individual store goals.",
-      "Reporting to the Store Manager, essential responsibilities include but are not limited to: What You’ll Do: Consistently meet and exceed…",
-      "Support merchandising presentation strategy and concept standards, lead and train staff as needed Provide real-time and weekly feedback on…",
-      "Experience working with a sales or retail organization and/or operationally intensive business."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reformation/jobs/8442218",
-    "posted_at": "2026-12-04T17:46:32Z"
-  },
-  {
-    "id": "gh-okta-8329646",
-    "title": "Senior Software Engineer, Platform Scalability ( Toronto)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Minimum Required Knowledge, Skills, and Abilities 5+ years of experience as a software developer with strong knowledge of Java or a similar…",
-      "Strong experience with relational databases - preferably MySQL and Hibernate - including query optimization, indexing, execution plan…",
-      "Proven experience diagnosing and resolving latency, throughput, and scaling bottlenecks in high-availability, multi-tenant SaaS…",
-      "Hands-on experience with profiling and observability tools (e.g., Java Flight Recorder, async-profiler, thread/heap dump analysis, Datadog…",
-      "Working knowledge of cloud infrastructure (AWS preferred, or GCP/Azure) and modern container ecosystems (Docker, Kubernetes)."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8329646?gh_jid=8329646",
-    "posted_at": "2026-12-04T17:46:06Z"
-  },
-  {
-    "id": "gh-autotradercanada-8225594003",
-    "title": "Senior Legal Counsel",
-    "company": "AutoTrader.ca",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "We are a Canadian leader in digital automotive solutions. Our flagship brands — AutoTrader.ca , AutoSync , Dealertrack Canada and CMS — help Canadians buy, sell, and finance vehicles with confidence.",
-    "requirements": [
-      "We are looking for an effective and confident negotiator, with strong drafting skills and excellent attention to detail.",
-      "The position reports into the Canadian Head of Legal What you'll bring Juris Doctor (JD), Bachelor of Laws (LL.B.) or equivalent law…",
-      "5+ years’ relevant commercial legal experience, ideally including experience at a top-tier law firm, followed by in-house experience.",
-      "Strong drafting, negotiation and analytical skills, with the ability to translate complex legal issues into practical business…",
-      "Experience leading and managing projects, and managing multiple priorities, stakeholders and deadlines."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/autotradercanada/jobs/8225594003",
-    "posted_at": "2026-12-04T17:35:01Z"
-  },
-  {
-    "id": "gh-pinterest-8201668",
-    "title": "Industry Manager II",
-    "company": "Pinterest",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "We’re looking for a high-performing candidate with experience building advertising/media sales teams from the ground up, passion for…",
-      "What we’re looking for: Minimum 10 years experience in Advertising, Digital, and/or Media Sales and established industry relationships and…",
-      "Bachelor’s or Master’s degree in a relevant field such as Marketing, or equivalent experience Relocation Statement: This position is not…",
-      "By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8201668",
-    "posted_at": "2026-12-04T17:16:10Z"
-  },
-  {
-    "id": "gh-fanaticsfbg-4410405009",
-    "title": "Senior Campaign Operations Manager – Casino",
-    "company": "Fanatics Betting & Gaming",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "This is a technical leadership role requiring proven iGaming experience and deep, hands-on expertise in CRM platforms and bonus engines.",
-      "Own the operational go-live decision, ensuring independent, end-to-end QA and required approvals are complete before deployment.",
-      "What You’ll Bring Essential: Proven online iGaming experience in casino or sports betting, with a strong understanding of promotions, bonus…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4410405009",
-    "posted_at": "2026-12-04T17:10:18Z"
-  },
-  {
-    "id": "gh-fanaticsfbg-4480732009",
-    "title": "Senior Creative",
-    "company": "Fanatics Betting & Gaming",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "What you bring 5+ years in a creative role, as an art director with strong writing or a copywriter with strong visual skills.",
-      "The ability to take feedback, sharpen the idea and move fast while retaining the craft.",
-      "Experience in AI image, video and copy tools, and good judgment about when to use them."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4480732009",
-    "posted_at": "2026-12-04T17:10:18Z"
-  },
-  {
-    "id": "gh-fanaticsfbg-4477809009",
-    "title": "Senior Designer - Canada (remote)",
-    "company": "Fanatics Betting & Gaming",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "What you bring 5+ years in a design role in an agency or in-house studio.",
-      "The ability to take direction, sharpen the work and keep moving.",
-      "Bonus points iGaming, sports betting or entertainment experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4477809009",
-    "posted_at": "2026-12-04T17:10:18Z"
-  },
-  {
-    "id": "lever-aipconnect-958fbb51-3a25-4339-9c1c-4c6ad92b6132",
-    "title": "National Campaign Director",
-    "company": "Aipconnect",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "Open Vacancy: This role is a current, active position and we are accepting applications. Company Overview Our client is a purpose-driven national charitable organization advancing its mission through community engagement, strategic partnerships, and philanthropic initiatives.",
-    "requirements": [
-      "You are required to regularly attend and support in-person meetings and events in your region and/or across Canada.",
-      "Ideal Candidate A strategic, results-driven leader with national-level fundraising experience.",
-      "*Although this is a work-from-home position, it is constituent-facing and field-based."
-    ],
-    "apply_url": "https://jobs.lever.co/aipconnect/958fbb51-3a25-4339-9c1c-4c6ad92b6132",
-    "posted_at": "2026-12-04T17:03:49Z"
-  },
-  {
-    "id": "gh-okta-8157885",
-    "title": "Director Product Manager - Okta Identity Threat Detection and Response Products",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "This position requires a strong technical foundation, keen product intuition, cybersecurity knowledge, and exceptional collaboration skills…",
-      "Success in this role demands a deep understanding of customer security requirements, a strong empathy for both end-user and administrator…",
-      "Qualifications: Required: Bachelor’s degree in a technical field.",
-      "Experience creating new product offerings, including Go-to-Market (GTM) strategy, pricing, product naming, legal contracts, and New Product…",
-      "Experience with defining and driving Threat Protection, Threat Intelligence, SaaS Security and Network Security as a product suite."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8157885?gh_jid=8157885",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8099186",
-    "title": "Global Paid Search Marketing Manager",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "About the Role Okta is seeking a highly analytical and forward-thinking Global Paid Search Marketing Manager with exceptional Martech…",
-      "Experience: 3–5 years of hands-on experience managing enterprise-level, full-funnel paid search campaigns, media planning, and advanced…",
-      "Analytical Rigor: Exceptional analytical skills with a proven track record of using statistical significance models to validate test…",
-      "VBB Expertise: Strong experience implementing and optimizing Value-Based Bidding (VBB) and offline conversion feedback loops (connecting…",
-      "AI Literacy: Practical experience leveraging AI-driven search features, automated bidding algorithms, and predictive analytics tools to…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8099186?gh_jid=8099186",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8209123",
-    "title": "Senior Director of Paid Media",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "This leader will define how we use paid investment across the full buyer journey—from audience development and demand capture through…",
-      "What You Will Bring: Experience: 12–15+ years of progressive experience in Paid Media and Digital Growth Marketing, with 8+ years of people…",
-      "Strategic Judgment & Executive Communication: Proven ability to move from data and platform complexity to a clear point of view —…",
-      "Executive Presence & Influence: Exceptional communication and storytelling skills, with the ability to distill complex digital mechanics…",
-      "Builder Mindset & Resilience: High degree of comfort operating in high-growth, ambiguous environments, with a track record of independently…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8209123?gh_jid=8209123",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8072515",
-    "title": "Senior Product Manager - Auth0",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "In this role, you will leverage your technical background, good business sense, and ability to partner closely with engineering, product…",
-      "This is a high-impact role that requires you to understand the technical aspects of authentication factors, customer use-cases and business…",
-      "A fierce curiosity, developer empathy, and strong collaboration skills are your keys to success.",
-      "Job Duties and Responsibilities : Work with engineering and design teams to build actionable requirements and deliver high-value…",
-      "Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8072515?gh_jid=8072515",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-7905576",
-    "title": "Senior Product Manager, Auth0 AI and Identity Products (Auth0)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Balance rapid experimentation with the engineering discipline required to scale features into secure, production-grade identity standards.",
-      "Requirements Senior Product Management Experience: 5-7+ years of product management experience, with a significant focus on…",
-      "Ability to write code, work directly with APIs/SDKs, and build prototypes that validate customer and developer needs.",
-      "Proven \"0-to-1\" and Feature Launch Experience: Demonstrated success in building and launching new products, features, or programs from…",
-      "Startup founder or early-stage employee experience is a significant plus."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/7905576?gh_jid=7905576",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8214073",
-    "title": "Senior Product Manager, Okta Customer Identity",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Required 5+ years of product management experience in enterprise SaaS, platform products, or identity and access management, with at least…",
-      "Strong analytical and decision-making skills.",
-      "BS in Computer Science, Business, or an equivalent background, with the ability to hold your own in a design review with engineering and…",
-      "Preferred Experience with Customer Identity and Access Management Experience partnering with sales or customer success on an attach or…",
-      "Public speaking experience, ideally in front of customers or at industry events."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8214073?gh_jid=8214073",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8139694",
-    "title": "Senior Software Engineer, Actions (Auth0)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "As a member of Developer Experience - Extensibility Platform, you will: Design, architect, and document large-scale distributed systems.",
-      "Key Qualifications: 5+ years of experience in software development, building distributed systems using Go and Node/TypeScript.",
-      "Strong experience in API-driven applications using REST and/or gRPC.",
-      "Experience with packaging and distributing containerized applications using Docker and Kubernetes.",
-      "Experience with sandboxing untrusted code or tenant isolation (both preferred but not required)."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8139694?gh_jid=8139694",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8237676",
-    "title": "Senior Software Engineer - Client SDK Team",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "We own the end-to-end developer experience (DX) for authentication and authorization flows, enabling third-party developers, enterprise…",
-      "Elevate Developer Experience (DX): Design clean, idiomatic, and intuitive public API surfaces, accompanied by clear sample applications…",
-      "Minimum Requirements : 4+ years of professional software development experience, with strong hands-on proficiency in Kotlin and/or Java",
-      "Proven experience designing, building, or contributing to reusable libraries, shared components, SDKs, or developer-facing tools in the JVM…",
-      "Experience with automated testing practices (unit and integration testing using JUnit, MockK, Mockito, or similar) and standard build…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8237676?gh_jid=8237676",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8112913",
-    "title": "Senior Software Engineer, Datastores (Auth0)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "You will get to work with engineers throughout the organization and what you build will be a foundational piece of the infrastructure that…",
-      "You might be a good fit if you: Have 5-8 years of software development experience.",
-      "Are proficient in or have a desire to learn Golang Have experience managing infrastructure with Terraform.",
-      "Have experience working with k8s, CICD Comfortable working with data storage systems, at scale and in a team environment using technologies…",
-      "Extra Points: Have experience working with databases Have DevOps experience using cloud-agnostic, cloud-native technologies."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8112913?gh_jid=8112913",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8237695",
-    "title": "Senior Software Engineer, Developer Experience (CI/CD & Release Engineering)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Requirements: 3+ years of professional software development in one or more of Python, Java, Go, or JavaScript/TypeScript Experience…",
-      "in Computer Science or equivalent experience Extra credit Experience with release management at scale: code freeze processes, release…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $140,000 — $192,500 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8237695?gh_jid=8237695",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8186804",
-    "title": "Senior Software Engineer, Fullstack",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "You might be a good fit if you: Have 3-5 years of software development experience with a background in Golang or similar programming…",
-      "Proficient in React or similar front-end UI stacks.",
-      "have the ability to complete a feature end to end from designing database models to backend APIs and frontend UI components.",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $136,000 — $187,000 CAD The Okta Experience…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8186804?gh_jid=8186804",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8240685",
-    "title": "Senior Software Engineer in Test",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Quality here is a compliance bar, not just a user experience one.",
-      "You'll turn the team's test strategy into test plans, write the automation, and hold the release bar for features that have to work at…",
-      "What You'll Be Doing Review requirements and design specs, and write test plans that your scrum team reviews and builds against Join…",
-      "Identity Governance and Administration — access requests, certifications, entitlement management, separation of duties, or role modeling…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8240685?gh_jid=8240685",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8143141",
-    "title": "Senior Software Engineer in Test",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Job Duties and Responsibilities: - Review requirements and design specs to develop test plans and test cases for Threat Insight, Orbit, and…",
-      "The Okta employee must be on US Soil, which means the 50 states, the District of Columbia, or outlying areas of the United States, as…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $120,000 — $165,000 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8143141?gh_jid=8143141",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8071448",
-    "title": "Senior Software Engineer in Test, UI Platform",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "The ideal candidate has deep experience in JavaScript/TypeScript, has designed and scaled UI test frameworks, and has a track record of…",
-      "Job Duties and Responsibilities: Design and own scalable UI test architecture and frameworks used across multiple frontend teams Build and…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $120,000 — $165,000 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8071448?gh_jid=8071448",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8264443",
-    "title": "Senior Software Engineer, OIG",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Job Duties And Responsibilities Take end-to-end ownership of feature areas — from technical design through implementation, testing…",
-      "Experience building identity, access management, or governance (IAM/IGA) products or platforms Familiarity with workflow engines or…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $136,000 — $187,000 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8264443?gh_jid=8264443",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8256688",
-    "title": "Senior Software Engineer, Security Engineering - Platform (Auth0)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "What You Bring Software Development Experience: 5+ years of hands-on experience designing, building, and maintaining production-grade…",
-      "Core Language Proficiency: Hands-on mastery of Python, Node.js, or Golang.",
-      "Expert-level proficiency in Software Composition Analysis (SCA) and hands-on experience in the practical remediation of third-party and…",
-      "Cloud & Containers: Solid experience with cloud-native environments (AWS or Azure) and container technologies (Docker, Kubernetes).",
-      "Security Mindset: Practical experience building platform security controls, managing service permissions, and applying secure coding…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8256688?gh_jid=8256688",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8021682",
-    "title": "Senior Software Engineer - UI Platform",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Shape a culture of continuous learning by proactively sharing knowledge, mentoring Senior Engineers, and establishing best practices.",
-      "Minimum Requirements 5+ years of software development experience Expertise in software architecture and implementation, with a strong…",
-      "You have strong communication skills and can distill complex concepts into simple, easy to understand narratives Nice to have Experience…",
-      "Deep, specialized knowledge of Unicode, ISO standards, and localization frameworks , with a proven track record of applying this knowledge…",
-      "Experience being part of a platform team treating developers as customers #LI-Hybrid #LI-MA1 P25183_3477628 Below is the annual salary…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8021682?gh_jid=8021682",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8139696",
-    "title": "Staff Machine Learning Engineer, Generative AI (Auth0)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "From crafting AI powered security services, to intuitive generative AI-powered chat experiences that provide instant product support, and…",
-      "What you bring: 7+ years of software development experience, with strong programming expertise in Python (and familiarity with Go or…",
-      "Hands-on experience with applied machine learning, from feature engineering to training and fine-tuning models.",
-      "Hands-on experience with modern Generative AI platforms (AWS Bedrock, OpenAI, Anthropic, etc.).",
-      "Deep understanding of retrieval-augmented generation (RAG), embeddings, and knowledge-base workflows."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8139696?gh_jid=8139696",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8137889",
-    "title": "Staff Product Designer, Login and MFA (Auth0)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "You become the person responsible for strong systems thinking, taste, quality, experience, and being the voice of the customer.",
-      "We're looking for someone with a refined sense of design taste and a deep appreciation for the details that create a polished, trustworthy…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $140,000 — $192,500 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8137889?gh_jid=8137889",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8162877",
-    "title": "Staff Product Marketing Manager, Okta Device Access",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Qualifications 8+ years of B2B enterprise product marketing experience, preferably in cybersecurity, identity, endpoint management…",
-      "Demonstrated experience owning GTM strategy for complex technical products—from positioning and launches through field enablement and…",
-      "Ability to communicate credibly with security, identity, IT, and endpoint-management audiences.",
-      "Exceptional storytelling and executive communication skills, with the ability to make sophisticated technology accessible, differentiated…",
-      "Strong analytical orientation, with experience using customer insight and performance data to shape strategy and improve adoption."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8162877?gh_jid=8162877",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8156825",
-    "title": "Staff Product Security Engineer, Reviews",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Instead, you must possess a deep technical understanding of web applications, backend services, penetration testing methodologies, and…",
-      "The ideal candidate will have an attacker mindset—the ability to think critically, creatively, and like an adversary when solving security…",
-      "Strong experience in penetration testing and secure development practices.",
-      "Proficiency in multiple programming languages (e.g., Java, Go, Python, C/C++).",
-      "Strong communication skills to explain risks and remediation to developers and leadership."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8156825?gh_jid=8156825",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8071442",
-    "title": "Staff Site Reliability Engineer - IDaaS",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "What you’ll bring to the role 6+ years of professional experience running production cloud workloads at scale.",
-      "4+ years of experience developing and troubleshooting web services on Kubernetes or similar orchestration layers.",
-      "Extensive experience using Agile and DevOps methodologies to build product infrastructure and shared service at scale.",
-      "Experience running large-scale infrastructure platforms supporting a SaaS/Cloud service in a public Cloud, preferably AWS.",
-      "Experience supporting a multi-Cloud environment will be a plus."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8071442?gh_jid=8071442",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8243158",
-    "title": "Staff Software Engineer",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Job Duties And Responsibilities Take end-to-end ownership of feature areas — from technical design through implementation, testing…",
-      "Experience building identity, access management, or governance (IAM/IGA) products or platforms Familiarity with workflow engines or…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $160,000 — $220,000 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8243158?gh_jid=8243158",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8262963",
-    "title": "Staff Software Engineer - Core Identity",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "We engineer the end-to-end device experience—from our flagship FastPass , Okta Device Access (ODA), and Device Assurance",
-      "The ideal candidate will leverage their deep Java experience to architect, build, and scale the critical server-side software and services…",
-      "Create and maintain high-quality technical documentation and foster a culture of knowledge sharing within the team and the broader…",
-      "What you’ll bring to the role 7+ years of software development experience, with a proven track record of designing and building scalable…",
-      "Extensive experience designing, building, and securing RESTful APIs for large-scale systems."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8239382",
-    "title": "Staff Software Engineer, Data Platform",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "In this role, you will get to work with engineers throughout the organization to build foundational infrastructure that allows Okta to…",
-      "Job Duties and Responsibilities: Design, implement and own data-intensive, high-performance, scalable platform components Work with…",
-      "Contributed to the development of distributed systems or used one or more at high volume or criticality such as Kafka or Hadoop Experience…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $160,000 — $220,000 CAD The Okta Experience…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8239382?gh_jid=8239382",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8211380",
-    "title": "Staff Software Engineer - UI Platform",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Shape a culture of continuous learning by proactively sharing knowledge, mentoring Senior Engineers, and establishing best practices.",
-      "Minimum Requirements 5+ years of software development experience Expertise in software architecture and implementation, with a strong…",
-      "You have strong communication skills and can distill complex concepts into simple, easy to understand narratives Nice to have Experience…",
-      "Familiarity with UI build tooling, CLIs and design systems Experience being part of a platform team treating developers as customers…",
-      "soil status - the employee must be on U.S."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8211380?gh_jid=8211380",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8229326",
-    "title": "Staff UX Researcher",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Cultivate Empathy: Design mechanisms to build up customer empathy and deep knowledge of our partners, end users, consumers, administrators…",
-      "You could be a fit if you have: Staff-Level Expertise: 7+ years of hands-on UX research experience in complex B2B, developer, or enterprise…",
-      "Mixed-Methods Research Knowledge: Demonstrated equal mastery across Qualitative and Quantitative research methodologies.",
-      "Domain Experience: Experience with products made for developers, administrators, or other technical audiences; experience working on…",
-      "Strategic Problem Solving: Strong ability to plan, prioritize, organize, and solve complex problems independently while working with…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8229326?gh_jid=8229326",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-dialpad-8971405002",
-    "title": "Sr. Product Designer",
-    "company": "Dialpad",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "About Dialpad Dialpad is building the operating system for customer work, bringing people and AI together as one team around each customer. Dialpad brings together its own global communications network, proprietary speech and language models purpose-built for business conversations, native…",
-    "requirements": [
-      "At the heart of it all is a commitment to doing the right thing: We lead with honesty, treat people fairly, and welcome good ideas from…",
-      "Product Designer on the Agentic Experiences Team, you’ll own the experience end to end everywhere a human meets our AI agents: what end…",
-      "You’ll work closely with product managers, engineers, and ML scientists in a small pod where everyone builds, holding the bar for what a…",
-      "Skills you’ll bring Bachelor’s degree in Design, HCI, or equivalent practical experience.",
-      "5+ years of product design experience, shipping complex, systems-level products from concept to launch."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dialpad/jobs/8971405002",
-    "posted_at": "2026-12-04T16:56:31Z"
-  },
-  {
-    "id": "gh-verkada-5315156007",
-    "title": "Enterprise Account Executive (Toronto)",
-    "company": "Verkada",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
-    "requirements": [
-      "Penetrate new, untapped markets with greenfield accounts Initiate and manage expansion discussions to drive customer retention Devise a…",
-      "Our benefits and perks programs include, but are not limited to: Healthcare programs that can be tailored to meet personal health and…",
-      "With that in mind, we carefully consider a number of factors to determine the appropriate starting pay for an employee, including their…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5315156007",
-    "posted_at": "2026-12-04T16:49:32Z"
-  },
-  {
-    "id": "gh-momentumfinancialservicesgroup-5248060008",
-    "title": "Director, Cyber Risk",
-    "company": "Momentum Financial Services Group",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Who We Are At Momentum Financial Services Group, we help people move forward by reimagining how money works for those who need it most. With more than 40 years of experience, we’re the team behind Money Mart—Canada’s largest non-bank branch network—and a leader in financial solutions for…",
-    "requirements": [
-      "With more than 40 years of experience, we’re the team behind Money Mart—Canada’s largest non-bank branch network—and a leader in financial…",
-      "Hybrid Work Environment: Experience the best of both worlds with our hybrid work model, allowing you to balance remote work with in-office.",
-      "Influence executive stakeholders through strong communication, emotional intelligence, and relationship management skills.",
-      "What You’ll Bring to the Table 10+ years of experience in information security, cybersecurity, technology risk, or IT controls At least 5…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/momentumfinancialservicesgroup/jobs/5248060008",
-    "posted_at": "2026-12-04T16:46:35Z"
-  },
-  {
-    "id": "gh-okta-8407531",
-    "title": "Director, Content Strategy & Messaging",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "What You Bring to the Role Required Qualifications & Experience Thought Leadership Strategy & Execution: 8–10+ years of progressive B2B…",
-      "Narrative Activation & Team Leadership: Proven experience leading teams in translating corporate narratives and complex technology concepts…",
-      "Cross-Functional Orchestration: Exceptional ability to align and mobilize cross-functional partners—particularly PR/Comms, Demand…",
-      "Commercial & Field Acumen: Strong understanding of the enterprise sales cycle, with experience turning macro perspectives into practical…",
-      "People Management: Minimum 3–5 years of direct people leadership experience with a demonstrated dedication to coaching, mentoring, and team…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8407531?gh_jid=8407531",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8319247",
-    "title": "Manager, Product Design - Okta Research & Development",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "We bring simple and secure access to people and organizations everywhere, promising to not only protect the identities of our customers'…",
-      "Finer print You will lead user experience strategy and execution for the projects across Okta Research & Development (ORD).",
-      "You possess a clear vision of the future of user experience and have the courage to lead and pursue forward-thinking design.",
-      "You advocate for design and experience quality across your team.",
-      "You are passionate about supporting teams with a wide variety of experience, backgrounds, and interests."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8319247?gh_jid=8319247",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8351037",
-    "title": "Regional Alliance Manager - Canada",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "This role is responsible for collaborating with partners and Okta Sales to advance active opportunities, create new Okta pipeline, and…",
-      "What you’ll be doing Work with the Okta sales teams to define GTM plans for the Focus Okta Partners in their portfolio Leverage Partner…",
-      "Use the historical data to identify strategies and tactics which will be put into play by Partner and Okta Sales teams What you’ll bring to…",
-      "Familiarity with CSP Co-Sell motions Sales Management Experience Bilingual French #LI-Hybrid P19389 Below is the annual salary range for…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8351037?gh_jid=8351037",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8367424",
-    "title": "Senior Corporate Account Executive",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "You will cultivate tight-knit relationships with customers and key partners while maintaining knowledge of Okta’s evolving technology.",
-      "What you’ll be doing Manage the sales process for medium-sized new logo customers from demo to contract negotiation Expand business within…",
-      "Your actual OTE, which is inclusive of base salary and incentive compensation, will depend on factors such as your skills, qualifications…",
-      "The annual OTE range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8367424?gh_jid=8367424",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8359853",
-    "title": "Senior Full-Stack Engineer, Builder Platform",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "As we continue to scale, we’re investing in extensibility, developer experience, and performance.",
-      "Build reusable and performant UI components and services for our design-time IDE experience, flow management, and RBAC.",
-      "Experience: 4+ years of experience building modern web applications in a full-stack environment.",
-      "Experience designing APIs, working with relational databases (PostgreSQL or similar), and building services in a distributed, cloud-based…",
-      "Experience with PostgreSQL, Docker, and Kubernetes."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8359853?gh_jid=8359853",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8311018",
-    "title": "Senior Product Designer - Enterprise Security",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "As a centralized design team, we have a high degree of autonomy and ownership towards the outcomes we drive for our customers.",
-      "What you will do Drive and execute an ambitious product design strategy for your team ensuring a meaningful impact on both user experience…",
-      "Advocate and encourage thoughtful use of AI for brainstorming and iterating on potential solutions, prototyping, and collaborating with…",
-      "You are someone who sees design as a partner with PM and Engineering in shaping strategic and operational product and UX outcomes You…",
-      "**You must attend in person orientation in Toronto."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8311018?gh_jid=8311018",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8407533",
-    "title": "Senior Product Marketing Manager, Corporate Messaging",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Required Qualifications & Experience Messaging & Storytelling Experience: 6–8+ years of experience in product marketing, corporate…",
-      "Strong ability to build slide visuals independently without relying on design support.",
-      "Strategic Thinking & Conceptual Clarity: Exceptional ability to synthesize complex, multi-layered enterprise technology concepts into…",
-      "Preferred Qualifications Domain Knowledge: Familiarity with Identity and Access Management (IAM/CIAM), Cybersecurity, Zero Trust…",
-      "Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8407533?gh_jid=8407533",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8396722",
-    "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Quality here is a compliance bar, not just a user experience one.",
-      "You'll turn the team's test strategy into test plans, write the automation, and hold the release bar for features that have to work at…",
-      "What You'll Be Doing Review requirements and design specs, and write test plans that your scrum team reviews and builds against Join…",
-      "Identity Governance and Administration — access requests, certifications, entitlement management, separation of duties, or role modeling…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8396722?gh_jid=8396722",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8396726",
-    "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Quality here is a compliance bar, not just a user experience one.",
-      "You'll turn the team's test strategy into test plans, write the automation, and hold the release bar for features that have to work at…",
-      "What You'll Be Doing Review requirements and design specs, and write test plans that your scrum team reviews and builds against Join…",
-      "Identity Governance and Administration — access requests, certifications, entitlement management, separation of duties, or role modeling…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8396726?gh_jid=8396726",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8401257",
-    "title": "Senior Software Engineer",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "You are an ideal candidate if you have: 4+ years of combined experience in Software Engineering and DevOps/Infrastructure roles.",
-      "4+ years of Software Development experience in Java, Go, Python, or similar backend languages, with a focus on building scalable and…",
-      "2+ years of hands-on experience automating and managing large-scale production infrastructure and services in AWS, GCP, or similar cloud…",
-      "Deep understanding and practical experience with containerization and orchestration technologies such as Kubernetes, ECS.",
-      "Strong working knowledge of Continuous Integration/Continuous Delivery (CI/CD) platforms, with experience in Spinnaker and a strong…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8401257?gh_jid=8401257",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8359921",
-    "title": "Senior Software Engineer",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Create and maintain high-quality technical documentation and foster a culture of knowledge sharing within the team and the broader…",
-      "Minimum Requirements 5+ years of progressive software development experience, with a proven track record of designing and building macOS…",
-      "Experience in fast-paced agile environments, with a strong understanding of CI/CD and automated testing.",
-      "Excellent communication skills with the ability to articulate complex technical concepts to diverse audiences and influence technical…",
-      "Proficiency in leveraging AI coding assistants (e.g., Claude code, GitHub Copilot) to accelerate the development lifecycle."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8359921?gh_jid=8359921",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8396761",
-    "title": "Senior Software Engineer",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Job Duties And Responsibilities Take end-to-end ownership of feature areas — from technical design through implementation, testing…",
-      "Experience building identity, access management, or governance (IAM/IGA) products or platforms Familiarity with workflow engines or…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $140,000 — $192,500 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8396761?gh_jid=8396761",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8384032",
-    "title": "Senior Software Engineer",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Job Duties And Responsibilities Take end-to-end ownership of feature areas — from technical design through implementation, testing…",
-      "Experience building identity, access management, or governance (IAM/IGA) products or platforms Familiarity with workflow engines or…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $140,000 — $192,500 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8384032?gh_jid=8384032",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8404658",
-    "title": "Senior Software Engineer, Acquisitions and Activation (Auth0)",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "What You Will Do Optimize the Acquisition Funnel: Own, build, and continuously scale the entire signup experience to reduce friction…",
-      "Who You Are You care deeply about developer experience (DX), application performance, and creating frictionless onboarding flows.",
-      "You are a seasoned Full Stack Engineer with deep production experience in JavaScript, Node.js, and React , moving fluidly between building…",
-      "You have a strong preference for data-driven development, ideally with prior experience in A/B testing or data analysis to help interpret…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8404658?gh_jid=8404658",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8396674",
-    "title": "Senior Software Engineer (Frontend) - MFA, Assurance, Policies and Hybrid Access",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "These diverse environments present unique challenges; no two organizations have the same requirements when it comes to the desired…",
-      "What You Will Bring to the Team A true team-player mindset — you thrive on collaboration, communication, and lifting others up A high sense…",
-      "Some experience with Java, including object-oriented design, multithreading, and performance optimization Good understanding of modern…",
-      "AWS, GCP, Azure) Proven ability to deliver high-quality, maintainable code, with a focus on automated testing and CI/CD practices Strong…",
-      "Nice to have Experience building or maintaining publicly released SDKs used by external developers."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8396674?gh_jid=8396674",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8395735",
-    "title": "Senior Software Engineer, Identity Threat Protection",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "We seek a candidate with experience designing, building, and shipping reliable, secure software, and the ability to own a feature end to…",
-      "What you’ll bring to the role 3 to 5 years of experience building Java-based web applications, with the ability to own a feature end to end.",
-      "Experience with data ingestion at scale and building complex data pipelines.",
-      "Strong communication skills and the ability to work across functions.",
-      "And extra credit if you have experience in any of the following!"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8395735?gh_jid=8395735",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8301847",
-    "title": "Senior Software Engineer in Test",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Team placement will be based on experience and business needs.",
-      "Job Duties and Responsibilities: Review requirements and design specs to develop test plans and test cases for detection, protection, and…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience.",
-      "The annual base salary range for this position for candidates located in Canada is between: $120,000 — $165,000 CAD The Okta Experience…",
-      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8301847?gh_jid=8301847",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8359838",
-    "title": "Senior Software Engineer in Test",
-    "company": "Okta",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Quality here is a compliance bar, not just a user experience one.",
-      "You'll turn the team's test strategy into test plans, write the automation, and hold the release bar for features that have to work at…",
-      "What You'll Be Doing Review requirements and design specs, and write test plans that your scrum team reviews and builds against Join…",
-      "Identity Governance and Administration — access requests, certifications, entitlement management, separation of duties, or role modeling…",
-      "Your actual salary will depend on factors such as your skills, qualifications, and experience."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8359838?gh_jid=8359838",
-    "posted_at": "2026-12-04T16:41:55Z"
   }
 ]

@@ -1,5 +1,50 @@
 [
   {
+    "id": "ashby-jobber-569cf23e-769b-4509-8aa3-d2313f4702a7",
+    "title": "Senior Software Engineer, Payroll",
+    "company": "Jobber",
+    "city": "Waterloo, Canada",
+    "job_type": "Full-time",
+    "summary": "SENIOR SOFTWARE ENGINEER, PAYROLL 400K+ service pros // $100B+ invoiced using Jobber // 60+ countries Hybrid 1 day a week in office · Edmonton, Toronto, Vancouver, or Kitchener-Waterloo, or remote elsewhere in Canada. THE CUSTOMER AND THE PROBLEM Jobber runs the business.",
+    "requirements": [
+      "Payday still runs on a pencil and a calculator.",
+      "A roofing company wraps a week with three crews.",
+      "Everyone clocked in and out on the Jobber app, but payroll starts from scratch."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/569cf23e-769b-4509-8aa3-d2313f4702a7",
+    "posted_at": "2026-12-07T23:14:03Z"
+  },
+  {
+    "id": "ashby-jobber-17b5f86d-acee-4779-97de-dd2d825e56ce",
+    "title": "Account Executive, Outbound",
+    "company": "Jobber",
+    "city": "Waterloo, Canada",
+    "job_type": "Full-time",
+    "summary": "ARE YOU A PERSON THAT WANTS TO EMPOWER SMALL BUSINESSES? Then Jobber might be the place for you!",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers, while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience of leading the way, we’ve come a long way from our first customer…",
+      "We’re looking for an Account Executive, Outbound to be part of our Sales department."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/17b5f86d-acee-4779-97de-dd2d825e56ce",
+    "posted_at": "2026-12-07T19:18:31Z"
+  },
+  {
+    "id": "ashby-jobber-4108a510-d547-4d54-8624-fcfb2766d00d",
+    "title": "Senior Data Scientist, Post-Sales Analytics",
+    "company": "Jobber",
+    "city": "Waterloo, Canada",
+    "job_type": "Full-time",
+    "summary": "DO YOU WANT TO OWN THE ANALYTICS BEHIND WHY CUSTOMERS STAY, GROW, AND THRIVE? Then Jobber might be the place for you!",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience of leading the way, we've come a long way from our first customer…",
+      "We're looking for a Senior Data Scientist, Post-Sales Analytics to be part of our Strategy & Analytics department."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/4108a510-d547-4d54-8624-fcfb2766d00d",
+    "posted_at": "2026-12-07T15:43:33Z"
+  },
+  {
     "id": "ashby-jobber-e1911c8d-139f-433e-90f3-c99ebfb802b2",
     "title": "Incident Response Manager",
     "company": "Jobber",
@@ -368,36 +413,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/jobber/e393b976-be6b-4d9f-acd3-2b17cdbe26a1",
     "posted_at": "2026-11-25T17:42:36Z"
-  },
-  {
-    "id": "gh-carta-8035084003",
-    "title": "Senior Software Engineer II, Investors",
-    "company": "Carta",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run…",
-    "requirements": [
-      "About You The Tech Stack: You have experience with (or a desire to learn) our core technologies: Python, Django, React, Postgres, and Kafka…",
-      "Experience: We recommend 8+ years of professional software engineering experience for this level.",
-      "Our minimum cash compensation (salary + commission if applicable) range for this role is: $181,050 CAD - $213,000 CAD in Toronto, Ontario…",
-      "Disclosures: We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/8035084003",
-    "posted_at": "2026-11-23T19:05:32Z"
-  },
-  {
-    "id": "gh-carta-8035089003",
-    "title": "Staff Software Engineer, Investors",
-    "company": "Carta",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run…",
-    "requirements": [
-      "Experience: We recommend 10+ years of professional software engineering experience with a track record of high-level technical leadership.",
-      "Our minimum cash compensation (salary + commission if applicable) range for this role is: $205,600 CAD - $257,000 CAD in Toronto, Ontario…",
-      "Disclosures: We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/8035089003",
-    "posted_at": "2026-11-23T19:05:32Z"
   }
 ]
