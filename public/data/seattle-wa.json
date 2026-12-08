@@ -1,5 +1,969 @@
 [
   {
+    "id": "gh-mongodb-8462703",
+    "title": "Senior Manager, Marketing",
+    "company": "MongoDB",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Role This role blends two disciplines into one seat: the ecosystem-building, community-first instincts of a marketer who lives inside the AI-native world, and the pipeline rigor of a regional field marketer. You'll be MongoDB's face across Seattle's AI-native accounts — AI infrastructure…",
+    "requirements": [
+      "Position Expectations Build, own, and execute an integrated AI-Native marketing plan for the Seattle region — spanning digital, webinars…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "This is a hands-on, builder role, and it requires someone equally comfortable shaping strategy and executing programs on the ground, fluent…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462703",
+    "posted_at": "2026-12-08T12:26:05Z"
+  },
+  {
+    "id": "gh-doordashusa-8433209",
+    "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash’s mission is to grow and empower local economies. By building intelligent, last-mile delivery technology for local cities, DoorDash connects people with the local businesses they care about — helping grow businesses and the communities that support those businesses.",
+    "requirements": [
+      "They have experience building consensus with large cross-functional teams, mentoring others, and tracking and communicating campaign…",
+      "We’re excited about you because you have… Bachelor’s degree or higher; MBA a plus [7]+ years as a Marketer spanning integrated marketing or…",
+      "Excellent verbal / written communication and presentation skills and are able to organize critical info both to senior leaders, external…",
+      "A love for collaborating and working on a team with extensive cross-functional experience partnering with groups across (both internal and…",
+      "Must be competent in interacting with AI tools (e.g., Claude, ChatGPT, etc.) and the ability to learn new tools quickly."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8433209",
+    "posted_at": "2026-12-08T08:20:52Z"
+  },
+  {
+    "id": "gh-doordashusa-8096911",
+    "title": "Associate, Marketplace, DashPass S&O",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is looking for a Strategy & Operations Associate to help build our DashPass subscription business. DashPass is DoorDash's fastest growing and highest priority areas, which means you'll influence some of the key parts of our subscriber's experience, generate key insights and…",
+    "requirements": [
+      "DashPass is DoorDash's fastest growing and highest priority areas, which means you'll influence some of the key parts of our subscriber's…",
+      "Our best Strategy & Operations Senior Associates are motivated, analytical, creative and have exceptional interpersonal and…",
+      "Experiment - Use data-driven decision-making to run tests on everything from new support experience to retention-driving programs.",
+      "We're excited about you because… You have 1-3+ years of experience in strategy, operations, product, growth or other related areas.",
+      "You have analytics experience in SQL, building financial models, and performance tracking."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8096911",
+    "posted_at": "2026-12-08T08:18:13Z"
+  },
+  {
+    "id": "gh-doordashusa-8402171",
+    "title": "Senior Manager, Dasher & Logistics Strategy & Operations",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Dasher & Logistics team ensures every delivery is completed with speed, accuracy, and a positive experience for consumers, merchants, and Dashers. We own the health of DoorDash’s delivery network, including supply and demand, cost and quality, Dasher pay and incentives, Dasher…",
+    "requirements": [
+      "About the Team The Dasher & Logistics team ensures every delivery is completed with speed, accuracy, and a positive experience for…",
+      "You will make tradeoff decisions across Dasher earnings, consumer experience, merchant reliability, and unit economics, and bring clear…",
+      "Success in this role means consistently delivering a faster, more reliable delivery experience while improving cost efficiency, and making…",
+      "You’re excited about this opportunity because you will… Own business outcomes for your area, including delivery speed, quality, cost per…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8402171",
+    "posted_at": "2026-12-08T08:17:42Z"
+  },
+  {
+    "id": "gh-doordashusa-8041387",
+    "title": "Marketing Manager - Dasher Pillar - Rewards",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team Integrated Marketing brings the value of DoorDash to Customers, Merchants, and Dashers by informing DoorDash’s product strategy through identifying audience needs, communicating the value of the products and services we create, and by nurturing engagement through marketing campaigns…",
+    "requirements": [
+      "We work closely with Product, Strategy and Operations, and CRM partners to build out the best Dasher experience.",
+      "Roll up your sleeves to own the success of a campaign or test: writing content, setting up in-app and email campaigns, and bringing…",
+      "You're proficient in Excel and understand how to best leverage available AI tooling to gather insights and trends.",
+      "Ideally, you’re also proficient in SQL (not a requirement)You have hands-on research skills: you've designed and run primary research…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8041387",
+    "posted_at": "2026-12-08T08:16:13Z"
+  },
+  {
+    "id": "gh-doordashusa-8384127",
+    "title": "Senior Software Engineer, ML Serving Platform",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash’s ML Serving Platform delivers tens of millions of predictions per second across DoorDash, Wolt, and Deliveroo, powering search, recommendations, advertising, and logistics. We build request routing, online feature retrieval, and CPU/GPU inference capabilities that help ML…",
+    "requirements": [
+      "We’re excited about you because… You have 6+ years of software engineering experience designing, building, and operating production…",
+      "You have hands-on experience serving large or complex neural models online, with accountability for latency, availability, and resource…",
+      "You bring strong distributed systems fundamentals and proficiency in a backend or systems language such as Python, Go, Java, Kotlin, or C++.",
+      "You hold a degree in Computer Science or a related field, or have equivalent practical experience.",
+      "Nice to Have Experience integrating or extending inference tools such as Triton Inference Server or PyTorch."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384127",
+    "posted_at": "2026-12-08T08:15:38Z"
+  },
+  {
+    "id": "gh-doordashusa-8303234",
+    "title": "Strategy & Operations Lead - Retail Selection Intelligence",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The New Verticals team is building the future of local commerce by expanding our marketplace into Grocery, Convenience, Alcohol, and Retail. Our Retail Strategy & Operations team decides what DoorDash sells, where we have gaps, and where to grow next, across categories like pets…",
+    "requirements": [
+      "We’re excited about you because… You have 4-6+ years of experience.",
+      "Retail, CPG, merchandising, or marketplace experience is a plus, but not required.",
+      "You have a completed Bachelor’s Degree.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8303234",
+    "posted_at": "2026-12-08T08:15:35Z"
+  },
+  {
+    "id": "gh-doordashusa-8358145",
+    "title": "Staff Visual Designer- Studio Central",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Role At DoorDash we are redefining what it means to be a designer. We are building toward a team of makers, builders, and doers.",
+    "requirements": [
+      "We own how brand shows up in the product experience, partnering closely with Marketing and Product teams to shape cohesive, high-quality…",
+      "A portfolio that shows strong, considered visual craft, systems thinking, or brand work at a senior level, even if you haven't yet led an…",
+      "Between 2005 and 2015, \"web designer\" became \"product designer\" and the scope widened."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8358145",
+    "posted_at": "2026-12-08T08:14:43Z"
+  },
+  {
+    "id": "gh-doordashusa-8353649",
+    "title": "Sr. Associate, Dasher Retention Marketing",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash's mission is to grow and empower local economies. The Dasher Retention Marketing team is responsible for building lasting relationships with our Dasher community through personalized, scalable, cross-channel experiences that drive engagement, satisfaction, and long-term…",
+    "requirements": [
+      "Stay current on best practices — monitor emerging trends in Retention Marketing and leverage your experience to uplevel the team around you.",
+      "Expand your AI adoption and skillset — use DoorDash's robust suite of AI tools to accelerate experiment velocity and impact We're excited…",
+      "Braze, Iterable, Salesforce Marketing Cloud, Customer.io) Experience owning end-to-end lifecycle or retention strategy and execution…",
+      "Tableau, Sigma, Periscope) is a plus Experience with AI tools to improve campaign velocity and impact (Claude/ChatGPT, Cursor, etc) is a…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8353649",
+    "posted_at": "2026-12-08T08:14:32Z"
+  },
+  {
+    "id": "gh-doordashusa-8304878",
+    "title": "Software Engineer, Reliability Platform",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Reliability Platform team develops the systems that empower engineering groups across all of our brands to own the reliability of their services without needing to become reliability experts. Our offerings enable engineers to define and measure service level objectives (SLOs)…",
+    "requirements": [
+      "When problems are detected earlier, mitigated faster and followed up on rigorously, our engineers can ship rapidly with confidence and we…",
+      "Some examples of what the Reliability Platform team does: Own and drive unification of incident management process and tooling globally…",
+      "Proven Experience: You have 2+ years of experience in an infrastructure, platform, or backend engineering role, showing you can deliver and…",
+      "Backend Development Skills: You’re fluent in Go (or a similar language) and can design and deliver mission-critical services that are…",
+      "SRE Experience: You understand concepts like SLOs, error budgets, and incident response though this is a platform development team, not an…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8304878",
+    "posted_at": "2026-12-08T08:13:15Z"
+  },
+  {
+    "id": "gh-doordashusa-8274081",
+    "title": "Live Operations Lead, DDfB",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team: DoorDash for Business is an exciting new arm of the DoorDash platform, focusing on providing meals solutions to companies. We're building and scaling new ways to delight our corporate customers, by leveraging the DoorDash platform and focusing on the white-glove experience.",
+    "requirements": [
+      "We're building and scaling new ways to delight our corporate customers, by leveraging the DoorDash platform and focusing on the white-glove…",
+      "Collaborate with teams to identify opportunities for process optimization Leverage your data analytic skills to see what additional support…",
+      "We're excited about you because… You have 2+ years experience working in customer operations, enablement and/or data analytics.",
+      "You have the ability to prioritize varying tasks.",
+      "You have previously demonstrated the ability to adapt to changing priorities, environments, and challenges while maintaining focus and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274081",
+    "posted_at": "2026-12-08T08:11:58Z"
+  },
+  {
+    "id": "gh-doordashusa-8261627",
+    "title": "Senior Enterprise Account Executive, Grocery Partnerships",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Grocery Partnerships team builds and scales strategic relationships with the world’s largest grocers to shape the future of e-commerce. We work at the intersection of business development, operations, and product to unlock new growth opportunities for DoorDash and our grocery…",
+    "requirements": [
+      "This is a highly visible, cross-functional role requiring creativity, strategic thinking, executive presence, and the ability to operate in…",
+      "We’re excited about you because… You have 8+ years of experience in enterprise partnerships, sales, business development, go-to-market or…",
+      "Applications for this position are accepted on an ongoing basis Compensation Actual compensation within the pay range listed below will be…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8261627",
+    "posted_at": "2026-12-08T08:11:30Z"
+  },
+  {
+    "id": "gh-doordashusa-8264542",
+    "title": "Software Engineer, Machine Learning Platform - Gen AI",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash’s GenAI Platform team sits within Machine Learning Platform and builds the shared infrastructure that helps DoorDash, Wolt, and Deliveroo teams safely bring GenAI-powered products, agents, automation, and personalization to production. Our mission is to increase the velocity…",
+    "requirements": [
+      "in Computer Science or equivalent 3+ years of industry experience in software engineering Strong backend engineering fundamentals…",
+      "Experience building production services, APIs, data pipelines, or ML infrastructure at scale.",
+      "Experience operating systems in production, including observability, debugging, reliability, incident response, and performance/cost…",
+      "Hands-on experience with LLM inference and/or fine-tuning of open-weight models in production — serving (latency, throughput, batching…",
+      "Ability to work across ambiguous, fast-moving technical areas and turn customer use cases into reusable platform capabilities Proficiency…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8264542",
+    "posted_at": "2026-12-08T08:11:20Z"
+  },
+  {
+    "id": "gh-doordashusa-8283735",
+    "title": "Software Engineer, ML Infrastructure (MDX)",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash's MDX team sits within Machine Learning Platform and builds the shared foundation that ML engineers across DoorDash, Wolt, and Deliveroo rely on to build and run ML-powered products. We work across the full ML lifecycle: feature engineering, training, evaluation, deployment…",
+    "requirements": [
+      "We're excited about you because… B.S., M.S., or PhD in Computer Science or equivalent 2+ years of industry experience in software…",
+      "Our mission is to increase the velocity and reliability of ML-driven business impact across the company.",
+      "A central pillar of that work is agentic infrastructure."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8283735",
+    "posted_at": "2026-12-08T08:11:20Z"
+  },
+  {
+    "id": "gh-doordashusa-8262870",
+    "title": "Associate, Emerging Retail Partnerships",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The New Verticals Business Development team is a small, fast-paced, high-performing group responsible for establishing, managing and scaling new lines of business at DoorDash in the retail and logistics space. About the Role As an Associate of Emerging Retail Partnerships , you will…",
+    "requirements": [
+      "Flex your negotiating skills.",
+      "Use your product knowledge and market feedback to help shape the roadmap and go-to-market strategy for one of DoorDash's most exciting new…",
+      "You have a Bachelor's degree in a relevant field.",
+      "Nice to Have 2+ years of experience in a client-facing role.",
+      "Experience in the retail, logistics or parcel industry."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8262870",
+    "posted_at": "2026-12-08T08:11:15Z"
+  },
+  {
+    "id": "gh-doordashusa-8240747",
+    "title": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team Our New Verticals team launched in 2020 with the purpose of delighting our customers and empowering local communities outside of just restaurants. Since then, we’ve launched Grocery, Convenience, Alcohol, Retail, and DashMarts while also building merchant services, dasher tooling and…",
+    "requirements": [
+      "In this role you will serve as the general manager of your respective segment – the central owner of the end to end merchant and customer…",
+      "We’re excited about you because… You have 4-6+ years of experience.",
+      "You’ve succeeded in similar cultures that are highly analytical and cross-functional (whether in tech, operations, strategy, consulting…",
+      "You have a completed Bachelor’s Degree in a field that builds a mix of quantitative and general critical thinking skills.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8240747",
+    "posted_at": "2026-12-08T08:10:49Z"
+  },
+  {
+    "id": "gh-doordashusa-8189143",
+    "title": "Senior Associate, New Verticals - Fulfillment Strategy & Operations",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team New Verticals is an exciting team at DoorDash that is building and scaling new ways to delight our customers beyond restaurant deliveries (e.g., Grocery, Convenience, Alcohol, Retail). Our Central Ops team has three major mandates: to effectively onboard merchants, fulfill every…",
+    "requirements": [
+      "You’re very comfortable using Excel and visualizing data (SQL experience is a bonus!) You are an operator.",
+      "You are excited to experience our operation firsthand to inform your strategy.",
+      "You have 1-3+ years of experience.",
+      "You have a completed Bachelor’s Degree.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8189143",
+    "posted_at": "2026-12-08T08:10:24Z"
+  },
+  {
+    "id": "gh-doordashusa-8202736",
+    "title": "Software Engineer, Code Quality",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Code Quality team sits within the Developer Platform organization and owns the systems that keep DoorDash's codebase healthy and secure as it scales: static analysis, quality gates, test frameworks, regression infrastructure, and tooling. Our job is to make sure the signals…",
+    "requirements": [
+      "You must be located in either San Francisco, CA, Sunnyvale, CA, Los Angeles, CA, Seattle, WA, or New York, NY.",
+      "You're excited about this opportunity because you will… Build and maintain quality tooling — static analysis, quality gates, coverage…",
+      "The decisions we make about tooling and standards directly shape how confidently and quickly engineering teams at DoorDash can ship to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8202736",
+    "posted_at": "2026-12-08T08:04:37Z"
+  },
+  {
+    "id": "gh-doordashusa-8204111",
+    "title": "Machine Learning Intern (Masters) - Summer 2027",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "About the Team DoorDash is building the world’s most reliable on-demand logistics engine for delivery! We’re looking for machine learning engineer interns to join our fast-growing engineering team to help us develop a 24x7 global infrastructure system that powers DoorDash’s three-sided marketplace…",
+    "requirements": [
+      "Contribute and execute on research ideas that can be applied and used to improve product experience at Doordash.",
+      "Write clean, efficient, and sustainable code We’re excited about you because you… Are working towards a Masters degree in Computer Science…",
+      "Have a passion for applied ML and the Doordash product Ideally have worked on publications in machine learning, AI, data science, data…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
+    "posted_at": "2026-12-08T08:04:28Z"
+  },
+  {
+    "id": "gh-doordashusa-8233953",
+    "title": "Machine Learning Intern (PhD) - Summer 2027",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "About the Team DoorDash is building the world’s most reliable on-demand logistics engine for delivery! We’re looking for machine learning engineer interns to join our fast-growing engineering team to help us develop a 24x7 global infrastructure system that powers DoorDash’s three-sided marketplace…",
+    "requirements": [
+      "Contribute and execute on research ideas that can be applied and used to improve product experience at Doordash.",
+      "Write clean, efficient, and sustainable code We’re excited about you because you… Are working towards a PhD degree in Computer Science, ML…",
+      "Have a passion for applied ML and the Doordash product Ideally have worked on publications in machine learning, AI, data science, data…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
+    "posted_at": "2026-12-08T08:04:28Z"
+  },
+  {
+    "id": "gh-doordashusa-8191886",
+    "title": "Software Engineer, Data Platform",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is a data driven organization and relies on timely, accurate and reliable data to drive many business and product decisions. The Core Data Platform organization owns all the infrastructure necessary to run an operationally efficient analytical data stack.",
+    "requirements": [
+      "You must be located in San Francisco, CA, Sunnyvale, CA, Seattle, WA, or New York, NY.",
+      "2+ years of industry experience in software engineering Proficiency in using AI coding tools (e.g., Claude Code, Codex, Cursor) in the full…",
+      "Prior technical experience in Big Data infrastructure & governance - you've built meaningful pieces of data infrastructure.",
+      "Bonus if those were open-sourced technologies like DataHub, Spark, Airflow, Kafka, Flink Experience improving efficiency, scalability, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8191886",
+    "posted_at": "2026-12-08T08:04:03Z"
+  },
+  {
+    "id": "gh-doordashusa-8192190",
+    "title": "Software Engineer, Spark Platform",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Spark Platform team owns and operates DoorDash's Apache Spark ecosystem — the execution runtime, remote shuffle service, cluster scheduler, and reliability tooling that powers the company's data, analytics, and ML workloads. We run Spark across the company at significant scale…",
+    "requirements": [
+      "You must be located in San Francisco, Sunnyvale, Seattle, or New York City for this hybrid position.",
+      "2+ years of industry experience operating production distributed systems.",
+      "Experience operating Apache Spark at scale on Amazon EMR, Databricks, or an in-house deployment — with a focus on platform operations…",
+      "Hands-on experience operating production systems on Kubernetes — controllers, operators, custom resources, and the failure modes that show…",
+      "Professional experience with Python, Go, Scala, or Java; SQL fluency."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192190",
+    "posted_at": "2026-12-08T08:04:03Z"
+  },
+  {
+    "id": "gh-doordashusa-8193584",
+    "title": "Senior Software Engineer, Data Engineering",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team Data is at the foundation of DoorDash success. The Data Engineering team builds database solutions for various use cases including reporting, product analytics, marketing optimization and financial reporting.",
+    "requirements": [
+      "This is a hybrid position and you must be located in Sunnyvale, San Francisco, or Seattle.",
+      "Work with business partners and stakeholders to understand data requirements Work with engineering, product teams and 3rd parties to…",
+      "5+ years of professional experience 3+ years experience working in data engineering, business intelligence, or a similar role Proficiency…",
+      "Experience working with Snowflake, Redshift, PostgreSQL and/or other DBMS platforms Excellent communication skills and experience working…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8193584",
+    "posted_at": "2026-12-08T08:03:54Z"
+  },
+  {
+    "id": "gh-doordashusa-8193574",
+    "title": "Senior Software Engineer, Spark Platform",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Spark Platform team owns and operates DoorDash's Apache Spark ecosystem — the execution runtime, remote shuffle service, cluster scheduler, and reliability tooling that powers the company's data, analytics, and ML workloads. We run Spark across the company at significant scale…",
+    "requirements": [
+      "About the Role As a Senior Software Engineer on Spark Platform, you will set the technical direction for our in-house Spark deployment and…",
+      "You must be located in San Francisco, Sunnyvale, Seattle, or New York City for this hybrid position.",
+      "You're excited about this opportunity because you will… Set the multi-year technical direction for an in-house Spark-on-Kubernetes platform…",
+      "6+ years of industry experience designing and operating distributed systems at scale.",
+      "Deep, hands-on experience with Apache Spark — internals, query execution, shuffle, the executor/driver model — at platform scale on Amazon…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8193574",
+    "posted_at": "2026-12-08T08:03:34Z"
+  },
+  {
+    "id": "gh-doordashusa-8192116",
+    "title": "Software Engineer, Data Engineering",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team Data is at the foundation of DoorDash success. The Data Engineering team builds database solutions for various use cases including reporting, product analytics, marketing optimization and financial reporting.",
+    "requirements": [
+      "You're excited about this opportunity because you will… Work with business partners and stakeholders to understand data requirements Work…",
+      "Experience working with Snowflake, Redshift, PostgreSQL and/or other DBMS platforms Excellent communication skills and experience working…",
+      "By implementing pipelines, data structures, and data warehouse architectures; this team serves as the foundation for decision-making at…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192116",
+    "posted_at": "2026-12-08T08:03:32Z"
+  },
+  {
+    "id": "gh-doordashusa-8171041",
+    "title": "Software Engineer, Intern (Summer 2027) - US",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "About the Team DoorDash is building the world’s most reliable on-demand logistics engine for delivery! We’re looking for experienced engineers to join our fast-growing engineering team to help us develop a 24x7 global infrastructure system that powers DoorDash’s three-sided marketplace of…",
+    "requirements": [
+      "Applicants must be authorized to work in the U.S.",
+      "You’re excited about this opportunity because you will… Develop, maintain and ship technical elements with the support of your mentor…",
+      "Degree in Computer Science or equivalent, have no more than 2 years of full-time work experience, and are graduating between Fall 2027 to…",
+      "You are available for a May or June 2027 start date (Internships are only hosted during the Summer) You have experience working with…",
+      "Preferred but not required At least 1 previous Software Engineering internship or equivalent relevant experience Curiosity about and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
+    "posted_at": "2026-12-08T08:02:47Z"
+  },
+  {
+    "id": "gh-doordashusa-8163709",
+    "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash, Deliveroo, and Wolt are one global team building the future of local commerce. Our products power millions of interactions between consumers, merchants, and couriers every day, in cities around the world.",
+    "requirements": [
+      "We’re looking for students completing a bachelor’s or master’s degree to begin their engineering careers with DoorDash.",
+      "As you build your technical knowledge, you’ll take on increasing ownership and see how your work affects the people and businesses using…",
+      "Here’s what your day-to-day might look like: Develop, maintain, and ship production-ready software with support from your mentor and team…",
+      "As your skills grow, so will the scope of the problems you can own.",
+      "What We Offer Premium healthcare and comprehensive health benefits Wellness expense reimbursement Paid parental leave Benefits and perks…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709",
+    "posted_at": "2026-12-08T08:01:24Z"
+  },
+  {
+    "id": "gh-doordashusa-8161616",
+    "title": "Software Engineering, Android (All Teams)",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the world's most reliable on-demand, logistics engine for delivery! We're looking for experienced engineers to join our fast-growing engineering team to help us develop a 24x7, global infrastructure system that powers DoorDash’s three-sided marketplace of…",
+    "requirements": [
+      "in Computer Science or equivalent 2+ years of industry experience Expert at developing within Android SDK in a product environment Systems…",
+      "Experience building, launching, and iterating on mobile apps Must be comfortable regularly exercising discretion and independent judgment…",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8161616",
+    "posted_at": "2026-12-08T08:01:12Z"
+  },
+  {
+    "id": "gh-doordashusa-8160170",
+    "title": "Strategy & Operations Lead - New Verticals Fulfillment",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team New Verticals is an exciting team at DoorDash that is building and scaling new ways to delight our customers beyond restaurant delivery. New Verticals owns delivery businesses across Grocery, Convenience, Alcohol, Retail, Pharmacy and DashMart.",
+    "requirements": [
+      "In this role, you’ll be responsible for designing the incentives, programs and in-app experience that make sure we have the right Dashers…",
+      "Build: You will build strategic initiatives and drive innovation across our offerings; this can vary from AI-powered selection predictions…",
+      "You are excited to experience our operation firsthand to inform your strategy.",
+      "You have 4-6+ years of experience.",
+      "You’ve succeeded in high-performing cultures (tech, operations, strategy, consulting, banking, startups or a related experience)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8160170",
+    "posted_at": "2026-12-08T08:00:58Z"
+  },
+  {
+    "id": "gh-doordashusa-8399363",
+    "title": "Senior Machine Learning Scientist, Applied Causal Inference",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Market Optimization team builds decision systems that help DoorDash invest in Dasher supply where it creates the greatest marketplace value. Market Optimizer brings together supply forecasts, causal response models, and constrained optimization to inform spending across…",
+    "requirements": [
+      "We are excited about you because you have 5+ years of experience developing causal inference or causal ML systems, with a record of using…",
+      "Experience with treatment effect estimation or dose-response modeling and relevant methods such as doubly robust estimation, double machine…",
+      "Strong software and ML engineering skills.",
+      "Experience connecting models to constrained optimization, pricing, or resource allocation, and assessing how estimation errors affect…",
+      "The ability to explain modeling assumptions and incentive recommendations to partners who need to act on them."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8399363",
+    "posted_at": "2026-12-08T07:55:11Z"
+  },
+  {
+    "id": "gh-doordashusa-8143205",
+    "title": "Senior Software Engineer, Machine Learning",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally!",
+    "requirements": [
+      "About the Role As a Senior Software Engineer, Machine Learning, you’ll be conceptualizing, designing, implementing, and validating…",
+      "You will use our robust data and machine learning infrastructure to implement new ML solutions to make our product knowledge graph…",
+      "We’re looking for someone with a command of production-level machine learning and experience with solving end-user problems who enjoys…",
+      "5+ years ML industry experience with a solid understanding of machine learning algorithms and fundamentals.",
+      "Proficiency in using AI coding tools (e.g., Claude Code, Codex, Cursor) in the full software development lifecycle, including designing…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8143205",
+    "posted_at": "2026-12-08T07:55:11Z"
+  },
+  {
+    "id": "gh-doordashusa-8141072",
+    "title": "Software Engineer, iOS",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Role DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally!",
+    "requirements": [
+      "You're excited about this opportunity because you will… Work within our engineering teams to build exciting features Improve our code base…",
+      "in Computer Science or equivalent Expert at Swift, and iOS SDK Familiarity with networking, storage, and Cocoapods Systems and OOP…",
+      "We’re looking for Senior iOS Engineers who want to work on building an app that’s used by millions of people and critical to local…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8141072",
+    "posted_at": "2026-12-08T07:54:09Z"
+  },
+  {
+    "id": "gh-doordashusa-8138486",
+    "title": "Software Engineer, Backend (All Teams)",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the world's most reliable on-demand, logistics engine for delivery! We're looking for experienced engineers to join our fast-growing engineering team to help us develop a 24x7, global infrastructure system that powers DoorDash’s three-sided marketplace of…",
+    "requirements": [
+      "in Computer Science or equivalent Prior experience (2+ years industry experience) working with backend tech stacks Proficiency in using AI…",
+      "Postgres, Redis, Elasticsearch, RabbitMQ) Compensation The successful candidate’s starting pay will fall within the pay range listed below…",
+      "About the Role We’re looking for Backend Engineers to work on both Product and Product Platform based teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8138486",
+    "posted_at": "2026-12-08T07:53:49Z"
+  },
+  {
+    "id": "gh-doordashusa-8139942",
+    "title": "Staff Machine Learning Engineer, Causal Inference",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the next generation of causal decisioning systems for New Verticals: grocery, convenience, retail, alcohol, pets, flowers, and other emerging categories. These businesses operate in high-dimensional, messy marketplaces where every consumer, merchant, item…",
+    "requirements": [
+      "We're excited about you because you have… Deep practical experience with causal inference, econometrics, experimentation, or causal ML",
+      "Experience shipping models or decision systems in production, ideally in consumer marketplaces, ads, recommendations, search, pricing…",
+      "Strong ML engineering ability: you can build reliable pipelines, train models, evaluate them rigorously, and partner with platform teams to…",
+      "The ability to operate across functions with ML engineers, economists, data scientists, product managers, and business leaders.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8139942",
+    "posted_at": "2026-12-08T07:53:47Z"
+  },
+  {
+    "id": "gh-doordashusa-8140067",
+    "title": "Staff Machine Learning Scientist, Applied Causal Inference",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the next generation of causal decisioning systems for New Verticals: grocery, convenience, retail, alcohol, pets, flowers, and other emerging categories. These businesses operate in high-dimensional, messy marketplaces where every consumer, merchant, item…",
+    "requirements": [
+      "We're excited about you because you have… Deep practical experience with causal inference, econometrics, experimentation, or causal ML",
+      "Experience shipping models or decision systems in production, ideally in consumer marketplaces, ads, recommendations, search, pricing…",
+      "Strong ML engineering ability: you can build reliable pipelines, train models, evaluate them rigorously, and partner with platform teams to…",
+      "The ability to operate across functions with ML engineers, economists, data scientists, product managers, and business leaders.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8140067",
+    "posted_at": "2026-12-08T07:53:47Z"
+  },
+  {
+    "id": "gh-doordashusa-8136498",
+    "title": "Senior Software Engineer, Backend (All Teams)",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the world's most reliable on-demand, logistics engine for delivery! We're looking for experienced engineers to join our fast-growing engineering team to help us develop a 24x7, global infrastructure system that powers DoorDash’s three-sided marketplace of…",
+    "requirements": [
+      "in Computer Science or equivalent 5+ years of industry experience Prior experience working with backend tech stacks Proficiency in using AI…",
+      "Postgres, Redis, Elasticsearch, RabbitMQ) Compensation The successful candidate’s starting pay will fall within the pay range listed below…",
+      "About the Role We’re looking for Senior Backend Engineers to work on both Product and Product Platform based teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8136498",
+    "posted_at": "2026-12-08T07:53:43Z"
+  },
+  {
+    "id": "gh-doordashusa-8056158",
+    "title": "Strategy & Operations Lead - Retail New Bets",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The New Verticals team is building the future of local commerce by expanding our product offerings on our marketplace platform. We launched in 2020 and have since then built world-class operations to delight our customers with access to Grocery, Convenience, Alcohol, and Retail…",
+    "requirements": [
+      "We’re excited about you because… You have 4-6+ years of experience.",
+      "You’ve succeeded in similar cultures that are highly analytical and cross-functional (e.g., startups, tech, operations, strategy…",
+      "Past operating experience is required - whether that is at a startup, tech company or retailer.",
+      "You have 2+ years experience solving problems to build & scale products in a fast-paced, operational environment.",
+      "Rapid change and learning is exciting to you, and you thrive in ambiguous, startup environment You have a completed Bachelor’s Degree."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8056158",
+    "posted_at": "2026-12-08T07:52:57Z"
+  },
+  {
+    "id": "gh-doordashusa-8092262",
+    "title": "Staff Software Engineer, Machine Learning",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally!",
+    "requirements": [
+      "About the Role As a Software Engineer, Machine Learning, you’ll be conceptualizing, designing, implementing, and validating algorithmic…",
+      "You will use our robust data and machine learning infrastructure to implement new ML solutions to make our product knowledge graph…",
+      "We’re looking for someone with a command of production-level machine learning and experience with solving end-user problems who enjoys…",
+      "8+ years ML industry experience with a solid understanding of machine learning algorithms and fundamentals.",
+      "Proficiency in using AI coding tools (e.g., Claude Code, Codex, Cursor) in the full software development lifecycle, including designing…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8092262",
+    "posted_at": "2026-12-08T07:52:19Z"
+  },
+  {
+    "id": "gh-doordashusa-8084453",
+    "title": "Staff Software Engineering, Backend (All Teams)",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is building the world’s most reliable on-demand logistics platform. As we continue to expand our Engineering organization globally, we’re looking for Staff Backend Engineers to build and evolve the large-scale, highly available systems that power DoorDash’s three-sided…",
+    "requirements": [
+      "in Computer Science or equivalent 8+ years of industry experience Proficiency in using AI coding tools (e.g., Claude Code, Codex, Cursor)…",
+      "Postgres, Redis, Elasticsearch, RabbitMQ) Compensation The successful candidate’s starting pay will fall within the pay range listed below…",
+      "Our engineers solve complex technical and business problems across a global platform that operates 24/7 and supports millions of users."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8084453",
+    "posted_at": "2026-12-08T07:51:42Z"
+  },
+  {
+    "id": "gh-doordashusa-7071290",
+    "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team Our Trust & Safety, Integrity and Fraud Product team is dedicated to ensuring a safe and trusted experience for all customers across our platform, including Consumers, Merchants, and Dashers. We tackle complex challenges, from preventing fraud and ATO to ensuring authenticity, to…",
+    "requirements": [
+      "About the Team Our Trust & Safety, Integrity and Fraud Product team is dedicated to ensuring a safe and trusted experience for all…",
+      "We tackle complex challenges, from preventing fraud and ATO to ensuring authenticity, to building regulatory compliance capabilities, all…",
+      "We’re looking for a Senior Product Manager that will lead dedicated cross-functional teams to solve complex challenges that impact…",
+      "We’re excited about you because you have… 5+ years of product management experience in the tech industry 3 or more years of experience…",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7071290",
+    "posted_at": "2026-12-08T07:50:48Z"
+  },
+  {
+    "id": "gh-doordashusa-8155051",
+    "title": "Staff Product Designer, Merchant Marketing",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team At DoorDash, design means making experiences for the people who order, the people who prepare, and the people who deliver. As a Designer at DoorDash, you want to build things that matter to real people.",
+    "requirements": [
+      "In this role, you’ll join the Ads & Promos Design team — one of DoorDash’s fastest-growing businesses — owning end-to-end campaign…",
+      "This role can be based in New York City, San Francisco, or Seattle and reports to the Design Manager for Ads & Promotions (Restaurant…",
+      "Compensation The successful candidate's starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155051",
+    "posted_at": "2026-12-08T07:49:50Z"
+  },
+  {
+    "id": "gh-doordashusa-8230773",
+    "title": "Staff Product Designer, New Bets",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Role At DoorDash we are redefining what it means to be a designer. We are building towards a team of makers, builders, and doers.",
+    "requirements": [
+      "You have a portfolio that shows projects that demonstrate craft excellence, systems thinking, and leadership through influence You reach…",
+      "Between 2005 and 2015, \"web designer\" became \"product designer\" and the scope widened.",
+      "The same shift is happening now — LLMs are expanding the T again, toward strategy on one end and direct execution on the other."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8230773",
+    "posted_at": "2026-12-08T07:49:50Z"
+  },
+  {
+    "id": "gh-doordashusa-8024644",
+    "title": "Software Engineer, Storage",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Storage teams build and operate online stateful systems and abstractions that are reliable, efficient, secure and easy to use for DoorDash Engineering. The teams are responsible for understanding Product Engineering’s evolving needs and developing platform and infrastructure…",
+    "requirements": [
+      "If you're passionate about distributed systems, developer experience, and building foundational infrastructure at scale, we'd love to hear…",
+      "You must be located in San Francisco, Sunnyvale, Seattle, or the New York Metro Area for this hybrid position.",
+      "We’re excited about you because… You have 2+ years of fulltime working experience in designing, building and maintaining scalable…",
+      "You are proficient in GoLang, or Java with a deeper expertise in multi-threading, distributed systems and databases.",
+      "Compensation The successful candidate's starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8024644",
+    "posted_at": "2026-12-08T07:47:35Z"
+  },
+  {
+    "id": "gh-doordashusa-8209943",
+    "title": "Design Program Manager, Logistics",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team Design Program Managers make DoorDash's Design Studio run better. As owner of the Logistics pillar within Design Operations, you're accountable for one of our most important operating outcomes: maximizing the bandwidth of the team.",
+    "requirements": [
+      "We're excited about you because you have… 5+ years in operations, program management, or business operations, building systems and tools…",
+      "Design/product/creative org experience is a plus; EA or Chief of Staff backgrounds are welcome if you've built beyond pure execution.",
+      "The ability to own an outcome independently at L4/L5 scope — you don't need the problem pre-scoped for you.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8209943",
+    "posted_at": "2026-12-08T07:44:28Z"
+  },
+  {
+    "id": "gh-doordashusa-8331068",
+    "title": "Director, Analytics, DashOS",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DashOS is DoorDash’s platform for helping restaurants grow. It connects Marketplace, direct ordering, reservations, loyalty, and marketing (including SevenRooms) so restaurants can recognize the same guest across every channel, personalize how they bring them back, and use AI to…",
+    "requirements": [
+      "We’re excited about you because… You have 10+ years of experience in Data Science, Analytics, or a related quantitative field, including…",
+      "You have experience working cross-functionally with Product, Engineering, and business leaders, and can translate complex analysis into…",
+      "Our portfolio spans 0→1 bets, early-stage products, and rapidly scaling offerings, so our work sits at the intersection of product…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8331068",
+    "posted_at": "2026-12-08T07:39:59Z"
+  },
+  {
+    "id": "gh-doordashusa-8350324",
+    "title": "Senior Associate, Strategy & Operations, DoorDash for Business (Self Serve Meal Manager)",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash for Business is building the premier corporate dining and benefits platform—helping companies of all sizes feed their teams through industry-leading products and meal programs. Our mission is to become the go-to solution for executives, administrators, and employees who need…",
+    "requirements": [
+      "Retain: Keep teams ordering through a reliable, high-quality product experience, and catch the issues that cause churn before customers…",
+      "We're excited about you because… You have 2–5 years of experience in strategy and operations or growth, ideally at a marketplace company, a…",
+      "You are hungry to learn and quick to pick up new domains, tools, and skills.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8350324",
+    "posted_at": "2026-12-08T07:38:31Z"
+  },
+  {
+    "id": "gh-coupang-8460897",
+    "title": "Senior Associate General Counsel",
+    "company": "Coupang",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "is a Fortune 150 global technology company headquartered in Seattle and listed on the New York Stock Exchange (NYSE: CPNG). Operating across more than 190 countries and territories with offices worldwide, we are redefining how people shop, eat, stream and pay.",
+    "requirements": [
+      "Basic Qualifications Juris Doctor (J.D.) degree from an accredited law school.",
+      "A minimum of 15 years of professional experience in corporate and securities law, including in-house experience and training at a top-tier…",
+      "Strong experience in corporate secretarial responsibilities including drafting minutes and board resolutions, 8-Ks, and proxy statements.",
+      "Strong interpersonal skills and the ability to build working relationships with senior leadership and across departments.",
+      "Strong analytical and project management skills and the ability to manage the competing needs of multiple global stakeholders."
+    ],
+    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8460897",
+    "posted_at": "2026-12-08T07:37:17Z"
+  },
+  {
+    "id": "gh-doordashusa-7658934",
+    "title": "Associate Manager, AI Research Lab Strategy & Operations",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team AI Research Lab is one of DoorDash’s frontier innovation hubs, focused on building the foundation for an AI-native future across our three core audiences: consumers, merchants, and dashers. As AI capabilities accelerate, the AI Research Lab operates at the center of technical…",
+    "requirements": [
+      "We’re excited about you because… Bachelor's degree and 5+ years of experience in finance, management consulting, business operations…",
+      "Our mission is to translate cutting-edge AI research into scalable, production-ready systems that drive measurable business impact.",
+      "We combine deep technical rigor with strong operational execution to ensure that breakthrough capabilities become durable competitive…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7658934",
+    "posted_at": "2026-12-08T07:35:33Z"
+  },
+  {
+    "id": "gh-doordashusa-7580712",
+    "title": "Engineering Manager, Data",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is a data driven organization and relies on timely, accurate and reliable data to drive many business and product decisions. Data is at the foundation of DoorDash success.",
+    "requirements": [
+      "The focus extends to enhancing the developer experience by creating tools that support the organization's high-velocity demands.",
+      "You must be located in San Francisco, CA, Sunnyvale, CA, or Seattle, WA for this hybrid position.",
+      "You know the tools to plan for short term and long term team and stakeholder success You think of reliability and quality as must have…",
+      "in Computer Science or equivalent 10+ years of experience working in data engineering or a related domain 2+ years of hands-on management…",
+      "Results of the audit may be viewed here: Covey Compensation The successful candidate’s starting pay will fall within the pay range listed…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7580712",
+    "posted_at": "2026-12-08T07:33:12Z"
+  },
+  {
+    "id": "lever-getduranta-a828ff34-b703-4d2d-bc8a-244c66f47222",
+    "title": "Product Specialist (Product Design / Project Management)",
+    "company": "Getduranta",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT DURANTA & WHAT WE’RE LOOKING FOR Duranta is an applied research lab working on Artificial Spatial Intelligence. We turn cutting edge computer vision research into products that transform the way industry understands and interacts with the physical world.",
+    "requirements": [
+      "Our flagship product is Aidan, a foundation computer vision model that measures and understands the world in 4D.",
+      "We are seeking a founding Product Specialist, which is a combination of Product Design and Project Management, to join our team.",
+      "You will be responsible for crafting intuitive and delightful interfaces that help solve real problems for our customers."
+    ],
+    "apply_url": "https://jobs.lever.co/getduranta/a828ff34-b703-4d2d-bc8a-244c66f47222",
+    "posted_at": "2026-12-08T07:32:21Z"
+  },
+  {
+    "id": "gh-doordashusa-7797762",
+    "title": "Sales Development Representative",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Outside Sales team has been the face of DoorDash to our merchant partners since our founding in 2013. We build deep, hyper-local relationships with the most sought-after SMB restaurants in each region.",
+    "requirements": [
+      "You're excited about this opportunity because you will… Identify, contact, and qualify the most important merchants and their decision…",
+      "Results of the audit may be viewed here: Covey Applications for this position are accepted on an ongoing basis Compensation Actual…",
+      "By sourcing and qualifying new merchants, the Sales Development team drives the top of the funnel for Outside Sales and fuels the growth of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7797762",
+    "posted_at": "2026-12-08T07:25:38Z"
+  },
+  {
+    "id": "gh-doordashusa-7951899",
+    "title": "Sales Development Representative - Mandarin Speaking DR",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Outside Sales team has been the face of DoorDash to our merchant partners since our founding in 2013. We build deep, hyper-local relationships with the most sought-after SMB restaurants in each region.",
+    "requirements": [
+      "You're excited about this opportunity because you will… Identify, contact, and qualify the most important merchants and their decision…",
+      "Results of the audit may be viewed here: Covey Applications for this position are accepted on an ongoing basis Compensation Actual…",
+      "By sourcing and qualifying new merchants, the Sales Development team drives the top of the funnel for Outside Sales and fuels the growth of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7951899",
+    "posted_at": "2026-12-08T07:25:38Z"
+  },
+  {
+    "id": "gh-qualtrics-8384693",
+    "title": "Principal Technical Customer Manager - Locations (Restaurant, Retail, Travel, and Hospitality)",
+    "company": "Qualtrics",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients…",
+    "requirements": [
+      "But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally.",
+      "Principal Technical Customer Manager - Senior Analyst, Technical Customer Manager - Locations (Restaurant, Retail, Travel, and Hospitality)…",
+      "How You'll Find Success You will find success by blending exceptional customer and project management skills with a focus on technical…",
+      "Elevate your executive influence and consulting skills: You will build strong relationships with senior customer program owners and…",
+      "Expand your cross-functional and industry footprint: You will act as the critical bridge collaborating internally with project managers…"
+    ],
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8384693?gh_jid=8384693",
+    "posted_at": "2026-12-08T07:22:14Z"
+  },
+  {
+    "id": "gh-doordashusa-5523275",
+    "title": "Product Manager (Multiple Levels)",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team At DoorDash, we're redefining the future of on-demand delivery. To do this, we're building a world-class product organization, in which each of our product managers play a critical role in helping to define and execute our vision to connect local delivery networks in cities all…",
+    "requirements": [
+      "You own the roadmap Work closely with cross-functional teams of designers, operators, data scientists and engineers Communicate product…",
+      "Results of the audit may be viewed here: Covey Compensation The successful candidate's starting pay will fall within the pay range listed…",
+      "About the Role Product Managers at DoorDash require a sharp consumer-first eye, platform thinking and strong cross-functional collaboration."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/5523275",
+    "posted_at": "2026-12-08T07:07:35Z"
+  },
+  {
+    "id": "gh-doordashusa-8273992",
+    "title": "Associate, Finance & Strategy - Marketplace",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Finance & Strategy team accelerates the growth of our business by implementing new opportunities and solutions. We partner with teams across the company to improve the profitability, scalability, and defensibility of our business model.",
+    "requirements": [
+      "We're excited about you because… 2-3 years of strategic finance, corporate finance, or investment banking experience in a high-growth…",
+      "Able to build robust financial models used by teams throughout the company, and to size opportunities and build business cases for pursuing…",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273992",
+    "posted_at": "2026-12-08T06:53:30Z"
+  },
+  {
+    "id": "gh-doordashusa-8221803",
+    "title": "Engineering Manager, Parcel",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is looking for an Engineering Manager with strong product sense to oversee building out transportation and logistics strategies for long-distance deliveries across the US. This team is in charge of making big bets to enable DoorDash to think outside of the traditional food…",
+    "requirements": [
+      "Growth-minded - you’re eager to expand your skill set and excited to carve out your career path in a hyper-growth setting Desire for impact…",
+      "2+ years of experience in people management, ideally leading a team size of 8+ and managing senior engineers Prior experience working on a…",
+      "Results of the audit may be viewed here: Covey Compensation The successful candidate’s starting pay will fall within the pay range listed…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8221803",
+    "posted_at": "2026-12-08T06:47:20Z"
+  },
+  {
+    "id": "gh-doordashusa-8220213",
+    "title": "Senior Technical Program Manager, Platform Services",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team At DoorDash we’re building the industry’s most scalable and reliable delivery network to support our three-sided marketplace of consumers, merchants, and dashers. TPMs on our Engineering teams provide fundamental support to the underlying technology services as well as the engineers…",
+    "requirements": [
+      "You’re a strong leader with the ability to collaborate and build relationships across organizations, bridge gaps between teams, and…",
+      "You have excellent written & verbal communication skills with the ability to communicate with confidence, clarity, and focus.",
+      "Qualifications Bachelor’s Degree with experience in Computer Science, Software Engineering or other related discipline.",
+      "5+ years recent experience as a Technical Program Manager at a technology company.",
+      "Experience in large-scale distributed systems and system architecture."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8220213",
+    "posted_at": "2026-12-08T06:46:54Z"
+  },
+  {
+    "id": "gh-doordashusa-6103225",
+    "title": "Data Scientist / Senior Data Scientist",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Analytics team is looking for experienced Data Scientists and Senior Data Scientists to guide measurement, strategy, and tactical decision-making across the company across a variety of teams and levels. Data Scientists at DoorDash work to uncover insights and turn them into…",
+    "requirements": [
+      "Please apply here for all non-managerial levels within the following analytics teams: Consumer & Growth Business Operations Dasher &…",
+      "If you enjoy finding patterns amidst chaos, and have experience using analytics to affect revenue, growth, operations or beyond, we're…",
+      "You're excited about this opportunity because you will… Use quantitative analysis and the presentation of data to see beyond the numbers…",
+      "hypothesis testing, experimentation, regressions) with statistical packages, such as Matlab, R, SAS or Python Proficiency in one or more…",
+      "Results of the audit may be viewed here: Covey Compensation The successful candidate's starting pay will fall within the pay range listed…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/6103225",
+    "posted_at": "2026-12-08T06:42:10Z"
+  },
+  {
+    "id": "gh-doordashusa-8386082",
+    "title": "Senior Data Scientist, Brand Analytics",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The Paid Marketing Analytics team is looking for an experienced Senior Data Scientist to lead brand analytics at DoorDash. This Data Scientist will partner closely with senior Marketing leaders to define our brand measurement approach and guide our brand investment strategy and…",
+    "requirements": [
+      "If you enjoy finding patterns amidst chaos, and have experience using brand analytics to affect revenue, growth, and investment, we're…",
+      "Partner closely with Marketing leadership to define metrics, KPIs, and a measurement strategy for the DoorDash brand Work at the…",
+      "Experience leading brand modeling, working directly with clients, and translating the findings into decisions that drive business growth.",
+      "Understanding of brand health metrics, consumer attitudes, audience strategy, creative effectiveness, and how media channels contribute…",
+      "hypothesis testing, experimentation, regressions) with statistical packages, such as Matlab, R, SAS or Python Experience leveraging AI…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8386082",
+    "posted_at": "2026-12-08T06:42:10Z"
+  },
+  {
+    "id": "gh-stripe-8397983",
+    "title": "Deal Pricing Lead",
+    "company": "Stripe",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who We Are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
+    "requirements": [
+      "Minimum Requirements Minimum 8+ years of experience in finance or deal pricing at a company, or experience within investment banking or…",
+      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead.",
+      "That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of…"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8397983",
+    "posted_at": "2026-12-08T05:51:26Z"
+  },
+  {
     "id": "gh-veterinaryemergencygroupst-6279249004",
     "title": "Emergency Veterinary Assistant - Seattle, WA",
     "company": "Veterinary Emergency Group (VEG)",
@@ -2296,988 +3260,5 @@
     ],
     "apply_url": "https://www.brex.com/careers/8971519002?gh_jid=8971519002",
     "posted_at": "2026-12-04T20:48:30Z"
-  },
-  {
-    "id": "gh-anthropic-5498210008",
-    "title": "Product Policy Manager, Access Programs",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key Responsibilities Write and own the access policy for an assigned program: eligibility and tiering criteria, conditions of access…",
-      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498210008",
-    "posted_at": "2026-12-04T20:46:55Z"
-  },
-  {
-    "id": "gh-anthropic-5498228008",
-    "title": "Product Policy Manager, Product Risk",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Craft policy recommendations that strike a balance between enabling innovation and ensuring responsible AI deployment Stay current on…",
-      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498228008",
-    "posted_at": "2026-12-04T20:46:49Z"
-  },
-  {
-    "id": "gh-brex-8973058002",
-    "title": "Finance Manager, Commissions",
-    "company": "Brex",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
-    "requirements": [
-      "We are seeking an individual who is passionate about our business, possesses strong analytical skills, and demonstrates strategic thinking…",
-      "The ideal candidate should thrive in tackling challenges and be adept at addressing complex problems with a high degree of organization and…",
-      "Requirements BA/BS degree, preferably in Business, Finance, or Accounting 4+ years of relevant finance, commissions, revenue operations, or…",
-      "Experience with implementing and/or maintaining a commissions tool Proven track record of leading a team in a distributed work environment…",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…"
-    ],
-    "apply_url": "https://www.brex.com/careers/8973058002?gh_jid=8973058002",
-    "posted_at": "2026-12-04T20:42:05Z"
-  },
-  {
-    "id": "gh-frontierdermatologyprovidercareers-5502950008",
-    "title": "Dermatologist - Shape the Future of Our Expanding Practice",
-    "company": "Frontier Dermatology Provider Careers",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization on Seattle's Eastside (Bothell/Woodinville, WA) . Location Seattle’s Eastside, including Bothell and Woodinville, offers a welcoming blend of suburban charm, natural…",
-    "requirements": [
-      "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization on…",
-      "Our in-house, CAP/CLIA-certified labs, and separate practice administration company ensure physicians can focus on what matters…",
-      "Explore historic downtown Bothell, enjoy Woodinville’s renowned wineries and tasting rooms, or discover the area's locally-owned…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/frontierdermatologyprovidercareers/jobs/5502950008",
-    "posted_at": "2026-12-04T20:23:31Z"
-  },
-  {
-    "id": "gh-frontierdermatologyprovidercareers-5502944008",
-    "title": "Dermatologist - Be a Founding Provider at Our New Location",
-    "company": "Frontier Dermatology Provider Careers",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization in our Seattle-Capitol Hill, WA location. Location Capitol Hill is one of Seattle’s most vibrant and eclectic neighborhoods, known for its lively atmosphere…",
-    "requirements": [
-      "Opportunity Frontier Dermatology is seeking a full-time Board Certified/Board Eligible Dermatologist to join our growing organization in…",
-      "Our in-house, CAP/CLIA-certified labs, and separate practice administration company ensure physicians can focus on what matters…",
-      "The area is filled with locally-owned boutiques, independent coffee shops, popular restaurants, and lively nightlife."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/frontierdermatologyprovidercareers/jobs/5502944008",
-    "posted_at": "2026-12-04T20:19:44Z"
-  },
-  {
-    "id": "ashby-rowan-85e52a2d-66c7-4638-b4ef-d3b9ea823658",
-    "title": "Senior Director, Gas Strategy and Contracting",
-    "company": "Rowan",
-    "city": "Seattle, WA",
-    "job_type": "Contract",
-    "summary": "At Rowan Digital Infrastructure, we are transforming data center delivery for speed and scale. Our mission is to deliver best-in-class data center solutions to hyperscale customers who share our commitment to sustainability, and to do so with an unwavering focus on efficiency, quality, and…",
-    "requirements": [
-      "Our data center solutions are tailored to our customers’ needs and delivered by our exceptional end-to-end team.",
-      "Rowan is assembling a strategic portfolio of data center sites in Tier 1 markets across the United States at various stages of development…",
-      "Rowan is backed by Quinbrook, a leading investor in the energy transition, and Blackstone, the world’s largest alternative asset manager."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658",
-    "posted_at": "2026-12-04T20:19:05Z"
-  },
-  {
-    "id": "gh-brex-8972921002",
-    "title": "GTM Systems Lead",
-    "company": "Brex",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
-    "requirements": [
-      "Responsibilities Own the architecture, multi-quarter roadmap, and operational health of your GTM systems domain Build and scale the systems…",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…",
-      "Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what…"
-    ],
-    "apply_url": "https://www.brex.com/careers/8972921002?gh_jid=8972921002",
-    "posted_at": "2026-12-04T19:41:05Z"
-  },
-  {
-    "id": "gh-pinterest-8336944",
-    "title": "Staff Software Engineer, Delivery Infrastructure",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What we’re looking for: Experience designing and operating production data infrastructure or distributed backend systems.",
-      "Experience with data modeling, consistency and correctness, reliability, observability, capacity planning and safe migrations.",
-      "Ability to design platform interfaces and production workflows with clear service objectives.",
-      "Experience leading incremental technical delivery across teams with differing needs."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
-    "posted_at": "2026-12-04T19:40:31Z"
-  },
-  {
-    "id": "gh-singlestore-7867732",
-    "title": "Sr./Principal Software Engineer",
-    "company": "SingleStore",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "SingleStore engineers build the real-time data platform powering some of the world’s most demanding applications. Our cloud-native architecture enables high-performance transactional and analytical workloads at scale, and our teams ship production code continuously throughout the year.",
-    "requirements": [
-      "Final leveling (Senior, Staff, or Principal) will be determined based on experience, scope of impact, and demonstrated technical leadership…",
-      "Your Experience 6+ years of experience developing and debugging system-level software in Golang or similar language Familiarity with…",
-      "Demonstrated ability to design and build highly reliable, high-performance system software.",
-      "Experience working in environments where performance, scalability, and reliability are critical.",
-      "Bachelor’s degree in Computer Science or equivalent practical experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/singlestore/jobs/7867732",
-    "posted_at": "2026-12-04T19:37:02Z"
-  },
-  {
-    "id": "gh-carta-7990402003",
-    "title": "Workday Integrations Architect",
-    "company": "Carta",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run…",
-    "requirements": [
-      "This team owns the systems that power how nearly 2,000 Carta employees globally experience their work from hire to retire.",
-      "You have 8 years of general Workday Experience and 4+ years of hands-on experience with Workday integrations — Studio, Orchestrations, Core…",
-      "You're proficient in XML, XSLT, JSON, XSD, and SQL, and you're comfortable debugging integrations, managing API authentication, handling…",
-      "Experience with Workday Extend and a working familiarity with agentic AI or LLMs (such as Claude) is a plus.",
-      "Our minimum cash compensation (salary + commission if applicable) range for this role is: $161,000 - $190,000 in New York and San Francisco…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/7990402003",
-    "posted_at": "2026-12-04T19:31:06Z"
-  },
-  {
-    "id": "gh-doordashusa-8259297",
-    "title": "Senior Associate, Merchant Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Team On the Merchant Strategy & Operations team, our mission is to have best-in-class restaurant selection for Consumers and build products and services for our Merchants to grow their businesses profitably on DoorDash. We work on problems ranging from acquiring and onboarding new…",
-    "requirements": [
-      "We work on problems ranging from acquiring and onboarding new merchants to building a positive experience and solving pain points for…",
-      "We have two openings, each with a distinct focus Merchant Support: You will lead the support experience for our merchants, owning both the…",
-      "You'll be responsible for transforming support into a tech-first, scalable, and seamless experience that drives merchant satisfaction…",
-      "You're excited about this opportunity because you will… Strategize – Build the strategy for helping merchants succeed once they’re live on…",
-      "You’re gritty – You roll up your sleeves and do whatever it takes to make things successful You’re persuasive and a relationship-builder –…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8259297",
-    "posted_at": "2026-12-04T19:22:36Z"
-  },
-  {
-    "id": "gh-brex-8963006002",
-    "title": "Revenue Operations Senior Analyst",
-    "company": "Brex",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
-    "requirements": [
-      "The ability to translate data into insights is critical as you will work closely with the Revenue Operations business partners, enablement…",
-      "Requirements 2+ years of experience in revenue operations, sales operations, business operations, sales finance, or similar; preferably at…",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…"
-    ],
-    "apply_url": "https://www.brex.com/careers/8963006002?gh_jid=8963006002",
-    "posted_at": "2026-12-04T19:17:36Z"
-  },
-  {
-    "id": "gh-doordashusa-8447752",
-    "title": "Manager, Strategic Sourcing - Marketing",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Team The Marketing Sourcing team partners with Marketing to build and manage a high-performing supplier ecosystem across DoorDash, Wolt, and Deliveroo. We use smart sourcing, strong partnerships, and practical governance to deliver speed, quality, innovation, risk reduction, and…",
-    "requirements": [
-      "We’re excited about you because… You have 5+ years of strategic sourcing or category management experience across Marketing categories…",
-      "You have direct experience leading complex sourcing processes and negotiating commercial agreements for Media (Offline + Digital)…",
-      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447752",
-    "posted_at": "2026-12-04T19:15:09Z"
-  },
-  {
-    "id": "gh-databricks-8948858002",
-    "title": "Named Hunter Account Executive",
-    "company": "Databricks",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "SLSQ128R251 As a Digital Native Account Executive at Databricks, you have a strong command of the SaaS sales process. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decision cycles.",
-    "requirements": [
-      "Sales experience within big data, Cloud, or SaaS sales Prior customer relationships with CIOs and important decision-makers Simply…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002",
-    "posted_at": "2026-12-04T19:07:25Z"
-  },
-  {
-    "id": "gh-parsebiosciences-8225742003",
-    "title": "Genomics Lab Technician (Single Cell Sequencing)",
-    "company": "Parse Biosciences",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "WHO WE ARE Parse Biosciences, a QIAGEN company, is a global life sciences company whose mission is to accelerate progress in human health and scientific research. Empowering researchers to perform single cell sequencing with unprecedented scale and ease, its pioneering approach has enabled…",
-    "requirements": [
-      "IN THIS POSITION, YOU WILL Maintain a safe, clean, and efficient work environment Receive, inspect, and log lab specimens, handling all…",
-      "in a relevant field with 3+ years of hands-on wet lab experience in industry or a technician role, or Associate’s degree with 5+ years of…",
-      "Experience using Lab Automation such as Hamilton platforms preferred Meticulous adherence to policies, procedures, and established…",
-      "Market Pay Range - Exact compensation offered will be determined based on the candidate’s education, experience, and skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/parsebiosciences/jobs/8225742003?gh_jid=8225742003",
-    "posted_at": "2026-12-04T19:02:05Z"
-  },
-  {
-    "id": "gh-urpt-5261527007",
-    "title": "Licensed Massage Therapist",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
-    "requirements": [
-      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
-      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
-      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
-      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
-      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5261527007/?gh_jid=5261527007",
-    "posted_at": "2026-12-04T19:00:31Z"
-  },
-  {
-    "id": "gh-urpt-5294109007",
-    "title": "Licensed Massage Therapist",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
-    "requirements": [
-      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
-      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
-      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
-      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
-      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5294109007/?gh_jid=5294109007",
-    "posted_at": "2026-12-04T19:00:31Z"
-  },
-  {
-    "id": "gh-urpt-5246603007",
-    "title": "Licensed Massage Therapist",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Peoples Injury Network Northwest – Industrial Rehabilitation Grow Your Career with Us! Seattle, WA People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team!",
-    "requirements": [
-      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
-      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
-      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
-      "Company Benefits: Learn from Industry Leading Therapists Competitive wages $25.00-$45.00 Generous PTO Medical, dental, vision and 401K with…",
-      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5246603007/?gh_jid=5246603007",
-    "posted_at": "2026-12-04T19:00:31Z"
-  },
-  {
-    "id": "gh-urpt-5282184007",
-    "title": "Licensed Massage Therapist",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
-    "requirements": [
-      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
-      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
-      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
-      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
-      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5282184007/?gh_jid=5282184007",
-    "posted_at": "2026-12-04T19:00:31Z"
-  },
-  {
-    "id": "gh-urpt-5279337007",
-    "title": "Physical Therapist - National Traveler",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Physical Therapist – National Traveler (Journey by Upstream) Range: $120k - $145K Nationwide - Competitive salary + housing stipend & bonuses - Adventure + Stability Take Your PT Career on the Road — with the Security of Upstream Rehabilitation Tired of choosing between travel freedom and career…",
-    "requirements": [
-      "With over 1,200 outpatient clinics across 28 states, and 26+ respected regional brands like BenchMark, Results, and Drayer, Upstream offers…",
-      "Why PTs Choose Journey by Upstream Exceptional total compensation package: Competitive compensation + monthly non-taxed housing stipend &…",
-      "Estimated pay ranges listed above are based on several factors including but not limited to your pay class, experience, background, and…"
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5279337007/?gh_jid=5279337007",
-    "posted_at": "2026-12-04T19:00:31Z"
-  },
-  {
-    "id": "gh-monks-6240543004",
-    "title": "Content Strategist, Amazon & Marketplace",
-    "company": "Monks",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
-    "requirements": [
-      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
-      "About You The essentials: 3+ years of hands-on Amazon content and SEO work at an agency, brand or marketplace service provider.",
-      "Experience with Helium 10 (Cerebro, Scribbles, Frankenstein), Pacvue Commerce and Amazon Brand Analytics.",
-      "Experience with retail analytics platforms for rank and market share reporting is a plus.",
-      "Not a must, but a plus: AEO/GEO experience, A+ Content, Premium A+ and Brand Store experience; content work on Walmart or Target…"
-    ],
-    "apply_url": "https://www.monks.com/careers/6240543004/job?gh_jid=6240543004",
-    "posted_at": "2026-12-04T18:46:46Z"
-  },
-  {
-    "id": "lever-sqaservices-24b1804f-ddb0-4521-a545-95c1305ff7f9",
-    "title": "Quality Inspector - Mechanical Level 2 (Aerospace)",
-    "company": "Sqaservices",
-    "city": "Seattle, WA",
-    "job_type": "Contract",
-    "summary": "For nearly 30 years, SQA Services has been a leading provider of managed supplier quality services, offering audits, assessments, remote surveillance, corrective actions, remediation, inspections, and engineering solutions to manufacturers across all industries. We deliver these services by…",
-    "requirements": [
-      "For nearly 30 years, SQA Services has been a leading provider of managed supplier quality services, offering audits, assessments, remote…",
-      "Our associates are expert quality assurance professionals with extensive experience and local expertise, enabling us to represent our…",
-      "We’re hiring for a Quality Mechanical Inspector position in Seattle, WA."
-    ],
-    "apply_url": "https://jobs.lever.co/sqaservices/24b1804f-ddb0-4521-a545-95c1305ff7f9",
-    "posted_at": "2026-12-04T18:44:46Z"
-  },
-  {
-    "id": "gh-anthropic-5497209008",
-    "title": "Manager, Customer Success",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "This role demands exceptional people leadership combined with deep product knowledge and customer success acumen to guide your team in…",
-      "Responsibilities: Directly manage and develop a team of 5-10 Customer Success Managers supporting strategic enterprise accounts across all…",
-      "Annual Salary: $320,000 — $350,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008",
-    "posted_at": "2026-12-04T18:20:40Z"
-  },
-  {
-    "id": "gh-databricks-8461163002",
-    "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-    "company": "Databricks",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "CSQ127R318 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform.",
-    "requirements": [
-      "What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in…",
-      "Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
-    "posted_at": "2026-12-04T18:16:23Z"
-  },
-  {
-    "id": "gh-brex-8536526002",
-    "title": "Solutions Consultant",
-    "company": "Brex",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
-    "requirements": [
-      "Requirements 3 - 6+ years of experience in Solutions Consulting, Sales Engineering, or similar customer-facing roles in SaaS Strong…",
-      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…",
-      "Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what…"
-    ],
-    "apply_url": "https://www.brex.com/careers/8536526002?gh_jid=8536526002",
-    "posted_at": "2026-12-04T17:55:47Z"
-  },
-  {
-    "id": "gh-brex-8968805002",
-    "title": "Solutions Consultant, Banking",
-    "company": "Brex",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
-    "requirements": [
-      "You'll partner with Account Executives to shape customer evaluations, demonstrate value, and provide specialized Banking guidance…",
-      "What we're looking for Experience in Solutions Consulting, Sales Engineering, consultative sales, or a similar customer-facing role Strong…",
-      "We'll support the development of specialized Banking expertise and required licensing.",
-      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…"
-    ],
-    "apply_url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
-    "posted_at": "2026-12-04T17:55:27Z"
-  },
-  {
-    "id": "gh-kyocare-2706991",
-    "title": "Licensed Assistant Behavior Analyst (LABA) / Program Supervisor",
-    "company": "Kyo",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Kyo is a leading provider of Applied Behavior Analysis (ABA), an evidence-based therapy for individuals with autism. Kyo serves thousands of children and teens across 11 states.",
-    "requirements": [
-      "Train, mentor, and coach Behavior Therapists and caregivers through observation, feedback, and modeling to maintain treatment integrity and…",
-      "A Gateway to Much More: Acquire skills that open doors across healthcare and beyond.",
-      "JOB REQUIREMENTS Education: Bachelor’s degree (BA/BS required).",
-      "Must hold a LABA certification.",
-      "Enrollment in a BACB-verified course sequence and 12+ semester units in ABA with one year of ABA experience OR Two years of experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/kyocare/jobs/2706991",
-    "posted_at": "2026-12-04T17:54:11Z"
-  },
-  {
-    "id": "ashby-hadrian-automation-2a92e015-66b8-4f1a-b20f-06cd598651c5",
-    "title": "Security Engineer, Full Stack",
-    "company": "Hadrian Automation",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "HADRIAN - MANUFACTURING THE FUTURE Hadrian is building autonomous factories to reindustrialize America. By combining AI, advanced software, robotics, and full-stack manufacturing, we help aerospace and defense companies build rockets, satellites, aircraft, ships, and other mission-critical systems…",
-    "requirements": [
-      "Following our $1.37B Series D at a $7.87B valuation, Hadrian is rapidly expanding our manufacturing footprint, launching new capabilities…",
-      "Backed by leading investors including JPMorgan Chase, Valor Equity Partners, Andreessen Horowitz, Founders Fund, 137 Ventures, Lux Capital…",
-      "Rowe Price, and Morgan Stanley, we’re building the future of American manufacturing—and looking for exceptional people to help make it…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hadrian-automation/2a92e015-66b8-4f1a-b20f-06cd598651c5",
-    "posted_at": "2026-12-04T17:53:58Z"
-  },
-  {
-    "id": "gh-kyocare-2790144",
-    "title": "Licensed Assistant Behavior Analyst (LABA) / Program Supervisor",
-    "company": "Kyo",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Kyo is a leading provider of Applied Behavior Analysis (ABA), an evidence-based therapy for individuals with autism. Kyo serves thousands of children and teens across 11 states.",
-    "requirements": [
-      "Train, mentor, and coach Behavior Therapists and caregivers through observation, feedback, and modeling to maintain treatment integrity and…",
-      "A Gateway to Much More: Acquire skills that open doors across healthcare and beyond.",
-      "JOB REQUIREMENTS Education: Bachelor’s degree (BA/BS required).",
-      "Willingness to obtain/maintain RBT certification or applicable state ABA license.",
-      "Enrollment in a BACB-verified course sequence and 12+ semester units in ABA with one year of ABA experience OR Two years of experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/kyocare/jobs/2790144",
-    "posted_at": "2026-12-04T17:53:27Z"
-  },
-  {
-    "id": "gh-axon-7761541003",
-    "title": "Senior Computer Vision and Machine Learning Research Scientist",
-    "company": "Axon",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
-      "What You Bring PhD and 3+ years experience in Computer Science or a related field with a focus on computer vision, machine learning…",
-      "Experience driving the ML development lifecycle and leveraging state-of-the-art research to deliver high quality models at scale.",
-      "Excellent problem-solving skills, analytical thinking, and the ability to work independently as well as collaboratively in a team…",
-      "Proficiency in Python and frameworks such as PyTorch, TensorFlow or Keras."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7761541003",
-    "posted_at": "2026-12-04T17:45:06Z"
-  },
-  {
-    "id": "gh-axon-7976602003",
-    "title": "AI Research Scientist II",
-    "company": "Axon",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
-      "What You Bring PhD (or equivalent research experience) plus at least 1 year industry experience in Computer Science or a related field with…",
-      "Experience owning and driving the ML development lifecycle from problem definition and data strategy through model development, evaluation…",
-      "Strong computer vision fundamentals such as image processing, feature extractions, object detection, semantic segmentation, ability to…",
-      "Strong data-centric ML experience, including dataset curation, labeling strategies, metric design, and analysis of long-tail and edge cases."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7976602003",
-    "posted_at": "2026-12-04T17:43:05Z"
-  },
-  {
-    "id": "gh-northmarq-5140954008",
-    "title": "2027 Internship Pipeline",
-    "company": "Northmarq",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "**This is not an actual open position(s), please submit your application to join our talent pipeline for Summer 2027 Internships!** At Northmarq, you can be part of something special. Northmarq is a unique capital markets resource for commercial real estate investors, providing our clients access…",
-    "requirements": [
-      "Gain meaningful experience, learn from senior leaders, receive personalized training, and explore future career possibilities.",
-      "Investment Sales Internships: **This is not an actual open position(s), please submit your application to join our talent pipeline for…",
-      "Production Debt/Equity Internships: **This is not an actual open position(s), please submit your application to join our talent pipeline…",
-      "We have an expansive network of investor relationships and market knowledge to structure the right capital stack for our client’s…",
-      "Summer Rotational Internship Experience (available only in Dallas): During this 8-week rotational program, you'll work alongside our team…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
-    "posted_at": "2026-12-04T17:38:21Z"
-  },
-  {
-    "id": "gh-hackerrank-8393739",
-    "title": "Account Executive - Enterprise - West",
-    "company": "HackerRank Careers",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next.",
-    "requirements": [
-      "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not…",
-      "We give companies better ways to identify and invest in next-generation skills.",
-      "Candidates based in the San Francisco Bay Area are required to follow a hybrid schedule",
-      "What you’ll do Drive outbound motion - identify, target, and engage with customers that need HackerRank’s Developer Skills Platform…",
-      "Product & Market Knowledge - Maintain full functional and process knowledge of HackerRank products and services, market awareness, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8393739",
-    "posted_at": "2026-12-04T17:32:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4224655009",
-    "title": "Business Strategist",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Responsibilities Build the financial and analytical models that underpin portfolio strategy, release planning, and investment…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4224655009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4309487009",
-    "title": "Concept Artist - Trading Card Game",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "Strength in one or more areas such as character design, creature design, or environment design , with the ability to contribute broadly.",
-      "Ability to explore multiple directions and converge on clear, compelling solutions"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4309487009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4414184009",
-    "title": "Director, Product Strategy and Operations",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "Set standards for core product practices, including planning, roadmaps, prioritization, decision records, and knowledge management.",
-      "What We're Looking For Extensive experience in product operations, program management, product management, business operations, or a…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4414184009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4426010009",
-    "title": "Engineering Manager, Client Platform (iOS, Android, and Web) REMOTE",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Qualifications Required 8+ years of professional software engineering experience 2+ years of experience managing and developing engineers…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4426010009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4291988009",
-    "title": "Game Designer - TCG",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "Responsibilities Contribute to the design of core game systems, rules, and card mechanics across one or more trading card game franchises…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4291988009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4237884009",
-    "title": "General Interest - Trading Card Games",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "This General Interest posting is for candidates with trading card game experience who want to be considered for future opportunities as the…",
-      "Areas of Interest May Include Game Design (Systems, Set, Play Design) Narrative design and worldbuilding Art Direction, Illustration, or…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4237884009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4309540009",
-    "title": "Narrative Designer - Trading Card Game",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "It is a role about building worlds — establishing the underlying logic, tone, and emotional core of new universes, and ensuring that every…",
-      "Define factions, cultures, characters, and conflicts that can evolve over many sets and years."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4309540009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4470826009",
-    "title": "Office Coordinator",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "This role will oversee the daily office experience, including welcoming visitors, supporting meetings and events, managing office supplies…",
-      "Essential Duties and Responsibilities Office Experience and Administration Serve as the welcoming first point of contact for employees…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4470826009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4405225009",
-    "title": "Senior Art Director, Trading Card Game",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "Responsibilities Own and evolve visual style guides and art systems Lead art direction for sets, expansions, and major releases Provide…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4405225009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4287768009",
-    "title": "Senior Game Designer",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Responsibilities Lead set-level and mechanic design for major releases, including prototyping, playtesting, iteration, balance, and final…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4287768009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4516670009",
-    "title": "Senior QA Engineer (Remote)",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "What You Bring Five or more years of professional experience in software test automation, SDET, or quality engineering roles.",
-      "Strong hands-on experience designing, building, and maintaining web automation frameworks and suites."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4516670009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4507814009",
-    "title": "Summer 2027 Internship - Creative & Illustration Intern",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "As an intern, you'll gain hands-on experience creating art for trading card games inside a newly formed studio, working alongside…",
-      "What You Bring Required Qualifications Currently pursuing an illustration major in an art school or art program."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4507816009",
-    "title": "Summer 2027 Internship - Game Design Intern",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "What You Bring Required Qualifications Currently pursuing a bachelor's or master's degree; a STEM major is a plus.",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507816009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4507819009",
-    "title": "Summer 2027 Internship - Product Management Intern",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "As an intern, you'll gain hands-on experience in how trading card products are planned and managed, owning the documentation that keeps…",
-      "What You Bring Required Qualifications Currently pursuing a bachelor's degree in Business, Marketing, or a related field."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4256995009",
-    "title": "VP, Commercial - Trading Card Games",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "The ideal candidate combines deep commercial experience in gaming, collectibles, or entertainment with a strong strategic mindset and the…",
-      "Establish the processes, partnerships, and infrastructure required to support global growth.",
-      "WHAT YOU BRING Qualifications 12+ years of experience in gaming, trading cards, collectibles, licensing, entertainment, or related…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4256995009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4257643009",
-    "title": "VP, Publishing - Trading Card Games",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Qualifications 12-18+ years in senior publishing, product, or operating leadership roles, ideally in TCG, gaming, or closely adjacent hobby…",
-      "Holds their own with digital product leaders on roadmap, prioritization, and what makes a companion product loved versus tolerated A…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4257643009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4455390009",
-    "title": "VP, Trading Card Games",
-    "company": "Fanatics Collectibles",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "Responsibilities Own the creative and product vision for a game franchise, from core game design and world-building through set…",
-      "You're joining a studio that is still defining itself, and you'll be drawing boundaries with peers in real time and making calls without…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4455390009",
-    "posted_at": "2026-12-04T17:10:21Z"
-  },
-  {
-    "id": "ashby-aurelian-13bf41fd-fa8c-4b06-86bf-322e40ee87eb",
-    "title": "Recruiter",
-    "company": "Aurelian",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "ABOUT AURELIAN Aurelian builds AI tools that help 911 centers handle more with less, so telecommunicators can stay focused on what matters most and communities get the response they need. AVA https://www.aurelian.com/ava is a conversational AI agent that answers non-emergency calls; the agent…",
-    "requirements": [
-      "By handling administrative calls like noise complaints, lost dogs, and parking inquiries, AVA eliminates hold times and lets call-takers…",
-      "CORA https://www.aurelian.com/cora supports call-takers on the calls that matter most.",
-      "CORA is an on-screen assistant that delivers real-time SOP checklists, smart reminders, and contextual guidance as an emergency call…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/aurelian/13bf41fd-fa8c-4b06-86bf-322e40ee87eb",
-    "posted_at": "2026-12-04T17:05:51Z"
-  },
-  {
-    "id": "gh-stripe-7939868",
-    "title": "Staff Engineer, ML Platform",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Staff Engineer, ML Platform Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 10+ years of professional software development experience, or equivalent domain expertise, with a solid background in…",
-      "Track record of serving as a technical lead, with the ability to provide technical direction, lead multi-team initiatives, and mentor team…",
-      "Experience building and operating production ML platform in one or more areas such as model training, model serving, orchestration, or ML…",
-      "Strong communication skills with the ability to explain complex technical concepts to both technical and non-technical stakeholders.",
-      "Demonstrated ability to work cross-functionally, collaborating effectively with ML engineers, data scientists, software engineers, product…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=7939868",
-    "posted_at": "2026-12-04T17:01:54Z"
-  },
-  {
-    "id": "gh-okta-8056315",
-    "title": "Senior Product Manager - Cloud Infrastructure",
-    "company": "Okta",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Qualifications 5 years of experience in technology product management, preferably with a focus on platform product development or cloud…",
-      "You can produce solid action plans from often incomplete, conflicting or ambiguous inputs Track record of owning and delivering on…",
-      "Excellent analytical, problem-solving, and decision-making skills.",
-      "Strong leadership and communication skills, with the ability to influence and collaborate with stakeholders at all levels of the…",
-      "Ability to manage multiple projects simultaneously in a fast-paced environment."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8056315?gh_jid=8056315",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8213755",
-    "title": "Senior Product Manager - Okta Identity Governance",
-    "company": "Okta",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Okta is the industry leader in Identity and Access Management, and Okta Identity Governance (OIG) is one of our fastest-growing products…",
-      "Your primary responsibilities in these areas will include: Engage with customers to understand pain points with governance, compliance, and…",
-      "Bachelor's degree or an MBA Preferred Skills: Familiar with Okta and how the Okta technology works for Identity Governance and Access…",
-      "Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location.",
-      "The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8213755?gh_jid=8213755",
-    "posted_at": "2026-12-04T16:59:27Z"
-  },
-  {
-    "id": "gh-okta-8304288",
-    "title": "Senior Data Analyst (Auth0)",
-    "company": "Okta",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "At the heart of our mission is a simple goal: to make choosing and integrating authentication a delightful experience for every developer.",
-      "That means your ability to communicate clearly, whether you're presenting to a VP, syncing with a data engineer, or writing a Slack message…",
-      "AI proficiency - You actively use AI tools (LLM assistants, code tools, automation) as part of your daily workflow and can speak concretely…",
-      "Technical depth - 5+ years in data analytics; strong SQL and data modeling skills; experience with DBT, Snowflake, Tableau, and Git…",
-      "Nice to Have Experience with Python Developer-facing product experience Translating developer behavior into product insights A/B testing…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8304288?gh_jid=8304288",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-okta-8351434",
-    "title": "Senior Product Manager, AI Products (Auth0)",
-    "company": "Okta",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Balance rapid experimentation with the engineering discipline required to scale features into secure, production-grade products.",
-      "Requirements Senior Product Management Experience: 5–7+ years of product management experience, with a proven track record of building…",
-      "Experience with B2C and B2B SaaS, as well as developer-facing products, is strongly preferred.",
-      "Ability to write code, work directly with APIs and SDKs, and build prototypes that validate customer and developer needs.",
-      "Proven “0-to-1” and Feature Launch Experience : Demonstrated success in building and launching new products, features, or programs from…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8351434?gh_jid=8351434",
-    "posted_at": "2026-12-04T16:41:55Z"
-  },
-  {
-    "id": "gh-doordashusa-8279145",
-    "title": "Senior Machine Learning Engineer, New Verticals Agentic Foundations",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Team Agentic Foundations, part of New Verticals ML, builds the core AI/ML intelligence that powers high-quality, scalable agents at DoorDash, and proves it through flagship agent experiences such as the Ask grocery assistant. We operate as a closed loop: new models, evals, and…",
-    "requirements": [
-      "You’re excited about this opportunity because you will… Raise the quality of our Consumer agents: build and refine our eval…",
-      "We’re excited about you because you have… 3+ years of industry ML experience, including hands-on work building and shipping LLM-based…",
-      "or PhD in Computer Science, Statistics, Math, or another quantitative field, or equivalent practical experience, plus a collaborative…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8279145",
-    "posted_at": "2026-12-04T16:12:28Z"
-  },
-  {
-    "id": "gh-theorchard-8487258002",
-    "title": "College Marketing Representative, Seattle - The Orchard",
-    "company": "The Orchard",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About The Orchard The Orchard is a leading full-service music distribution company operating in 48 markets worldwide and servicing top global independent artists and labels. With cutting-edge operations and an unparalleled global team, The Orchard partners with clients to provide full scale…",
-    "requirements": [
-      "You’ll gain hands-on experience in music marketing while staying ahead of the curve on emerging talent and new music, all while shaping how…",
-      "Maintain a local social media presence that promotes the artists you’ll be working with, utilizing a mix of digital assets that are…",
-      "Who you are: You are an Undergraduate Student currently enrolled in a 4 year university in Seattle with a minimum of 2 years left prior to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/theorchard/jobs/8487258002",
-    "posted_at": "2026-12-04T15:57:44Z"
-  },
-  {
-    "id": "gh-coupanginternal-8351527",
-    "title": "Staff AI Engineer",
-    "company": "Coupang Internal",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Please complete the attached Internal Transfer Request Form and submit. Please make sure to apply with your Coupang e-mail address",
-    "requirements": [
-      "Build agent-based systems that interact with internal tools, data sources, and knowledge repositories.",
-      "Basic Qualifications Bachelor's degree in computer science, electrical engineering, mathematics, statistics or closely related fields 4…",
-      "Experience designing APIs and scalable services.",
-      "Ability to independently drive projects from requirements through production deployment.",
-      "Experience with LLMs, RAG systems, or AI agents."
-    ],
-    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8351527?gh_jid=8351527",
-    "posted_at": "2026-12-04T15:23:40Z"
-  },
-  {
-    "id": "gh-coupang-8351526",
-    "title": "Staff AI Engineer",
-    "company": "Coupang",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "is a Fortune 150 global technology company headquartered in Seattle and listed on the New York Stock Exchange (NYSE: CPNG). Operating across more than 190 countries and territories with offices worldwide, we are redefining how people shop, eat, stream and pay.",
-    "requirements": [
-      "Build agent-based systems that interact with internal tools, data sources, and knowledge repositories.",
-      "Basic Qualifications Bachelor's degree in computer science, electrical engineering, mathematics, statistics or closely related fields 4…",
-      "Experience designing APIs and scalable services.",
-      "Ability to independently drive projects from requirements through production deployment.",
-      "Experience with LLMs, RAG systems, or AI agents."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8351526",
-    "posted_at": "2026-12-04T15:23:40Z"
   }
 ]

@@ -1,5 +1,19 @@
 [
   {
+    "id": "lever-scottlogic-9a1ebd60-2031-4322-be33-6d421788c48a",
+    "title": "Developer",
+    "company": "Scottlogic",
+    "city": "Edinburgh, UK",
+    "job_type": "Full-time",
+    "summary": "Software Engineer We work with some of the UK’s biggest companies and government departments to provide a pragmatic approach to technology, delivering bespoke software solutions and expert advice. This is a hands-on, client-facing role, offering the opportunity to be involved in the full…",
+    "requirements": [
+      "You’ll typically work in small, tight-knit multidisciplinary teams, solving tough software problems.",
+      "You’ll have the opportunity to further develop your career mentoring colleagues, advising our clients, and taking ownership of significant…"
+    ],
+    "apply_url": "https://jobs.lever.co/scottlogic/9a1ebd60-2031-4322-be33-6d421788c48a",
+    "posted_at": "2026-12-08T09:52:34Z"
+  },
+  {
     "id": "ashby-wordsmith-642df7ab-2a29-41f8-bc01-5af851c41e38",
     "title": "GTM Legal Engineer",
     "company": "Wordsmith",
@@ -1157,22 +1171,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/seccl/873545b0-a001-4aa3-ace9-ffb0d249876c",
     "posted_at": "2026-11-24T13:25:03Z"
-  },
-  {
-    "id": "ashby-wordsmith-c08d76ac-ddd5-4a0d-896e-aabe3adffeeb",
-    "title": "GRC Lead",
-    "company": "Wordsmith",
-    "city": "Edinburgh, UK",
-    "job_type": "Full-time",
-    "summary": "GRC Lead Edinburgh Wordsmith Legal touches everything that matters in a business: every deal, every hire, every launch, every risk. Sales runs on Salesforce.",
-    "requirements": [
-      "The Role GRC Leads own security and compliance at Wordsmith end-to-end — setting the strategy for IT and infrastructure security, running ou",
-      "Compliance & Certification - Own SOC 2 Type II, ISO 27001/27017/27018, and ISO 42001 end-to-end — policies, controls, audit evidence, and th",
-      "What we're looking for Essential - 8-10+ years in security, IT, or compliance roles, including a track record of owning a security or compli",
-      "- Proven experience building or scaling a security/compliance program from an early stage — ideally including time as the sole or founding o",
-      "- Practical, working knowledge of GDPR and related privacy regulation (ePrivacy or similar)"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/wordsmith/c08d76ac-ddd5-4a0d-896e-aabe3adffeeb",
-    "posted_at": "2026-11-24T11:16:26Z"
   }
 ]
