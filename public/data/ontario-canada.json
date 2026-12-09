@@ -1,5 +1,31 @@
 [
   {
+    "id": "gh-hootsuite-8463303",
+    "title": "Senior Recruiter",
+    "company": "Hootsuite",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Senior Recruiter position at Hootsuite in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hootsuite/jobs/8463303",
+    "posted_at": "2026-12-08T21:21:29Z"
+  },
+  {
+    "id": "gh-quadbridge-4540280009",
+    "title": "Ingénieur de données",
+    "company": "Quadbridge",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Ingénieur de données position at Quadbridge in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quadbridge/jobs/4540280009",
+    "posted_at": "2026-12-08T18:18:51Z"
+  },
+  {
     "id": "gh-redwoodsoftware-4470812009",
     "title": "SaaS Engineer",
     "company": "Redwood Software",
@@ -832,37 +858,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/dept/jobs/6332902",
     "posted_at": "2026-11-25T11:48:51Z"
-  },
-  {
-    "id": "gh-kapitus-4519243009",
-    "title": "Tech Lead/Software Engineer III - PDC",
-    "company": "Kapitus",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "Attention: Kapitus is aware that individuals posing as recruiters may be communicating with job seekers about supposed positions with Kapitus. Kapitus has received reports that the content and method of communication can vary, but messages may contain requests for payment (e.g., fees for equipment…",
-    "requirements": [
-      "The ideal candidate would have deep expertise in PHP, CakePHP and legacy application architecture, and experience maintaining…",
-      "This individual must demonstrate strong technical ownership, architectural expertise, and independent problem solving skills, serving as…",
-      "AWS Expertise: Utilize your extensive experience with AWS services to architect, deploy, and maintain cloud-based solutions, leveraging…",
-      "What we’re looking for: Bachelor or Master’s degree in computer science.",
-      "Minimum of 6+ years of experience in software development as tech lead or senior/staff developer, with a focus on backend service…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/kapitus/jobs/4519243009",
-    "posted_at": "2026-11-25T00:22:07Z"
-  },
-  {
-    "id": "ashby-bankjoy-2b740644-9a56-4cd3-b6f0-7ef94f7846f4",
-    "title": "Technical Project Manager III",
-    "company": "Bankjoy",
-    "city": "Ontario, Canada",
-    "job_type": "Full-time",
-    "summary": "🌐 WHO WE ARE Bankjoy is a Y Combinator and Bessemer Venture Partner backed FinTech startup. We are changing the way community banks and credit unions do business, enabling them to become tech-driven and digital first.",
-    "requirements": [
-      "You'll dig into vendor API packages (Swagger specs, Postman collections, SSO and iFrame guides, certification checklists) before kickoff…",
-      "Bankjoy provides modern digital banking products including mobile banking, online banking, online account opening, loan origination, and…",
-      "Our mission is to revolutionize banking tech infrastructure by leading digital transformation at financial institutions — big and small."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bankjoy/2b740644-9a56-4cd3-b6f0-7ef94f7846f4",
-    "posted_at": "2026-11-24T21:11:42Z"
   }
 ]

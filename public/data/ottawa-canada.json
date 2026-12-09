@@ -1,5 +1,18 @@
 [
   {
+    "id": "gh-national-5316335007",
+    "title": "Senior Director, Earned Media and Strategic Communications",
+    "company": "NATIONAL",
+    "city": "Ottawa, Canada",
+    "job_type": "Other",
+    "summary": "Senior Director, Earned Media and Strategic Communications position at NATIONAL in Ottawa, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/national/jobs/5316335007",
+    "posted_at": "2026-12-08T17:19:08Z"
+  },
+  {
     "id": "ashby-solink-ce69e00b-9f44-4df2-8f69-6d2d53590553",
     "title": "Marketing Operations Manager",
     "company": "Solink",
@@ -124,6 +137,32 @@
     ],
     "apply_url": "https://jobs.lever.co/fullscript/d04a76a5-0217-418a-88db-362942f8ba32",
     "posted_at": "2026-12-04T20:25:30Z"
+  },
+  {
+    "id": "gh-tenstorrentuniversity-5256568007",
+    "title": "Hardware Intern - AI HW & SoC (Canada)",
+    "company": "Tenstorrent University Jobs",
+    "city": "Ottawa, Canada",
+    "job_type": "Internship",
+    "summary": "Hardware Intern - AI HW & SoC (Canada) position at Tenstorrent University Jobs in Ottawa, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007",
+    "posted_at": "2026-12-04T19:19:23Z"
+  },
+  {
+    "id": "gh-zafinlabsamericasinc-5264895007",
+    "title": "QA Engineer II",
+    "company": "Zafin",
+    "city": "Ottawa, Canada",
+    "job_type": "Other",
+    "summary": "QA Engineer II position at Zafin in Ottawa, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5264895007",
+    "posted_at": "2026-12-04T18:48:54Z"
   },
   {
     "id": "lever-magnetforensics-3fdd6971-3461-478c-ba35-b0a51f9a26ce",
@@ -349,6 +388,21 @@
     "posted_at": "2026-12-01T01:55:16Z"
   },
   {
+    "id": "lever-telesat-5b3995ed-0f75-44a4-8135-0816e60043ba",
+    "title": "Senior HPC Systems Administrator",
+    "company": "Telesat",
+    "city": "Ottawa, Canada",
+    "job_type": "Full-time",
+    "summary": "Reporting to the Manager, IT Systems, the incumbent provides the technical leadership and specialist expertise required for the operation and support of the Constellation Management System/System Model running within a high-performance compute environment (HPC). The candidate’s primary focus is to…",
+    "requirements": [
+      "Reporting to the Manager, IT Systems, the incumbent provides the technical leadership and specialist expertise required for the operation…",
+      "These activities include managing the hardware, software installations and configuration, optimization and management of the environment.",
+      "Other activities include operational, day-to-day requests including migration of nodes, system access requests, resolution of security…"
+    ],
+    "apply_url": "https://jobs.lever.co/telesat/5b3995ed-0f75-44a4-8135-0816e60043ba",
+    "posted_at": "2026-11-30T20:55:41Z"
+  },
+  {
     "id": "ashby-directive-89817dc7-68a0-49ba-837a-e65dd569c3cd",
     "title": "Content Strategist (Remote Canada)",
     "company": "Directive",
@@ -499,6 +553,23 @@
     "posted_at": "2026-11-27T19:44:34Z"
   },
   {
+    "id": "ashby-semperis-1b0b20d0-abbb-410a-91b0-923a06160a5c",
+    "title": "Senior DevOps Engineer",
+    "company": "Semperis",
+    "city": "Ottawa, Canada",
+    "job_type": "Full-time",
+    "summary": "At Semperis, our mission is to be a Force for Good. Starting with being a great place to work.",
+    "requirements": [
+      "That’s why we focus on creating an employee experience rooted in purpose, growth, and balance.",
+      "- Oversee code and documentation reviews, share knowledge, provide feedback, create efficiencies, and brainstorm ideas to ensure that team…",
+      "What you will bring: - 4+ years of hands on experience as a DevOps Engineer.",
+      "- 2+ years of strong hands-on experience working with Azure technologies such as ACR, AKS, Azure AD, lab creation, and VM orchestration, or…",
+      "- Experience with building CI/CD processes for complex solutions."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/semperis/1b0b20d0-abbb-410a-91b0-923a06160a5c",
+    "posted_at": "2026-11-27T17:27:38Z"
+  },
+  {
     "id": "lever-telesat-55270c80-f91d-4db5-a936-29b705c363eb",
     "title": "Manager, IT Systems",
     "company": "Telesat",
@@ -638,69 +709,5 @@
     ],
     "apply_url": "https://jobs.lever.co/telesat/e3e1ea4d-78cc-4e78-ad2d-e0205fcbddf6",
     "posted_at": "2026-11-25T05:26:58Z"
-  },
-  {
-    "id": "gh-zafinlabsamericasinc-5264895007",
-    "title": "QA Engineer II",
-    "company": "Zafin",
-    "city": "Ottawa, Canada",
-    "job_type": "Other",
-    "summary": "Zafin is an AI platform company helping regulated institutions modernize how critical work is designed, governed, and delivered. Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly regulated environments.",
-    "requirements": [
-      "Our technology enables organizations to move faster while maintaining the governance, accountability, and control required in highly…",
-      "This role requires strong functional testing skills, good backend and data validation experience, and the ability to work independently in…",
-      "Familiarity or hands-on experience with AI tools is a plus, as the product is evolving toward AI-enabled capabilities.",
-      "Prepare and manage test data required for test execution.",
-      "Support UAT and validation activities by providing test evidence, defect updates, and scenario clarification when required."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5264895007",
-    "posted_at": "2026-11-24T20:46:31Z"
-  },
-  {
-    "id": "gh-tenstorrentuniversity-5256568007",
-    "title": "Hardware Intern - AI HW & SoC (Canada)",
-    "company": "Tenstorrent University Jobs",
-    "city": "Ottawa, Canada",
-    "job_type": "Internship",
-    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
-    "requirements": [
-      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
-      "Self-starter who brings sound judgment and practical problem-solving to every project with a solid interest in AI and hardware, along with…",
-      "What We Need Familiarity with ASIC design concepts, ranging from performance simulations, RTL design / verification, and logic synthesis /…",
-      "FPGA design experience is nice to have.",
-      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007",
-    "posted_at": "2026-11-24T20:44:13Z"
-  },
-  {
-    "id": "lever-flynncompanies-9d723852-3c35-49f6-b5be-d9bf1d40b8f9",
-    "title": "Shop Fabricator",
-    "company": "Flynncompanies",
-    "city": "Ottawa, Canada",
-    "job_type": "Full-time",
-    "summary": "At Flynn, it's not just a job, it's a career Shop Fabricator Location: Ottawa, ON Employment Type: Full-Time Job Functions: Assembly, Fabrication We are looking for an experienced Shop Fabricator to work within Flynn Ottawa's production facility. A Day in the Life · Assembling aluminium windows.",
-    "requirements": [
-      "· Perform inspections on finished products to ensure products produced meet quality standards · Work with a team of individuals to build…",
-      "· Mechanically inclined and a problem solver · Experience with installing glass an asset · Ability to work quickly and efficiently · Team…",
-      "· Crating of fabricating materials."
-    ],
-    "apply_url": "https://jobs.lever.co/flynncompanies/9d723852-3c35-49f6-b5be-d9bf1d40b8f9",
-    "posted_at": "2026-11-24T20:27:06Z"
-  },
-  {
-    "id": "lever-knix-05249d86-08bc-4f2a-b872-dfea0b549265",
-    "title": "Store Manager - Westboro",
-    "company": "Knix",
-    "city": "Ottawa, Canada",
-    "job_type": "Full-time",
-    "summary": "Knix is an award-winning intimate apparel and activewear brand that is re-inventing intimates for real life. Through our innovative products and our engaged community, we are empowering people everywhere to be unapologetically free.",
-    "requirements": [
-      "We are revolutionizing the apparel industry with our best-in-class customer experience, innovative products and brands Knix, Kt by Knix…",
-      "You have a natural pulse on what our customers want and create a welcoming, confidence-building experience from the fitting room to the…",
-      "At your core, you’re a resilient, motivated leader who inspires teams, builds community, and delivers meaningful results through a…"
-    ],
-    "apply_url": "https://jobs.lever.co/knix/05249d86-08bc-4f2a-b872-dfea0b549265",
-    "posted_at": "2026-11-24T15:39:52Z"
   }
 ]
