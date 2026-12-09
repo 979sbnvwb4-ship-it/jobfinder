@@ -1,5 +1,39 @@
 [
   {
+    "id": "gh-appnovation-8959294002",
+    "title": "Senior QA Engineer (SDET)",
+    "company": "Appnovation Technologies",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About us Appnovation is the AI Product Company. Headquartered in Vancouver, Canada, with teams around the world, Appnovation builds AI products, delivers enterprise AI and digital solutions, and co-invests with clients to bring new AI products to market.",
+    "requirements": [
+      "This is a role for a Senior QA Engineer (SDET) that has strong technical fundamentals, with strong experience and understanding of backend…",
+      "Appnovation is an “AI first” organization and therefore you will be expected to demonstrate prior experience embedding AI into your testing…",
+      "Conducting browser-based and responsive testing across supported devices and breakpoints (phase 2) Reporting defects with clear…",
+      "Experience of testing at least one major microservice based project, working in a pub / sub, event driven, architecture on a major platform…",
+      "At least 5 years of experience testing web applications, with a strong technical understanding of web architectures, understanding both…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/appnovation/jobs/8959294002",
+    "posted_at": "2026-12-09T13:14:48Z"
+  },
+  {
+    "id": "gh-asana-8275149",
+    "title": "Senior Data Scientist",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Senior Data Scientist [Data] • [Vancouver, BC] We're looking for a Senior Data Scientist to help define Asana's growth strategy as users increasingly discover and adopt software through LLM interfaces like ChatGPT, Claude, and Gemini. With millions of knowledge workers now starting their workday in…",
+    "requirements": [
+      "With millions of knowledge workers now starting their workday in conversational AI tools, we're at an inflection point in how productivity…",
+      "About you 4-6 years of data science experience, with majority in growth-focused roles at B2B SaaS companies 0→1 builder mentality.",
+      "You've demonstrated the ability to thrive independently in ambiguous environments where you're inventing new playbooks rather than…",
+      "Experience with AI/ML products, LLM APIs, or third-party platform integrations.",
+      "Strong analytical foundation with deep fluency in experimentation, A/B testing, pipeline management Strategic business acumen to balance…"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8275149?gh_jid=8275149",
+    "posted_at": "2026-12-09T03:16:33Z"
+  },
+  {
     "id": "ashby-remarcable-inc-c1429908-55c0-4e0b-849c-00424ed89aa3",
     "title": "Associate Analytics Engineer",
     "company": "Remarcable Inc",
@@ -185,6 +219,21 @@
     "posted_at": "2026-12-08T17:53:49Z"
   },
   {
+    "id": "gh-tigera-4748320005",
+    "title": "Senior Software Engineer - Networking",
+    "company": "Tigera",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Tigera secures AI agents on any Kubernetes platform, from the kernel with eBPF. With Tigera Lynx, enterprises run AI agents in production and stay in control: Lynx discovers every agent, governs every call, contains any agent that steps out of line, and keeps a record of what each one did.",
+    "requirements": [
+      "You Will Be an active member of an engineering team working on Calico Enterprise and Calico OSS releases Design and build Kubernetes…",
+      "Tigera created Project Calico, which secures more than 8 million Kubernetes nodes every day, and the commercial Calico platform is trusted…",
+      "If you are looking to help make a substantial impact, and our values and products align with your vision of your career growth, we want to…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/tigera/jobs/4748320005?gh_jid=4748320005",
+    "posted_at": "2026-12-08T17:29:09Z"
+  },
+  {
     "id": "gh-epicgames-6013462004",
     "title": "Director, Product Management (Discovery, Search, Personalization)",
     "company": "Epic Games",
@@ -250,6 +299,38 @@
     ],
     "apply_url": "https://www.kaseya.com/careers/jobs/id/6238459004/?gh_jid=6238459004",
     "posted_at": "2026-12-08T16:14:11Z"
+  },
+  {
+    "id": "gh-tigera-4739135005",
+    "title": "Senior Field and Event Manager",
+    "company": "Tigera",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Tigera secures AI agents on any Kubernetes platform, from the kernel with eBPF. With Tigera Lynx, enterprises run AI agents in production and stay in control: Lynx discovers every agent, governs every call, contains any agent that steps out of line, and keeps a record of what each one did.",
+    "requirements": [
+      "You have: 2+ years of experience in B2B field marketing, events, demand generation, or a related role, with hands-on ownership of programs…",
+      "Experience marketing technical products to enterprise buyers; cybersecurity, cloud, Kubernetes, or infrastructure experience is a plus.",
+      "Strong project management, communication, budgeting, and cross-functional skills."
+    ],
+    "apply_url": "https://boards.greenhouse.io/tigera/jobs/4739135005?gh_jid=4739135005",
+    "posted_at": "2026-12-08T16:00:51Z"
+  },
+  {
+    "id": "gh-tigera-4738245005",
+    "title": "SDR Manager",
+    "company": "Tigera",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Tigera secures AI agents on any Kubernetes platform, from the kernel with eBPF. With Tigera Lynx, enterprises run AI agents in production and stay in control: Lynx discovers every agent, governs every call, contains any agent that steps out of line, and keeps a record of what each one did.",
+    "requirements": [
+      "You have 2+ Yrs experience coaching or managing SDRs in B2B technology sales, or a strong track record as an SDR team lead ready to take…",
+      "Demonstrated ability to generate qualified meetings and pipeline through thoughtful outbound prospecting.",
+      "Hands-on experience with Outreach or a comparable sales engagement platform, plus disciplined CRM use.",
+      "Excellent spoken and written English, including the ability to coach clear, credible outreach to enterprise buyers.",
+      "Strong analytical, organizational, and communication skills; you can diagnose a conversion problem and coach a practical fix."
+    ],
+    "apply_url": "https://boards.greenhouse.io/tigera/jobs/4738245005?gh_jid=4738245005",
+    "posted_at": "2026-12-08T16:00:16Z"
   },
   {
     "id": "ashby-directive-0a6dc8dd-f81c-4045-940a-36b5e63b947c",
@@ -3039,88 +3120,5 @@
     ],
     "apply_url": "https://www.brex.com/careers/8854221002?gh_jid=8854221002",
     "posted_at": "2026-12-01T16:18:03Z"
-  },
-  {
-    "id": "gh-brex-8922246002",
-    "title": "Staff Software Engineer - Identity & Access Management",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "What you’ll do The Identity and Access Management team builds and maintains secure, user-friendly authentication and authorization systems t",
-      "As a Staff Engineer on IAM, you will lead projects and initiatives to improve the security, reliability, and developer experience of our aut",
-      "Requirements You have strong software engineering fundamentals and experience building reliable production backend systems",
-      "You have experience leading complex projects and mentoring other engineers",
-      "You have strong product and engineering judgment and can balance security, usability, and developer experience"
-    ],
-    "apply_url": "https://www.brex.com/careers/8922246002?gh_jid=8922246002",
-    "posted_at": "2026-12-01T16:18:03Z"
-  },
-  {
-    "id": "gh-brex-8818977002",
-    "title": "Senior Technical Sourcer",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "We move quickly, think strategically, and take pride in creating a thoughtful, welcoming candidate experience from the very first contact",
-      "Build and nurture long-term talent pipelines for critical and hard-to-fill roles, including future-facing skill sets",
-      "Contribute to process improvements, sourcing best practices, and knowledge sharing within the recruiting team",
-      "Requirements 3+ years of experience sourcing for technical roles (e.g., software engineering, infrastructure, data, product, AI) in a fast-p",
-      "Strong understanding of technical skill sets, engineering org structures, and emerging technology trends"
-    ],
-    "apply_url": "https://www.brex.com/careers/8818977002?gh_jid=8818977002",
-    "posted_at": "2026-12-01T16:18:02Z"
-  },
-  {
-    "id": "gh-brex-8858673002",
-    "title": "Senior Technical Sourcer II",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "We move quickly, think strategically, and take pride in creating a thoughtful, welcoming candidate experience from the very first contact",
-      "Experience partnering directly with Director- and VP-level stakeholders, including influencing what they search for rather than only executi",
-      "Deep technical market knowledge across engineering, data, product and AI, including where the talent actually sits",
-      "Bonus points Experience building a sourcing function, playbook, or onboarding path from scratch",
-      "Experience owning a team’s sourcing metrics and reporting them to leadership"
-    ],
-    "apply_url": "https://www.brex.com/careers/8858673002?gh_jid=8858673002",
-    "posted_at": "2026-12-01T16:18:02Z"
-  },
-  {
-    "id": "gh-brex-8815512002",
-    "title": "Software Engineer II, Backend",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "You'll have the opportunity to learn and push the frontier of providing the best financial software experience to help companies grow",
-      "Own problems end-to-end, from user experience and data models to scalability, operability, and ongoing metrics",
-      "Tune and polish features to a high degree of excellence",
-      "Requirements: 4+ years of professional experience designing, developing, and deploying full-stack applications",
-      "Experience architecting, developing, and testing client-side code end-to-end"
-    ],
-    "apply_url": "https://www.brex.com/careers/8815512002?gh_jid=8815512002",
-    "posted_at": "2026-12-01T16:18:02Z"
-  },
-  {
-    "id": "gh-brex-8814626002",
-    "title": "Outbound Sales Development Representative",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Responsibilities Identify growing companies that would gain value from Brex Prospect companies that are growing and spending; educate them o",
-      "The ability to proactively engage new clients through email and phone A high sense of urgency coupled with an ability to adapt and pivot in",
-      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pa"
-    ],
-    "apply_url": "https://www.brex.com/careers/8814626002?gh_jid=8814626002",
-    "posted_at": "2026-12-01T16:18:01Z"
   }
 ]
