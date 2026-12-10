@@ -1,5 +1,954 @@
 [
   {
+    "id": "gh-nice-4983863101",
+    "title": "Lead Cloud Operations Engineer",
+    "company": "NICE",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "At NiCE, we don’t limit our challenges. We challenge our limits.",
+    "requirements": [
+      "4–5 years in a cloud operation, infrastructure engineering, or SRE role with a strong hands-on technical focus You will have an advantage…",
+      "Experience with AWS EKS and ECS container platforms.",
+      "Experience administering relational database environments.",
+      "Experience with infrastructure automation and configuration management tools such as Chef, Ansible, or Puppet.",
+      "Experience supporting SAN and NAS storage technologies."
+    ],
+    "apply_url": "https://boards.eu.greenhouse.io/nice/jobs/4983863101?gh_jid=4983863101",
+    "posted_at": "2026-12-10T13:34:57Z"
+  },
+  {
+    "id": "gh-realchemistry-5478069008",
+    "title": "Senior Medical Writer",
+    "company": "Real Chemistry",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
+    "requirements": [
+      "Experience #LifeatRealChem.",
+      "Applicants must already have the legal right to work in the UK.",
+      "Key Responsibilities Scientific knowledge: Confidently steps into new therapeutic areas Starting to lead discussions with clients and…",
+      "A high level of academic achievement is expected You should bring previous experience of medical writing at an MW level or above A passion…",
+      "Previous experience mentoring MWs and interacting regularly with clients is essential What Real Chemistry offers Real Chemistry offers a…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5478069008",
+    "posted_at": "2026-12-10T13:21:24Z"
+  },
+  {
+    "id": "ashby-signal-ai-dc003a92-e88f-48cf-be21-71a73d5f3402",
+    "title": "Enterprise Account Executive",
+    "company": "Signal Ai",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "At Signal AI, we use cutting-edge AI technology to offer clarity on decisions that shape businesses and society. We value restless curiosity, creative thinking, and diverse perspectives as we strive to become AI-native.",
+    "requirements": [
+      "- Collaborate with colleagues across the business, sharing knowledge and contributing to the success and development of our global sales…",
+      "REQUIRED KNOWLEDGE, SKILLS AND EXPERIENCE – WHO ARE WE LOOKING FOR?",
+      "- Experience generating your own pipeline and winning new enterprise cus"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/signal-ai/dc003a92-e88f-48cf-be21-71a73d5f3402",
+    "posted_at": "2026-12-10T13:13:43Z"
+  },
+  {
+    "id": "gh-mavensecuritiesholdingltd-8441872",
+    "title": "Campus Recruitment Lead, London",
+    "company": "Maven",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "As an Emerging Talent Lead, you'll play a key role in developing and delivering Maven's early careers strategy within the UK. You will take ownership of our London Emerging Talent strategy at a crucial time.",
+    "requirements": [
+      "What you’re going to do Partner closely with hiring managers and the Head of Emerging Talent to define Maven’s early careers talent…",
+      "Maven’s core business areas are growing, and Emerging Talent sits at the heart of that expansion - developing Maven’s external brand on…",
+      "Alongside the Emerging Talent team, the Head of Technology Graduates and Training, and Head of Trader Performance and Development, you will…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8441872",
+    "posted_at": "2026-12-10T13:07:50Z"
+  },
+  {
+    "id": "gh-flohealth-8012870003",
+    "title": "Security Architect",
+    "company": "Flo Health",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "A decade of building – and we’re still accelerating. Flo is the world’s #1 health & fitness app worldwide on a mission to build a better future for female health.",
+    "requirements": [
+      "With 7M paid subscribers and the highest-rated experience in the App Store’s health category, we’ve spent 10 years earning trust at scale.",
+      "Build tools and skills that let engineers run threat models themselves, and carry out internal security assessments.",
+      "What you’ll bring 7+ years in security engineering, application/product security or security architecture, including hands-on work securing…",
+      "Python, Go, Scala) and experience building security tooling or automation Practical understanding of the risks in AI-assisted and agentic…",
+      "OWASP Top 10 for LLMs) Experience with security risk analysis and risk management methods The ability to explain trade-offs clearly to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flohealth/jobs/8012870003",
+    "posted_at": "2026-12-10T13:07:35Z"
+  },
+  {
+    "id": "gh-monzo-8355095",
+    "title": "Change Lead",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking.",
+    "requirements": [
+      "After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK.",
+      "As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit…",
+      "Our UK customers can also save , invest and combine their pensions with us."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8355095",
+    "posted_at": "2026-12-10T12:52:56Z"
+  },
+  {
+    "id": "ashby-lemfi-743dd60f-6180-4b48-9835-6015c0ec3d6f",
+    "title": "Accounts Payable Associate",
+    "company": "Lemfi",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "Ambition has no passport. That belief is why LemFi https://lemfi.com/en-gb/careers exists.",
+    "requirements": [
+      "WHAT YOU'LL BUILD AND OWN - Process and control vendor invoices across multiple entities and currencies in Tipalti and NetSuite…",
+      "We're the financial engine for people the world wasn't built to serve, the millions who move countries to build something better and find…",
+      "We started with remittances: the money people send home to the people they love."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lemfi/743dd60f-6180-4b48-9835-6015c0ec3d6f",
+    "posted_at": "2026-12-10T12:46:51Z"
+  },
+  {
+    "id": "ashby-beam-up-5ba5dbcd-8b7f-407b-ac2a-e37120220ef5",
+    "title": "Senior People Partner",
+    "company": "Beam Up",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "At Beam, we’re building AI that serves society. We're a global team of ambitious, hardworking problem solvers, applying fast-moving startup energy to work that makes the world a better place.",
+    "requirements": [
+      "You'll take ownership of employee relations across Beam, bringing sound judgement, strong employment law knowledge and a practical approach…",
+      "- Take ownership of cases from initial assessment through to resolution, working with external legal advisers where specialist advice is…",
+      "If you want to apply your talent to the biggest problems society faces, Beam is the place for you."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/beam-up/5ba5dbcd-8b7f-407b-ac2a-e37120220ef5",
+    "posted_at": "2026-12-10T12:40:24Z"
+  },
+  {
+    "id": "gh-alphasights-7092776",
+    "title": "Graduate Compliance Associate",
+    "company": "AlphaSights",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Start date: April 2027 About this role AlphaSights is composed of ambitious professionals committed to accelerating progress for our clients and helping them make more informed decisions. As a Graduate Compliance Associate, you will be joining a high-performing global team (you can learn more about…",
+    "requirements": [
+      "You’ll be working on several short term and long term requests at once, you’ll quickly develop effective communication, prioritization, and…",
+      "Here are some qualities that many of our successful applicants possess: The drive and resilience to deliver excellent service amidst tight…",
+      "Years 3+: As a Senior Compliance Associate you’ll lead and develop teammates and own key compliance initiatives."
+    ],
+    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7092776",
+    "posted_at": "2026-12-10T12:25:25Z"
+  },
+  {
+    "id": "ashby-kernel-48d397f4-788e-491b-a4ee-7def5ffcfce8",
+    "title": "Business Development Representative",
+    "company": "Kernel",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT KERNEL Agents are starting to sell, buy and operate on behalf of companies. But before an agent can close a deal, qualify an account, route a lead or assess risk, it has to answer a basic question: which company is this?",
+    "requirements": [
+      "Humans have worked around that mess for years.",
+      "Today, that answer is messy, and no one answers it reliably.",
+      "Business identity lives across CRMs, ERPs and third-party datasets full of duplicates, missing parent companies, stale addresses and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/kernel/48d397f4-788e-491b-a4ee-7def5ffcfce8",
+    "posted_at": "2026-12-10T12:06:28Z"
+  },
+  {
+    "id": "lever-laminarprojects-cffccfc1-370c-4ce1-aedf-ec292f0f84e6",
+    "title": "Innovative Project Planner - Nuclear & Energy - UK (Hybrid)",
+    "company": "Laminarprojects",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "Are you a bit tired of the standard, old-fashioned way of doing things in the construction industry? Do you get deep satisfaction from making things run more efficiently using a good dose of common sense and maybe a bit of technology?",
+    "requirements": [
+      "It’s a transformative educational experience.",
+      "Have you always cared about the importance of proper planning and the connection between the schedule and the real, day-to-day delivery of…",
+      "Have you ever wanted to work a bit more flexibly but still be hands-on in construction and improving the industry?"
+    ],
+    "apply_url": "https://jobs.lever.co/laminarprojects/cffccfc1-370c-4ce1-aedf-ec292f0f84e6",
+    "posted_at": "2026-12-10T11:58:40Z"
+  },
+  {
+    "id": "gh-monzo-8472795",
+    "title": "Senior Credit Analyst, Credit Decisioning Platform",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking.",
+    "requirements": [
+      "After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK.",
+      "You have experience in unsecured lending.",
+      "You understand lending economics, with experience in NPV modelling and the infrastructure and frameworks that enable effective credit…",
+      "You have strong analytical and data capabilities backed up by technical coding skills (SQL is a must-have; Python and Looker experience is…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8472795",
+    "posted_at": "2026-12-10T11:47:47Z"
+  },
+  {
+    "id": "gh-readdle70-5072279101",
+    "title": "Head of Product – Fluix",
+    "company": "Readdle",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Readdle is a pioneering force in the personal productivity space on Apple devices, having shaped the landscape since 2007. Our mission is to empower individuals and teams with innovative technology, enhancing their efficiency and creativity.",
+    "requirements": [
+      "Own the roadmap: set priorities, cut what doesn't work and change direction when the evidence says so Partner with Senior Leaders of…",
+      "You can hold a real technical conversation with engineers about LLMs, agents and MCP Strong product analytics skills (Amplitude, Mixpanel…",
+      "Open to regular travel Will be a plus Selling to mid-market companies PLG experience in a B2B context Building products for offline or…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/readdle70/jobs/5072279101",
+    "posted_at": "2026-12-10T11:34:20Z"
+  },
+  {
+    "id": "gh-madano-5315891007",
+    "title": "Scientific Director - Healthcare",
+    "company": "Madano",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Location: Hybrid, minimum three days a week in the London office Salary band: £72,000 - £80,000 dependant on skills and experience About Madano Madano is a top 10 UK healthcare communications consultancy, helping healthcare organisations turn complex science, products and innovations into…",
+    "requirements": [
+      "Location: Hybrid, minimum three days a week in the London office Salary band: £72,000 - £80,000 dependant on skills and experience About…",
+      "Team leadership and development Lead writer coaching, skills development and knowledge sharing, providing scientific direction and…",
+      "Experience Essential: Substantial experience in a healthcare or medical communications agency, including scientific strategy, medical…",
+      "Submissions may be reviewed using AI detection tools to ensure we can fairly assess each candidate’s own skills and experience.",
+      "Our Benefits As well as the basic salary, great social events and a culture of continual learning, our competitive benefits package…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/madano/jobs/5315891007",
+    "posted_at": "2026-12-10T11:15:51Z"
+  },
+  {
+    "id": "ashby-talos-trading-827ce474-38b6-4640-b3cc-58528e54aac6",
+    "title": "Senior Associate, Recruiting",
+    "company": "Talos Trading",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "TALOS: INSTITUTIONAL FABRIC FOR DIGITAL ASSET MARKETS Founded in 2018, Talos provides institutional-grade trading technology for the global digital asset market, powering many of the major players in the crypto ecosystem. Our mission is clear: to advance the mass adoption of digital assets by…",
+    "requirements": [
+      "We are committed to building the most innovative and trusted platform in the world, supporting the entire trading lifecycle.",
+      "At Talos, you’ll find an environment that champions kindness and respect, values diverse perspectives, and upholds inclusivity at every…",
+      "We believe every member of our team brings invaluable insights and abilities that drive Talos forward."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Talos-Trading/827ce474-38b6-4640-b3cc-58528e54aac6",
+    "posted_at": "2026-12-10T11:09:47Z"
+  },
+  {
+    "id": "gh-liquidpersonnel-8231459003",
+    "title": "Social Worker - Referral and Assessment",
+    "company": "Liquid Personnel",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Looking for your next Social Work opportunity in Havering, London? Join our client’s Referral and Assessment Team, where you will complete thorough assessments, respond to safeguarding concerns, and help ensure children and families receive the right support at the right time.",
+    "requirements": [
+      "Qualifications & Experience: To be successful in this role you must have, Social Work England registration Eligible to work in the UK Hold…",
+      "Free DBS and compliance service Twice weekly payroll and ‘Faster Pay’ service, getting you paid more quickly Access to exclusive roles that…",
+      "What will your responsibilities be?"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/liquidpersonnel/jobs/8231459003",
+    "posted_at": "2026-12-10T11:06:08Z"
+  },
+  {
+    "id": "gh-sonyinteractiveentertainmentglobal-6281685004",
+    "title": "Research Engineer (Rendering/Graphics)",
+    "company": "PlayStation Global",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work.",
+    "requirements": [
+      "A wide-range of experience and willingness to try new things is vital for working as part of a team with a dynamic focus, open to exploring…",
+      "We expect you to have an understanding of low-level rendering techniques and technologies, and the ability to conduct experiments and build…",
+      "What we are looking for: This is a mid-level role, but we are open to consider less experienced candidates that can demonstrate the below…",
+      "You’ll need to be passionate about video games and software design, and you’ll need to have some (not all) of the following…",
+      "Strong technical experience with low-level graphics APIs and modern GPU architectures."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281685004",
+    "posted_at": "2026-12-10T11:04:47Z"
+  },
+  {
+    "id": "gh-riskledger-5008573101",
+    "title": "Customer Success Manager",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You’ll have: 3+ years of Customer Success experience, ideally in B2B SaaS or Cyber Security, working with mid‑market or enterprise accounts.",
+      "Experience managing customers operating in similarly complex, regulated environments.",
+      "A strong understanding of complex organisational structures and experience navigating multiple senior stakeholders with differing…",
+      "Excellent communication skills and a natural ability to build trust, ask the right questions and uncover where you can drive impact."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5008573101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4948864101",
+    "title": "Engineering Manager, Platform (Enablement)",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "What you’ll bring Essential Hands-on experience in platform engineering, DevOps or SRE, including running production systems at scale.",
+      "Strong production experience with AWS and Kubernetes/Docker.",
+      "Infrastructure-as-code experience (for example Terraform or CloudFormation) and modern CI/CD practice.",
+      "Experience owning reliability: incident management, SLOs, observability, performance and capacity planning.",
+      "Desirable Experience treating a platform as an internal product, with measurable developer-experience outcomes."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4948864101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5029732101",
+    "title": "GRC Lead",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "Our own assurance is part of the product promise: we are ISO 27001 certified, hold Cyber Essentials Plus and have achieved SOC 2 Type 1.",
+      "This role As GRC Lead you'll own Risk Ledger's governance, risk and compliance work day to day: our certifications, our enterprise risk…",
+      "In this role you will, Run our certifications.",
+      "You'll have At least 3 years' hands-on GRC experience.",
+      "Hands-on experience maintaining an ISO 27001 certification and working on SOC 2 audits from the organisation's side."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5029732101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5030592101",
+    "title": "Head of RevOps (Perm or Contract)",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Contract",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "Over the past two years we've built a strong foundation in Salesforce.",
+      "You'll have: Significant experience leading RevOps, or a mix of Sales Ops, CS Ops, and Marketing Ops, in B2B SaaS.",
+      "Experience at a start-up/scale-up that grew quickly into a much larger company, ideally through a major funding stage or IPO.",
+      "Experience running a team and function, managing RevOps people with differing skills and experience.",
+      "Experience running forecasting, territory planning, QBRs and commission planning in a growing GTM organisation."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5030592101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4929654101",
+    "title": "Platform Engineer",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "This role: This role combines aspects of Platform Engineering, Site Reliability Engineering, Developer Experience, and DevSecOps.",
+      "You'll join a team that treats our platform as a product, putting the developer experience at the heart of everything you do.",
+      "Improve developer experience with self-service tooling and standardisation.",
+      "Share knowledge and grow.",
+      "You'll share what you know with colleagues, support more junior engineers, and actively grow your own technical and architectural skills…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4929654101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5036830101",
+    "title": "Product Marketing Lead",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You'll have: 6+ years in B2B SaaS product marketing, ideally including time at a cyber security company through a high-growth phase.",
+      "Experience setting up product marketing foundations, and then delivering against them hands-on.",
+      "Strong positioning and copywriting skills.",
+      "Experience running customer interviews and competitive analysis, and turning what you learn into action.",
+      "Practical experience using AI and automation tools to make product and market information self-serve."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5036830101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5057342101",
+    "title": "Senior Demand Campaign Manager",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You'll have: 5+ years in B2B demand generation, ABM or campaign marketing.",
+      "Experience planning integrated campaigns that combine your own channels with events, digital and content run by others.",
+      "Strong messaging and copywriting skills.",
+      "Desirable: marketing into Government, Financial Services or Critical National Infrastructure; cyber security or risk experience; using…",
+      "We are striving to create a workplace where people's skills, personality and experience are recognised, promoted and valued, no matter…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5057342101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5027210101",
+    "title": "Senior IT Engineer",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "We’re ISO 27001 certified, SOC 2 compliant and working towards ISO 42001, and the way we run IT is evidence in those audits.",
+      "You’ll have; 4+ years in IT operations or systems administration, including at least 2 in an engineering-led role at a SaaS or similar…",
+      "Strong experience managing a macOS fleet with an MDM platform: profiles, policies, scripting and zero-touch enrolment.",
+      "Experience implementing SSO (SAML/OIDC) and SCIM provisioning across a SaaS estate.",
+      "Hands-on experience rolling out and administering AI tools in a business, and using AI or workflow automation to make IT operations faster."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5027210101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4790694101",
+    "title": "Senior Product Engineer",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "This role Our Product Engineers play a crucial role in our user and product experience.",
+      "Whilst you may have a natural inclination towards the backend or frontend, we expect you to have a good breadth of knowledge across the…",
+      "You’ll set a high standard in your squad through the quality of your work and your ability to coach and support those around you.",
+      "You’ll be collaborating on a daily basis with designers, product managers, other engineers and the wider business to create a great product…",
+      "You will mentor and coach junior and mid-level colleagues, helping them level up their hands-on technical skills, system design thinking…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4790694101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4941797101",
+    "title": "Senior Security Operations Engineer",
+    "company": "Risk Ledger",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You’ll have: 5+ years' experience in Security Operations, Security Engineering or Incident Response, ideally within a customer-focused SaaS…",
+      "Strong hands-on experience securing cloud environments (AWS and/or GCP).",
+      "Deep experience with security monitoring, SIEM platforms, EDR, detection engineering, alert triage and incident response.",
+      "Experience building or improving operational security capabilities rather than simply operating existing tooling.",
+      "Experience with security tooling including SIEM, EDR, DLP, MDM and cloud security platforms."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4941797101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "ashby-fundingcircle-377d0b65-ad15-499a-b61c-2ae743d2eb47",
+    "title": "Account Manager (Outbound)",
+    "company": "Fundingcircle",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "WE’RE ON A MISSION TO BACK THE UK’S SMALL BUSINESSES LIKE NO ONE ELSE 🚀 Small businesses are the backbone of the economy, and we’re here to help them win. We’ve built a platform that uses clever data to get them the funding they need in minutes, not weeks.",
+    "requirements": [
+      "- Engage, nurture, and close a high-volume high-quality pipeline of SME prospects, utilising data-driven lists provided directly to you…",
+      "At Funding Circle, we have the restless energy of a fintech start-up with the stability of a public company.",
+      "It’s a unique mix that gives Circlers the autonomy to take ownership and the scale to make an impact that truly counts."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fundingcircle/377d0b65-ad15-499a-b61c-2ae743d2eb47",
+    "posted_at": "2026-12-10T10:46:01Z"
+  },
+  {
+    "id": "gh-drweng-8472762",
+    "title": "Business Development Lead - Canton",
+    "company": "DRW",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world. We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading…",
+    "requirements": [
+      "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to…",
+      "We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own…",
+      "What we are looking for 7+ years in business development or product roles in digital-asset infrastructure or tradfi trading desks.",
+      "Experience structuring complex commercial partnerships, including multi-party arrangements where economics are shared through revenue…",
+      "Working knowledge of tokenisation and blockchain market structure, ideally including Canton/Daml."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/drweng/jobs/8472762",
+    "posted_at": "2026-12-10T10:40:15Z"
+  },
+  {
+    "id": "ashby-fundingcircle-96401392-1a81-49bf-8f6a-4374a769b2b9",
+    "title": "Account Manager (Inbound)",
+    "company": "Fundingcircle",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "WE’RE ON A MISSION TO BACK THE UK’S SMALL BUSINESSES LIKE NO ONE ELSE 🚀 Small businesses are the backbone of the economy, and we’re here to help them win. We’ve built a platform that uses clever data to get them the funding they need in minutes, not weeks.",
+    "requirements": [
+      "- Establishing instant rapport with your customers via telephone & email to cultivate successful relationships - Knowledge and…",
+      "WHAT WE’RE LOOKING FOR 🌱 - Relevant experience in a high volume sales environment focused on closing deals - A background in a Commercial…",
+      "At Funding Circle, we have the restless energy of a fintech start-up with the stability of a public company."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fundingcircle/96401392-1a81-49bf-8f6a-4374a769b2b9",
+    "posted_at": "2026-12-10T10:38:38Z"
+  },
+  {
+    "id": "gh-wpp-8867841002",
+    "title": "Global PMO Manager, Data",
+    "company": "WPP",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "WPP is the trusted growth partner for the world’s leading brands. We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and…",
+    "requirements": [
+      "What you'll need: Project, programme or portfolio management qualification desirable, such as PRINCE2, MSP, APM, PMI or equivalent…",
+      "Experience using PMO, planning and reporting tools such as Wrike, PowerPoint, Excel, Power BI, SharePoint or equivalent platforms.",
+      "Strong PMO experience supporting large-scale, complex technology or data transformation programmes in a global or multi-entity organisation.",
+      "Ability to build and maintain integrated plans, RAID logs, dependency trackers, action logs and governance materials with strong attention…",
+      "Confident producing high-quality executive reporting, with the ability to translate detailed delivery updates into clear messages…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wpp/jobs/8867841002",
+    "posted_at": "2026-12-10T10:36:53Z"
+  },
+  {
+    "id": "gh-sonyinteractiveentertainmentglobal-6222405004",
+    "title": "Lead Data Engineer",
+    "company": "PlayStation Global",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work.",
+    "requirements": [
+      "Be a technical expert and share than knowledge with your colleagues.",
+      "What we’re looking for: You have experience building and owning Data Pipelines for high-throughput streaming and batch data.",
+      "Experience with cloud data services.",
+      "Experience with near real-time data processing, querying and visualisation.",
+      "Experience with Omni Analytics, or a similar BI tool (Looker, Tableau etc)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6222405004",
+    "posted_at": "2026-12-10T10:32:04Z"
+  },
+  {
+    "id": "gh-sonyinteractiveentertainmentglobal-6251398004",
+    "title": "Lead Software Engineer - Data",
+    "company": "PlayStation Global",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work.",
+    "requirements": [
+      "Role Overview: As a Lead Software Engineer with experience in data pipelines, you’ll work in our cross-disciplinary Data Platform team to…",
+      "What you’ll be doing: Own integrations with our data platform, including BI tooling, APIs, internal websites and other tooling Drive…",
+      "Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6251398004",
+    "posted_at": "2026-12-10T10:32:04Z"
+  },
+  {
+    "id": "gh-mintel-8364874",
+    "title": "Senior Analyst - Mintel Food & Drink - Fluent French",
+    "company": "Mintel",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "We are looking for a senior analyst specialising in the French market to join the food and drink insights team based in London. Using our existing French consumer research and market and innovation coverage, combined with local desk research and knowledge, this role will create insightful food and…",
+    "requirements": [
+      "Using our existing French consumer research and market and innovation coverage, combined with local desk research and knowledge, this role…",
+      "Delivering insight to and engaging with French food and drink clients [~35% of your time] Present the above content to clients as and when…",
+      "Respond to French client briefs, developing and delivering insights tailored to client needs, and pulling in global category expertise as…",
+      "Identify and present at external events in the market as required, to increase visibility.",
+      "What we are looking for: Must have fluent verbal and written communication in both French and English Strong knowledge and experience of…"
+    ],
+    "apply_url": "https://www.mintel.com/job/8364874?gh_jid=8364874",
+    "posted_at": "2026-12-10T10:17:03Z"
+  },
+  {
+    "id": "ashby-swap-11b97dea-a2f6-4976-8a32-acaa32ea8636",
+    "title": "Sales Manager, UK AE Team (LSMB)",
+    "company": "Swap",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "About Swap Swap is the infrastructure behind modern agentic commerce. The only AI-native platform connecting backend operations with a forward-thinking storefront experience.",
+    "requirements": [
+      "The only AI-native platform connecting backend operations with a forward-thinking storefront experience.",
+      "Our products span cross-border, tax, returns, demand planning, and our next-generation agentic storefront, giving merchants full…",
+      "Built for brands that want to sell anything - anywhere, Swap centralises global operations, powers intelligent workflows, and unlocks…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/swap/11b97dea-a2f6-4976-8a32-acaa32ea8636",
+    "posted_at": "2026-12-10T09:55:53Z"
+  },
+  {
+    "id": "ashby-upvest-883247a0-f205-42cb-ae67-39fe61269df9",
+    "title": "Chief of Staff - UK (f/m/d)",
+    "company": "Upvest",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "At Upvest, we are on a mission to make investing as easy as spending money. Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning.",
+    "requirements": [
+      "Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment…",
+      "Upvest’s Investment API is easy to integrate so that fintechs and financial institutions can save resources and fully focus on their core…",
+      "Upvest is one of the few fintechs in Europe that can provide its B2B clients with the full range of investment opportunities in the areas…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/upvest/883247a0-f205-42cb-ae67-39fe61269df9",
+    "posted_at": "2026-12-10T09:52:26Z"
+  },
+  {
+    "id": "gh-capitalontap-8867706002",
+    "title": "Business Development Manager",
+    "company": "Capital on Tap",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "We’re Capital on Tap 👋 💳 Capital on Tap started because small businesses were underserved. Big banks were slow, their products weren't fit for purpose, and small business owners often couldn't access what they needed.",
+    "requirements": [
+      "We’re Looking For 🔎 Proven 360‑sales experience across prospecting and early account management.",
+      "Strong outbound B2B prospecting and lead‑gen skills.",
+      "Experience with high-volume cold-calling and outreach.",
+      "Ability to set and manage your own daily activity goals.",
+      "Even if you don’t have all of the necessary skills, we still encourage you to apply."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8867706002",
+    "posted_at": "2026-12-10T09:51:46Z"
+  },
+  {
+    "id": "ashby-fundingcircle-b8a2e3dc-3ba4-41c9-88b1-9cbd350c0465",
+    "title": "Enterprise Risk Manager",
+    "company": "Fundingcircle",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "WE’RE ON A MISSION TO BACK THE UK’S SMALL BUSINESSES LIKE NO ONE ELSE 🚀 Small businesses are the backbone of the economy, and we’re here to help them win. We’ve built a platform that uses clever data to get them the funding they need in minutes, not weeks.",
+    "requirements": [
+      "At Funding Circle, we have the restless energy of a fintech start-up with the stability of a public company.",
+      "It’s a unique mix that gives Circlers the autonomy to take ownership and the scale to make an impact that truly counts.",
+      "We’re a high-performing team that chooses to lift each other up."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fundingcircle/b8a2e3dc-3ba4-41c9-88b1-9cbd350c0465",
+    "posted_at": "2026-12-10T09:51:05Z"
+  },
+  {
+    "id": "ashby-harvey-cbb288f0-8eb6-44dd-a8d7-2b5de901e101",
+    "title": "Technical CX Specialist, EMEA",
+    "company": "Harvey",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "ROLE OVERVIEW As a Technical Customer Experience (CX) Specialist, you will be frontline support within our global support team, reporting…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/cbb288f0-8eb6-44dd-a8d7-2b5de901e101",
+    "posted_at": "2026-12-10T09:46:34Z"
+  },
+  {
+    "id": "ashby-checkatrade-ded92700-c07e-45f6-9a34-470d90ae8845",
+    "title": "General Manager, Rated People",
+    "company": "Checkatrade",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "POWERING GREAT WORK We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone: better products, smarter data, AI where it actually helps, so trades can spend less time on admin and consumers can…",
+    "requirements": [
+      "That's Powering Great Work, and it's why every team here exists: 🔧 Trades spend less time on admin and more on winning work and growing…",
+      "Now it needs a leader to relaunch it and scale it fast.",
+      "As our next General Manager you'll run it like your own business: full P&L, a start-up team already in place across product, engineering…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/checkatrade/ded92700-c07e-45f6-9a34-470d90ae8845",
+    "posted_at": "2026-12-10T08:54:36Z"
+  },
+  {
+    "id": "ashby-pleo-8280ad09-b4fb-4e5c-8d12-7899800d51e2",
+    "title": "Backend Engineer - Decision Intelligence",
+    "company": "Pleo",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT PLEO At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence.",
+    "requirements": [
+      "Finance teams get clarity and control of all the numbers and data in one place and employees get an experience that they actually enjoy.",
+      "We haven’t got everything figured out, but we’re committed to developing and delivering an experience as elevated as the craft of finance.",
+      "WHAT YOU BRING Must have - Strong software engineering fundamenta"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2",
+    "posted_at": "2026-12-10T07:16:25Z"
+  },
+  {
+    "id": "ashby-airwallex-1a2d1b8c-eef0-4404-85c8-ca3969c6a39b",
+    "title": "Total Rewards Partner",
+    "company": "Airwallex",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize…",
+    "requirements": [
+      "We started in Melbourne in 2015 to build the infrastructure global commerce runs on.",
+      "We're the regulated backbone behind global payments: not by accident, but by design.",
+      "A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/airwallex/1a2d1b8c-eef0-4404-85c8-ca3969c6a39b",
+    "posted_at": "2026-12-10T06:47:06Z"
+  },
+  {
+    "id": "ashby-airwallex-a50039d3-c401-4128-b554-aa9e4d0a66ad",
+    "title": "Director, Enterprise Risk",
+    "company": "Airwallex",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize…",
+    "requirements": [
+      "Overall, you will be a leader who brings acumen, experience and urgency to strengthen Airwallex’s global governance and reporting, while…",
+      "We started in Melbourne in 2015 to build the infrastructure global commerce runs on.",
+      "We're the regulated backbone behind global payments: not by accident, but by design."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/airwallex/a50039d3-c401-4128-b554-aa9e4d0a66ad",
+    "posted_at": "2026-12-10T03:58:25Z"
+  },
+  {
+    "id": "lever-jobgether-3f1270c5-4508-4495-90a5-47dbdd270a64",
+    "title": "Senior Implementation Consultant",
+    "company": "Jobgether",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Implementation Consultant based in United Kingdom.",
+    "requirements": [
+      "The Senior Implementation Consultant will play a key role in delivering successful customer onboarding experiences across the EMEA region.",
+      "This position focuses on helping audit and assurance professionals adopt innovative software solutions and achieve measurable business…",
+      "You will lead implementation projects from initial sales handoff through onboarding and value realization, ensuring customers reach their…"
+    ],
+    "apply_url": "https://jobs.lever.co/jobgether/3f1270c5-4508-4495-90a5-47dbdd270a64",
+    "posted_at": "2026-12-10T03:17:55Z"
+  },
+  {
+    "id": "gh-verkada-5256796007",
+    "title": "Account Executive, Benelux",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "If you are a top rep, we’d love to speak with you, regardless if you have any tech sales experience.",
+      "What You'll Do Create your own territory plan and research your market and customers Prospect for new customers and opportunities through a…",
+      "Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5256796007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5268248007",
+    "title": "Account Executive, EMEA",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "If you are a top rep, we’d love to speak with you, regardless if you have any tech sales experience.",
+      "What You'll Do Create your own territory plan and research your market and customers Prospect for new customers and opportunities through a…",
+      "Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5268248007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-4087134007",
+    "title": "Account Executive, France",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "If you are a top rep, we’d love to speak with you, regardless if you have any tech sales experience.",
+      "What You'll Do Create your own territory plan and research your market and customers Prospect for new customers and opportunities through a…",
+      "Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/4087134007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-4135260007",
+    "title": "Account Executive, UK",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "The role affords the ability to expand accounts you land and scale businesses with the Verkada product portfolio.",
+      "What You Bring Three+ years of quota exceeding sales experience working for a B2B technology vendor Clear track record of closing…",
+      "Curiosity: You want to understand your customers and their pain points Able to challenge the status quo: Your ability to build strong…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/4135260007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5199940007",
+    "title": "AI Marketing Engineer",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Connect workflows with the systems, data, and organizational context they need, including Salesforce, Marketo, data warehouses, and…",
+      "What You Bring Five or more years of experience in Marketing Operations, Revenue Operations, Business Systems, Marketing Technology, or a…",
+      "Hands-on experience with Salesforce and a marketing automation platform such as Marketo or HubSpot.",
+      "Experience creating automations, integrations, internal tools, or AI-powered workflows that have been adopted by their intended users.",
+      "You should be interested in building, troubleshooting, and continuing to develop your technical skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5199940007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5248315007",
+    "title": "Analyst / Associate, Pricing & Commercial Operations (Bilingual English and German/Dutch)",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "margin goals for the company across multiple products, channels, segments, and geographies Develop scalable processes and high performance…",
+      "Claude Code, Cursor, Codex) to automate business processes or create internal tools is a bonus Must be willing and able to work onsite 5…",
+      "Premiums are 100% covered for the employee under most plans and 100% for family premiums for medical Private medical and dental coverage…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5248315007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5300387007",
+    "title": "Enterprise Account Executive, Public Sector South - UK",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Experience collaborating effectively with dedicated Channel teams on partner-led and co-selling opportunities.",
+      "Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it.",
+      "You can look at all kinds of communities to see our platform’s impact in the world."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5300387007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5303026007",
+    "title": "Enterprise Account Executive, UK",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Experience collaborating effectively with dedicated Channel teams on partner-led and co-selling opportunities.",
+      "Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it.",
+      "You can look at all kinds of communities to see our platform’s impact in the world."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5303026007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5287089007",
+    "title": "Enterprise Development Representative - Dutch or Swedish Speaking",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Understanding of sales cycles and required qualification criteria.",
+      "Have the knack for grasping complex business environments, figuring out what bugs customers, sorting out process hiccups, and turning needs…",
+      "Curiosity: You want to understand customers and their pain points Able to challenge the status quo: Your ability to build strong…",
+      "Our benefits and perks programs include, but are not limited to: Healthcare programs that can be tailored to meet the personal health and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5287089007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5194255007",
+    "title": "Enterprise Development Representative - German Speaking",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Understanding of sales cycles and required qualification criteria.",
+      "Have the knack for grasping complex business environments, figuring out what bugs customers, sorting out process hiccups, and turning needs…",
+      "Curiosity: You want to understand customers and their pain points Able to challenge the status quo: Your ability to build strong…",
+      "Our benefits and perks programs include, but are not limited to: Healthcare programs that can be tailored to meet the personal health and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5194255007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5070433007",
+    "title": "Marketing Development Representative, Southern Europe",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "What You’ll Do Qualify and convert a high volume of marketing leads into sales-ready meetings and opportunities for Account Executives…",
+      "Our benefits and perks programs include, but are not limited to: Healthcare programs that can be tailored to meet the personal health and…",
+      "Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5070433007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5199323007",
+    "title": "Regional Sales Manager, DACH",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Work closely with your team to achieve both revenue and new logo targets Learn & demonstrate the ability to showcase the Verkada platform…",
+      "Accurately forecast to sales leadership on a weekly, monthly, and quarterly basis Hire, develop, and lead a world-class team to support…",
+      "team promotions) Knowledge of the full Sales cycle, with demonstrated ability to prospect, qualify, and close deals Bachelor’s degree…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5199323007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5268227007",
+    "title": "Regional Sales Manager, Northern Europe",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "This is a perfect opportunity if you are someone who has experience managing a high performing sales team and is looking for a fast-paced…",
+      "Work in a fast-paced environment, pivot as needed and adapt quickly to change, as well as be an influencing factor to the team Strategic…",
+      "Knowledge of the full Sales cycle, with demonstrated ability to prospect, qualify, and close deals.",
+      "Experience using MEDDPIC (highly desirable) Salesforce experience a plus Worked with channel partners Must be fluent in Dutch, Swedish, or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5268227007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5171282007",
+    "title": "Sales Recruiter, EMEA",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Provide top notch candidate experience while acting as a trusted internal business partner to our stakeholders.",
+      "Plan and execute sales recruiting events, some travel required.",
+      "What You Bring 4-6 years of successful full-cycle recruiting experience: from source to close.",
+      "Agency and internal experience is a plus.",
+      "Background in supporting and hiring for Mid-Market and Enterprise sales organisations required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5171282007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5199873007",
+    "title": "Senior Marketing Operations Manager, EMEA",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "Connect workflows with the systems, data, and organizational context they need, including Salesforce, Marketo, data warehouses, and…",
+      "What You Bring Five or more years of experience in Marketing Operations, Revenue Operations, Business Systems, Marketing Technology, or a…",
+      "Hands-on experience with Salesforce and a marketing automation platform such as Marketo or HubSpot.",
+      "Experience creating automations, integrations, internal tools, or AI-powered workflows that have been adopted by their intended users.",
+      "You should be interested in building, troubleshooting, and continuing to develop your technical skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5199873007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
+    "id": "gh-verkada-5019825007",
+    "title": "Solutions Engineering Manager, EMEA",
+    "company": "Verkada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
+    "requirements": [
+      "sales, product, support, enablement, marketing, etc Career Champion: Develop and grow the team’s skillset through coaching, mentoring, and…",
+      "Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it.",
+      "You can look at all kinds of communities to see our platform’s impact in the world."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5019825007",
+    "posted_at": "2026-12-10T03:06:36Z"
+  },
+  {
     "id": "gh-drweng-8469580",
     "title": "Platform Engineer",
     "company": "DRW",
@@ -1978,934 +2927,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/preply/8da051c6-2b6a-4019-9c4c-34a784e88de4",
     "posted_at": "2026-12-08T18:43:13Z"
-  },
-  {
-    "id": "gh-pulse-8228687003",
-    "title": "Adult Community Speech and Language Therapist",
-    "company": "Pulse Healthcare",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Adult Community Speech and Language Therapist position at Pulse Healthcare in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/pulse/jobs/8228687003",
-    "posted_at": "2026-12-08T18:41:00Z"
-  },
-  {
-    "id": "ashby-adaptyv-25d39949-9c4d-467b-9e0c-63be0706e2e5",
-    "title": "Bioengineer, Binding Assays",
-    "company": "Adaptyv",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Adaptyv is building an automated lab that lets AI agents run biology experiments. We're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results.",
-    "requirements": [
-      "WHAT WE'RE LOOKING FOR - MSc, or BSc with relevant experience, in molecular biology, biochemistry, biotechnology, microbiology…",
-      "But they can't run the experiments themselves - that's still a manual, months-long process.",
-      "We're building the infrastructure that gives AI agents access to the physical world."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/adaptyv/25d39949-9c4d-467b-9e0c-63be0706e2e5",
-    "posted_at": "2026-12-08T18:25:46Z"
-  },
-  {
-    "id": "ashby-adaptyv-2e7d1bc6-42ff-4716-92e9-bacb8b62bb0d",
-    "title": "Bioengineer, Protein Characterization",
-    "company": "Adaptyv",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Adaptyv is building an automated lab that lets AI agents run biology experiments. We're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results.",
-    "requirements": [
-      "WHAT WE'RE LOOKING FOR - MSc, or BSc with relevant experience, in molecular biolo",
-      "But they can't run the experiments themselves - that's still a manual, months-long process.",
-      "We're building the infrastructure that gives AI agents access to the physical world."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/adaptyv/2e7d1bc6-42ff-4716-92e9-bacb8b62bb0d",
-    "posted_at": "2026-12-08T18:25:45Z"
-  },
-  {
-    "id": "ashby-adaptyv-6dbe734e-2c04-4db1-b77b-e1ed142abef5",
-    "title": "Lab Technician / Research Associate, Protein Expression & Purification",
-    "company": "Adaptyv",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Adaptyv is building an automated lab that lets AI agents run biology experiments. We're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results.",
-    "requirements": [
-      "Laborant EFZ) with relevant experience.",
-      "Cell-free expression experience is a plus.",
-      "- Experience with liquid handlers, plate-based formats or automated purification (e.g."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/adaptyv/6dbe734e-2c04-4db1-b77b-e1ed142abef5",
-    "posted_at": "2026-12-08T18:25:44Z"
-  },
-  {
-    "id": "ashby-adaptyv-042e044a-a9f8-4156-8ec5-b77bfd48d335",
-    "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
-    "company": "Adaptyv",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Adaptyv is building an automated lab that lets AI agents run biology experiments. We're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results.",
-    "requirements": [
-      "Laborant EFZ) with relevant experience.",
-      "- Experience with liquid handle",
-      "But they can't run the experiments themselves - that's still a manual, months-long process."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/adaptyv/042e044a-a9f8-4156-8ec5-b77bfd48d335",
-    "posted_at": "2026-12-08T18:25:42Z"
-  },
-  {
-    "id": "ashby-legora-3f80dbce-825a-45f9-8180-f3dcfc153086",
-    "title": "Solutions Engineer - London",
-    "company": "Legora",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT US Legora is redefining how legal work gets done. Not built for lawyers, built with them.",
-    "requirements": [
-      "This role is ideal for someone with strong technical expertise, excellent communication skills, and a passion for working with customers to…",
-      "We work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the same bar.",
-      "Our AI-native workspace lets legal professionals move faster, think more clearly, and operate with sharper precision."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/legora/3f80dbce-825a-45f9-8180-f3dcfc153086",
-    "posted_at": "2026-12-08T18:12:32Z"
-  },
-  {
-    "id": "gh-pulse-8228669003",
-    "title": "Paediatric Community Speech and Language Therapist",
-    "company": "Pulse Healthcare",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Paediatric Community Speech and Language Therapist position at Pulse Healthcare in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/pulse/jobs/8228669003",
-    "posted_at": "2026-12-08T18:11:57Z"
-  },
-  {
-    "id": "lever-pigment-6176cdc8-2a30-4e72-a4db-7a7932a6f570",
-    "title": "Senior GenAI Engineer (UK)",
-    "company": "Pigment",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to…",
-    "requirements": [
-      "Today we’re a growing team of 700+ across Paris, London, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in…",
-      "Pigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join our…",
-      "The AI teams have frontend, backend (C# and python), infrastructure and CI skills - Work on AI features built on top of the Pigment…"
-    ],
-    "apply_url": "https://jobs.lever.co/pigment/6176cdc8-2a30-4e72-a4db-7a7932a6f570",
-    "posted_at": "2026-12-08T17:50:12Z"
-  },
-  {
-    "id": "ashby-trainline-bc0d648d-1792-4d20-9831-693373907710",
-    "title": "People Operations Advisor",
-    "company": "Trainline",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "About us At Trainline, our purpose is to empower greener travel choices, connecting people and places. https://www.thetrainline.com/terms/sustainability-faqs Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our…",
-    "requirements": [
-      "By building a better train travel experience, we help more people choose rail - creating a positive impact for customers, our business and…",
-      "Great journeys start with Trainline 🚄 We’re Europe’s leading independent rail platform, helping millions of travellers find and book the…",
-      "Our job is to make the green travel choice the best choice."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/trainline/bc0d648d-1792-4d20-9831-693373907710",
-    "posted_at": "2026-12-08T17:39:19Z"
-  },
-  {
-    "id": "ashby-preply-2da912a3-8e86-47c8-a314-f914ce529521",
-    "title": "Senior II Platform Cloud Engineer",
-    "company": "Preply",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WE POWER PEOPLE’S PROGRESS. At Preply, we create life-changing learning experiences.",
-    "requirements": [
-      "We have diverse technical challenges that will allow you to develop your skills across the stack - sometimes we write about them in our…",
-      "We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
-      "We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/preply/2da912a3-8e86-47c8-a314-f914ce529521",
-    "posted_at": "2026-12-08T17:34:10Z"
-  },
-  {
-    "id": "gh-coveoen-8972337002",
-    "title": "Senior Enterprise Account Executive",
-    "company": "Coveo",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Enterprise Account Executive position at Coveo in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8972337002",
-    "posted_at": "2026-12-08T17:30:49Z"
-  },
-  {
-    "id": "gh-capco-8441316",
-    "title": "Senior Product Designer - Product & Experience",
-    "company": "Capco",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Product Designer – Product & Experience Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Shape intuitive digital products. Deliver meaningful client outcomes.",
-    "requirements": [
-      "Senior Product Designer – Product & Experience Location: London (Hybrid) | Practice Area: Product & Experience | Type: Permanent Shape…",
-      "What We’re Looking For Proven experience designing end-to-end digital products across UX and UI.",
-      "Strong storytelling, research and communication skills, with the ability to influence stakeholders and articulate the value of design…",
-      "Experience working in agile teams within consulting or financial services, building trusted relationships and collaborating to deliver…",
-      "Strong attention to detail and the ability to manage multiple projects, prioritise effectively and take ownership of delivery."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8441316",
-    "posted_at": "2026-12-08T17:30:32Z"
-  },
-  {
-    "id": "ashby-multiverse-ad27c984-766c-4b89-9b3a-9c543daebae9",
-    "title": "Founders Associate",
-    "company": "Multiverse",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Few have mastered it. Humans were built to adapt, but AI is now moving faster than most workforces can.",
-    "requirements": [
-      "Multiverse is the AI adoption layer: the missing link between the AI tools that companies have invested in and the people expected to use…",
-      "Our ambition is to put AI capability in every worker’s hands.",
-      "Apprenticeships got us started: we’ve trained over a third of the UK’s data and AI apprentices, worked with a third of the FTSE 100, and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/multiverse/ad27c984-766c-4b89-9b3a-9c543daebae9",
-    "posted_at": "2026-12-08T17:22:21Z"
-  },
-  {
-    "id": "gh-appnovation-8975533002",
-    "title": "Director, Product Manager – Product Intelligence",
-    "company": "Appnovation Technologies",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Director, Product Manager – Product Intelligence position at Appnovation Technologies in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/appnovation/jobs/8975533002",
-    "posted_at": "2026-12-08T17:11:43Z"
-  },
-  {
-    "id": "gh-onecampaign-6271905004",
-    "title": "Policy and Advocacy Manager",
-    "company": "ONE Campaign",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Policy and Advocacy Manager position at ONE Campaign in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/onecampaign/jobs/6271905004",
-    "posted_at": "2026-12-08T16:52:50Z"
-  },
-  {
-    "id": "ashby-trainline-caa3dcda-39ef-4b38-9a37-412790708c3e",
-    "title": "Engineer - .NET Backend (London)",
-    "company": "Trainline",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "About us At Trainline, our purpose is to empower greener travel choices, connecting people and places. https://www.thetrainline.com/terms/sustainability-faqs Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our…",
-    "requirements": [
-      "By building a better train travel experience, we help more people choose rail - creating a positive impact for customers, our business and…",
-      "We create the journey search functionality that millions of our customers use on a daily basis, the eCommerce platform that provides a…",
-      "Great journeys start with Trainline 🚄 We’re Europe’s leading independent rail platform, helping millions of travellers find and book the…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/trainline/caa3dcda-39ef-4b38-9a37-412790708c3e",
-    "posted_at": "2026-12-08T16:37:06Z"
-  },
-  {
-    "id": "ashby-lovable-e4ae710a-db50-4165-a7c8-a6a6cff020c5",
-    "title": "Software Engineer, Coding Agents",
-    "company": "Lovable",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "TL;DR - We're looking for an engineer who has built production agents to make the agent at the heart of Lovable write better code, more reliably and at lower cost. You'll improve the harness (agent loop, tools, prompting, context), bring new models to production through evals and A/B tests, and dig…",
-    "requirements": [
-      "For decades, turning an idea into software required so much capital, technical fluency, and time that many ideas never came to life.",
-      "You'll also turn those traces into eval sets and training data, and work with the post-training team when the fix belongs in the model.",
-      "Lovable is the software creation platform that gives people the power to act on the problems closest to them."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5",
-    "posted_at": "2026-12-08T16:25:07Z"
-  },
-  {
-    "id": "gh-quberesearchandtechnologies-8976348002",
-    "title": "Production Support Lead",
-    "company": "Qube Research & Technologies",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Production Support Lead position at Qube Research & Technologies in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8976348002",
-    "posted_at": "2026-12-08T15:45:33Z"
-  },
-  {
-    "id": "ashby-uipath-3b82228f-686a-43f5-bed7-732729309ebe",
-    "title": "Strategic Enterprise Account Executive – Financial Services",
-    "company": "Uipath",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "LIFE AT UIPATH The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power.",
-    "requirements": [
-      "To make that happen, we need people who are curious, self-propelled, generous, and genuine.",
-      "People who love being part of a fast-moving, fast-thinking growth company.",
-      "And people who care—about each other, about UiPath, and about our larger purpose."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/uipath/3b82228f-686a-43f5-bed7-732729309ebe",
-    "posted_at": "2026-12-08T15:24:47Z"
-  },
-  {
-    "id": "gh-realchemistry-5503663008",
-    "title": "Scientific Director",
-    "company": "Real Chemistry",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Scientific Director position at Real Chemistry in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5503663008",
-    "posted_at": "2026-12-08T15:22:48Z"
-  },
-  {
-    "id": "gh-alphasights-7960416",
-    "title": "Associate, Client Service, Danish Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960416",
-    "posted_at": "2026-12-08T15:03:23Z"
-  },
-  {
-    "id": "gh-alphasights-7960422",
-    "title": "Associate, Client Service, Dutch Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960422",
-    "posted_at": "2026-12-08T15:03:01Z"
-  },
-  {
-    "id": "gh-alphasights-7960145",
-    "title": "Associate, Client Service, English Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960145",
-    "posted_at": "2026-12-08T15:02:52Z"
-  },
-  {
-    "id": "gh-alphasights-8417546",
-    "title": "Associate, Client Service, Finnish Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=8417546",
-    "posted_at": "2026-12-08T15:02:17Z"
-  },
-  {
-    "id": "gh-alphasights-7929670",
-    "title": "Associate, Client Service, French Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7929670",
-    "posted_at": "2026-12-08T15:02:02Z"
-  },
-  {
-    "id": "gh-alphasights-7960430",
-    "title": "Associate, Client Service, German Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960430",
-    "posted_at": "2026-12-08T15:01:54Z"
-  },
-  {
-    "id": "gh-alphasights-7960493",
-    "title": "Associate, Client Service, Hindi Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "Working on the Asia International team Working on the Asia International team is a unique opportunity to enhance your cross-cultural and…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960493",
-    "posted_at": "2026-12-08T15:01:45Z"
-  },
-  {
-    "id": "gh-alphasights-7960384",
-    "title": "Associate, Client Service, Italian Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960384",
-    "posted_at": "2026-12-08T15:01:37Z"
-  },
-  {
-    "id": "gh-alphasights-7960411",
-    "title": "Associate, Client Service, Portuguese Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960411",
-    "posted_at": "2026-12-08T15:01:17Z"
-  },
-  {
-    "id": "gh-alphasights-7960350",
-    "title": "Associate, Client Service, Spanish Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960350",
-    "posted_at": "2026-12-08T15:01:07Z"
-  },
-  {
-    "id": "gh-alphasights-7960486",
-    "title": "Associate, Client Service, Swedish Speaker, 2027",
-    "company": "AlphaSights",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you?",
-    "requirements": [
-      "Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche…",
-      "A day in the life of an Associate As an Associate in the Client Service team, you’ll be the link between our clients and the expert…",
-      "Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion…",
-      "A clear career path for advancement to Manager after 24-30 months, and to Vice President after ~5 years.",
-      "We are looking for: Strong academic credentials (undergraduate degree of 2:1 or above)."
-    ],
-    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7960486",
-    "posted_at": "2026-12-08T15:00:58Z"
-  },
-  {
-    "id": "ashby-light-inc-3f5aa3a1-5b01-44e1-9fdb-aa046773eccd",
-    "title": "Marketing Manager (DACH)",
-    "company": "Light Inc",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "THE FINANCE FUNCTION IS BROKEN. Finance teams at fast-growing, multi-entity companies are outgrowing their single-entity ledgers and facing a familiar crossroads: bolt on more tools, or go full corporate ERP.",
-    "requirements": [
-      "That's why we're making our first dedicated hire for the region and treating it as a must-win market.",
-      "Neither option is good.",
-      "The Frankenstack breaks."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/light-inc/3f5aa3a1-5b01-44e1-9fdb-aa046773eccd",
-    "posted_at": "2026-12-08T14:59:26Z"
-  },
-  {
-    "id": "lever-sonarsource-d1dbbc04-1f2f-465b-bac6-0e77b9442973",
-    "title": "Enterprise Account Executive - (Spanish and Italian Speaker)",
-    "company": "Sonarsource",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce.",
-    "requirements": [
-      "At Sonar, we’re enabling enterprises to build agentic software factories that can move quickly while maintaining the control, consistency…",
-      "Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all…",
-      "Trusted by more than 7 million developers and 75% of the Fortune 100, including teams at Nvidia, ServiceNow, Booking.com, Goldman Sachs…"
-    ],
-    "apply_url": "https://jobs.lever.co/sonarsource/d1dbbc04-1f2f-465b-bac6-0e77b9442973",
-    "posted_at": "2026-12-08T14:50:55Z"
-  },
-  {
-    "id": "gh-eucalyptus-4735419005",
-    "title": "General Manager - New Verticals (6month FTC)",
-    "company": "Careers at Eucalyptus",
-    "city": "London, Canada",
-    "job_type": "Internship",
-    "summary": "Eucalyptus is now part of Hims & Hers. Together we support 2.9 million patients internationally, on a shared mission to help the world feel great through the power of better health.",
-    "requirements": [
-      "Work with the category lead, to build the experience end to end.",
-      "You have likely got some experience working in larger organisations, understanding the importance of regular, structured communications to…",
-      "Skills & Experience Strong commercial and operational track record (5+ years): You've owned the execution of new products or category…",
-      "Experience in health, D2C or subscription businesses: You understand what it takes to build high-trust patient or customer experiences, and…",
-      "Behaviours & Attitudes Patient-first mindset: You hold a high bar for clinical quality and empathy, ensuring every vertical we launch…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4735419005",
-    "posted_at": "2026-12-08T14:38:17Z"
-  },
-  {
-    "id": "ashby-lovable-3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66",
-    "title": "Partner Operations Manager",
-    "company": "Lovable",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "TL;DR: You’ll build and run the systems behind Lovable’s partner business. That covers two motions: our Solution Partner Program, which has grown past 6,000 agencies and consultancies in a matter of months, and our strategic partnerships with global technology and cloud companies.",
-    "requirements": [
-      "For decades, turning an idea into software required so much capital, technical fluency, and time that many ideas never came to life.",
-      "WHAT WE’RE LOOKING FOR - 4+ years in GTM engineering, RevOps or business systems, solutions engineering, or partner ops where you owned the…",
-      "About 60% of the job is building and automating, and about 40% is mapping, aligning and running partner processes."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66",
-    "posted_at": "2026-12-08T14:21:17Z"
-  },
-  {
-    "id": "ashby-keyrock-5dc81385-337e-471a-9269-baa9fc08005d",
-    "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
-    "company": "Keyrock",
-    "city": "London, Canada",
-    "job_type": "Internship",
-    "summary": "DeFi Quant Research Intern - Digital Assets Market Making Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York.",
-    "requirements": [
-      "ABOUT THE INTERNSHIP PROGRAM Our internship programme gives early-career talent the opportunity to build practical skills, contribute to…",
-      "Typically lasting six months and based in our Brussels office (London possible), each internship includes hands-on experience, clear…",
-      "We look for curiosity, relevant foundational skills, deep, active interest and passion for digital assets and the potential to grow…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
-    "posted_at": "2026-12-08T14:20:53Z"
-  },
-  {
-    "id": "gh-bayada-8961450002",
-    "title": "Nurse Manager - Home Health",
-    "company": "BAYADA Home Health Care",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Nurse Manager (RN) BAYADA Home Health Care | Londonderry, NH Lead Clinical Excellence. Support Exceptional Care.",
-    "requirements": [
-      "Responsibilities include: Reviewing and processing clinical documentation, physician orders, and new care plans Supporting clinicians…",
-      "Home health experience and leadership experience are preferred but not required for strong candidates.",
-      "About BAYADA For more than 50 years, BAYADA Home Health Care has been committed to delivering high-quality, compassionate care where…",
-      "As an accredited, regulated, certified, and licensed home health care provider, BAYADA complies with all state/local mandates.",
-      "BAYADA is celebrating 50 years of compassion, excellence, and reliability."
-    ],
-    "apply_url": "https://jobs.bayada.com/en/jobs?gh_jid=8961450002",
-    "posted_at": "2026-12-08T14:13:44Z"
-  },
-  {
-    "id": "gh-octopusmoney-6283243004",
-    "title": "Paraplanner",
-    "company": "Octopus Money",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Help build the best advice experience in the UK Most people never get the money support they need—only 8% of the UK has access to 1-to-1 financial advice. At Octopus Money, we’re on a mission to change that and become the most recommended financial services business in the UK.",
-    "requirements": [
-      "Help build the best advice experience in the UK Most people never get the money support they need—only 8% of the UK has access to 1-to-1…",
-      "What you'll bring Proven track of hands-on experience in a Paraplanning role (essential) CII Diploma in Regulated Financial Planning (Level…",
-      "You can deepen your technical paraplanning expertise, step into a Financial Adviser role through our adviser academy, or use your…",
-      "You’ll get: Hybrid working with 3 days in the office each week (Tuesday - Thursday) 18 days a year working from anywhere Performance-based…",
-      "That same instinct runs through the whole group: Octopus Energy changed how millions of people think about their energy provider, built on…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/octopusmoney/jobs/6283243004",
-    "posted_at": "2026-12-08T14:13:43Z"
-  },
-  {
-    "id": "ashby-hyperexponential-f515d9e7-3152-4ae7-b996-48b630114453",
-    "title": "Senior Account Executive, Strategic Pod",
-    "company": "Hyperexponential",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT HYPEREXPONENTIAL (HX) At hyperexponential, we're building the AI-powered platform that enables the world's most critical decisions in a $7 trillion industry - which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether rockets successfully…",
-    "requirements": [
-      "Until now, insurance has been making billion-dollar decisions using outdated tools.",
-      "Our platform brings together data, AI, and human expertise to give insurers the fastest path from submission to decision - helping them…",
-      "Backed by a16z, Highland Europe, and Battery Ventures, we're scaling globally - already trusted by nearly 50 of the world's largest…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hyperexponential/f515d9e7-3152-4ae7-b996-48b630114453",
-    "posted_at": "2026-12-08T13:54:33Z"
-  },
-  {
-    "id": "ashby-hyperexponential-6f2de6b9-0a3b-405e-b407-cea05919e367",
-    "title": "Solutions Architect - Pre Sales",
-    "company": "Hyperexponential",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT HYPEREXPONENTIAL (HX) At hyperexponential, we're the agentic platform for end-to-end underwriting work that enables the world's most critical decisions in a $7 trillion industry - which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether…",
-    "requirements": [
-      "We specialise in the hardest integration and implementation challenges, where deep technical understanding, domain insight, and creativity…",
-      "Until now, insurance has been making billion-dollar decisions using outdated tools.",
-      "Our platform brings together data, AI, and human expertise to give insurers the fastest path from submission to decision - helping them…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hyperexponential/6f2de6b9-0a3b-405e-b407-cea05919e367",
-    "posted_at": "2026-12-08T13:54:02Z"
-  },
-  {
-    "id": "gh-similarweb-8211293",
-    "title": "Senior Account Executive, Enterprise",
-    "company": "Similarweb",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "About Similarweb Every business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.",
-    "requirements": [
-      "How you'll make an impact Own expansion revenue (upsell + cross-sell) across a defined portfolio of enterprise customers Build and maintain…",
-      "From websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world.",
-      "Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/similarweb/jobs/8211293",
-    "posted_at": "2026-12-08T13:13:50Z"
-  },
-  {
-    "id": "gh-incode-6230891004",
-    "title": "Account Executive",
-    "company": "Incode Technologies",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "POWER A WORLD OF TRUST Incode is the leading provider of world-class identity solutions that is reinventing the way humans authenticate and verify their identities online to power a world of digital trust. Through our revolutionary identity solutions, we are unleashing the business potential of…",
-    "requirements": [
-      "Incode has been named a Leader in the Gartner® Magic Quadrant™ for Identity Verification three years running.",
-      "The ideal candidate will have experience working with enterprise companies but also understand the hands-on culture of a startup sales…",
-      "Ideally, your product sales experience focuses on complex, high-end technical solutions.",
-      "Experience selling biometrics or AI solutions, nurturing leads and engaging teams across departments (product, tech, business and…",
-      "The Qualities That Set You Apart Security, fraud, privacy, identity, or biometric related industry experience Your Background 5+ years of…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/incode/jobs/6230891004",
-    "posted_at": "2026-12-08T13:13:11Z"
-  },
-  {
-    "id": "gh-aquaticcapitalmanagement-8827996002",
-    "title": "Software Engineer, Production Platform",
-    "company": "Aquatic Capital Management",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Aquatic was founded with a shared passion for tackling some of the most complex challenges in one of the world’s most competitive arenas—global financial markets. From the very beginning, we have been driven by a deep commitment to applying cutting-edge scientific research and technological…",
-    "requirements": [
-      "Technical Experience BS/MS in Computer Science, Engineering, or a related technical field, or equivalent practical experience.",
-      "4+ years of professional software development experience.",
-      "We are open to a range of experience levels for the right engineer.",
-      "Experience building and operating distributed systems, deployment pipelines, or internal developer platforms.",
-      "Helpful but not required: exposure to trading systems, market data, or model lifecycle management in production."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8827996002",
-    "posted_at": "2026-12-08T13:06:05Z"
-  },
-  {
-    "id": "gh-similarweb-8222822",
-    "title": "Enterprise Account Executive (New Business)",
-    "company": "Similarweb",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "About Similarweb Every business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.",
-    "requirements": [
-      "How you'll make an impact Meeting quarterly and annual quota by generating revenue from your named accounts and from inbound and Sales…",
-      "You open with questions that surface what is genuinely at stake Experience selling data or insight against a broad set of use cases rather…",
-      "From websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/similarweb/jobs/8222822",
-    "posted_at": "2026-12-08T13:05:24Z"
-  },
-  {
-    "id": "gh-trustpilot-8456510",
-    "title": "Executive Assistant (12 month FTC)",
-    "company": "Trustpilot",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "At Trustpilot, we're on an incredible journey. We're a profitable, high-growth FTSE-250 company with a big vision: to become the universal symbol of trust.",
-    "requirements": [
-      "coordinate and track expenses Ad-hoc help for other execs and acting as part of a team of Executive Assistants functioning as backup and…",
-      "We run the world's largest open customer review platform, and while we've come a long way, there's still so much exciting work to do.",
-      "Come join us at the heart of trust!"
-    ],
-    "apply_url": "https://corporate.trustpilot.com/careers/job/8456510?gh_jid=8456510",
-    "posted_at": "2026-12-08T13:04:17Z"
-  },
-  {
-    "id": "lever-usasurveyjob-abdbd84c-111a-42cf-a8ad-6bba9c08c3a7",
-    "title": "Remote Data Entry Agent - Part Time",
-    "company": "Usasurveyjob",
-    "city": "London, Canada",
-    "job_type": "Part-time",
-    "summary": "Earn at Home by Taking Polls - Data Entry Clerk - Customer Service Rep - Work at Home & Part Time We are looking for people nationwide to participate in polls - Apply ASAP! We offer you the opportunity to earn extra income from home (teleworking) and also to decide your own participation schedule.",
-    "requirements": [
-      "At this job, you will be performing various tasks such as data entry, performing email response, reviews, polls and other online projects.",
-      "This work at home opportunity is very rewarding and will help shape the marketplace and influence new products coming to market.",
-      "In some cases you will even get to see products before the general public and even participate in testing them."
-    ],
-    "apply_url": "https://jobs.lever.co/usasurveyjob/abdbd84c-111a-42cf-a8ad-6bba9c08c3a7",
-    "posted_at": "2026-12-08T13:01:34Z"
-  },
-  {
-    "id": "gh-boxinc-8326907",
-    "title": "Customer Success Manager",
-    "company": "Box",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI.",
-    "requirements": [
-      "You approach your work with a growth mindset and actively look for ways to leverage AI to drive smarter decisions, unlock new use cases…",
-      "We help companies thrive in the new AI-first era of business.",
-      "Founded in 2005, Box simplifies work for leading global organizations, including JLL, Morgan Stanley, and Nationwide."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8326907",
-    "posted_at": "2026-12-08T12:29:59Z"
-  },
-  {
-    "id": "ashby-conveo-77012532-dbb4-4f22-be5c-59aa403b8fc8",
-    "title": "Senior Product Engineer (£80k-125k + Equity)",
-    "company": "Conveo",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WE'RE CONVEO.AI Conveo is a Y Combinator-backed company in an active growth period. We started this year as a team of ~20 and are on track to reach ~120 people by year end.",
-    "requirements": [
-      "WHAT YOU'LL DO We need a Senior Product Engineer who works backwards from the experience.",
-      "The people who join now have an outsized chance to shape how this company is built.",
-      "We raised a $50M Series A led by DST Global, giving us the fuel to move even faster."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/conveo/77012532-dbb4-4f22-be5c-59aa403b8fc8",
-    "posted_at": "2026-12-08T12:26:43Z"
-  },
-  {
-    "id": "gh-adyen-7340050",
-    "title": "Account Manager",
-    "company": "Adyen",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Your focus will be on delivering an outstanding customer experience, finding and delivering on new opportunities, and driving mutual…",
-      "You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.",
-      "What You’ll Do: Collaboration: As an Account Manager, you will work closely with your team and collaborate on many different accounts, as…",
-      "Who You Are: You have 3-6 years of experience in a client-facing and commercial role, either on the merchant side or in complex enterprise…",
-      "You challenge yourself to go beyond the obvious and use your knowledge to drive customer growth; Motivated by team commercial targets, with…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7340050",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-7342860",
-    "title": "Enterprise Account Manager, Adyen for Platforms",
-    "company": "Adyen",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Spotify, Playstation, Ebay, and Tide - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.",
-      "Your focus will be on delivering an outstanding customer experience, finding new opportunities, and driving mutual success for Adyen and…",
-      "What You’ll Do: Power the growth of your customer’s platform in multiple channels and regions, by proactively advising on Adyen’s products…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7342860",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8382564",
-    "title": "Head of Global Alliance Partnerships",
-    "company": "Adyen",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Report on performance and metrics at an executive level Retain talent and recruit new team members in line with the Adyen Formula Who You…",
-      "An energetic self-starter with proven commercial edge, a track record of delivering results and the ability to build long term…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8382564",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8405650",
-    "title": "Implementation Engineer",
-    "company": "Adyen",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "We are looking for candidates with strong experience in APIs, integrations, and technical delivery.",
-      "Partner closely with Sales during pre-sales to shape solutions, assess feasibility, and support technical discussions with prospective…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8405650",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8152859",
-    "title": "Senior Implementation Engineer",
-    "company": "Adyen",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "idempotency, fault tolerance) Mentor and support Implementation Engineers across the organization Partner with Product and Engineering to…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us.",
-      "For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8152859",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8186051",
-    "title": "Team Lead, Platforms Account Management",
-    "company": "Adyen",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Recruit new team members in line with the Adyen culture and required skillset.",
-      "Who you are An energetic self-starter with a proven commercial edge, entrepreneurial track record, partnership advisory focus and strong…",
-      "An excellent communicator and team player with strong management skills and technical aptitude.",
-      "Minimum Qualifications: 5+ years experience in managing teams and building executive level enterprise relationships.",
-      "7+ years experience in account management, business development, consulting, or a related field."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8186051",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8355271",
-    "title": "Team Lead, Scaled Account Management",
-    "company": "Adyen",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Team Lead, Scaled Account Management London Our Scaled Account Management team in London provides the best experience to our portfolio of…",
-      "Drive scalability initiatives and projects: together with other global AM Leads to strengthen our efforts towards automation, smarter usage…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8355271",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-realchemistry-5498696008",
-    "title": "Director, Business Development (Medical Communications & Advertising)",
-    "company": "Real Chemistry",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
-    "requirements": [
-      "Experience #LifeatRealChem.",
-      "What You’ll Do Manage priority new business opportunities from qualification and RFI/RFP response through final presentation, across…",
-      "Experience managing complex pursuits within a matrixed, multidisciplinary organization and coordinating stakeholders around strategy…",
-      "We continually strive to build and sustain an inclusive and equitable work environment where our employees feel empowered to leverage all…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5498696008",
-    "posted_at": "2026-12-08T11:26:52Z"
-  },
-  {
-    "id": "ashby-omnea-21ce103f-f83a-472c-ac11-34aff33fa932",
-    "title": "Senior Content Marketing Manager",
-    "company": "Omnea",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "OUR MISSION: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes.",
-    "requirements": [
-      "Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal…",
-      "Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual…",
-      "Companies like Spotify, PayPal, T."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Omnea/21ce103f-f83a-472c-ac11-34aff33fa932",
-    "posted_at": "2026-12-08T11:14:44Z"
-  },
-  {
-    "id": "gh-wpp-8974081002",
-    "title": "Head of Domain & Delivery Architecture",
-    "company": "WPP",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "WPP is the trusted growth partner for the world’s leading brands. We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and…",
-    "requirements": [
-      "Use the domain-driven design sessions described below to agree with each product head the domain's architecture, user experience and what…",
-      "Delivery and pod coverage Act as the architecture lead for the business delivery pillars: Growth & Strategy; Experience Development…",
-      "What you'll need: Significant experience as a senior architect or architecture leader on large, multi-team digital platforms, ideally SaaS…",
-      "Deep, hands-on experience of domain-driven design in a complex, multi-domain enterprise: strategic design (context mapping, bounded…",
-      "Experience embedding architecture in agile delivery organisations, working through product, engineering and delivery leads rather than…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wpp/jobs/8974081002",
-    "posted_at": "2026-12-08T11:12:58Z"
-  },
-  {
-    "id": "lever-kpler-3f36a7b7-5254-44ee-95ae-ae1f53640630",
-    "title": "Talent Acquisition Partner, Commercial",
-    "company": "Kpler",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors.",
-    "requirements": [
-      "Join us to leverage cutting-edge innovation for impactful results and experience unparalleled support on your journey to success.",
-      "You'll manage full-cycle recruitment, partner closely with hiring managers, build strong talent pipelines, and contribute to a world-class…",
-      "Your Mission at Kpler Manage end-to-end recruitment across our GTM functions with the ability to deliver immediate impact.",
-      "Collaborate with the broader People team to ensure consistent, top-tier candidate experience across all regions."
-    ],
-    "apply_url": "https://jobs.lever.co/kpler/3f36a7b7-5254-44ee-95ae-ae1f53640630",
-    "posted_at": "2026-12-08T11:01:57Z"
-  },
-  {
-    "id": "ashby-slingshotai-6acecb82-206a-46d4-b865-8904a054b937",
-    "title": "Product Manager, AI",
-    "company": "Slingshotai",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Slingshot AI Slingshot AI is the team behind Ash, the first AI designed for mental health. Our mission is to make support more accessible and help people change their lives in the ways they want.",
-    "requirements": [
-      "We’re building a world-class team by empowering individuals with the autonomy, flexibility, and support they need to do their best work.",
-      "We dream big, iterate fast, and care deeply.",
-      "If that sounds like you, we’d love to hear from you."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/SlingshotAI/6acecb82-206a-46d4-b865-8904a054b937",
-    "posted_at": "2026-12-08T10:57:02Z"
   }
 ]

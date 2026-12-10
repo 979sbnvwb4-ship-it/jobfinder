@@ -1,5 +1,981 @@
 [
   {
+    "id": "gh-accordion-8349197",
+    "title": "Director, Data Solutions",
+    "company": "Accordion",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "Regularly and extensively travel across Europe to work with clients in the relevant jurisdictions What You'll Bring: Strong consulting…",
+      "The ability to shape solutions from an initial business need, define scope, assess options and explain recommendations, trade-offs and…",
+      "Strong advisory and communication skills, including facilitating workshops, building trust with senior clients or internal stakeholders and…",
+      "Depth in platforms such as Snowflake, Databricks or Microsoft Fabric/Azure, with the ability to assess alternatives against business…",
+      "Experience delivering analytics solutions that business teams use, including semantic models, consistent KPI definitions and reporting that…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8349197",
+    "posted_at": "2026-12-10T13:41:06Z"
+  },
+  {
+    "id": "gh-nice-4983863101",
+    "title": "Lead Cloud Operations Engineer",
+    "company": "NICE",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "At NiCE, we don’t limit our challenges. We challenge our limits.",
+    "requirements": [
+      "4–5 years in a cloud operation, infrastructure engineering, or SRE role with a strong hands-on technical focus You will have an advantage…",
+      "Experience with AWS EKS and ECS container platforms.",
+      "Experience administering relational database environments.",
+      "Experience with infrastructure automation and configuration management tools such as Chef, Ansible, or Puppet.",
+      "Experience supporting SAN and NAS storage technologies."
+    ],
+    "apply_url": "https://boards.eu.greenhouse.io/nice/jobs/4983863101?gh_jid=4983863101",
+    "posted_at": "2026-12-10T13:34:57Z"
+  },
+  {
+    "id": "gh-intercom-8104888",
+    "title": "Account Executive, MidMarket, UKI",
+    "company": "Fin",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service…",
+    "requirements": [
+      "Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience.",
+      "You’ll be selling AI agents to fast-growing businesses rethinking how their entire customer experience works, so the conversations are…",
+      "If these are new to you, you’ll be trained on them Run your business with discipline through QBRs, territory planning, and weekly and…",
+      "4+ years in a quota-carrying closing role selling SaaS or DBaaS, with a track record of meeting and exceeding quota Experience winning new…",
+      "Strong experience in one with a clear appetite for the other is also welcome Experience, passion and success in outbound prospecting Proven…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/intercom/jobs/8104888",
+    "posted_at": "2026-12-10T13:34:27Z"
+  },
+  {
+    "id": "gh-thedotcollective-4234169101",
+    "title": "Quality Assurance Engineer",
+    "company": "Dot Collective",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Dot Collective We are a new generation consultancy based across UK and EU and founded on the premises of the engineering excellence and empowering people to make an impact. We work with all modern tech stacks and typically run agile scrum on all our projects.",
+    "requirements": [
+      "Due to the nature of our work, UK based candidates must either hold active UK security clearance (SC) or be eligible and willing to undergo…",
+      "Your key skills and capabilities: Designing and implementing robust python testing automation frameworks using BDD (Behave) ETL Testing…",
+      "Our promise to you We will always see you as a human being and will do our very best to support your needs and wellbeing – well-designed…",
+      "Whilst continuity across every project is not always possible, we thoughtfully assemble high-performing, blended teams with the appropriate…",
+      "We recognise that the world of tech delivery has moved on significantly in the last 15 years and know a thing or two about how to bring…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/thedotcollective/jobs/4234169101",
+    "posted_at": "2026-12-10T13:27:05Z"
+  },
+  {
+    "id": "gh-thedotcollective-4195219101",
+    "title": "Data Engineer",
+    "company": "Dot Collective",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Dot Collective We are a new generation consultancy based across UK and EU and founded on the premises of the engineering excellence and empowering people to make an impact. We work with all modern tech stacks and typically run agile scrum on all our projects.",
+    "requirements": [
+      "Due to the nature of our work, UK based candidates must either hold active UK security clearance (SC) or be eligible and willing to undergo…",
+      "Your key skills and capabilities: · Implementing cloud-native data platforms · Engineering scalable and reliable pipelines · Good knowledge…",
+      "Monitoring & Retraining – Set up model drift detection, performance monitoring, and automated retraining ML Pipelines & CI/CD – Automate…",
+      "Our promise to you We will always see you as a human being and will do our very best to support your needs and wellbeing – well-designed…",
+      "Whilst continuity across every project is not always possible, we thoughtfully assemble high-performing, blended teams with the appropriate…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/thedotcollective/jobs/4195219101",
+    "posted_at": "2026-12-10T13:26:43Z"
+  },
+  {
+    "id": "gh-thedotcollective-4195225101",
+    "title": "Data Analyst",
+    "company": "Dot Collective",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Dot Collective We are a new generation consultancy based across UK and EU and founded on the premises of the engineering excellence and empowering people to make an impact. We work with all modern tech stacks and typically run agile scrum on all our projects.",
+    "requirements": [
+      "Due to the nature of our work, UK based candidates must either hold active UK security clearance (SC) or be eligible and willing to undergo…",
+      "Your key skills and capabilities: Gathering and documenting business and project requirements Managing stakeholders of differing levels…",
+      "Our promise to you We will always see you as a human being and will do our very best to support your needs and wellbeing – well-designed…",
+      "Whilst continuity across every project is not always possible, we thoughtfully assemble high-performing, blended teams with the appropriate…",
+      "We recognise that the world of tech delivery has moved on significantly in the last 15 years and know a thing or two about how to bring…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/thedotcollective/jobs/4195225101",
+    "posted_at": "2026-12-10T13:26:20Z"
+  },
+  {
+    "id": "gh-realchemistry-5478069008",
+    "title": "Senior Medical Writer",
+    "company": "Real Chemistry",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
+    "requirements": [
+      "Experience #LifeatRealChem.",
+      "Applicants must already have the legal right to work in the UK.",
+      "Key Responsibilities Scientific knowledge: Confidently steps into new therapeutic areas Starting to lead discussions with clients and…",
+      "A high level of academic achievement is expected You should bring previous experience of medical writing at an MW level or above A passion…",
+      "Previous experience mentoring MWs and interacting regularly with clients is essential What Real Chemistry offers Real Chemistry offers a…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5478069008",
+    "posted_at": "2026-12-10T13:21:24Z"
+  },
+  {
+    "id": "gh-veeamsoftware-4952281101",
+    "title": "Lead Enterprise Account Executive, MOD UK&I",
+    "company": "Veeam Software",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for…",
+    "requirements": [
+      "Experience & Qualifications Degree in business or technical discipline (or equivalent experience) Significant sales experience Proven track…",
+      "By submitting your application, you confirm that the information provided, including any supporting documents, is complete and accurate to…",
+      "Headquartered in Seattle with offices in more than 30 countries, Veeam protects over 550,000 customers worldwide, who trust Veeam to keep…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4952281101",
+    "posted_at": "2026-12-10T13:16:14Z"
+  },
+  {
+    "id": "ashby-signal-ai-dc003a92-e88f-48cf-be21-71a73d5f3402",
+    "title": "Enterprise Account Executive",
+    "company": "Signal Ai",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "At Signal AI, we use cutting-edge AI technology to offer clarity on decisions that shape businesses and society. We value restless curiosity, creative thinking, and diverse perspectives as we strive to become AI-native.",
+    "requirements": [
+      "- Collaborate with colleagues across the business, sharing knowledge and contributing to the success and development of our global sales…",
+      "REQUIRED KNOWLEDGE, SKILLS AND EXPERIENCE – WHO ARE WE LOOKING FOR?",
+      "- Experience generating your own pipeline and winning new enterprise cus"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/signal-ai/dc003a92-e88f-48cf-be21-71a73d5f3402",
+    "posted_at": "2026-12-10T13:13:43Z"
+  },
+  {
+    "id": "gh-wppmedia-5498887008",
+    "title": "Manager, Planning, Global Client Solutions- MGM Theatrical",
+    "company": "WPP Media",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and…",
+    "requirements": [
+      "The y must ensure clarity, consistency, and quality across markets while empowering teams with clear expectations",
+      "In a fast-moving theatrical environment, the Global Planning team is accountable for providing the predictability and rigor required for…",
+      "Skills and Experience Experience in client-facing Planning or Digital roles.",
+      "Experience in channel strategy across digital, AV, social, programmatic, OOH, and partnerships.",
+      "BONUS POINTS Experience working with a studio, distributor, entertainment franchise, or global content pipeline."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5498887008",
+    "posted_at": "2026-12-10T13:12:36Z"
+  },
+  {
+    "id": "gh-mavensecuritiesholdingltd-8441872",
+    "title": "Campus Recruitment Lead, London",
+    "company": "Maven",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "As an Emerging Talent Lead, you'll play a key role in developing and delivering Maven's early careers strategy within the UK. You will take ownership of our London Emerging Talent strategy at a crucial time.",
+    "requirements": [
+      "What you’re going to do Partner closely with hiring managers and the Head of Emerging Talent to define Maven’s early careers talent…",
+      "Maven’s core business areas are growing, and Emerging Talent sits at the heart of that expansion - developing Maven’s external brand on…",
+      "Alongside the Emerging Talent team, the Head of Technology Graduates and Training, and Head of Trader Performance and Development, you will…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8441872",
+    "posted_at": "2026-12-10T13:07:50Z"
+  },
+  {
+    "id": "gh-flohealth-8012870003",
+    "title": "Security Architect",
+    "company": "Flo Health",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "A decade of building – and we’re still accelerating. Flo is the world’s #1 health & fitness app worldwide on a mission to build a better future for female health.",
+    "requirements": [
+      "With 7M paid subscribers and the highest-rated experience in the App Store’s health category, we’ve spent 10 years earning trust at scale.",
+      "Build tools and skills that let engineers run threat models themselves, and carry out internal security assessments.",
+      "What you’ll bring 7+ years in security engineering, application/product security or security architecture, including hands-on work securing…",
+      "Python, Go, Scala) and experience building security tooling or automation Practical understanding of the risks in AI-assisted and agentic…",
+      "OWASP Top 10 for LLMs) Experience with security risk analysis and risk management methods The ability to explain trade-offs clearly to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flohealth/jobs/8012870003",
+    "posted_at": "2026-12-10T13:07:35Z"
+  },
+  {
+    "id": "gh-toast-8472882",
+    "title": "Inside Account Executive",
+    "company": "Toast",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Toast is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. As an Inside Sales Account Executive, you will be part of a team that is transforming the way restaurants operate.",
+    "requirements": [
+      "(Responsibilities) Generate list of prospective restaurants and manage the entire sales cycle from initial call to close (experience with…",
+      "(Requirements) 1+ years of experience in a sourcing or closing sales role, restaurant operations, or a relatable field and industry Strong…",
+      "Using a consultative approach, you will prospect, build relationships, and sign up new restaurateurs across the UK by understanding their…"
+    ],
+    "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8472882",
+    "posted_at": "2026-12-10T13:01:53Z"
+  },
+  {
+    "id": "gh-hellofresh-8092439",
+    "title": "FSQA Manager RTE (all genders)",
+    "company": "HelloFresh",
+    "city": "London, UK",
+    "job_type": "Internship",
+    "summary": "The role Are you passionate about building food safety standards and systems across multiple countries, and driving food safety culture to the next level? As an International Food Safety and Quality Assurance Manager (all genders), you will join a lean, fast-paced cross-functional team responsible…",
+    "requirements": [
+      "We believe there are many different ways of developing skills and we love diverse experiences!",
+      "What you’ll bring More than 2 years of relevant experience in a similar role within Food Manufacturing, Assembly, Distribution, Retail or a…",
+      "Solid knowledge of relevant government food regulations across the UK and wider Europe, alongside in-depth knowledge of food safety…",
+      "Level 3/4 Food Safety qualification or equivalent relevant qualification; experience with internal and external audits is desirable.",
+      "Strong stakeholder management and communication skills, with the ability to collaborate effectively with a wide range of internal and…"
+    ],
+    "apply_url": "https://careers.hellofresh.com/global/en/job/8092439?gh_jid=8092439",
+    "posted_at": "2026-12-10T12:54:56Z"
+  },
+  {
+    "id": "gh-monzo-8355095",
+    "title": "Change Lead",
+    "company": "Monzo",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking.",
+    "requirements": [
+      "After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK.",
+      "As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit…",
+      "Our UK customers can also save , invest and combine their pensions with us."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8355095",
+    "posted_at": "2026-12-10T12:52:56Z"
+  },
+  {
+    "id": "ashby-lemfi-743dd60f-6180-4b48-9835-6015c0ec3d6f",
+    "title": "Accounts Payable Associate",
+    "company": "Lemfi",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Ambition has no passport. That belief is why LemFi https://lemfi.com/en-gb/careers exists.",
+    "requirements": [
+      "WHAT YOU'LL BUILD AND OWN - Process and control vendor invoices across multiple entities and currencies in Tipalti and NetSuite…",
+      "We're the financial engine for people the world wasn't built to serve, the millions who move countries to build something better and find…",
+      "We started with remittances: the money people send home to the people they love."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lemfi/743dd60f-6180-4b48-9835-6015c0ec3d6f",
+    "posted_at": "2026-12-10T12:46:51Z"
+  },
+  {
+    "id": "ashby-beam-up-5ba5dbcd-8b7f-407b-ac2a-e37120220ef5",
+    "title": "Senior People Partner",
+    "company": "Beam Up",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "At Beam, we’re building AI that serves society. We're a global team of ambitious, hardworking problem solvers, applying fast-moving startup energy to work that makes the world a better place.",
+    "requirements": [
+      "You'll take ownership of employee relations across Beam, bringing sound judgement, strong employment law knowledge and a practical approach…",
+      "- Take ownership of cases from initial assessment through to resolution, working with external legal advisers where specialist advice is…",
+      "If you want to apply your talent to the biggest problems society faces, Beam is the place for you."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/beam-up/5ba5dbcd-8b7f-407b-ac2a-e37120220ef5",
+    "posted_at": "2026-12-10T12:40:24Z"
+  },
+  {
+    "id": "gh-sohohouseco-4198164101",
+    "title": "Indirect Category Buyer - Procurement",
+    "company": "Soho House & Co.",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "The Role… The primary focus is to support across all Indirect Categories (Operational Variables and Group Functions) for Soho House Group. This will initially focus on UK sites, and potentially evolve into gaining exposure to Europe, Asia and North America projects.",
+    "requirements": [
+      "In addition, it is expected that over time there will be a certain degree of category management and ownership included with the individual…",
+      "At least 3 years strategic procurement and supplier management experience Hospitality experience desirable Experience in working in fast…",
+      "Whether you’re seeking entry-level employment or a new opportunity to expand your profession, we offer training to develop the technical…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/sohohouseco/jobs/4198164101",
+    "posted_at": "2026-12-10T12:39:46Z"
+  },
+  {
+    "id": "gh-preciselyinternationaljobs-4759475005",
+    "title": "Commercial Account Executive - (French Speaker)",
+    "company": "Precisely International Jobs",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "At Precisely, we're not just building software — we're shaping the future of data integrity. As a global leader in data quality, data enrichment, and location intelligence, Precisely helps thousands of the world's most trusted brands make confident decisions with data they can rely on.",
+    "requirements": [
+      "You will work under close coaching from your manager and senior peers as you build the qualification, negotiation, and account-management…",
+      "What you will do: Learn and apply the company's data integrity product portfolio, value propositions, and approved sales methodology…",
+      "Command of the Message); prior knowledge or experience with Precisely products; prior experience in a private equity-backed or public SaaS…",
+      "All employees are expected to demonstrate proficiency in applying AI tools to accelerate their work, improve output quality, and eliminate…",
+      "Uses AI-based tools (e.g., Claude, Microsoft Copilot) to draft outreach, prepare call notes, and summarize account activity Develops the…"
+    ],
+    "apply_url": "https://www.precisely.com/careers-and-culture/international-jobs/job/4759475005?gh_jid=4759475005",
+    "posted_at": "2026-12-10T12:36:43Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4510585009",
+    "title": "Summer 2027 Intern - Product Intern",
+    "company": "Fanatics Collectibles",
+    "city": "London, UK",
+    "job_type": "Internship",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
+      "As a Product Intern, you'll gain hands-on experience supporting the end-to-end product lifecycle, from initial concept and planning through…",
+      "What You Bring Currently pursuing a bachelor's degree in Business, Marketing, Product Management, Sports Management, or a related field."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009",
+    "posted_at": "2026-12-10T12:31:24Z"
+  },
+  {
+    "id": "gh-alphasightsresumedrop-8469619",
+    "title": "UCD I&E x AlphaSights Case Study Workshop",
+    "company": "AlphaSights Campus Recruiting",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About the workshop: Are you ready to put your commercial thinking and business acumen to the test? AlphaSights invites you to an exclusive Case Study Workshop in collaboration with UCD Investors and Entrepreneurs Society; offering a unique insight into the AlphaSights Client Service Team…",
+    "requirements": [
+      "AlphaSights invites you to an exclusive Case Study Workshop in collaboration with UCD Investors and Entrepreneurs Society; offering a…",
+      "As a Client Service Associate, your work is at the heart of what we do: you’ll be the link between our clients and the expert knowledge…",
+      "Date: Wednesday 20th January Time: 5:00–7:00 p.m."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/8469619",
+    "posted_at": "2026-12-10T12:29:27Z"
+  },
+  {
+    "id": "gh-alphasightsresumedrop-8469430",
+    "title": "UCD I&E x AlphaSights Networking Lunch",
+    "company": "AlphaSights Campus Recruiting",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About the lunch: Are you a final-year student looking for a commercial role with a clear path of progression? AlphaSights invites you to an exclusive Networking Lunch in collaboration with UCD Investors and Entrepreneurs Society a unique opportunity to connect with senior leaders in our…",
+    "requirements": [
+      "Founded in 2008, AlphaSights is the global leader in knowledge on-demand.",
+      "We connect investors and business leaders all over the world with the knowledge they need to succeed.",
+      "Date: Thursday January 21st Time: 12:00–2:00 p.m."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/8469430",
+    "posted_at": "2026-12-10T12:28:12Z"
+  },
+  {
+    "id": "gh-alphasights-7092776",
+    "title": "Graduate Compliance Associate",
+    "company": "AlphaSights",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Start date: April 2027 About this role AlphaSights is composed of ambitious professionals committed to accelerating progress for our clients and helping them make more informed decisions. As a Graduate Compliance Associate, you will be joining a high-performing global team (you can learn more about…",
+    "requirements": [
+      "You’ll be working on several short term and long term requests at once, you’ll quickly develop effective communication, prioritization, and…",
+      "Here are some qualities that many of our successful applicants possess: The drive and resilience to deliver excellent service amidst tight…",
+      "Years 3+: As a Senior Compliance Associate you’ll lead and develop teammates and own key compliance initiatives."
+    ],
+    "apply_url": "https://www.alphasights.com/careers/open-roles?gh_jid=7092776",
+    "posted_at": "2026-12-10T12:25:25Z"
+  },
+  {
+    "id": "gh-wundermanthompson-8962356002",
+    "title": "Senior Project Manager",
+    "company": "VML",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Who We Are VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands that drive growth. Guided by a Human First philosophy, VML is known for its innovative work for brands and consistently ranks among the world’s leading creative…",
+    "requirements": [
+      "Who We Are VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands…",
+      "What We Are Looking For Proven Agency / Consultancy Track Record: Significant experience managing complex, high-volume digital and…",
+      "Digital Breadth: In-depth knowledge of digital production and distribution across paid, owned, and earned media touchpoints.",
+      "Strong Commercial Acumen: Hands-on experience building project estimates, managing budgets end-to-end, and navigating formal change-order…",
+      "Tool Fluency: Practical working knowledge of enterprise workflow and management tools such as Workfront, Smartsheet, digital asset…"
+    ],
+    "apply_url": "https://www.vml.com/careers/job/8962356002?gh_jid=8962356002",
+    "posted_at": "2026-12-10T12:19:05Z"
+  },
+  {
+    "id": "gh-orcasecurity-6263987004",
+    "title": "AI Design Technologist",
+    "company": "Orca Security",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "At Orca, in the right environment and with the right team, talent has no boundaries. This team spirit, together with our drive to always aim high, has quickly earned us unicorn status and turned us into a global cloud security innovation leader.",
+    "requirements": [
+      "Highlights: High-growth: Over the past seven years, we've consistently achieved milestones that take other companies a decade or more.",
+      "Respectful and transparent culture: Our executives pride themselves on being accessible to everyone and believe in sharing knowledge with…",
+      "We are hiring an AI Design Technologist to shape that experience, from a homepage to a trade show floor.",
+      "You will work with digital experience, content, campaigns, events, and marketing ops to turn ideas into finished work quickly.",
+      "What You Bring: • 5 or more years designing for brand, web, social, and print, ideally for B2B software • A portfolio that shows range…"
+    ],
+    "apply_url": "https://orca.security/about/careers/6263987004?gh_jid=6263987004",
+    "posted_at": "2026-12-10T12:12:17Z"
+  },
+  {
+    "id": "ashby-kernel-48d397f4-788e-491b-a4ee-7def5ffcfce8",
+    "title": "Business Development Representative",
+    "company": "Kernel",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT KERNEL Agents are starting to sell, buy and operate on behalf of companies. But before an agent can close a deal, qualify an account, route a lead or assess risk, it has to answer a basic question: which company is this?",
+    "requirements": [
+      "Humans have worked around that mess for years.",
+      "Today, that answer is messy, and no one answers it reliably.",
+      "Business identity lives across CRMs, ERPs and third-party datasets full of duplicates, missing parent companies, stale addresses and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/kernel/48d397f4-788e-491b-a4ee-7def5ffcfce8",
+    "posted_at": "2026-12-10T12:06:28Z"
+  },
+  {
+    "id": "lever-laminarprojects-cffccfc1-370c-4ce1-aedf-ec292f0f84e6",
+    "title": "Innovative Project Planner - Nuclear & Energy - UK (Hybrid)",
+    "company": "Laminarprojects",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Are you a bit tired of the standard, old-fashioned way of doing things in the construction industry? Do you get deep satisfaction from making things run more efficiently using a good dose of common sense and maybe a bit of technology?",
+    "requirements": [
+      "It’s a transformative educational experience.",
+      "Have you always cared about the importance of proper planning and the connection between the schedule and the real, day-to-day delivery of…",
+      "Have you ever wanted to work a bit more flexibly but still be hands-on in construction and improving the industry?"
+    ],
+    "apply_url": "https://jobs.lever.co/laminarprojects/cffccfc1-370c-4ce1-aedf-ec292f0f84e6",
+    "posted_at": "2026-12-10T11:58:40Z"
+  },
+  {
+    "id": "gh-anthropic-5507184008",
+    "title": "Security Architect, Applied AI",
+    "company": "Anthropic",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "You may be a good fit if you have: 7+ years of experience in enterprise security, cloud architecture, or technical pre-sales, with…",
+      "Deep technical knowledge of enterprise security concepts: network security, identity and access management, encryption (at rest and in…",
+      "Deep working knowledge of GDPR (data residency, data retention and Zero Data Retention, international transfers, DPIAs) and strong…",
+      "Experience navigating compliance frameworks relevant to European financial services and insurance (DORA, NIS2, SOC 2, PCI-DSS, and national…",
+      "Excellent communication skills: able to explain complex security topics to technical and non-technical audiences."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507184008",
+    "posted_at": "2026-12-10T11:58:26Z"
+  },
+  {
+    "id": "gh-airbnb-8336959",
+    "title": "Team Lead, Account Management",
+    "company": "Airbnb",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible…",
+    "requirements": [
+      "May help design, launch, and scale targeted outreach campaigns for Solo and Small Hosts—partnering cross-functionally Build new…",
+      "Prior experience in operations, sales or leading projects in a performance-driven environment.",
+      "Strong organisational and program execution skills, with the ability to manage multiple priorities at once.",
+      "Data-oriented mindset with the ability to use dashboards and insights to guide decisions and coaching.",
+      "Ability to partner cross-functionally and follow through on shared goals."
+    ],
+    "apply_url": "https://careers.airbnb.com/positions/8336959?gh_jid=8336959",
+    "posted_at": "2026-12-10T11:53:31Z"
+  },
+  {
+    "id": "gh-monzo-8472795",
+    "title": "Senior Credit Analyst, Credit Decisioning Platform",
+    "company": "Monzo",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking.",
+    "requirements": [
+      "After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK.",
+      "You have experience in unsecured lending.",
+      "You understand lending economics, with experience in NPV modelling and the infrastructure and frameworks that enable effective credit…",
+      "You have strong analytical and data capabilities backed up by technical coding skills (SQL is a must-have; Python and Looker experience is…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8472795",
+    "posted_at": "2026-12-10T11:47:47Z"
+  },
+  {
+    "id": "gh-nucleus-8413469",
+    "title": "Account Manager",
+    "company": "Nucleus Global",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Account Manager – Medical Communications Publications & Medical Affairs | Immunology & Neuroscience About us Nucleus Global, part of Inizio Medical, is a leading global medical communications agency. We combine scientific expertise, creativity and innovation to deliver impactful communications that…",
+    "requirements": [
+      "What you'll bring Previous experience working within a medical communications agency.",
+      "Experience delivering publications and/or medical affairs projects, with an interest in working across both.",
+      "Strong project management and organisational skills, with the ability to manage multiple priorities across busy accounts.",
+      "Excellent client relationship management skills and confidence leading client-facing projects.",
+      "Strong financial awareness, including experience managing project budgets and forecasting."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/nucleus/jobs/8413469",
+    "posted_at": "2026-12-10T11:46:31Z"
+  },
+  {
+    "id": "gh-readdle70-5072279101",
+    "title": "Head of Product – Fluix",
+    "company": "Readdle",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Readdle is a pioneering force in the personal productivity space on Apple devices, having shaped the landscape since 2007. Our mission is to empower individuals and teams with innovative technology, enhancing their efficiency and creativity.",
+    "requirements": [
+      "Own the roadmap: set priorities, cut what doesn't work and change direction when the evidence says so Partner with Senior Leaders of…",
+      "You can hold a real technical conversation with engineers about LLMs, agents and MCP Strong product analytics skills (Amplitude, Mixpanel…",
+      "Open to regular travel Will be a plus Selling to mid-market companies PLG experience in a B2B context Building products for offline or…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/readdle70/jobs/5072279101",
+    "posted_at": "2026-12-10T11:34:20Z"
+  },
+  {
+    "id": "gh-madano-5315891007",
+    "title": "Scientific Director - Healthcare",
+    "company": "Madano",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Location: Hybrid, minimum three days a week in the London office Salary band: £72,000 - £80,000 dependant on skills and experience About Madano Madano is a top 10 UK healthcare communications consultancy, helping healthcare organisations turn complex science, products and innovations into…",
+    "requirements": [
+      "Location: Hybrid, minimum three days a week in the London office Salary band: £72,000 - £80,000 dependant on skills and experience About…",
+      "Team leadership and development Lead writer coaching, skills development and knowledge sharing, providing scientific direction and…",
+      "Experience Essential: Substantial experience in a healthcare or medical communications agency, including scientific strategy, medical…",
+      "Submissions may be reviewed using AI detection tools to ensure we can fairly assess each candidate’s own skills and experience.",
+      "Our Benefits As well as the basic salary, great social events and a culture of continual learning, our competitive benefits package…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/madano/jobs/5315891007",
+    "posted_at": "2026-12-10T11:15:51Z"
+  },
+  {
+    "id": "gh-ashfieldadvisory-8379973",
+    "title": "Senior People Partner",
+    "company": "Inizio Ignite",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior People Partner, Inizio Ignite Role Location: Inizio Ignite, UK, Hybrid About Inizio Inizio is a global partner with over 10,500 experts operating in more than 50 countries. We support health and life science companies by turning science into strategy and implementing across the product and…",
+    "requirements": [
+      "You will bring 5+ years of experience in employee relations, HR programme delivery, change support, and manager coaching.",
+      "We ask that you have the ability to move comfortably between strategic partnering and day-to-day execution across a broad range of HR…",
+      "Use judgement and influence to balance business priorities, employee experience, and compliance risk.",
+      "Contribute to change initiatives and broader HR projects as required.",
+      "Here's what you'll need: Extensive HR experience in an HR Generalist, HR Manager, or equivalent HR business-facing role."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ashfieldadvisory/jobs/8379973",
+    "posted_at": "2026-12-10T11:11:07Z"
+  },
+  {
+    "id": "ashby-talos-trading-827ce474-38b6-4640-b3cc-58528e54aac6",
+    "title": "Senior Associate, Recruiting",
+    "company": "Talos Trading",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "TALOS: INSTITUTIONAL FABRIC FOR DIGITAL ASSET MARKETS Founded in 2018, Talos provides institutional-grade trading technology for the global digital asset market, powering many of the major players in the crypto ecosystem. Our mission is clear: to advance the mass adoption of digital assets by…",
+    "requirements": [
+      "We are committed to building the most innovative and trusted platform in the world, supporting the entire trading lifecycle.",
+      "At Talos, you’ll find an environment that champions kindness and respect, values diverse perspectives, and upholds inclusivity at every…",
+      "We believe every member of our team brings invaluable insights and abilities that drive Talos forward."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Talos-Trading/827ce474-38b6-4640-b3cc-58528e54aac6",
+    "posted_at": "2026-12-10T11:09:47Z"
+  },
+  {
+    "id": "gh-liquidpersonnel-8231459003",
+    "title": "Social Worker - Referral and Assessment",
+    "company": "Liquid Personnel",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Looking for your next Social Work opportunity in Havering, London? Join our client’s Referral and Assessment Team, where you will complete thorough assessments, respond to safeguarding concerns, and help ensure children and families receive the right support at the right time.",
+    "requirements": [
+      "Qualifications & Experience: To be successful in this role you must have, Social Work England registration Eligible to work in the UK Hold…",
+      "Free DBS and compliance service Twice weekly payroll and ‘Faster Pay’ service, getting you paid more quickly Access to exclusive roles that…",
+      "What will your responsibilities be?"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/liquidpersonnel/jobs/8231459003",
+    "posted_at": "2026-12-10T11:06:08Z"
+  },
+  {
+    "id": "gh-sonyinteractiveentertainmentglobal-6281685004",
+    "title": "Research Engineer (Rendering/Graphics)",
+    "company": "PlayStation Global",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work.",
+    "requirements": [
+      "A wide-range of experience and willingness to try new things is vital for working as part of a team with a dynamic focus, open to exploring…",
+      "We expect you to have an understanding of low-level rendering techniques and technologies, and the ability to conduct experiments and build…",
+      "What we are looking for: This is a mid-level role, but we are open to consider less experienced candidates that can demonstrate the below…",
+      "You’ll need to be passionate about video games and software design, and you’ll need to have some (not all) of the following…",
+      "Strong technical experience with low-level graphics APIs and modern GPU architectures."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281685004",
+    "posted_at": "2026-12-10T11:04:47Z"
+  },
+  {
+    "id": "gh-wppmedia-4910142008",
+    "title": "Manager, Effectiveness (Marketing Science), UK",
+    "company": "WPP Media",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and…",
+    "requirements": [
+      "This is a strategic, hybrid London-based role requiring analytical thinking, storytelling skills, and the ability to collaborate across…",
+      "Contribute to broader initiatives within the Marketing Science team when required.",
+      "Required Skills The role requires strong analytical and storytelling skills, along with the ability to manage multiple projects…",
+      "Analytical & Technical Skills Strong experience interpreting campaign effectiveness data and connecting insights into compelling narratives.",
+      "Experience with data visualisation tools such as Tableau, Looker, or Google Data Studio."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/4910142008",
+    "posted_at": "2026-12-10T10:56:32Z"
+  },
+  {
+    "id": "gh-wongdoody-8229624003",
+    "title": "Lead User Experience Designer",
+    "company": "wongdoody",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Lead Experience Designer We design digital products and services, and we help companies organise themselves around their customers. Some of our work ships as apps used by millions of people.",
+    "requirements": [
+      "Lead Experience Designer We design digital products and services, and we help companies organise themselves around their customers.",
+      "London | Hybrid, 2-3 days a week in the studio or with clients The role As a Lead Experience Designer, you’ll own the experience design on…",
+      "Design and deliver Lead the experience design on key projects, from early sketches and prototypes through to final design and launch.",
+      "What you’ll bring Around 7 or more years in experience design, UX or product design, including time leading the design on complex projects…",
+      "Practical experience of using AI tools in your own design process, and a considered view on where they help and where they don’t."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wongdoody/jobs/8229624003",
+    "posted_at": "2026-12-10T10:54:17Z"
+  },
+  {
+    "id": "gh-riskledger-5008573101",
+    "title": "Customer Success Manager",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You’ll have: 3+ years of Customer Success experience, ideally in B2B SaaS or Cyber Security, working with mid‑market or enterprise accounts.",
+      "Experience managing customers operating in similarly complex, regulated environments.",
+      "A strong understanding of complex organisational structures and experience navigating multiple senior stakeholders with differing…",
+      "Excellent communication skills and a natural ability to build trust, ask the right questions and uncover where you can drive impact."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5008573101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4948864101",
+    "title": "Engineering Manager, Platform (Enablement)",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "What you’ll bring Essential Hands-on experience in platform engineering, DevOps or SRE, including running production systems at scale.",
+      "Strong production experience with AWS and Kubernetes/Docker.",
+      "Infrastructure-as-code experience (for example Terraform or CloudFormation) and modern CI/CD practice.",
+      "Experience owning reliability: incident management, SLOs, observability, performance and capacity planning.",
+      "Desirable Experience treating a platform as an internal product, with measurable developer-experience outcomes."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4948864101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5029732101",
+    "title": "GRC Lead",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "Our own assurance is part of the product promise: we are ISO 27001 certified, hold Cyber Essentials Plus and have achieved SOC 2 Type 1.",
+      "This role As GRC Lead you'll own Risk Ledger's governance, risk and compliance work day to day: our certifications, our enterprise risk…",
+      "In this role you will, Run our certifications.",
+      "You'll have At least 3 years' hands-on GRC experience.",
+      "Hands-on experience maintaining an ISO 27001 certification and working on SOC 2 audits from the organisation's side."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5029732101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5030592101",
+    "title": "Head of RevOps (Perm or Contract)",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Contract",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "Over the past two years we've built a strong foundation in Salesforce.",
+      "You'll have: Significant experience leading RevOps, or a mix of Sales Ops, CS Ops, and Marketing Ops, in B2B SaaS.",
+      "Experience at a start-up/scale-up that grew quickly into a much larger company, ideally through a major funding stage or IPO.",
+      "Experience running a team and function, managing RevOps people with differing skills and experience.",
+      "Experience running forecasting, territory planning, QBRs and commission planning in a growing GTM organisation."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5030592101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4929654101",
+    "title": "Platform Engineer",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "This role: This role combines aspects of Platform Engineering, Site Reliability Engineering, Developer Experience, and DevSecOps.",
+      "You'll join a team that treats our platform as a product, putting the developer experience at the heart of everything you do.",
+      "Improve developer experience with self-service tooling and standardisation.",
+      "Share knowledge and grow.",
+      "You'll share what you know with colleagues, support more junior engineers, and actively grow your own technical and architectural skills…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4929654101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5036830101",
+    "title": "Product Marketing Lead",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You'll have: 6+ years in B2B SaaS product marketing, ideally including time at a cyber security company through a high-growth phase.",
+      "Experience setting up product marketing foundations, and then delivering against them hands-on.",
+      "Strong positioning and copywriting skills.",
+      "Experience running customer interviews and competitive analysis, and turning what you learn into action.",
+      "Practical experience using AI and automation tools to make product and market information self-serve."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5036830101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5057342101",
+    "title": "Senior Demand Campaign Manager",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You'll have: 5+ years in B2B demand generation, ABM or campaign marketing.",
+      "Experience planning integrated campaigns that combine your own channels with events, digital and content run by others.",
+      "Strong messaging and copywriting skills.",
+      "Desirable: marketing into Government, Financial Services or Critical National Infrastructure; cyber security or risk experience; using…",
+      "We are striving to create a workplace where people's skills, personality and experience are recognised, promoted and valued, no matter…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5057342101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-5027210101",
+    "title": "Senior IT Engineer",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "We’re ISO 27001 certified, SOC 2 compliant and working towards ISO 42001, and the way we run IT is evidence in those audits.",
+      "You’ll have; 4+ years in IT operations or systems administration, including at least 2 in an engineering-led role at a SaaS or similar…",
+      "Strong experience managing a macOS fleet with an MDM platform: profiles, policies, scripting and zero-touch enrolment.",
+      "Experience implementing SSO (SAML/OIDC) and SCIM provisioning across a SaaS estate.",
+      "Hands-on experience rolling out and administering AI tools in a business, and using AI or workflow automation to make IT operations faster."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5027210101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4790694101",
+    "title": "Senior Product Engineer",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "This role Our Product Engineers play a crucial role in our user and product experience.",
+      "Whilst you may have a natural inclination towards the backend or frontend, we expect you to have a good breadth of knowledge across the…",
+      "You’ll set a high standard in your squad through the quality of your work and your ability to coach and support those around you.",
+      "You’ll be collaborating on a daily basis with designers, product managers, other engineers and the wider business to create a great product…",
+      "You will mentor and coach junior and mid-level colleagues, helping them level up their hands-on technical skills, system design thinking…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4790694101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "gh-riskledger-4941797101",
+    "title": "Senior Security Operations Engineer",
+    "company": "Risk Ledger",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
+    "requirements": [
+      "You’ll have: 5+ years' experience in Security Operations, Security Engineering or Incident Response, ideally within a customer-focused SaaS…",
+      "Strong hands-on experience securing cloud environments (AWS and/or GCP).",
+      "Deep experience with security monitoring, SIEM platforms, EDR, detection engineering, alert triage and incident response.",
+      "Experience building or improving operational security capabilities rather than simply operating existing tooling.",
+      "Experience with security tooling including SIEM, EDR, DLP, MDM and cloud security platforms."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4941797101",
+    "posted_at": "2026-12-10T10:48:04Z"
+  },
+  {
+    "id": "ashby-fundingcircle-377d0b65-ad15-499a-b61c-2ae743d2eb47",
+    "title": "Account Manager (Outbound)",
+    "company": "Fundingcircle",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "WE’RE ON A MISSION TO BACK THE UK’S SMALL BUSINESSES LIKE NO ONE ELSE 🚀 Small businesses are the backbone of the economy, and we’re here to help them win. We’ve built a platform that uses clever data to get them the funding they need in minutes, not weeks.",
+    "requirements": [
+      "- Engage, nurture, and close a high-volume high-quality pipeline of SME prospects, utilising data-driven lists provided directly to you…",
+      "At Funding Circle, we have the restless energy of a fintech start-up with the stability of a public company.",
+      "It’s a unique mix that gives Circlers the autonomy to take ownership and the scale to make an impact that truly counts."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fundingcircle/377d0b65-ad15-499a-b61c-2ae743d2eb47",
+    "posted_at": "2026-12-10T10:46:01Z"
+  },
+  {
+    "id": "gh-triplepointllp-5073768101",
+    "title": "Receptionist & Office Coordinator",
+    "company": "Triple Point",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Since 2004, we’ve been bringing investment ideas to life and connecting capital with the right people and opportunities. Today, we manage more than £2.5 billion for a broad range of investors across five key investment strategies: Private Credit, Social Housing, Clean Heat, Energy and Venture.",
+    "requirements": [
+      "That’s why we’re a certified B Corp, signed up to the Principles for Responsible Investment, and were named a Sunday Times 'Best Places to…",
+      "It registers and greets guests, ensuring a professional and welcoming experience for our TP'ers.",
+      "You will be someone who takes pride in creating a polished experience, anticipates what people need and readily gets stuck into the…",
+      "You will need excellent attention to detail, sound judgement and the ability to manage competing priorities calmly.",
+      "Key Responsibilities Guest Experience & Relationships Welcome every visitor warmly and deliver a professional, personalised and memorable…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073768101",
+    "posted_at": "2026-12-10T10:41:32Z"
+  },
+  {
+    "id": "gh-drweng-8472762",
+    "title": "Business Development Lead - Canton",
+    "company": "DRW",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world. We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading…",
+    "requirements": [
+      "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to…",
+      "We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own…",
+      "What we are looking for 7+ years in business development or product roles in digital-asset infrastructure or tradfi trading desks.",
+      "Experience structuring complex commercial partnerships, including multi-party arrangements where economics are shared through revenue…",
+      "Working knowledge of tokenisation and blockchain market structure, ideally including Canton/Daml."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/drweng/jobs/8472762",
+    "posted_at": "2026-12-10T10:40:15Z"
+  },
+  {
+    "id": "ashby-fundingcircle-96401392-1a81-49bf-8f6a-4374a769b2b9",
+    "title": "Account Manager (Inbound)",
+    "company": "Fundingcircle",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "WE’RE ON A MISSION TO BACK THE UK’S SMALL BUSINESSES LIKE NO ONE ELSE 🚀 Small businesses are the backbone of the economy, and we’re here to help them win. We’ve built a platform that uses clever data to get them the funding they need in minutes, not weeks.",
+    "requirements": [
+      "- Establishing instant rapport with your customers via telephone & email to cultivate successful relationships - Knowledge and…",
+      "WHAT WE’RE LOOKING FOR 🌱 - Relevant experience in a high volume sales environment focused on closing deals - A background in a Commercial…",
+      "At Funding Circle, we have the restless energy of a fintech start-up with the stability of a public company."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fundingcircle/96401392-1a81-49bf-8f6a-4374a769b2b9",
+    "posted_at": "2026-12-10T10:38:38Z"
+  },
+  {
+    "id": "gh-wpp-8867841002",
+    "title": "Global PMO Manager, Data",
+    "company": "WPP",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "WPP is the trusted growth partner for the world’s leading brands. We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and…",
+    "requirements": [
+      "What you'll need: Project, programme or portfolio management qualification desirable, such as PRINCE2, MSP, APM, PMI or equivalent…",
+      "Experience using PMO, planning and reporting tools such as Wrike, PowerPoint, Excel, Power BI, SharePoint or equivalent platforms.",
+      "Strong PMO experience supporting large-scale, complex technology or data transformation programmes in a global or multi-entity organisation.",
+      "Ability to build and maintain integrated plans, RAID logs, dependency trackers, action logs and governance materials with strong attention…",
+      "Confident producing high-quality executive reporting, with the ability to translate detailed delivery updates into clear messages…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wpp/jobs/8867841002",
+    "posted_at": "2026-12-10T10:36:53Z"
+  },
+  {
+    "id": "gh-sonyinteractiveentertainmentglobal-6222405004",
+    "title": "Lead Data Engineer",
+    "company": "PlayStation Global",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work.",
+    "requirements": [
+      "Be a technical expert and share than knowledge with your colleagues.",
+      "What we’re looking for: You have experience building and owning Data Pipelines for high-throughput streaming and batch data.",
+      "Experience with cloud data services.",
+      "Experience with near real-time data processing, querying and visualisation.",
+      "Experience with Omni Analytics, or a similar BI tool (Looker, Tableau etc)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6222405004",
+    "posted_at": "2026-12-10T10:32:04Z"
+  },
+  {
+    "id": "gh-sonyinteractiveentertainmentglobal-6251398004",
+    "title": "Lead Software Engineer - Data",
+    "company": "PlayStation Global",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work.",
+    "requirements": [
+      "Role Overview: As a Lead Software Engineer with experience in data pipelines, you’ll work in our cross-disciplinary Data Platform team to…",
+      "What you’ll be doing: Own integrations with our data platform, including BI tooling, APIs, internal websites and other tooling Drive…",
+      "Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6251398004",
+    "posted_at": "2026-12-10T10:32:04Z"
+  },
+  {
+    "id": "gh-celonis-7548628003",
+    "title": "Principal Enterprise Architect",
+    "company": "Celonis",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
+    "requirements": [
+      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
+      "The Role: We are looking for a curious, smart, and “learn it all” Architect with proven experience and a passion for designing…",
+      "The qualifications you need: 10 to 15 years of relevant experience (e.g., Software vendor Architect, CTO at a top consulting firm, or…",
+      "Proven ability to think strategically , connecting technical solutions to business value and customer objectives.",
+      "Strong understanding of cloud-native architectures, SaaS solutions, ERP (some experience with SAP S/4HANA or ECC is essential), Salesforce…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7548628003?gh_jid=7548628003",
+    "posted_at": "2026-12-10T10:31:08Z"
+  },
+  {
+    "id": "gh-wpp-8962389002",
+    "title": "Global Reward Regulatory, Compliance, and Governance Specialist",
+    "company": "WPP",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "WPP is the trusted growth partner for the world’s leading brands. We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and…",
+    "requirements": [
+      "What you'll need: Good understanding of global reward legislation and regulatory developments, with experience or knowledge spanning pay…",
+      "Strong analytical skills, with the ability to interpret regulatory requirements and compensation data and translate findings into practical…",
+      "Strong stakeholder management and project coordination skills, with the ability to work collaboratively across multiple markets and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wpp/jobs/8962389002",
+    "posted_at": "2026-12-10T10:30:04Z"
+  },
+  {
+    "id": "gh-sumup-8938525002",
+    "title": "Compliance Officer",
+    "company": "SumUp",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Compliance Officer Location: London, United Kingdom Employment type: Permanent Team description You’ll join our UK Compliance team. Together, we make sure SumUp operates safely, ethically, and in line with regulatory expectations across Europe.",
+    "requirements": [
+      "Strong knowledge of UK and/or EU financial services regulation.",
+      "Ability to explain complex regulatory topics clearly to different audiences.",
+      "This involves an office-first setup 🌈 Commitment to Diversity and Inclusion: be part of a workplace that values and promotes diversity…"
+    ],
+    "apply_url": "https://sumup.com/careers/positions/8938525002?gh_jid=8938525002",
+    "posted_at": "2026-12-10T10:21:17Z"
+  },
+  {
+    "id": "gh-mintel-8364874",
+    "title": "Senior Analyst - Mintel Food & Drink - Fluent French",
+    "company": "Mintel",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "We are looking for a senior analyst specialising in the French market to join the food and drink insights team based in London. Using our existing French consumer research and market and innovation coverage, combined with local desk research and knowledge, this role will create insightful food and…",
+    "requirements": [
+      "Using our existing French consumer research and market and innovation coverage, combined with local desk research and knowledge, this role…",
+      "Delivering insight to and engaging with French food and drink clients [~35% of your time] Present the above content to clients as and when…",
+      "Respond to French client briefs, developing and delivering insights tailored to client needs, and pulling in global category expertise as…",
+      "Identify and present at external events in the market as required, to increase visibility.",
+      "What we are looking for: Must have fluent verbal and written communication in both French and English Strong knowledge and experience of…"
+    ],
+    "apply_url": "https://www.mintel.com/job/8364874?gh_jid=8364874",
+    "posted_at": "2026-12-10T10:17:03Z"
+  },
+  {
     "id": "gh-unitedmedia-8231128003",
     "title": "Private Equity Event Volunteer",
     "company": "United Media",
@@ -2015,865 +2991,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/verifone/jobs/7758087003",
     "posted_at": "2026-12-08T21:12:20Z"
-  },
-  {
-    "id": "gh-verifone-7802149003",
-    "title": "Senior Product Manager - Hardware",
-    "company": "Verifone",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Product Manager - Hardware position at Verifone in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verifone/jobs/7802149003",
-    "posted_at": "2026-12-08T21:12:20Z"
-  },
-  {
-    "id": "ashby-incident-30dda1df-3d27-4054-ac40-1afac9103ae6",
-    "title": "Customer Success Engineer",
-    "company": "Incident",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "A LITTLE ABOUT US incident.io http://incident.io is the AI software reliability platform trusted by engineering teams at Notion, Linear, Ramp and 2,000+ companies who can't afford downtime. The stakes are real, the talent is insane, and somehow it's a genuinely lovely place to work.",
-    "requirements": [
-      "We all pull our weight, go the extra mile, and put in the bit of magic most companies don't have time for, all while having fun and never…",
-      "We've raised $100+ million from Index Ventures, Insight Partners, and Point Nine, and we're growing fast.",
-      "There's never been a better time to join."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/incident/30dda1df-3d27-4054-ac40-1afac9103ae6",
-    "posted_at": "2026-12-08T21:11:13Z"
-  },
-  {
-    "id": "gh-deliveroo-8464643",
-    "title": "Senior Manager, New Verticals Strategy & Operations",
-    "company": "Deliveroo",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Manager, New Verticals Strategy & Operations position at Deliveroo in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8464643",
-    "posted_at": "2026-12-08T21:10:13Z"
-  },
-  {
-    "id": "gh-nflcareers-5477052008",
-    "title": "Senior Manager, Special Events and Logistics- UK (External Agency Position)",
-    "company": "The National Football League",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Manager, Special Events and Logistics- UK (External Agency Position) position at The National Football League in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nflcareers/jobs/5477052008",
-    "posted_at": "2026-12-08T21:07:01Z"
-  },
-  {
-    "id": "gh-revolutionmedicines-8227858003",
-    "title": "Director, HRBP, UK and Ireland",
-    "company": "Revolution Medicines",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Director, HRBP, UK and Ireland position at Revolution Medicines in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.revmed.com/careers-list/?gh_jid=8227858003",
-    "posted_at": "2026-12-08T21:03:59Z"
-  },
-  {
-    "id": "ashby-cognition-b4f50c0e-2fd2-4392-89e3-be0cd1dc9fa9",
-    "title": "GTM Ops PubSec - EMEA",
-    "company": "Cognition",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer.",
-    "requirements": [
-      "In this role you will: - Contribute to the region’s strategy cross-functionally as a thought partner - Build revenue planning and…",
-      "- Excellent presentation, communication, and interpersonal skills, with the ability to convey business concepts in a clear and compelling…",
-      "Our team is extremely talent-dense."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/cognition/b4f50c0e-2fd2-4392-89e3-be0cd1dc9fa9",
-    "posted_at": "2026-12-08T20:54:50Z"
-  },
-  {
-    "id": "gh-axontalentcommunity-8159006003",
-    "title": "2027 London Software Engineering Internship",
-    "company": "Join Our Talent Community",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "2027 London Software Engineering Internship position at Join Our Talent Community in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-8034124003",
-    "title": "Director, Sales - Dedrone (Counter-UAS)",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Director, Sales - Dedrone (Counter-UAS) position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8034124003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-8034829003",
-    "title": "HR Director",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "HR Director position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8034829003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-8016795003",
-    "title": "HR Specialist",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "HR Specialist position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8016795003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-8034388003",
-    "title": "Lead Bid Manager, UK&I (Public Sector technology)",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Lead Bid Manager, UK&I (Public Sector technology) position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8034388003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7985390003",
-    "title": "Lead Proposals Manager",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Lead Proposals Manager position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7985390003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7498812003",
-    "title": "Senior Director of Product (Head of International - Real Time Operations)",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "Senior Director of Product (Head of International - Real Time Operations) position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7498812003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-8220988003",
-    "title": "Senior Site Reliability Engineer",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Site Reliability Engineer position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8220988003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7693244003",
-    "title": "Senior Software Engineer",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7693244003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7693240003",
-    "title": "Senior Software Engineer",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7693240003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7992232003",
-    "title": "Senior Software Engineer",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992232003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7690503003",
-    "title": "Senior Software Engineer",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7690503003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7650820003",
-    "title": "Senior Software Engineer, Axon AI",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer, Axon AI position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7650820003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7631390003",
-    "title": "Site Reliability Engineer I",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Site Reliability Engineer I position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7631390003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-8039809003",
-    "title": "Sr Manager, International Accounting",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "Sr Manager, International Accounting position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8039809003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-8207655003",
-    "title": "Sr Product Manager I - Fusus Mobile",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Sr Product Manager I - Fusus Mobile position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8207655003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7624094003",
-    "title": "Sr Product Manager II",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Sr Product Manager II position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7624094003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "gh-axon-7698973003",
-    "title": "Staff Software Engineer",
-    "company": "Axon",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer position at Axon in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7698973003",
-    "posted_at": "2026-12-08T20:54:22Z"
-  },
-  {
-    "id": "ashby-cognition-05ded615-e35d-4e2f-bdda-f6defbdac3b7",
-    "title": "GTM Operations - Europe",
-    "company": "Cognition",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer.",
-    "requirements": [
-      "Our team is extremely talent-dense.",
-      "Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI…",
-      "Building Devin is just the first step—our hardest challenges still lie ahead."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/cognition/05ded615-e35d-4e2f-bdda-f6defbdac3b7",
-    "posted_at": "2026-12-08T20:49:10Z"
-  },
-  {
-    "id": "ashby-perplexity-9c47f4ce-0928-419f-b1c2-169a8e399a81",
-    "title": "Applied AI Architect, Perplexity Computer (London)",
-    "company": "Perplexity",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "Perplexity is seeking an Applied AI Architect to help our customers turn Perplexity Computer into working solutions that drive measurable impact. This role is ideal for technical, consultative professionals who have led complex software implementations and can move comfortably between customer…",
-    "requirements": [
-      "Configure, prototype, test, and iterate on Computer skills and workflows, including connectors, permissions, and adjacent tooling.",
-      "About the role Perplexity Computer is a new class of AI system that navigates tools, interacts with applications, and completes multi-step…",
-      "Our customers are using Computer to transform work that traditional software has not been able to address."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81",
-    "posted_at": "2026-12-08T20:37:05Z"
-  },
-  {
-    "id": "gh-nebius-5058122101",
-    "title": "Site Reliability Engineer SRE - Agentic Search",
-    "company": "Nebius",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Site Reliability Engineer SRE - Agentic Search position at Nebius in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.nebius.com/?gh_jid=5058122101",
-    "posted_at": "2026-12-08T20:34:46Z"
-  },
-  {
-    "id": "lever-firstup-cc55125d-dc99-4d0a-bbc5-8259ca01567f",
-    "title": "Sales Development Representative - London (Hybrid)",
-    "company": "Firstup",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "Who We Are At Firstup, our mission is to improve the employee experience at every moment that matters, large and small. As the communication pipeline for the world's workforce, we now serve 40 of the Fortune 100 companies, reaching and connecting more than 17 million employees daily.",
-    "requirements": [
-      "Who We Are At Firstup, our mission is to improve the employee experience at every moment that matters, large and small.",
-      "Our employees are experts in the employee experience, workforce communications and technology.",
-      "Your primary buyers are CHROs, VPs of Internal Communications, and Directors of Employee Experience — senior leaders who control meaningful…",
-      "Success here requires business acumen, intellectual curiosity, and the ability to build credibility with executives through relevance and…"
-    ],
-    "apply_url": "https://jobs.lever.co/firstup/cc55125d-dc99-4d0a-bbc5-8259ca01567f",
-    "posted_at": "2026-12-08T20:31:32Z"
-  },
-  {
-    "id": "gh-moloco-8201862003",
-    "title": "Regional Product Lead, EMEA",
-    "company": "Moloco",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Regional Product Lead, EMEA position at Moloco in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8201862003",
-    "posted_at": "2026-12-08T20:26:27Z"
-  },
-  {
-    "id": "gh-toast-8462909",
-    "title": "Director, Talent Acquisition - APAC & EMEA",
-    "company": "Toast",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Director, Talent Acquisition - APAC & EMEA position at Toast in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8462909",
-    "posted_at": "2026-12-08T20:25:19Z"
-  },
-  {
-    "id": "ashby-lilt-corporate-6b604904-a44a-4ff1-8670-212cac109f65",
-    "title": "Director of Delivery, Applied AI",
-    "company": "Lilt Corporate",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT LILT AI is changing how the world communicates — and LILT is leading that transformation. We're on a mission to make the world's information accessible to everyone, regardless of the language they speak.",
-    "requirements": [
-      "We use cutting-edge AI, machine translation, and human-in-the-loop expertise to translate content faster, more accurately, and more…",
-      "At LILT, we empower our teammates with leading tools, global collaboration, and growth opportunities to do their best work.",
-      "Our company virtues—Work together, win together; Find a way or make one; Dance in the customer's shoes; Quicker than they expect; Quality…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lilt-corporate/6b604904-a44a-4ff1-8670-212cac109f65",
-    "posted_at": "2026-12-08T20:17:14Z"
-  },
-  {
-    "id": "gh-oura-4378062009",
-    "title": "Global Trade Compliance Manager",
-    "company": "ŌURA",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Global Trade Compliance Manager position at ŌURA in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/oura/jobs/4378062009",
-    "posted_at": "2026-12-08T20:04:37Z"
-  },
-  {
-    "id": "gh-oura-4525312009",
-    "title": "International Lifecycle Marketing Manager",
-    "company": "ŌURA",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "International Lifecycle Marketing Manager position at ŌURA in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/oura/jobs/4525312009",
-    "posted_at": "2026-12-08T20:04:37Z"
-  },
-  {
-    "id": "gh-oura-4518642009",
-    "title": "International Retail Revenue Accounting Manager",
-    "company": "ŌURA",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "International Retail Revenue Accounting Manager position at ŌURA in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/oura/jobs/4518642009",
-    "posted_at": "2026-12-08T20:04:37Z"
-  },
-  {
-    "id": "gh-oura-4419213009",
-    "title": "Manager, Visual Merchandising, EMEA",
-    "company": "ŌURA",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Manager, Visual Merchandising, EMEA position at ŌURA in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/oura/jobs/4419213009",
-    "posted_at": "2026-12-08T20:04:37Z"
-  },
-  {
-    "id": "gh-oura-4424202009",
-    "title": "Senior Director, Assistant General Counsel for International Employment",
-    "company": "ŌURA",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "Senior Director, Assistant General Counsel for International Employment position at ŌURA in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/oura/jobs/4424202009",
-    "posted_at": "2026-12-08T20:04:37Z"
-  },
-  {
-    "id": "gh-jshiddenevents-8684691002",
-    "title": "LDN BRIDGE 2027 - Sales",
-    "company": "Hidden Events",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "LDN BRIDGE 2027 - Sales position at Hidden Events in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8684691002",
-    "posted_at": "2026-12-08T20:02:06Z"
-  },
-  {
-    "id": "gh-jshiddenevents-8685065002",
-    "title": "LDN BRIDGE 2027 - Strategy & Product",
-    "company": "Hidden Events",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "LDN BRIDGE 2027 - Strategy & Product position at Hidden Events in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8685065002",
-    "posted_at": "2026-12-08T20:02:06Z"
-  },
-  {
-    "id": "gh-jshiddenevents-8684310002",
-    "title": "Ldn Fttp 2027",
-    "company": "Hidden Events",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "LDN FTTP 2027 position at Hidden Events in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8684310002",
-    "posted_at": "2026-12-08T20:02:06Z"
-  },
-  {
-    "id": "gh-jshiddenevents-8685371002",
-    "title": "LDN INSIGHT 2027 - Software Engineering",
-    "company": "Hidden Events",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "LDN INSIGHT 2027 - Software Engineering position at Hidden Events in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8685371002",
-    "posted_at": "2026-12-08T20:02:06Z"
-  },
-  {
-    "id": "gh-alphasense-8976038002",
-    "title": "Forward-Deployed Banker",
-    "company": "AlphaSense",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "Customer Success Managers combine deep product knowledge, industry experience and ability to build strong client relationships to ensure…",
-      "What You Bring: Financial Services Expertise: 2+ years of front-office investment banking experience, ideally with exposure to more than…",
-      "Curiosity About Generative AI in Financial Services : A demonstrated interest in the transformative potential of AI for the financial…",
-      "Executive Presence & Strong Presentation Skills : A proven capacity to engage stakeholders at all levels, earn their trust, and explain…",
-      "High-Impact, Ownership Mindset: An exceptional ability to thrive on autonomy, tackle client questions and challenges with enthusiasm, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8976038002",
-    "posted_at": "2026-12-08T13:15:14Z"
-  },
-  {
-    "id": "gh-alphasense-8976037002",
-    "title": "Pre-Sales Consultant, Corporate",
-    "company": "AlphaSense",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "Pre-Sales Consultants combine deep product knowledge, commercial acumen, industry experience, and strong client intuition to run…",
-      "What You Bring: Corporate Expertise: 2+ years’ experience in a corporate role, or directly supporting corporate clients in a fintech/SaaS…",
-      "Curiosity About Generative AI: A demonstrated interest in the transformative potential of AI for the corporate sector, flexible…",
-      "Executive Presence & Strong Presentation Skills: A proven capacity to engage stakeholders at all levels, earn their trust, and explain…",
-      "High-Impact, Ownership Mindset: An exceptional ability to thrive on autonomy, tackle client questions and challenges with enthusiasm, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8976037002",
-    "posted_at": "2026-12-08T13:14:30Z"
-  },
-  {
-    "id": "gh-similarweb-8211293",
-    "title": "Senior Account Executive, Enterprise",
-    "company": "Similarweb",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "About Similarweb Every business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.",
-    "requirements": [
-      "How you'll make an impact Own expansion revenue (upsell + cross-sell) across a defined portfolio of enterprise customers Build and maintain…",
-      "From websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world.",
-      "Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/similarweb/jobs/8211293",
-    "posted_at": "2026-12-08T13:13:50Z"
-  },
-  {
-    "id": "gh-alphasense-8976036002",
-    "title": "Pre-Sales Consultant, Financial Services",
-    "company": "AlphaSense",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "Pre-Sales Consultants combine deep product knowledge, commercial acumen, industry experience, and strong client intuition to run…",
-      "Financial Services Expertise: 2+ years’ experience in a Financial Services role, or directly supporting Financial Services clients in a…",
-      "Curiosity About Generative AI in Financial Services: A demonstrated interest in the transformative potential of AI for the financial…",
-      "Executive Presence & Strong Presentation Skills: A proven capacity to engage stakeholders at all levels, earn their trust, and explain…",
-      "High-Impact, Ownership Mindset: An exceptional ability to thrive on autonomy, tackle client questions and challenges with enthusiasm, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8976036002",
-    "posted_at": "2026-12-08T13:13:50Z"
-  },
-  {
-    "id": "gh-alphasense-8976035002",
-    "title": "Strategic Customer Success Manager, Corporate - Life Sciences",
-    "company": "AlphaSense",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "Location: London (In office presence required) About the Team: The Customer Success organisation is composed of four teams: pre-sales…",
-      "By blending industry knowledge, product expertise, and a deep understanding of client priorities, the team helps organisations uncover new…",
-      "Who You Are: 4 -6+ years of professional experience in Customer Success or Account Management, with a proven track record of managing a…",
-      "Ability to travel 20% of time.",
-      "Experience working with clients in the Life Sciences industry, including Pharma, Biotech, Medical devices and diagnostics - additional…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8976035002",
-    "posted_at": "2026-12-08T13:13:12Z"
-  },
-  {
-    "id": "gh-incode-6230891004",
-    "title": "Account Executive",
-    "company": "Incode Technologies",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "POWER A WORLD OF TRUST Incode is the leading provider of world-class identity solutions that is reinventing the way humans authenticate and verify their identities online to power a world of digital trust. Through our revolutionary identity solutions, we are unleashing the business potential of…",
-    "requirements": [
-      "Incode has been named a Leader in the Gartner® Magic Quadrant™ for Identity Verification three years running.",
-      "The ideal candidate will have experience working with enterprise companies but also understand the hands-on culture of a startup sales…",
-      "Ideally, your product sales experience focuses on complex, high-end technical solutions.",
-      "Experience selling biometrics or AI solutions, nurturing leads and engaging teams across departments (product, tech, business and…",
-      "The Qualities That Set You Apart Security, fraud, privacy, identity, or biometric related industry experience Your Background 5+ years of…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/incode/jobs/6230891004",
-    "posted_at": "2026-12-08T13:13:11Z"
-  },
-  {
-    "id": "gh-aquaticcapitalmanagement-8827996002",
-    "title": "Software Engineer, Production Platform",
-    "company": "Aquatic Capital Management",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Aquatic was founded with a shared passion for tackling some of the most complex challenges in one of the world’s most competitive arenas—global financial markets. From the very beginning, we have been driven by a deep commitment to applying cutting-edge scientific research and technological…",
-    "requirements": [
-      "Technical Experience BS/MS in Computer Science, Engineering, or a related technical field, or equivalent practical experience.",
-      "4+ years of professional software development experience.",
-      "We are open to a range of experience levels for the right engineer.",
-      "Experience building and operating distributed systems, deployment pipelines, or internal developer platforms.",
-      "Helpful but not required: exposure to trading systems, market data, or model lifecycle management in production."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8827996002",
-    "posted_at": "2026-12-08T13:06:05Z"
-  },
-  {
-    "id": "gh-similarweb-8222822",
-    "title": "Enterprise Account Executive (New Business)",
-    "company": "Similarweb",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "About Similarweb Every business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.",
-    "requirements": [
-      "How you'll make an impact Meeting quarterly and annual quota by generating revenue from your named accounts and from inbound and Sales…",
-      "You open with questions that surface what is genuinely at stake Experience selling data or insight against a broad set of use cases rather…",
-      "From websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/similarweb/jobs/8222822",
-    "posted_at": "2026-12-08T13:05:24Z"
-  },
-  {
-    "id": "gh-trustpilot-8456510",
-    "title": "Executive Assistant (12 month FTC)",
-    "company": "Trustpilot",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "At Trustpilot, we're on an incredible journey. We're a profitable, high-growth FTSE-250 company with a big vision: to become the universal symbol of trust.",
-    "requirements": [
-      "coordinate and track expenses Ad-hoc help for other execs and acting as part of a team of Executive Assistants functioning as backup and…",
-      "We run the world's largest open customer review platform, and while we've come a long way, there's still so much exciting work to do.",
-      "Come join us at the heart of trust!"
-    ],
-    "apply_url": "https://corporate.trustpilot.com/careers/job/8456510?gh_jid=8456510",
-    "posted_at": "2026-12-08T13:04:17Z"
-  },
-  {
-    "id": "lever-usasurveyjob-abdbd84c-111a-42cf-a8ad-6bba9c08c3a7",
-    "title": "Remote Data Entry Agent - Part Time",
-    "company": "Usasurveyjob",
-    "city": "London, UK",
-    "job_type": "Part-time",
-    "summary": "Earn at Home by Taking Polls - Data Entry Clerk - Customer Service Rep - Work at Home & Part Time We are looking for people nationwide to participate in polls - Apply ASAP! We offer you the opportunity to earn extra income from home (teleworking) and also to decide your own participation schedule.",
-    "requirements": [
-      "At this job, you will be performing various tasks such as data entry, performing email response, reviews, polls and other online projects.",
-      "This work at home opportunity is very rewarding and will help shape the marketplace and influence new products coming to market.",
-      "In some cases you will even get to see products before the general public and even participate in testing them."
-    ],
-    "apply_url": "https://jobs.lever.co/usasurveyjob/abdbd84c-111a-42cf-a8ad-6bba9c08c3a7",
-    "posted_at": "2026-12-08T13:01:34Z"
-  },
-  {
-    "id": "gh-wongdoody-8208456003",
-    "title": "Experience Design Director",
-    "company": "wongdoody",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Experience Design Director We design digital products and services, and we help companies organise themselves around their customers. Some of our work ships as apps used by millions of people.",
-    "requirements": [
-      "Experience Design Director We design digital products and services, and we help companies organise themselves around their customers.",
-      "Summary We’re looking for an Experience Design Director to lead customer experience work for some of our largest clients.",
-      "You’ll set the direction, and work with a cross-functional team to find where the experience breaks, what to fix first and how to measure…",
-      "Responsibilities Leading customer experience Set the CX direction for each programme you lead: a vision, experience principles and a…",
-      "Work out where a client’s customer experience stands today and what to fix first, across journeys, data, processes and how teams are…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wongdoody/jobs/8208456003",
-    "posted_at": "2026-12-08T12:53:22Z"
-  },
-  {
-    "id": "gh-proton-5072342101",
-    "title": "Head of Marketing Technology",
-    "company": "Proton",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "Join Proton and build a better internet where privacy is the default Founded in 2014 by scientists who met at CERN, Proton was built on the belief that privacy is a fundamental human right . What started as an encrypted email service has grown into an ecosystem of privacy-first products, including…",
-    "requirements": [
-      "What you will bring: 10+ years of experience as a MarTech manager or consultant in SaaS, e-commerce, or digital-first companies, including…",
-      "Proven experience researching, evaluating, and implementing MarTech solutions across multiple channels, including data, attribution, CRM…",
-      "Proven experience building relationships, managing vendors, and negotiating deals, including AI-specific contract terms such as data use…",
-      "Strong project and program management, with the ability to thrive in a high-growth, fast-paced startup environment, setting objectives and…",
-      "We are committed to fostering an inclusive environment where all individuals, regardless of race, ethnicity, gender, age, sexual…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/proton/jobs/5072342101",
-    "posted_at": "2026-12-08T12:49:40Z"
-  },
-  {
-    "id": "gh-sterlingtonpllc-5318689007",
-    "title": "Senior Legal Business Development & Marketing Manager",
-    "company": "Sterlington, PLLC",
-    "city": "London, UK",
-    "job_type": "Contract",
-    "summary": "Location: 100 % remote Contract: Full-time, Independent Contractor Our Firm: Sterlington PLLC is a full-service law firm focusing on complex corporate, litigation, executive compensation, and private wealth matters. As a firm, we focus on the economic as well as the legal aspects of our matters.",
-    "requirements": [
-      "League tables and credentials: Make deal submissions for league tables, and keep experience lists and credentials up to date.",
-      "What We're Looking For: Significant BD and marketing experience at a law firm (essential), typically 8 or more years.",
-      "A broad BD and marketing career, with hands-on experience of most of the work above.",
-      "Experience working directly with senior partners, rather than solely in a central or shared-services function.",
-      "Experience managing and developing other members of a BD team."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sterlingtonpllc/jobs/5318689007",
-    "posted_at": "2026-12-08T12:48:02Z"
-  },
-  {
-    "id": "gh-boxinc-8326907",
-    "title": "Customer Success Manager",
-    "company": "Box",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI.",
-    "requirements": [
-      "You approach your work with a growth mindset and actively look for ways to leverage AI to drive smarter decisions, unlock new use cases…",
-      "We help companies thrive in the new AI-first era of business.",
-      "Founded in 2005, Box simplifies work for leading global organizations, including JLL, Morgan Stanley, and Nationwide."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8326907",
-    "posted_at": "2026-12-08T12:29:59Z"
-  },
-  {
-    "id": "gh-teneolinkedin-8225358003",
-    "title": "Accounts Payable Assistant",
-    "company": "Teneo external feed for LinkedIn",
-    "city": "London, UK",
-    "job_type": "Internship",
-    "summary": "The Accounts Payable Assistant is responsible for processing invoices, expenses and credit cards, making BACS and occasional cheque payments with the correct approvals. Maintaining internal controls using accurate coding and authorization sign offs.",
-    "requirements": [
-      "We typically seek candidates with a minimum of 1-2 years experience in an Accounts Payable position.",
-      "Previous experience working within professional services or media is preferred but not essential.",
-      "Identify missing invoices Ensure timely response to requests for further information from suppliers re expenses or invoicing Ensuring…",
-      "Benefits Competitive salary (depending on experience) 28 days holiday Discretionary bonus Annual salary review Pension (with company…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8225358003",
-    "posted_at": "2026-12-08T12:28:55Z"
-  },
-  {
-    "id": "gh-wppmedia-5121602008",
-    "title": "VP, Data Strategy, Global Client Solutions",
-    "company": "WPP Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and…",
-    "requirements": [
-      "For more information, visit wppmedia.com ABOUT WPP & OPENDOOR At WPP, we’re constantly reinventing the future of creativity on an…",
-      "QUALIFICATIONS Global Data Strategy : Experience designing and deploying data strategies for media and advertising with large, multi-line…",
-      "Deep AdTech/MarTech Mastery: Sophisticated understanding of the full ecosystem—Data Clean Rooms, DSPs, CDPs, analytics, AI tools, and…",
-      "Ability to gain deep understanding of WPP’s proprietary capability to translate for client implementation Strategic Vision & Executive…",
-      "We need a leaders with a willingness to go deep with the teams and the ability to influence and build consensus across levels, agencies and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5121602008",
-    "posted_at": "2026-12-08T12:27:38Z"
-  },
-  {
-    "id": "ashby-conveo-77012532-dbb4-4f22-be5c-59aa403b8fc8",
-    "title": "Senior Product Engineer (£80k-125k + Equity)",
-    "company": "Conveo",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "WE'RE CONVEO.AI Conveo is a Y Combinator-backed company in an active growth period. We started this year as a team of ~20 and are on track to reach ~120 people by year end.",
-    "requirements": [
-      "WHAT YOU'LL DO We need a Senior Product Engineer who works backwards from the experience.",
-      "The people who join now have an outsized chance to shape how this company is built.",
-      "We raised a $50M Series A led by DST Global, giving us the fuel to move even faster."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/conveo/77012532-dbb4-4f22-be5c-59aa403b8fc8",
-    "posted_at": "2026-12-08T12:26:43Z"
-  },
-  {
-    "id": "gh-wundermanthompson-8968831002",
-    "title": "Director of Technology",
-    "company": "VML",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Who We Are VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands that drive growth. Guided by a Human First philosophy, VML is known for its innovative work for brands and consistently ranks among the world’s leading creative…",
-    "requirements": [
-      "Who We Are VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands…",
-      "Director of Technology - WPP Enterprise Solutions Permanent - Hybrid London or Manchester If Manchester based you must be willing to travel…",
-      "Experience required: Experience leading software engineering across a complex portfolio of clients, products or programmes, with multiple…",
-      "Experience in an agency, consultancy or services business is strongly preferred.",
-      "Practical knowledge of software delivery approaches such as CI/CD, automation, DevOps, release management, service reliability and…"
-    ],
-    "apply_url": "https://www.vml.com/careers/job/8968831002?gh_jid=8968831002",
-    "posted_at": "2026-12-08T12:25:05Z"
-  },
-  {
-    "id": "gh-vmlenterprisesolutions-8968830002",
-    "title": "Director of Technology",
-    "company": "VML/WPP Enterprise Solutions",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Who We Are WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution.",
-    "requirements": [
-      "VML, part of WPP, supports WPP Enterprise Solutions by helping brands activate transformation through creativity and experience.",
-      "Director of Technology - WPP Enterprise Solutions Permanent - Hybrid London or Manchester If Manchester based you must be willing to travel…",
-      "Experience required: Experience leading software engineering across a complex portfolio of clients, products or programmes, with multiple…",
-      "Experience in an agency, consultancy or services business is strongly preferred.",
-      "Practical knowledge of software delivery approaches such as CI/CD, automation, DevOps, release management, service reliability and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8968830002",
-    "posted_at": "2026-12-08T12:25:03Z"
-  },
-  {
-    "id": "gh-andurilindustries-5307926007",
-    "title": "Flight Test Engineer",
-    "company": "Anduril Industries",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "REQUIRED QUALIFICATIONS A Master’s degree in an applicable field of engineering and 3+ years’ flight test experience.",
-      "Expertise and working knowledge of UAS operating rules and regulations in the UK.",
-      "Experience in designing and executing rigorous test protocols for new and developmental systems and skillful in data analysis."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5307926007?gh_jid=5307926007",
-    "posted_at": "2026-12-08T12:16:07Z"
   }
 ]
