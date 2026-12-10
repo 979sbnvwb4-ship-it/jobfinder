@@ -1,5 +1,18 @@
 [
   {
+    "id": "gh-dept-6332902",
+    "title": "Creative Designers, Open Application",
+    "company": "DEPT®",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Creative Designers, Open Application position at DEPT® in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/6332902",
+    "posted_at": "2026-12-09T15:01:19Z"
+  },
+  {
     "id": "gh-hootsuite-8463303",
     "title": "Senior Recruiter",
     "company": "Hootsuite",
@@ -807,39 +820,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/hopper/5c5f8b6b-ca9c-4347-85b3-fe7770723d8a",
     "posted_at": "2026-11-26T20:17:20Z"
-  },
-  {
-    "id": "gh-mattermost-5383421008",
-    "title": "Senior Full Stack Engineer",
-    "company": "Mattermost",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "Mattermost is the leading collaborative workflow platform for defense, intelligence, security, and critical infrastructure. Department of War and Fortune 500s, our platform runs on-premises and in private clouds, delivering secure messaging, file sharing, workflow automation, audio/screenshare, and…",
-    "requirements": [
-      "What You Will Do Architect and build full-stack features optimized for scalability and performance across Go, React, TypeScript…",
-      "Actual compensation may vary based on location, skills, experience, qualifications, and market conditions.",
-      "Target Salary Range: CAD $162,591–$195,000 Canada Eligibility & Compliance Candidates must be legally authorized to work in Canada without…",
-      "Candidates must meet eligibility requirements to be considered.",
-      "We encourage individuals from all backgrounds to apply and are committed to assessing candidates based on their skills and qualifications."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/mattermost/jobs/5383421008",
-    "posted_at": "2026-11-25T18:32:18Z"
-  },
-  {
-    "id": "gh-redwoodsoftware-4470810009",
-    "title": "Senior Agentic Technical Writer",
-    "company": "Redwood Software",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "Our Mission At Redwood, we empower our customers with lights-out automation for their mission-critical business processes. About Us Redwood Software is the leading orchestration platform for the autonomous enterprise, driving business transformation at the lowest total cost of ownership.",
-    "requirements": [
-      "Backed by 30 years of experience and trusted by more than 50% of the Fortune 50, Redwood helps organizations unlock human potential to…",
-      "You decide what an agent drafts and what a human must validate, you build the checks that catch failures, and you set the quality bar for…",
-      "Own the content model and context layer that agents read: structure, terminology, glossary, style rules, reusable components, and product…",
-      "Build working knowledge of how customers use orchestration across ERP, cloud, data, and IT operations, and how competing platforms position…",
-      "Capture what you learn in the content model, so product knowledge compounds in the system and not only in your head."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4470810009",
-    "posted_at": "2026-11-25T18:16:10Z"
   }
 ]

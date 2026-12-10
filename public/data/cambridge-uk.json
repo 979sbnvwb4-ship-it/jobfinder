@@ -1,5 +1,20 @@
 [
   {
+    "id": "ashby-hiverge-849737bd-1f91-4d8a-9c37-5bc62f68a672",
+    "title": "Security and Infrastructure Engineer",
+    "company": "Hiverge",
+    "city": "Cambridge, UK",
+    "job_type": "Full-time",
+    "summary": "WHO WE ARE At Hiverge, we're transforming the algorithms the world runs on. We're building a platform that orchestrates thousands of AI research agents to discover new algorithms to solve some of the world's most challenging optimisation problems.",
+    "requirements": [
+      "WHAT YOU'LL WORK ON - Building, running and improving our SaaS platform on AWS, keeping it secure, reliable, scalable and cost-efficient…",
+      "Our founding team is composed of world-class researchers from Google DeepMind and the University of Cambridge, having co-developed…",
+      "At Hiverge, you will be working with the brightest minds in AI, algorithms, and mathematics."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/hiverge/849737bd-1f91-4d8a-9c37-5bc62f68a672",
+    "posted_at": "2026-12-09T19:11:36Z"
+  },
+  {
     "id": "gh-roku-8457411",
     "title": "Senior Research Data Scientist",
     "company": "Roku",
@@ -24,6 +39,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8968201002",
     "posted_at": "2026-12-04T13:17:31Z"
+  },
+  {
+    "id": "ashby-axelera-0c5709e3-e4b9-4a25-a013-ada3e9a024ee",
+    "title": "Staff Qualification Engineer",
+    "company": "Axelera",
+    "city": "Cambridge, UK",
+    "job_type": "Full-time",
+    "summary": "About Us Axelera AI https://www.axelera.ai builds the most power-efficient AI inference hardware and software on the market, from the edge to the data center. Our Digital In-Memory Computing architecture powers the Metis™ platform, the Europa™ AIPU for multi-user generative AI and computer vision…",
+    "requirements": [
+      "In just five years, we have raised a total of $450 million and have built a world-class team of 250+ employees (including 60+ PhDs with…",
+      "Key responsibilities: - Own the end-to-end qualification strategy and plans for Axelera silicon, packages and modules, aligned to JEDEC…",
+      "For customers, that means more AI inference per watt and per euro than GPU-based alternatives."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/axelera/0c5709e3-e4b9-4a25-a013-ada3e9a024ee",
+    "posted_at": "2026-12-04T11:31:44Z"
   },
   {
     "id": "ashby-axelera-c95abee9-4fdc-4d07-8b63-8e379c634032",
@@ -1244,46 +1274,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/5491880",
     "posted_at": "2026-12-01T15:51:38Z"
-  },
-  {
-    "id": "gh-parsebiosciences-8217381003",
-    "title": "Technical Sales Manager - Greater Boston Academic Accounts (Single Cell Sequencing)",
-    "company": "Parse Biosciences",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "Technical Sales Manager - Greater Boston Academic Accounts (Single Cell Sequencing) position at Parse Biosciences in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/parsebiosciences/jobs/8217381003?gh_jid=8217381003",
-    "posted_at": "2026-11-25T22:24:32Z"
-  },
-  {
-    "id": "gh-obsidiantherapeutics-6270045004",
-    "title": "VP, Program Management",
-    "company": "Obsidian Therapeutics",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "VP, Program Management position at Obsidian Therapeutics in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/obsidiantherapeutics/jobs/6270045004",
-    "posted_at": "2026-11-25T19:16:01Z"
-  },
-  {
-    "id": "ashby-lavendo-14b08202-8018-4e12-9c0e-5db05dc5e030",
-    "title": "Senior Technical Product Manager, AI-Native Mortgage Platform (Remote - US)",
-    "company": "Lavendo",
-    "city": "Cambridge, UK",
-    "job_type": "Full-time",
-    "summary": "Lavendo partners with startups and high‑growth companies to help them hire top‑tier sales, GTM, and technical talent. This role is with one of our clients; we’ll share full details about the company and interview process as we get to know you and confirm mutual fit.",
-    "requirements": [
-      "WHAT YOU BRING - Product experience: 5–10 years in technical product management, or closely related work such as forward-deployed…",
-      "ABOUT THE COMPANY Our client is a remote-first, venture-backed fintech company that has built an AI-native Loan Origination System for…",
-      "The platform automates document review, task lists, and configurable business rules."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lavendo/14b08202-8018-4e12-9c0e-5db05dc5e030",
-    "posted_at": "2026-11-25T14:31:19Z"
   }
 ]

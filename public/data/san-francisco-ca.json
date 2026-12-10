@@ -1,5 +1,964 @@
 [
   {
+    "id": "gh-midihealth-4751720005",
+    "title": "Data Scientist, Clinical Outcomes",
+    "company": "Midi Health",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "📍 Hybrid, Palo Alto or San Francisco (Hybrid – 2 days/week in office) Reports to: Director Data Science + Analytics Job Type: Full-time W2 About the Role We are looking for a pragmatic, hands-on Data Scientist to build and own the quantitative foundation for our clinical care delivery, patient…",
+    "requirements": [
+      "What You Bring Technical Skills Programming & Querying: Advanced proficiency in SQL for data manipulation alongside strong Python skills…",
+      "Machine Learning & Modeling: Practical experience applying clustering (segmentation), regression/classification, and survival analysis…",
+      "NLP & Modern LLM Workflows: Hands-on experience with NLP techniques and LLM frameworks (e.g., transformers, Claude API, etc.) to parse…",
+      "Causal Inference Fundamentals: Solid working knowledge of quasi-experimental design, propensity score matching, and counterfactual…",
+      "Cross-Functional Communication: Ability to translate technical modeling outcomes into clear, intuitive insights for Clinical Operations and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/midihealth/jobs/4751720005",
+    "posted_at": "2026-12-10T01:32:50Z"
+  },
+  {
+    "id": "gh-midihealth-4745523005",
+    "title": "Senior Product Manager, Patient Experience",
+    "company": "Midi Health",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "📍 Hybrid Preferred , Palo Alto or San Francisco (2 days/week in office) Reports to: VP Product, Patient Experience Job Type: Full-time W2 The Role Midi is seeking a Senior Product Manager, Patient Experience to own the digital experience that helps women build a long-term relationship with Midi…",
+    "requirements": [
+      "📍 Hybrid Preferred , Palo Alto or San Francisco (2 days/week in office) Reports to: VP Product, Patient Experience Job Type: Full-time W2…",
+      "What You’ll Do Own the Patient Experience Roadmap: Define the vision and roadmap for the web experience patients use across their care…",
+      "Cross-Functional Leadership: Serve as the product lead for patient experience, partnering closely with Clinical Operations , Lifecycle…",
+      "Requirements Consumer Product Experience: 5+ years of product management experience, including at least 3 years building consumer-facing…",
+      "Patient-Centered Design Sense: A strong grasp of UX best practices and of how clarity, empathy, and ease of use shape trust and engagement…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/midihealth/jobs/4745523005",
+    "posted_at": "2026-12-10T01:32:13Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-5804237004",
+    "title": "Staff Software Engineer",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
+    "requirements": [
+      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
+      "It is the system of record for a $3B+ business, and we will be building on it for years.",
+      "Qualifications: 10+ years of software engineering experience, including technical leadership of a significant system or domain.",
+      "Strong Python and production React; experience building and operating applications on AWS.",
+      "Comfort working alongside warehouse and manufacturing operators on the floor, not only at a desk Preferred Qualifications: Experience as a…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5804237004?gh_jid=5804237004",
+    "posted_at": "2026-12-10T01:30:52Z"
+  },
+  {
+    "id": "gh-scopely-5505996008",
+    "title": "Senior Director, Sr. Counsel, Product & Privacy",
+    "company": "Scopely",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Scopely is looking for a Senior Director, Senior Counsel – Product & Privacy to join our legal team in Culver City, CA or San Francisco, CA on a hybrid basis. This individual will be part of the global Product & Privacy legal function, reporting to Scopely’s VP, DGC, Product, Privacy & Litigation.",
+    "requirements": [
+      "state children’s and teen privacy, social media, and age-appropriate design laws, the UK Children’s Code and Online Safety Act, GDPR…",
+      "state minor-focused laws, the UK Children’s Code, and global online safety frameworks to live product features Hands-on experience…",
+      "Base pay offered may vary depending on job-related knowledge, skills, and experience.",
+      "Whether building global sensations like “MONOPOLY GO!” from the ground up, or expanding through strategic acquisitions, including the…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scopely/jobs/5505996008?gh_jid=5505996008",
+    "posted_at": "2026-12-10T01:19:29Z"
+  },
+  {
+    "id": "gh-affirm-8010617003",
+    "title": "Software Engineer, Early Career (SF)",
+    "company": "Affirm",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. In our hybrid early career program, you’ll be paired with a tenured Affirmer and have an opportunity to collaborate…",
+    "requirements": [
+      "You'll experience the best of both worlds: the in-office experience and remote work.",
+      "· Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your…",
+      "· You have strong verbal and written communication skills that support effective collaboration with our global engineering team.",
+      "· This position requires either equivalent practical experience or a Bachelor’s degree in a related field.",
+      "All new hires will be invited to attend an in-person onboarding experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
+    "posted_at": "2026-12-10T01:17:53Z"
+  },
+  {
+    "id": "ashby-crusoe-2729de87-1483-4ed3-9cab-4557e57f2aaf",
+    "title": "Vice President of Product Management, Infrastructure as a Service (IaaS)",
+    "company": "Crusoe",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads.",
+    "requirements": [
+      "When you join Crusoe, you join a team that is building the future, faster.",
+      "We're in the midst of the greatest industrial revolution of our time.",
+      "The demand for AI compute is boundless, and power is a bottleneck."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf",
+    "posted_at": "2026-12-10T01:16:52Z"
+  },
+  {
+    "id": "ashby-langchain-8e232bbc-0c06-40c4-85d6-95bff4958d55",
+    "title": "Account Executive, Mid Market (SF)",
+    "company": "Langchain",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT US At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible.",
+    "requirements": [
+      "WHAT YOU’LL BRING - 4+ years of experience in sales, business development, or a customer-facing role (SaaS or tech preferred) - Strong…",
+      "Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at…",
+      "We've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/langchain/8e232bbc-0c06-40c4-85d6-95bff4958d55",
+    "posted_at": "2026-12-10T01:06:55Z"
+  },
+  {
+    "id": "gh-spacex-8977575002",
+    "title": "Regional Manager, Field Sales (Starlink) - West",
+    "company": "SpaceX",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "Whether you're streaming, gaming, or working remotely, Starlink ensures a seamless online experience where traditional internet services…",
+      "Build a motivated, competitive team: recognize strong results, share successful selling techniques, and reinforce the persistence and…",
+      "8 + years of experience managing a dispersed sales team across multiple territories or locations, with clear expectations and consistent…",
+      "Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8977575002?gh_jid=8977575002",
+    "posted_at": "2026-12-10T01:04:05Z"
+  },
+  {
+    "id": "ashby-higgsfieldai-0713d34b-e344-426d-9a92-e4f2b8f165fe",
+    "title": "Hrbp",
+    "company": "Higgsfieldai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Why work at Higgsfield AI? Higgsfield AI is the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 40M+ users worldwide, 6M+ generations per day, and powering 390 of Fortune 500 brands.",
+    "requirements": [
+      "You'll be expected to build trusted relationships, identify organizational challenges before they escalate, and drive solutions that…",
+      "We're building at the absolute frontier of AI-powered video creation and next-generation creative tools.",
+      "Joining Higgsfield means becoming part of a high-impact team shaping the future of AI-native experiences, at a company that isn't just…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/higgsfieldai/0713d34b-e344-426d-9a92-e4f2b8f165fe",
+    "posted_at": "2026-12-10T01:03:39Z"
+  },
+  {
+    "id": "gh-brex-8980173002",
+    "title": "Staff Product Manager, Growth (Onboarding & Credit)",
+    "company": "Brex",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "Requirements Experience: 7–10+ years of product management experience, with a demonstrated track record of leading complex, high-impact…",
+      "Experience with credit, lending, underwriting, KYC, or products built with a bank or financial partner is strongly preferred.",
+      "Strategic rigor: Proven ability to define product strategy that translates into measurable business outcomes.",
+      "Strong experience defining metrics, running experiments, and using SQL (or similar tools) to guide decisions.",
+      "Executive communication: Exceptional written and verbal communication skills."
+    ],
+    "apply_url": "https://www.brex.com/careers/8980173002?gh_jid=8980173002",
+    "posted_at": "2026-12-10T00:59:20Z"
+  },
+  {
+    "id": "gh-anthropic-5506994008",
+    "title": "Chip Design Verification Engineer",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Key responsibilities Own block and full-chip verification from test plan through tapeout signoff, on an ambitious and realistic schedule…",
+      "Annual Salary: $405,000 — $485,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5506994008",
+    "posted_at": "2026-12-10T00:58:33Z"
+  },
+  {
+    "id": "ashby-develop-health-246ff512-64ec-4dae-be09-f17891c7d858",
+    "title": "Technical Customer Success Manager (Pharma & Life Science)",
+    "company": "Develop Health",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Develop Health is on a mission to use AI to radically accelerate access to life-saving medications. By automating complex, manual healthcare processes, like benefit verification and prior authorization, we've been growing rapidly and over the past couple of years have helped over 3.6 million…",
+    "requirements": [
+      "By automating complex, manual healthcare processes, like benefit verification and prior authorization, we've been growing rapidly and over…",
+      "We’re partnering with some of the largest pharmacy benefit managers and payers in the nation, revolutionizing how healthcare interactions…",
+      "Our small, elite team of founders and engineers have previously launched and exited successful healthcare startups including Rupa Health…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/develop-health/246ff512-64ec-4dae-be09-f17891c7d858",
+    "posted_at": "2026-12-10T00:55:19Z"
+  },
+  {
+    "id": "gh-heygen-5322347007",
+    "title": "Procurement Operations Manager",
+    "company": "HeyGen",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About HeyGen At HeyGen, our mission is to make visual storytelling accessible to all. Over the last decade, visual content has become the preferred method of information creation, consumption, and retention.",
+    "requirements": [
+      "But the ability to create such content, in particular videos, continues to be costly and challenging to scale.",
+      "Manage the vendor and software lifecycle Track license counts, renewal dates and notice periods across HeyGen's software portfolio so…",
+      "Experience 5 to 7+ years in procurement operations, purchasing or vendor operations, including time at a high-growth technology company.",
+      "Experience building or substantially rebuilding a procurement function: policy, approval matrix, intake and a procure-to-pay implementation.",
+      "Working knowledge of accrual accounting as it applies to purchasing: accruals and reversals, service period and cutoff, prepaid versus…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/heygen/jobs/5322347007",
+    "posted_at": "2026-12-10T00:51:06Z"
+  },
+  {
+    "id": "gh-olema-6283051004",
+    "title": "Senior Director of IT Infrastructure, Operations and Security",
+    "company": "Olema Oncology",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Olema Oncology is a clinical-stage biopharmaceutical company committed to transforming the standard of care and improving outcomes for patients living with breast cancer and beyond. With our transformation into a fully integrated oncology company well underway, it’s an exciting time to be part of…",
+    "requirements": [
+      "Team Olema possesses a deep commitment to a shared purpose, the sustained pursuit of excellence, cultivating the courage required to…",
+      "Balancing strategic leadership with hands-on execution, you will ensure a secure, scalable, and reliable technology environment while…",
+      "Establish and monitor KPIs and SLAs, optimize workflows, automation, and reporting, and drive continuous improvement and an exceptional…",
+      "As such, we are looking for someone with the right combination of knowledge , experience , and attributes for this role.",
+      "Knowledge: Bachelor’s degree in Computer Science, Information Systems, or a related field required; master’s degree preferred."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/olema/jobs/6283051004",
+    "posted_at": "2026-12-10T00:48:39Z"
+  },
+  {
+    "id": "gh-anthropic-5503554008",
+    "title": "Safeguards Enforcement Analyst, Conventional Weapons",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Key responsibilities Design and architect automated enforcement systems and review workflows that scale effectively while maintaining high…",
+      "Annual Salary: $245,000 — $285,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008",
+    "posted_at": "2026-12-10T00:44:15Z"
+  },
+  {
+    "id": "gh-assemblyai-4743063005",
+    "title": "Digital Native AI Account Executive",
+    "company": "AssemblyAI",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Why AssemblyAI AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment.",
+    "requirements": [
+      "The ideal candidate has a strong background in infrastructure or API sales, thrives on building pipeline from scratch, and is energized by…",
+      "This is a cross-functional role that requires close partnership with Applied AI, Research, Engineering, Marketing, and Deployment to shape…",
+      "What You’ll Do: Own a book of AI-native startup accounts, leading potential customers across the full sales cycle from prospecting through…",
+      "Salary determinations consider a variety of factors, including relevant experience, technical depth, skills demonstrated during the…",
+      "However, we are open to considering candidates who may fall above or below the outlined experience level—in those cases, we will…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/assemblyai/jobs/4743063005",
+    "posted_at": "2026-12-10T00:37:32Z"
+  },
+  {
+    "id": "gh-tripactions-7253232",
+    "title": "Senior Revenue Operations Analyst, Data Quality",
+    "company": "Navan",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Navan is modernizing the infrastructure of business travel, expense, and spend management — and data is central to that mission. We are seeking a Senior Revenue Operations Analyst, Data Quality to own the integrity and trustworthiness of our go-to-market data, enabling Sales, Marketing, and Revenue…",
+    "requirements": [
+      "What You’ll Do: Own all phases of GTM data quality projects from project planning through execution and completion Define and maintain data…",
+      "Can confidently pass a live SQL interview assessment 3+ years interfacing with Salesforce or similar CRM platforms 3+ years managing…",
+      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…",
+      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…"
+    ],
+    "apply_url": "https://navan.com/careers/openings?gh_jid=7253232",
+    "posted_at": "2026-12-10T00:37:17Z"
+  },
+  {
+    "id": "gh-tripactions-8465512",
+    "title": "Senior GTM Engineer",
+    "company": "Navan",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About the Role We are hiring a highly technical, business-savvy Senior GTM Engineer to help build the next generation of Navan’s GTM systems. This hands-on role connects AI, data, and revenue execution.",
+    "requirements": [
+      "Implement the controls required for production agents, including evaluations, human review, observability, error handling, permissions…",
+      "What We’re Looking For: 6+ years of progressive experience in GTM Engineering, Business Systems, Solutions Engineering, Growth Engineering…",
+      "At least 2 years of hands-on experience building and deploying LLM-powered agents, copilots, or automations used by business teams in a…",
+      "Proficiency in at least one production programming language such as Python, TypeScript, JavaScript, or Apex, plus working knowledge of SQL.",
+      "Strong hands-on experience with APIs, webhooks, JSON, authentication, data mapping, and integration troubleshooting."
+    ],
+    "apply_url": "https://navan.com/careers/openings?gh_jid=8465512",
+    "posted_at": "2026-12-10T00:33:37Z"
+  },
+  {
+    "id": "gh-anthropic-5480623008",
+    "title": "Corporate Philanthropy Lead, Public Benefit",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Responsibilities Develop our corporate philanthropy strategy with leads across the company, including a theory of change, funding criteria…",
+      "Annual Salary: $295,000 — $345,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5480623008",
+    "posted_at": "2026-12-10T00:33:12Z"
+  },
+  {
+    "id": "gh-tripactions-8465507",
+    "title": "Senior Deal Desk Analyst",
+    "company": "Navan",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "About the Role Navan is seeking a Sr. Analyst of Deal Strategy to collaborate closely with our sales team in driving deal negotiations.",
+    "requirements": [
+      "What You’ll Do: Develop in-depth knowledge of Navan licensing and pricing models to provide deal structuring and quoting support to our…",
+      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…",
+      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…",
+      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…"
+    ],
+    "apply_url": "https://navan.com/careers/openings?gh_jid=8465507",
+    "posted_at": "2026-12-10T00:31:46Z"
+  },
+  {
+    "id": "gh-brex-8980162002",
+    "title": "GRC Engineer II",
+    "company": "Brex",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
+    "requirements": [
+      "Requirements 2+ years of experience in GRC, IT Governance, or Security Engineering with a track record of automating manual compliance…",
+      "Experience with security frameworks such as SOC 2, PCI DSS, ISO 27001, and NIST CSF, specifically within cloud-native environments.",
+      "Technical proficiency in Python (or similar scripting languages) and experience building integrations using APIs to connect security tools…",
+      "Builder mindset with the ability to design and implement automated control testing, continuous monitoring, and data-driven security metrics.",
+      "Exceptional cross-functional collaboration and communication skills."
+    ],
+    "apply_url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
+    "posted_at": "2026-12-10T00:29:02Z"
+  },
+  {
+    "id": "gh-newrelic-5499399008",
+    "title": "Principal Software Engineer - AI Infrastructure",
+    "company": "New Relic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
+    "requirements": [
+      "We're building the memory, knowledge graph, retrieval, and agent runtime layers that sit underneath New Relic's agentic products.",
+      "What you'll do Drive architecture for agent memory (short- and long-term), knowledge graph, and retrieval services.",
+      "This role requires Extensive experience building and operating production distributed systems, including several years at a staff or…",
+      "10+ years in engineering Hands-on experience designing and shipping RAG systems in production , including GraphRAG or agentic retrieval…",
+      "Practical experience with LangGraph and/or LangChain , and an understanding of where these frameworks help and where they get in the way."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5499399008",
+    "posted_at": "2026-12-10T00:26:11Z"
+  },
+  {
+    "id": "gh-coreweave-4718129006",
+    "title": "Software Engineer, Weave - W&B",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "In this foundational role on a small but growing team, you’ll design and ship core functionality, gather feedback directly from users and…",
+      "Who You Are Bachelor’s degree in Computer Science or related field.",
+      "2+ years of experience in Software Engineering.",
+      "Deep knowledge of Python and/or TypeScript",
+      "Experience (personal or professional) in building AI agents"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006",
+    "posted_at": "2026-12-10T00:25:54Z"
+  },
+  {
+    "id": "gh-doordashusa-8294468",
+    "title": "Staff Applied Scientist, Experimentation and Causal Inference",
+    "company": "DoorDash USA",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About the Team The Decision Systems team helps DoorDash teams make faster, more rigorous, and more trustworthy decisions. We build the analytical systems, statistical methods, and product experiences that power experimentation, causal inference, rollout analysis, metric interpretation, and business…",
+    "requirements": [
+      "We're excited about you because you have… 6+ years of industry experience, or equivalent applied research experience, developing…",
+      "Deep expertise in experimentation and causal inference, with production experience in methods such as variance reduction, ratio metrics…",
+      "Strong coding and data skills, including the ability to reason about production data pipelines and review complex analytical SQL for…",
+      "Experience translating statistical or machine learning methods into reliable, scalable platform capabilities in close partnership with…",
+      "The ability to communicate complex technical concepts clearly to scientific, engineering, product, and executive audiences."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+    "posted_at": "2026-12-10T00:14:46Z"
+  },
+  {
+    "id": "gh-nextrollinc-8901634002",
+    "title": "Senior Account Executive, New Business",
+    "company": "NextRoll Inc.",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "You’ll join our New Business Sales team, selling NextRoll’s AdRoll platform to sophisticated advertisers and agencies across CTV, DOOH, and display. As a Senior Account Executive, you will be an individual contributor, owning the full sales cycle for strategic mid-market opportunities from…",
+    "requirements": [
+      "Skills you’ll bring: 7+ years of experience in ad tech and/or media sales, with experience selling across multiple media channels and deep…",
+      "The exact job title is dependent on years of experience.",
+      "Experience selling from the platform side of the ecosystem , ideally with a DSP, SSP or other ad tech platform, rather than primarily…",
+      "Strong outbound prospecting skills and the ability to turn cold or underdeveloped relationships into meaningful commercial opportunities.",
+      "Demonstrated ability to sell consultatively and strategically , connecting media solutions to business objectives rather than selling…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/nextrollinc/jobs/8901634002",
+    "posted_at": "2026-12-10T00:03:11Z"
+  },
+  {
+    "id": "gh-anthropic-5497737008",
+    "title": "Workforce Transformation Program Manager",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Experience owning a company-wide framework or program across multiple stakeholders and keeping it working through change.",
+      "Experience partnering closely with product, engineering, or data teams.",
+      "Experience working directly with senior leaders on cross-functional initiatives.",
+      "Annual Salary: $320,000 — $390,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
+    "posted_at": "2026-12-09T23:59:23Z"
+  },
+  {
+    "id": "gh-anthropic-5498426008",
+    "title": "Internal Mobility Partner",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Responsibilities Projects Run internal mobility projects for your area from idea to launch (scoping it, getting the right people bought in…",
+      "Annual Salary: $185,000 — $235,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008",
+    "posted_at": "2026-12-09T23:57:57Z"
+  },
+  {
+    "id": "gh-nextrollinc-8813552002",
+    "title": "Principal Strategic Account Executive",
+    "company": "NextRoll Inc.",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "You’ll join our New Business Sales team, reporting to our Sr. Director, New Business Sales selling NextRoll’s AdRoll platform to sophisticated advertisers and agencies across CTV, DOOH, and display.",
+    "requirements": [
+      "Skills you’ll bring: 9+ years of experience in ad tech and/or media sales, with experience selling across multiple media channels and deep…",
+      "Experience selling from the platform side of the ecosystem , ideally with a DSP, SSP or other ad tech platform, rather than primarily…",
+      "Strong outbound prospecting skills and the ability to turn cold or underdeveloped relationships into meaningful commercial opportunities.",
+      "Demonstrated ability to sell consultatively and strategically , connecting media solutions to business objectives rather than selling…",
+      "Strong commercial judgement, negotiation skills and executive presence."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/nextrollinc/jobs/8813552002",
+    "posted_at": "2026-12-09T23:50:59Z"
+  },
+  {
+    "id": "gh-lusternational-5507201008",
+    "title": "Senior Project Scheduler",
+    "company": "Luster National",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "About the Positions We’re seeking Senior Schedulers to support large, complex heavy civil infrastructure programs, including highways, roads, bridges, transit (bus and rail), aviation (international airports), and water/wastewater projects delivered through both traditional and alternative delivery…",
+    "requirements": [
+      "Attributes Excellent written and verbal communication and interpersonal skills.",
+      "Excellent multi-tasking and organizational skills.",
+      "Minimum Qualifications Bachelor’s degree in engineering (civil, construction, structural, transportation, systems, or related engineering…",
+      "10+ years of scheduling experience for large (>$500M), complex, heavy-civil infrastructure projects.",
+      "Experience with full CPM baseline schedule development, resource or cost loading, progress updating, and variance analysis."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lusternational/jobs/5507201008",
+    "posted_at": "2026-12-09T23:49:32Z"
+  },
+  {
+    "id": "ashby-crusoe-bf236466-dee0-482d-bc28-0f8671227aa0",
+    "title": "Senior Network Engineer, Network Architecture (Contract)",
+    "company": "Crusoe",
+    "city": "San Francisco, CA",
+    "job_type": "Contract",
+    "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads.",
+    "requirements": [
+      "When you join Crusoe, you join a team that is building the future, faster.",
+      "We're in the midst of the greatest industrial revolution of our time.",
+      "The demand for AI compute is boundless, and power is a bottleneck."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Crusoe/bf236466-dee0-482d-bc28-0f8671227aa0",
+    "posted_at": "2026-12-09T23:46:33Z"
+  },
+  {
+    "id": "ashby-crusoe-791ee0bd-6ce8-4cc3-8464-9ce1076233bc",
+    "title": "Staff Network Engineer, BOM & Design Automation (Contract)",
+    "company": "Crusoe",
+    "city": "San Francisco, CA",
+    "job_type": "Contract",
+    "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads.",
+    "requirements": [
+      "You will turn tribal knowledge into a data model and rules engine, and you will be accountable for the output being right.",
+      "When you join Crusoe, you join a team that is building the future, faster.",
+      "We're in the midst of the greatest industrial revolution of our time."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Crusoe/791ee0bd-6ce8-4cc3-8464-9ce1076233bc",
+    "posted_at": "2026-12-09T23:46:17Z"
+  },
+  {
+    "id": "gh-fastly-8180885",
+    "title": "Senior Contracts Manager",
+    "company": "Fastly",
+    "city": "San Francisco, CA",
+    "job_type": "Contract",
+    "summary": "Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the…",
+    "requirements": [
+      "Operating with a high degree of autonomy, you will leverage finely tuned business judgment to balance rapid execution with risk mitigation…",
+      "You will act as the primary contracts management negotiator for Fastly’s most complex commercial agreements, balancing the speed required…",
+      "You will utilize developed negotiating strategy skills to drive successful contractual negotiations, revising and drafting negotiated legal…",
+      "You will apply robust experience in managing commercial contracts with the ability to identify and resolve cross-functional contract issues…",
+      "Support the Sales Cycle : Demonstrate the versatile flexibility required to service a demanding sales organization during high-volume…"
+    ],
+    "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8180885",
+    "posted_at": "2026-12-09T23:38:06Z"
+  },
+  {
+    "id": "ashby-develop-health-fcbc7be7-bd48-43d7-8056-30c529629ca5",
+    "title": "Sr. Customer Success Manager (Pharma & Life Science)",
+    "company": "Develop Health",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Develop Health is on a mission to use AI to radically accelerate access to life-saving medications. By automating complex, manual healthcare processes, like benefit verification and prior authorization, we've been growing rapidly and over the past couple of years have helped over 3.6 million…",
+    "requirements": [
+      "By automating complex, manual healthcare processes, like benefit verification and prior authorization, we've been growing rapidly and over…",
+      "We’re partnering with some of the largest pharmacy benefit managers and payers in the nation, revolutionizing how healthcare interactions…",
+      "Our small, elite team of founders and engineers have previously launched and exited successful healthcare startups including Rupa Health…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/develop-health/fcbc7be7-bd48-43d7-8056-30c529629ca5",
+    "posted_at": "2026-12-09T23:34:03Z"
+  },
+  {
+    "id": "gh-scaleai-4759780005",
+    "title": "Product Operations Lead",
+    "company": "Scale AI",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Scale's Frontier Data business unit is experiencing historic growth, driving the development of frontier AI models at scale. As part of the Generative AI Product & Platform Ops team, Ops Efficiency is focused on minimizing operational wastage so the business can grow sustainably.",
+    "requirements": [
+      "Ideally, You'd Have 6+ years of experience in product operations, product management, operations efficiency, FinOps, business operations…",
+      "Strong analytical skills — you are comfortable pulling and interpreting data independently using SQL, Python, or similar tools.",
+      "Experience leading product rollouts, change management, or tooling adoption initiatives across operational teams.",
+      "Experience running roadmap and prioritization processes across multiple stakeholders with competing needs.",
+      "Experience designing and running tests to validate hypotheses and measure impact."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4759780005",
+    "posted_at": "2026-12-09T23:33:55Z"
+  },
+  {
+    "id": "ashby-develop-health-fde2fd4c-9c15-4947-8e03-8c361ef8d099",
+    "title": "Strategic Customer Success Manager (Pharma & Life Science)",
+    "company": "Develop Health",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Develop Health is on a mission to use AI to radically accelerate access to life-saving medications. By automating complex, manual healthcare processes, like benefit verification and prior authorization, we've been growing rapidly and over the past couple of years have helped over 3.6 million…",
+    "requirements": [
+      "By automating complex, manual healthcare processes, like benefit verification and prior authorization, we've been growing rapidly and over…",
+      "We’re partnering with some of the largest pharmacy benefit managers and payers in the nation, revolutionizing how healthcare interactions…",
+      "Our small, elite team of founders and engineers have previously launched and exited successful healthcare startups including Rupa Health…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/develop-health/fde2fd4c-9c15-4947-8e03-8c361ef8d099",
+    "posted_at": "2026-12-09T23:33:06Z"
+  },
+  {
+    "id": "ashby-owner-420e8c89-713e-4ea3-840d-e4f14fba1970",
+    "title": "Youtube Channel Manager",
+    "company": "Owner",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We’re building the system that replaces the many tools owners use to run their business.",
+    "requirements": [
+      "It powers everything from the restaurant’s website, online ordering, CRM, POS, and more.",
+      "Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth.",
+      "Owner does the work for them agentically."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/owner/420e8c89-713e-4ea3-840d-e4f14fba1970",
+    "posted_at": "2026-12-09T23:19:51Z"
+  },
+  {
+    "id": "ashby-fluidstack-6da5fc86-c891-46e4-86df-7e9b14e345b9",
+    "title": "Cx, QA, & Field Engineer, Fire Protection",
+    "company": "Fluidstack",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT FLUIDSTACK We exist to make humanity more free. For most of human history, you farmed or you starved.",
+    "requirements": [
+      "Own things end to end, take on scope without being asked, no permission required to operate outside your core role.",
+      "Technology gave people more time for the things they wanted to do, instead of things they had to do.",
+      "Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fluidstack/6da5fc86-c891-46e4-86df-7e9b14e345b9",
+    "posted_at": "2026-12-09T23:17:55Z"
+  },
+  {
+    "id": "gh-hostanalytics-8970767002",
+    "title": "Sales Development Representative, San Francisco",
+    "company": "Planful",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Us Planful is the pioneer of financial performance management cloud software. The Planful platform, which helps businesses drive peak financial performance, is used around the globe to streamline business-wide planning, budgeting, consolidations, reporting, and analytics.",
+    "requirements": [
+      "You will develop skills to filter and qualify outbound interest, generate pipeline, and help prospective customers address their business…",
+      "*Candidates who apply must be based in the Bay Area and be willing to work out of our San Francisco office 1-2 days per week.",
+      "What You'll Do Execute on outbound activities using the Planful tech stack Conduct discussions with prospects over the phone to identify…",
+      "Compensation decisions are based on each individual’s skills, experience, qualifications, and work location.",
+      "The base salary range for this role starts at $50,000 USD + commission and benefits, depending on experience and location."
+    ],
+    "apply_url": "https://planful.com/jobs/careers-list/?gh_jid=8970767002",
+    "posted_at": "2026-12-09T23:17:33Z"
+  },
+  {
+    "id": "ashby-owner-198497d4-167b-4213-b48f-8ef2aba3a682",
+    "title": "Short Form Content Manager",
+    "company": "Owner",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We’re building the system that replaces the many tools owners use to run their business.",
+    "requirements": [
+      "It powers everything from the restaurant’s website, online ordering, CRM, POS, and more.",
+      "Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth.",
+      "Owner does the work for them agentically."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/owner/198497d4-167b-4213-b48f-8ef2aba3a682",
+    "posted_at": "2026-12-09T23:15:07Z"
+  },
+  {
+    "id": "gh-coreweave-4735126006",
+    "title": "Senior Revenue Operations Analyst",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Own the contract-to-invoice process end to end for usage-based, reserved, and fixed-fee contracts, and set the standard for how deal terms…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams — even if you…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4735126006&board=coreweave&gh_jid=4735126006",
+    "posted_at": "2026-12-09T23:08:35Z"
+  },
+  {
+    "id": "gh-spacex-8967430002",
+    "title": "Head of Community",
+    "company": "SpaceX",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Take our community program portfolio (ambassadors, campus leads, our enterprise community, and whatever comes next) \"from…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967430002?gh_jid=8967430002",
+    "posted_at": "2026-12-09T23:08:30Z"
+  },
+  {
+    "id": "ashby-hyperbolic-62aba278-76f3-472d-a37f-aa0c95719492",
+    "title": "Security Engineer",
+    "company": "Hyperbolic",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "WHO WE ARE Join us in putting the world’s compute behind the people building what comes next. At Hyperbolic, we’re making global AI compute liquid.",
+    "requirements": [
+      "We bring fragmented, heterogeneous GPU capacity together into one unified, productive platform, making it easier to access, sell, resell…",
+      "For neocloud, we turn GPU capacity into productive infrastructure that delivers lasting value and accelerate their time to market.",
+      "We believe bold ideas deserve the computing power to become reality."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/hyperbolic/62aba278-76f3-472d-a37f-aa0c95719492",
+    "posted_at": "2026-12-09T23:07:36Z"
+  },
+  {
+    "id": "gh-olema-6208269004",
+    "title": "Senior Director, Patient Safety Sciences",
+    "company": "Olema Oncology",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Olema Oncology is a clinical-stage biopharmaceutical company committed to transforming the standard of care and improving outcomes for patients living with breast cancer and beyond. With our transformation into a fully integrated oncology company well underway, it’s an exciting time to be part of…",
+    "requirements": [
+      "Team Olema possesses a deep commitment to a shared purpose, the sustained pursuit of excellence, cultivating the courage required to…",
+      "Provide clinical and medical review of serious adverse events (SAEs), suspected unexpected, serious adverse reactions (SUSARs), and…",
+      "As such, we are looking for someone with the right combination of knowledge , experience , and attributes for this role.",
+      "Knowledge: MD, PhD, PharmD or MD equivalent from accredited institution.",
+      "Strong knowledge of applicable ICH, FDA, and EU regulations and guidelines governing patient safety and pharmacovigilance activities."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/olema/jobs/6208269004",
+    "posted_at": "2026-12-09T23:03:24Z"
+  },
+  {
+    "id": "ashby-hinge-health-34f71b7a-057f-4628-80e5-68dcea51a648",
+    "title": "Sr. Creative Ops Lead, Growth",
+    "company": "Hinge Health",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE As Creative Ops Lead, Growth, you'll own day-to-day creative delivery for campaigns that drive enrollment and member engagement, including paid acquisition and lifecycle marketing. You'll also support new product launches.",
+    "requirements": [
+      "From intake through launch, you'll work with project drivers, designers, content strategists, production partners, and leads across Growth…",
+      "This role reports to the Sr.",
+      "Manager, Design & Creative Ops, and partners closely with Growth Marketing and Creative leads."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/hinge-health/34f71b7a-057f-4628-80e5-68dcea51a648",
+    "posted_at": "2026-12-09T23:01:54Z"
+  },
+  {
+    "id": "ashby-crusoe-b0a39581-eb77-4a2e-a0d9-d9d273477704",
+    "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
+    "company": "Crusoe",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads.",
+    "requirements": [
+      "The role sits at the intersection of infrastructure operations, engineering, and customer experience.",
+      "When you join Crusoe, you join a team that is building the future, faster.",
+      "We're in the midst of the greatest industrial revolution of our time."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Crusoe/b0a39581-eb77-4a2e-a0d9-d9d273477704",
+    "posted_at": "2026-12-09T23:00:48Z"
+  },
+  {
+    "id": "ashby-lambda-71f8e821-03ca-4740-94c6-85e38b063406",
+    "title": "Software Engineer",
+    "company": "Lambda",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers.",
+    "requirements": [
+      "At Lambda, we don't work in silos, we work together, each bringing our particular crafts, to build the best customer experience as one team.",
+      "We value diverse backgrounds, experiences, and skills, and we are excited to hear from candidates who can bring unique perspectives to our…",
+      "Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406",
+    "posted_at": "2026-12-09T22:57:42Z"
+  },
+  {
+    "id": "ashby-strala-ai-26897d85-2621-43e5-b868-56bbe82cf8ef",
+    "title": "Special Field Projects",
+    "company": "Strala Ai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Company: Strala is rebuilding the foundation of the world's largest industry: insurance. In less than a year, we reached high seven-figure ARR.",
+    "requirements": [
+      "Get us the right deal, fast - The buyer experience: work with GTM so the right people are in the ro",
+      "We are backed by Peter Thiel's Founders Fund and Bessemer Venture Partners, led by the partner who was early in OpenAI, Cognition and Scale…",
+      "Team: We come from top institutions including MIT, Princeton, and Oxford, and firms like Jane Street, AMD, and Palantir."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/strala-ai/26897d85-2621-43e5-b868-56bbe82cf8ef",
+    "posted_at": "2026-12-09T22:53:48Z"
+  },
+  {
+    "id": "ashby-strala-ai-de99d6dc-3701-43f3-b759-37f5b141be55",
+    "title": "Growth Marketing",
+    "company": "Strala Ai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Company: Strala is rebuilding the foundation of the world's largest industry: insurance. In less than a year, we reached high seven-figure ARR.",
+    "requirements": [
+      "Know what's driving each, kill what isn't, double down Who You Are - 1–3 years at a fast growing startup, banking, PE, or other…",
+      "We are backed by Peter Thiel's Founders Fund and Bessemer Venture Partners, led by the partner who was early in OpenAI, Cognition and Scale…",
+      "Team: We come from top institutions including MIT, Princeton, and Oxford, and firms like Jane Street, AMD, and Palantir."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/strala-ai/de99d6dc-3701-43f3-b759-37f5b141be55",
+    "posted_at": "2026-12-09T22:48:16Z"
+  },
+  {
+    "id": "gh-okta-8431566",
+    "title": "Renewals Strategy and Operations Manager",
+    "company": "Okta",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "Qualifications: 5+ years in Renewals, Customer Success, Revenue Operations, or Sales Enablement, with program or project ownership.",
+      "Proven ability to run cross-functional programs and influence without authority.",
+      "Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location.",
+      "The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois…",
+      "Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission…"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566",
+    "posted_at": "2026-12-09T22:43:35Z"
+  },
+  {
+    "id": "gh-okta-8439442",
+    "title": "Physical Security System Program Manager",
+    "company": "Okta",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "Summary: We are seeking a proactive and technically proficient Physical Security Technology Specialist to lead the technical…",
+      "Manage hardware/software lifecycles across all corporate offices, coordinating preventative maintenance, device upgrades, firmware…",
+      "Required Skills: 3–5+ years of dedicated technical experience designing, deploying, and administering enterprise, cloud-based physical…",
+      "Proven technical proficiency configuring and administering modern cloud access control platforms and cloud video platforms.",
+      "Practical working knowledge of SaaS integrations, including SCIM schema mapping, SAML/SSO authentication, and RBAC."
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8439442?gh_jid=8439442",
+    "posted_at": "2026-12-09T22:42:38Z"
+  },
+  {
+    "id": "gh-okta-8448771",
+    "title": "Senior Data Engineering Manager",
+    "company": "Okta",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "Required Skills Bachelor’s or Master’s degree in Computer Science, Engineering, Information Systems, or a related field.",
+      "12+ years of experience in data engineering, data warehousing, or a related field.",
+      "5+ years of leadership experience managing technical teams larger than 10 members.",
+      "Experience in defining data engineering strategies and roadmaps that align with business priorities.",
+      "Strong technical judgment in data architecture, distributed systems, and ETL/ELT, with experience in scalable pipelines."
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8448771?gh_jid=8448771",
+    "posted_at": "2026-12-09T22:42:00Z"
+  },
+  {
+    "id": "gh-checkr-8440071",
+    "title": "Senior Product Operations Manager",
+    "company": "Checkr",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Checkr Checkr is building the data platform to power safe and fair decisions. Over 140,000 companies and millions of people rely on Checkr for AI verification in the moments that matter most: getting a new job, a new place to live, a car ride, childcare, even a date.",
+    "requirements": [
+      "What you’ll do Lead and execute end-to-end delivery of high-priority product programs across Product, from early access with external…",
+      "Customers include Uber, Pennymac, Airbnb, Doordash, and Anthropic.",
+      "We’re a team that thrives on solving complex problems with innovative solutions that advance our mission."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/checkr/jobs/8440071",
+    "posted_at": "2026-12-09T22:35:47Z"
+  },
+  {
+    "id": "ashby-lambda-dbc33fe9-3461-4ab1-897f-6d01abbb5f5e",
+    "title": "Senior IT Systems Engineer - IAM",
+    "company": "Lambda",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers.",
+    "requirements": [
+      "You - 8+ years of experience as an IAM Engineer or Systems Engineer specializing in enterprise identity platforms, including end-to-end…",
+      "- Deep technical experience with Okta administration, Okta Workflows, Universal Directory systems, SSO, and adaptive MFA policies.",
+      "- Hands-on experience integrating Workday as a Master (HRAS) for automated user lifecycle provisioning and directory synchronization.",
+      "- Strong automation skills in Python, Bash, or PowerShell, with production integrations"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Lambda/dbc33fe9-3461-4ab1-897f-6d01abbb5f5e",
+    "posted_at": "2026-12-09T22:34:02Z"
+  },
+  {
+    "id": "ashby-lambda-431ae818-7bde-48d6-97d4-ccd9c98ba35a",
+    "title": "Senior IT Systems Engineer - Compliance",
+    "company": "Lambda",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers.",
+    "requirements": [
+      "You - 7+ years of experience in IT systems, security, or infrastructure engineering, including 3+ years owning technical compliance or…",
+      "- Direct experience carrying audits from scoping through the final report across more than one framework, including SOC 2 Type 2 and SOX…",
+      "- Proficiency in Python, Bash, or Go, with a track record of"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Lambda/431ae818-7bde-48d6-97d4-ccd9c98ba35a",
+    "posted_at": "2026-12-09T22:33:00Z"
+  },
+  {
+    "id": "ashby-socure-15cc89c6-b103-401a-9ec7-2345e69b5e44",
+    "title": "Head of Data & Operational Intelligence",
+    "company": "Socure",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.",
+    "requirements": [
+      "We hire people who want that level of responsibility.",
+      "People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision.",
+      "If you want predictability or narrow scope, this won’t be your place."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/15cc89c6-b103-401a-9ec7-2345e69b5e44",
+    "posted_at": "2026-12-09T22:32:09Z"
+  },
+  {
+    "id": "ashby-lambda-7bd06812-2f1e-4438-985d-6101d17ca6f3",
+    "title": "Senior IT Client Platform Engineer",
+    "company": "Lambda",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers.",
+    "requirements": [
+      "You - 7+ years of experience as a Client Platform Engineer, Systems Engineer, or MDM Administrator supporting enterprise environments…",
+      "- Hands-on experience supporting multi-OS endpoint fleets including macOS, Windows, and Linux operating systems.",
+      "- Demonstrated experience building, packaging, and deploying proprietary software binaries via MDM systems."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Lambda/7bd06812-2f1e-4438-985d-6101d17ca6f3",
+    "posted_at": "2026-12-09T22:30:38Z"
+  },
+  {
+    "id": "ashby-firecrawl-3a9c9389-4a96-4087-8a0b-21f2ef8ad27c",
+    "title": "Legal Generalist, AI-native",
+    "company": "Firecrawl",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "LEGAL GENERALIST, AI-NATIVE You'll run Firecrawl's legal feed. Agents surface the work and draft the first pass: data provider deals for Alexandria, customer order forms, DPAs, terms of service questions, and the web data calls that come with them.",
+    "requirements": [
+      "You don't need a law license.",
+      "Job Type: Full-Time Experience: No set number of years.",
+      "A legal background helps (law school, paralegal, legal ops, in-house legal work) but isn't required.",
+      "Much of the most useful knowledge, like company data, financial records and research, sits behind paywalls and private APIs."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/firecrawl/3a9c9389-4a96-4087-8a0b-21f2ef8ad27c",
+    "posted_at": "2026-12-09T22:26:19Z"
+  },
+  {
+    "id": "ashby-perplexity-c26fe76f-68a5-411e-85a2-5c5e8203abf4",
+    "title": "Partnerships Manager",
+    "company": "Perplexity",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Perplexity is looking for a hands-on, high-agency Partnerships Manager to implement, launch, and grow our channel, connector, and strategic partnerships — turning signed agreements into real adoption, measurable revenue, and durable partner value. This is a builder's role sitting at the…",
+    "requirements": [
+      "You will partner closely with our Head of Partnerships and Head of Channel Sales to take newly signed channel and reseller deals from…",
+      "You will be the connective tissue between external partners and our engineering, product, growth, sales, and partner marketing teams.",
+      "If you love getting into the weeds on both technical details (APIs, MCP, attribution, auth flows) and commercial growth (seller enablement…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Perplexity/c26fe76f-68a5-411e-85a2-5c5e8203abf4",
+    "posted_at": "2026-12-09T22:22:37Z"
+  },
+  {
+    "id": "ashby-perplexity-966d8dc8-2edd-4729-9e13-50e03ac29140",
+    "title": "Head of Channel Partnerships",
+    "company": "Perplexity",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Perplexity is looking for a Head of Channel Partnerships to originate, structure, and close the channel partnerships that turn Perplexity Computer and our APIs into a scaled, repeatable revenue engine. You will spearhead dealmaking across our highest-leverage channel motions — from verticalized…",
+    "requirements": [
+      "You will be measured on signed deals that convert into real customer adoption and measurable revenue at a scale no direct sales motion can…",
+      "These are not cookie-cutter affiliate agreements.",
+      "You will design aggressive, creative commercial structures that make Perplexity the most rewarding AI product for partners to sell."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Perplexity/966d8dc8-2edd-4729-9e13-50e03ac29140",
+    "posted_at": "2026-12-09T22:22:26Z"
+  },
+  {
+    "id": "gh-chaosindustries-5321847007",
+    "title": "Principal Data Scientist",
+    "company": "CHAOS Industries",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CHAOS Industries is redefining modern defense with a multi-product portfolio that gives the ultimate advantage—domain dominance. The company's products are powered by Coherent Distributed Networks (CDN™), empowering warfighters, commercial air operators, and border protection teams to act faster…",
+    "requirements": [
+      "The work will focus especially on mostly defense or civilian applications where the systems must perform with extreme accuracy under…",
+      "We are looking for someone with strong computer science fundamentals as well as deep interest and expertise in data science and software…",
+      "Experience in aerospace, defense, critical infrastructure, robotics, RF systems or other highly regulated or mission-driven environments…",
+      "You must be comfortable operating independently with minimal supervision, bringing people along, learning completely unfamiliar technical…",
+      "• Must have an incredible eye to detail and be able to make tradeoffs keeping business interests in mind."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/chaosindustries/jobs/5321847007",
+    "posted_at": "2026-12-09T22:15:41Z"
+  },
+  {
     "id": "gh-redwoodmaterials-6233625004",
     "title": "Staff Global Supply Manager, Construction",
     "company": "Redwood Materials",
@@ -2288,990 +3247,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8412805",
     "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8050072",
-    "title": "Member of Technical Staff",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for global customers like Meta, Uber, H&M, and Microsoft, making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "As a Member of Technical Staff , you will operate with a high degree of autonomy and responsibility , delivering strategic, high-impact…",
-      "Force Multiplier: Provide mentorship and horizontal sponsorship across the organization , fostering collaboration to share knowledge and…",
-      "You have significant experience and a strong understanding of Generative AI (GenAI) and Large Language Models (LLMs)",
-      "You have demonstrated experience taking cutting-edge AI research papers and implementing them into production-quality code",
-      "You demonstrate the ability to think critically and deliver simple and elegant solutions to complex, cross-team problems , influencing…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8050072",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8328829",
-    "title": "Optimization Manager",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "The ideal candidate has a strong background in payments optimization strategies and cross-functional collaboration with the ability to…",
-      "Who you are 3+ years of experience in Risk, Payment Performance , Data or a similar role within the payments industry.",
-      "Strong stakeholder management skills, engaging with customers and cross-functional teams to define needs and drive impact.",
-      "Ownership and entrepreneurial mindset, with the ability to prioritize and drive execution independently.",
-      "Excellent verbal and written communication skills, able to present insights and synthesize complex topics clearly."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8328829",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8243421",
-    "title": "Payments & Product Partnerships Counsel, Americas",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Experience with financial services transactions and a working understanding of market-dominant financial services regulatory models are a…",
-      "Who you are 6+ years experience as a practicing lawyer across in-house and law firm roles, with a significant portion spent working with…",
-      "Excellent English-language communication skills, with the capacity to translate complex legal and contractual concepts to technical teams…",
-      "Strong, risk-tuned judgment, outstanding project management skills, and the ability to juggle competing priorities under tight deadlines.",
-      "Proficiency in Spanish or Portuguese is a strong plus but not required."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8243421",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8161148",
-    "title": "Principal Product Manager, AI-Native Merchant Experiences",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "And you'll own how merchants experience these capabilities, as our assistant grows from answering questions to doing the work.",
-      "Who you are AI-Forward Product Sensibility & Experience.",
-      "Hands-on experience shipping AI-native product experiences to real users – LLM-powered, agentic, conversational, or workflow automation.",
-      "Demonstrated ability to drive complex programs spanning multiple teams and ship with velocity.",
-      "Demonstrated ability to drive adoption of shared capabilities across teams with their own roadmaps and their own priorities, in a…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8161148",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8359357",
-    "title": "Principal Product Manager, Internal AI Products",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who You Are Proven Product Ownership: 10+ years of product management experience, preferably building internal tooling, technical…",
-      "Collaborative Communicator: Excellent written and verbal communication skills, capable of synthesizing technical complexity into concise…",
-      "Compensation is based on factors including qualifications, experience, and location.",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8359357",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8114423",
-    "title": "Product Compliance Manager, Scheme Compliance",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are Strong product mindset, with experience translating regulatory and scheme requirements into system behavior, data structures…",
-      "Proven experience leading global, cross-functional initiatives that involve multiple stakeholders (e.g., Product, Legal, Commercial…",
-      "Demonstrated ability to design platform-level guardrails for new payment flows or business models and to decide when to launch, constrain…",
-      "Strong commercial judgment, with the ability to balance growth objectives against regulatory, partner, and operational risk.",
-      "Experience evaluating new business models or payment flows and defining clear guardrails for launch."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8114423",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8356380",
-    "title": "Product Compliance Officer, Growth",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are 5+ years of experience in technical program management, product operations, payments, fintech, risk, compliance, or similarly…",
-      "Experience working closely with Product and Engineering teams to launch or improve systems, workflows, or controls.",
-      "Demonstrated ability to manage complex, multi-stakeholder initiatives with competing priorities and dependencies.",
-      "Excellent organizational skills, with a structured approach to planning, execution, risk management, and follow-through.",
-      "Strong written and verbal communication skills, with the ability to synthesize complexity into clear recommendations."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8356380",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8158755",
-    "title": "Product Manager, Partner Ecosystem",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Working with key commercial, marketing, go-to-market, and technical delivery stakeholders, you will identify systemic friction points…",
-      "Build High-Impact Internal Platforms: Design and deliver internal tools and services—such as integration health monitoring, automated…",
-      "Who You Are Proven Product Ownership: 8+ years of product management experience, preferably leveraging tooling, developer platforms…",
-      "Collaborative Communicator: Excellent written and verbal communication skills, capable of synthesizing technical complexity into concise…",
-      "Compensation is based on factors including qualifications, experience, and location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8158755",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8417772",
-    "title": "Scaled Partner Manager",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "You will work closely with Partnerships, Marketing, Partner Engineering and local commercial teams to deliver a consistent partner…",
-      "What you'll do Own and grow a portfolio of partners across North America, setting clear targets for referrals, pipeline and go-lives, and…",
-      "You can point to concrete examples of how you have used AI tools to save time, improve quality or grow results, and you bring best…",
-      "This range is based on the candidate’s experience, qualifications, and geographic location.",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8417772",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8408480",
-    "title": "Senior Account Executive, Services & Industries",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Success requires the ability to navigate long enterprise sales cycles, build executive relationships, and translate complex business…",
-      "Who You Are 10+ years of enterprise sales experience in payments, fintech, or financial infrastructure.",
-      "Deep experience in at least one of the three Industries verticals: Financial Services, Healthcare, or Professional Services.",
-      "Ability to translate technical infrastructure concepts into compelling business value for executive audiences.",
-      "Ability to navigate ambiguity and adapt to dynamic market conditions while delivering results."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8408480",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8331933",
-    "title": "Senior CDD Risk Analyst, Direct Customer Onboarding",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Collaborate cross-functionally with Product, Engineering, Compliance, and Operations to optimize workflows, improve tooling capabilities…",
-      "Who You Are Experience : 6+ years experience in CDD, KYC/EDD operations or Second Line Risk or Compliance role within a FinTech, Payment…",
-      "Prior experience as a Quality Checker or QA auditor in 1st/2nd Line functions is preferred.",
-      "You bring deep experience navigating challenges such as layered corporate structures, offshore/nominee entities, UBO transparency…",
-      "Data Rigor & Continuous Improvement: Analytical mindset proficient in leveraging data and analytics to identify root causes of onboarding…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8331933",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8187387",
-    "title": "Senior Commercial Strategy Manager, Digital Content",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are 7+ years of experience in Digital Content or related industries You are passionate about the Digital Content space and the…",
-      "You are customer-centric at your core Have a strong ability to develop winning strategies in the vertical and can navigate / tackle current…",
-      "Ability to navigate ambiguity and thrive in a fast-paced environment Available to travel up to 25% of the time, including internationally…",
-      "We are an office-first company and value in-person collaboration; we do not offer remote-only roles Ability to travel domestically and…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8187387",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-7994249",
-    "title": "Senior Compliance Officer",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "A successful candidate has deep domain knowledge of card issuing for merchant and platform customers, and/or of FBO account set-ups and…",
-      "Who you are You have 8 - 15 years of experience in a compliance, regulatory, or risk function within a financial institution, fintech…",
-      "You have deep compliance-related knowledge of card issuing and/or banking products, with a focus on merchant and platform customers.",
-      "You have experience partnering with commercial and/or onboarding teams to evaluate business opportunities.",
-      "You have strong analytical and problem-solving skills, breaking down compliance challenges into clear, actionable insights."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7994249",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8258802",
-    "title": "Senior Compliance Officer - Brand Integrity",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are Around 5+ years of experience in program management, compliance, risk, operations, merchant oversight, or similarly…",
-      "Familiarity with card-network compliance, merchant risk, high-risk verticals, or brand-integrity programs required.",
-      "Demonstrated ability to build structure in ambiguous environments and maintain momentum on open-ended programs.",
-      "Experience working with merchant models such as payment facilitators or marketplaces is a plus.",
-      "Compensation is based on factors including qualifications, experience, and location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8258802",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8049101",
-    "title": "Senior Employer Brand Program Manager, Events and Partnerships",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "25-30% Travel will be required.",
-      "Deliver creative and engaging event experiences that drive talent pipeline generation, boost brand visibility, and foster retention…",
-      "Portuguese or Spanish language skills are a plus, but not required If based in San Francisco: The salary range for this role is…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8049101",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-6761918",
-    "title": "Senior Enterprise Account Manager",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.",
-      "Your focus will be on delivering an outstanding customer experience, finding new opportunities, and driving mutual success for Adyen and…",
-      "Use data to tell compelling stories and position yourself as a trusted partner and informed advisor Leadership: Be a senior presence and…",
-      "This range is based on the candidate's experience, qualifications, and geographic location; to learn more about our compensation…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/6761918",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-6762012",
-    "title": "Senior Enterprise Account Manager, Adyen for Platforms",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Oracle, Faire, Lightspeed, and Navan - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.",
-      "Your focus will be on delivering an outstanding customer experience, finding new opportunities, and driving mutual success for Adyen and…",
-      "Develop deep industry expertise, anticipate customer needs, use data to tell compelling stories and position yourself as a trusted partner…",
-      "Lead complex initiatives with a high degree of autonomy and accountability.",
-      "Skilled at building deep customer relationships and influencing senior and executive stakeholders, both internally and externally…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/6762012",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8311024",
-    "title": "Senior GTM Operations Manager",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Championing and executing the global Revenue Operations agenda and initiatives Understand process gaps that degrade data hygiene in NA and…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us.",
-      "For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8311024",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-7848094",
-    "title": "Senior Implementation Engineer",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "What you’ll do: Deliver complex, multi-region enterprise integration projects Design scalable, high-availability architectures for global…",
-      "Compensation is based on factors including qualifications, experience, and location.",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us.",
-      "Work Eligibility You must be work authorized in the United States without the need for new visa sponsorship."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7848094",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8012800",
-    "title": "Senior Manager, Community Marketing",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who You Are 10+ years of B2B marketing experience, with at least 5 years specifically focused on community building.",
-      "Experience in Fintech is ideal Proven track record of executing virtual and in-person community events across a variety of formats (ex…",
-      "Creative program thinker - You bring fresh ideas for how to engage members and make community feel like a destination, not an afterthought…",
-      "Excellent written and verbal communication skills; clear, compelling communicator across member-facing content, internal updates, and…",
-      "We are an office-first company and value in-person collaboration; we do not offer remote-only roles Ability to travel domestically and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8012800",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8420871",
-    "title": "Senior Manager, Global Retail Strategy",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "The ideal candidate will have experience in payments, fintech or financial services; retail experience is a plus, not a requirement.",
-      "Executive relationship management: Act as executive sponsor for major global retail brands, helping them optimize payment flows and…",
-      "Who you are 6+ years relevant experience in strategy, consulting, corporate strategy, business development, venture building or a…",
-      "Experience in, and interest in, GTM strategy, and an effective partner to Sales, Account management and Product, with a record of earning…",
-      "Self-directed and curious with the ability to structure unclear problems and make progress with incomplete information."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8420871",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8160537",
-    "title": "Senior Partner Solution Engineer",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Senior Partner Solutions Engineer Adyen is looking for a Senior Partner Solutions Engineer with a hands-on track record of working with technologies like APIs and front end development. You can plan and execute complex system integration projects, and your mastery of our technologies enables you to…",
-    "requirements": [
-      "This position requires a blend of technical expertise, strategic thinking, and strong stakeholder management skills to influence both…",
-      "The ideal candidate possesses a strong technical foundation, excellent communication skills, and the ability to build lasting, influential…",
-      "Who you are: We are looking for a seasoned expert with a proven ability to lead and influence.",
-      "You should have: 8+ years of experience in technical consulting, solutions architecture, or partner engineering, with a history of working…",
-      "Demonstrated ability to master new technologies and understand complex systems, including APIs, databases, and SDKs."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8160537",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8232429",
-    "title": "Senior Partner Solution Engineer - Hardware",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Partner with Commercial to drive proactive improvements to the Adyen payment experience on partner devices, not just reactive bug-fixing.",
-      "Who you are: 8+ years of experience in a technical solutions role, partner engineering, or related fields, with proven experience in a…",
-      "4+ years of hands-on embedded, firmware, or systems engineering experience, with meaningful exposure to hardware, embedded, or device-level…",
-      "Embedded Android experience in a point-of-sale context (e.g.",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8232429",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8255695",
-    "title": "Senior Platform Engineer - Container Services",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who You Are: The Essential Profile Hands-on platform engineering experience: You have 7+ years of experience with platform, infrastructure…",
-      "Linux proficiency: Advanced skills in system administration, networking (TCP/IP, DNS, routing, firewalls), and security fundamentals.",
-      "Container technologies expertise: Hands-on experience with Kubernetes at scale, cluster operations, networking, troubleshooting.",
-      "On-prem / bare-metal experience: Comfortable operating on-prem infrastructure (i.e.",
-      "Strong scripting and programming skills: Intermediate-to-advanced Bash proficiency and intermediate-to-advanced skills in Python or Go."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8255695",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8303418",
-    "title": "Senior Product Manager, Capital",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are 8+ years of experience building high-scale products in fast growing tech or fintech environments.",
-      "4+ years of experience in lending, banking, or adjacent products.",
-      "Demonstrated ability of setting vision and strategy for teams.",
-      "Entrepreneurial mindset with a strong bias toward action and ability to move fast in the midst of ambiguity.",
-      "Compensation is based on factors including qualifications, experience, and location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8303418",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8355971",
-    "title": "Senior Recruiter, G&A",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "What You’ll Do Own Full-Cycle Recruiting Across G&A: Lead hiring across key G&A functions, including Finance, Legal, and compliance, with a…",
-      "Who You Are Experience: You bring 8+ years of full-cycle recruiting experience, preferably within high-growth technology, fintech, or…",
-      "High Bar: You care deeply about candidate experience, maintain high professionalism, and are energized by ambiguity in fast-moving…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8355971",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8167431",
-    "title": "Senior Recruitment Business Partner, Commercial & GTM",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "In this senior individual contributor position, you will leverage extensive experience sourcing top-tier commercial sales talent within…",
-      "Simultaneously, you must quickly master new talent markets and support hiring outside GTM as business needs evolve.",
-      "Intake, Calibration & Advisory: Lead intake and calibration sessions to help teams separate true requirements from developmental skills…",
-      "Process Urgency & Quality: Drive complex searches with speed and high standards for candidate quality, candidate experience, and…",
-      "Who you are Experience & Industry Domain: 10+ years of full-cycle recruiting experience, ideally within high-growth tech, fintech, or…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8167431",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8153485",
-    "title": "Senior Recruitment Manager, Tech",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Multiply knowledge and experience within the Global Recruitment Leadership Team as the Senior Recruitment Manager.",
-      "Lead global and local Recruiting projects on data usage, process improvements, DEI, rewards, employer branding, and candidate experience to…",
-      "Who you are Minimum of 12 years of Recruitment experience in a fast-paced, global, matrixed organization, partnering with all levels of…",
-      "6+ years of leading teams supporting their growth and helping to remove obstacles and have experience in handling escalations.",
-      "Extensive full cycle recruitment experience with a focus on passive candidate attraction in the competitive Tech market."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8153485",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8045874",
-    "title": "Senior Software Engineer, Agentic Experiences",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "The Role As a Senior Full Stack Engineer for Customer Interfaces in San Francisco, you will lead the evolution of Adyen’s experience…",
-      "Who You Are Full-Stack Technical Depth: Deeply proficient in Java for high-concurrency backend services, with architectural competence to…",
-      "Applied AI Systems & Safety: Hands-on experience (or strong architectural competence) with production-grade Agentic AI integrations…",
-      "Minimum Qualifications 7+ years of professional software engineering experience in a fast-paced technology environment.",
-      "Nice to Have Experience working in monorepo environments and managing complex dependency chains across large-scale distributed systems."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8045874",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-7683100",
-    "title": "Senior Software Engineer - Lending",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "You have a good understanding of Software Engineering practices and interest in product knowledge.",
-      "Minimum qualifications: 8+ years of software development experience.",
-      "Experience with Java, web services, REST APIs, webhooks and SQL/PostgreSQL.",
-      "Experience designing and building large-scale distributed systems.",
-      "Full professional proficiency in English."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7683100",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8053736",
-    "title": "Senior Technical Recruiter",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "You'll experience a fast-paced, open-minded work environment that fosters innovation and collaboration.",
-      "What you'll do: Perform full-cycle recruiting across the organization - from intake meetings, sourcing, and interviewing to debriefs and…",
-      "Who you are: You have a minimum of 7 years experience in Technical Recruitment - expertise in hiring for Engineering, Product, Design…",
-      "Utilize analytics to inform hiring strategies and improve recruitment outcomes; Highly self-motivated with the ability to define structure…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8053736",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8065735",
-    "title": "Senior US & International Tax Manager, Tax Planning",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are Global & Local Expertise: 6+ years of proven experience in US corporate tax, international tax and transfer pricing, branch…",
-      "Preferably you have experience with banking and taxation of banking branches.",
-      "Knowledge on intersection between State and Local Tax and Federal tax is preferred.",
-      "Tech Mindset: You thrive in a rapidly changing digital economy; in-house experience at a financial institution or tech platform is a major…",
-      "Compensation is based on factors including qualifications, experience, and location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8065735",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-7773220",
-    "title": "Staff Engineer - Customer Interfaces",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Staff Engineer - Customer Interfaces As a Staff Engineer for Customer Interfaces (CI), you will lead the evolution of the Adyen experience…",
-      "Applied AI Experience: You have experience (or a deep technical interest) in building production-grade interfaces powered by LLMs…",
-      "Full-Stack Powerhouse: Deeply proficient in Java for secure backend services and TypeScript/React/Vue for complex front-end applications.",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us.",
-      "You must be work authorized in the United States without the need for new visa sponsorship."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7773220",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8300952",
-    "title": "Staff Engineer - Data Foundations",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for global customers like Meta, Uber, H&M, and Microsoft, making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are You have 10+ years in data engineering or data architecture, and you have worked at Staff scope.",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us.",
-      "We create an environment with opportunities for our people to succeed, backed by a culture that encourages ownership and provides the…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8300952",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-7585595",
-    "title": "Staff Engineer - Financial Products",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are Must have: 2+ years of experience in the financial industry, preferably in the banking or fintech sector; 10+ years of hands-on…",
-      "Able to generalize complex processes and create simple and flexible services to support multiple products; Proactive relationship-builder…",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us.",
-      "You must be work authorized in the United States without the need for new visa sponsorship."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7585595",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8097513",
-    "title": "Staff Engineer - Intelligent Customer Experiences",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Staff Engineer - Intelligent Customer Experiences As a Staff Engineer for Intelligent Customer Experiences, you will lead the evolution of…",
-      "Applied AI Experience: You have experience (or a deep technical interest) in building production-grade interfaces powered by LLMs…",
-      "Full-Stack Powerhouse: Deeply proficient in Java for secure backend services and TypeScript/React/Vue for complex front-end applications.",
-      "Ensuring a smooth and enjoyable candidate experience is critical for us.",
-      "You must be work authorized in the United States without the need for new visa sponsorship."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8097513",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-8160968",
-    "title": "Staff Machine Learning Engineer, Financial Products",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "This role is ideal for an engineer who combines strong machine learning and production engineering experience with sound judgment in…",
-      "We are looking for engineers with a customer-problem-first mindset and experience building reliable ML systems in production.",
-      "Examples ML domains are: supervised and semi-supervised learning methods for inference on credit risk patterns; Identify and fix…",
-      "You have experience with the full machine learning model lifecycle in production flows; You have experience leveraging big data to create…",
-      "You have experience working with a wide range of stakeholders and can clearly communicate complex outcomes over a wide range of audiences."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8160968",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-adyen-7960790",
-    "title": "Team Lead, Project Operations Management",
-    "company": "Adyen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Our project management approach is very hands-on: the team has extensive product knowledge about our different solutions and is able to…",
-      "What you'll do: Lead a team of Project Operations Managers to deliver a great customer experience and get customers live efficiently, with…",
-      "Drive continuous improvement, understanding what works today and leveraging ideas and insights to make the process better Ambassador of…",
-      "Project Management acumen, have worked with enterprise customers within a large global company A proven track record of helping drive…",
-      "Must be willing to work in the office 3 days a week (this is not a remote position) Must be willing to travel, both domestically and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7960790",
-    "posted_at": "2026-12-08T12:04:12Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6117129004",
-    "title": "Staff Mechanical Design Engineer, Big Machines",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "You work from first principles when there is no precedent to lean on, run your own analysis, and you hold a high standard for detail…",
-      "Responsibilities Own the design, build, and commissioning of low-volume, custom integrated machines Perform engineering hand calculations…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills.",
-      "Compensation will be commensurate with experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6117129004?gh_jid=6117129004",
-    "posted_at": "2026-12-08T12:01:04Z"
-  },
-  {
-    "id": "ashby-pragmatike-82b6b154-7c35-4613-b16f-e03d8b30cd34",
-    "title": "Research Engineer, Simulation (Pacific Time)",
-    "company": "Pragmatike",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Location: San Francisco, CA (on-site). Remote candidates may also be considered if their working hours overlap 70–80% with San Francisco Start Date: ASAP Language(s): English Type: Full-time employment (direct hire) ABOUT THE OPPORTUNITY Our client is a fast-growing, YC-backed AI infrastructure…",
-    "requirements": [
-      "WHAT WE'RE LOOKING FOR - Hands-on experience building and debugging physics-based simulations using MuJoCo / MJX / MuJoCo Warp, Isaac Sim /…",
-      "- Experience shipping environments us",
-      "Its marketplace and platform are already used by startups, Fortune 500 companies and frontier AI labs."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/pragmatike/82b6b154-7c35-4613-b16f-e03d8b30cd34",
-    "posted_at": "2026-12-08T11:52:15Z"
-  },
-  {
-    "id": "gh-a16z-8227857003",
-    "title": "Partner 20, Speedrun Growth",
-    "company": "a16z",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Founded in Silicon Valley in 2009 by Marc Andreessen and Ben Horowitz, Andreessen Horowitz (aka a16z) is a venture capital firm that backs bold entrepreneurs building the future through technology. a16z has $100B+ under management across multiple funds.",
-    "requirements": [
-      "This role will be required to be in-person in the San Francisco office for 2-3 days per week.",
-      "Test hooks, formats and distribution, and double down on what drives traffic and applications Work with the speedrun team, a16z marketing…",
-      "We care more about what you’ve shipped than your title Use AI tools every day to move faster Already think in hypotheses, funnels and A/B…"
-    ],
-    "apply_url": "https://a16z.com/about/jobs/?gh_jid=8227857003",
-    "posted_at": "2026-12-08T01:00:01Z"
-  },
-  {
-    "id": "gh-taskrabbit-8435663",
-    "title": "Senior Manager, Machine Learning",
-    "company": "Taskrabbit",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Taskrabbit: Taskrabbit is a marketplace platform that conveniently connects people with Taskers to handle everyday home to-do’s, such as furniture assembly, handyman work, moving help, and much more. At Taskrabbit, we want to transform lives one task at a time.",
-    "requirements": [
-      "You will work on high-impact areas like search ranking, pricing, content discovery, and recommender systems, owning the entire ML lifecycle…",
-      "You will partner closely with cross-functional leaders in Product, Engineering, and Operations to define strategy, develop roadmaps, and…",
-      "Cross-Functional Collaboration: Work hand-in-hand with Data Engineering, Product, Operations and other Engineering teams to build the data…",
-      "4+ years of experience building and managing high-performing teams responsible for developing and deploying machine learning models in a…",
-      "8+ years of hands-on data science and ML experience, with strong theoretical knowledge and practical expertise in areas like search…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/taskrabbit/jobs/8435663",
-    "posted_at": "2026-12-08T00:57:30Z"
-  },
-  {
-    "id": "gh-lusternational-5487258008",
-    "title": "Quality Manager",
-    "company": "Luster National",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "About the Positions We’re seeking Quality Managers to support large, complex heavy civil infrastructure programs, including highways, roads, bridges, transit (bus and rail), aviation (international airports), and water/wastewater projects delivered through both traditional and alternative delivery…",
-    "requirements": [
-      "Luster’s own quality management system is ISO 9001:2015 certified, so the framework you work inside is audited rather than sitting in a…",
-      "Attributes Excellent written and verbal communication and interpersonal skills.",
-      "Excellent multi-tasking and organizational skills.",
-      "Minimum Qualifications Bachelor’s degree in civil engineering, construction management, construction engineering, or quality management, or…",
-      "10+ years of quality management experience for large (>$500M), complex, heavy-civil infrastructure projects."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lusternational/jobs/5487258008",
-    "posted_at": "2026-12-08T00:57:11Z"
-  },
-  {
-    "id": "gh-anthropic-5504571008",
-    "title": "Product Manager, Platform Intelligence",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "You will own and shape the model experience for the API end to end, from core capabilities, new features to support the model, through…",
-      "Key responsibilities Own the API model experience for new models end to end, including the shape and capabilities of the model, positioning…",
-      "This takes a lot of cross team coordination, a deep understanding of the systems of today and the ability to be the voice of the customer…",
-      "Preferred qualifications 8+ years of product management experience Experience shipping public APIs used by first-party apps, direct…",
-      "Annual Salary: $305,000 — $385,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
-    "posted_at": "2026-12-08T00:55:29Z"
-  },
-  {
-    "id": "gh-marksman-4539495009",
-    "title": "Hiring Now! Part-Time Security Officer (Receptionist Role), SF, CA",
-    "company": "Marksman Security LLC",
-    "city": "San Francisco, CA",
-    "job_type": "Part-time",
-    "summary": "Marksman Security is built on serving our clients and building careers – just like yours. We are trusted by some of the most well-known companies and properties in the country while remaining dedicated to building personalized security solutions that solve the needs of every customer we support.",
-    "requirements": [
-      "If you are looking for a meaningful career, a culture of excellence, and the ability to make a difference, we want to talk to you!",
-      "Great interpersonal and customer service skills required!",
-      "The ideal candidate will have previous experience in security or customer service fields.",
-      "Must have active CA State training and Guard Card licensing.",
-      "Benefits Eligibility: Insurance: medical, vision and dental Short term disability Critical care/Hospital Indemnity Complimentary life…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/marksman/jobs/4539495009",
-    "posted_at": "2026-12-08T00:47:16Z"
-  },
-  {
-    "id": "gh-stripe-8224607",
-    "title": "Healthcare Industry Lead, Americas",
-    "company": "Stripe",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "You have experience developing business strategy, supporting business development, and building GTM models.",
-      "Minimum requirements 12+ years of relevant experience in healthcare, healthcare technology, enterprise software, payments, consulting, or…",
-      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8224607",
-    "posted_at": "2026-12-08T00:40:40Z"
-  },
-  {
-    "id": "ashby-openai-2eb52315-a00b-4322-a3c8-dc722f08f8ad",
-    "title": "Engineering Leader, Agent Kernel",
-    "company": "Openai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE TEAM The Agent Kernel team builds the core of OpenAI’s agents – the agent harness. We improve how the agent works, accelerate research, and bring those improvements to users in production.",
-    "requirements": [
-      "We own the core execution loop and the interfaces through which models act.",
-      "We also own the systems that keep token usage, latency, reliability, cost, and capacity in balance.",
-      "What we see in production helps shape research priorities."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad",
-    "posted_at": "2026-12-08T00:40:34Z"
-  },
-  {
-    "id": "ashby-suno-f2f03ea8-18e1-460a-acae-4390ebe51771",
-    "title": "Machine Learning Scientist",
-    "company": "Suno",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT SUNO We're building the world's first creative entertainment platform, where the entire world can feel the joy and fulfillment of making music. Music is for everyone: Our users include everyone from grandmothers creating songs for their loved ones, to Grammy winners using Suno Studio, our…",
-    "requirements": [
-      "Building the future of entertainment requires ambition.",
-      "The pace is fast, the problems are hard, and the work demands ownership and intensity.",
-      "For the right people, it’s incredibly rewarding: a chance to shape a new medium, work with a small team that cares deeply about quality…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771",
-    "posted_at": "2026-12-08T00:35:35Z"
-  },
-  {
-    "id": "gh-workstream-6268345004",
-    "title": "Wearable Devices Engineer Intern",
-    "company": "Workstream",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Workstream is a mission-driven company building the all-in-one HR, payroll, and hiring platform for managing the hourly workforce. There are 2.7 billion hourly workers, making up 80% of the global workforce, but this market has been heavily underserved by technology and deserves better.",
-    "requirements": [
-      "Nice to Have Experience with embedded systems, sensors, wireless devices, or wearable technology.",
-      "Experience writing automated tests or software for device setup, calibration, or manufacturing.",
-      "Actual compensation will be determined based on the candidate's skills, qualifications, experience, the scope of the internship, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/workstream/jobs/6268345004",
-    "posted_at": "2026-12-08T00:31:05Z"
-  },
-  {
-    "id": "gh-communitymanager-5318463007",
-    "title": "Regional Manager",
-    "company": "Avanath",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Overview Avanath is proud to be named one of the top property management companies to provide affordable housing for the workforce. Cultivating the American Dream is the purpose that binds the Avanath team.",
-    "requirements": [
-      "Whether it is helping residents call one of our communities’ home, providing excellence in customer service, or championing our workforce…",
-      "The Regional Manager is a key contributor to fostering high company morale and must be a cheerleader for our success and potential.",
-      "They must manage the communities for which they are responsible in the most profitable manner possible, with regard given to promoting…",
-      "The incumbent in this role must possess a high degree of professionalism and positive engagement for our residents and the workforce.",
-      "An Aptitude for Connecting - Must possess a strong sense for creating a sense of community, as well as the drive to go the extra mile to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/communitymanager/jobs/5318463007",
-    "posted_at": "2026-12-08T00:27:15Z"
-  },
-  {
-    "id": "ashby-valeriehealth-060ddb74-e193-461f-87af-f19ef6a91d24",
-    "title": "Mid-Market Account Executive",
-    "company": "Valeriehealth",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE COMPANY Valerie Health is the AI front office for independent provider groups. We are reimagining how independent practices operate by using AI to modernize patient/provider communication, enhance care, and drive industry-changing operational efficiencies.",
-    "requirements": [
-      "Beyond our Founders, our team brings decades of experience from Stripe, Uber, and Meta, combining deep expertise in ML systems, large-scale…",
-      "- Team: We are led by Pete Shalek https://www.linkedin.com/in/petershalek/ (2x health tech exits, including a $600M acquisition by Optum)…",
-      "- Trajectory: We partner with leading independent provider groups across the U.S., automating hundreds of thousands of tasks each month."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/valeriehealth/060ddb74-e193-461f-87af-f19ef6a91d24",
-    "posted_at": "2026-12-08T00:24:22Z"
-  },
-  {
-    "id": "ashby-openai-dba4155b-700d-43da-b838-57e7d551f8c0",
-    "title": "GTM Strategy & Operations – Specialist Ops Manager",
-    "company": "Openai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About the Team The Specialist Ops team within GTM Strategy & Operations helps OpenAI’s Government, Education, and Cyber businesses grow. We work with business leaders to set revenue and customer success goals, shape go-to-market strategy, and turn that strategy into operating plans.",
-    "requirements": [
-      "You might thrive in this role if you: - Have 7+ years of experience in GTM strategy and operations, revenue operations, business…",
-      "We also lead GTM diligence and integration for acquisitions.",
-      "About the Role We’re hiring a GTM strategy and operations generalist who can take on high-priority work across Government, Education…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0",
-    "posted_at": "2026-12-08T00:23:57Z"
-  },
-  {
-    "id": "lever-hive-b9be0c06-7b28-4ca4-8b86-c3684517f069",
-    "title": "Technical Accounting Manager",
-    "company": "Hive",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Deploy Deploy is an intelligence infrastructure platform that gives developers and enterprises access to open source and proprietary AI models. For leading open source LLMs, Deploy operates an optimized model inference engine that keeps costs and latency low while maintaining high throughput.",
-    "requirements": [
-      "Deploy also offers a set of proprietary AI models that address challenges in content safety, AI & deepfake detection, sponsorship…",
-      "Trusted by the world's largest and most innovative organizations, Deploy's solutions unlock high-performance AI model inference at…",
-      "Deploy has raised more than $200M from leading investors, including Tomales Bay Capital, General Catalyst, 8VC, Glynn Capital, Bain &…"
-    ],
-    "apply_url": "https://jobs.lever.co/hive/b9be0c06-7b28-4ca4-8b86-c3684517f069",
-    "posted_at": "2026-12-08T00:20:17Z"
-  },
-  {
-    "id": "gh-okta-8359929",
-    "title": "Staff Observability Infrastructure Engineer",
-    "company": "Okta",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "You will treat infrastructure as code —utilizing Terraform and strong coding proficiency in Go, Python, or Ruby —to automate the deployment…",
-      "Required Skills & Experience (The Essentials) Observabilty Engineer: Minimum 5+ Experience scaling and managing Splunk Cloud or Grafana…",
-      "SRE Mindset: Minimum 3+ years of experience in an SRE, DevOps, or Systems Engineering role with a focus on high-availability systems.",
-      "Programming Proficiency: Strong coding skills in SPL , Go for building internal tools and automating workflows.",
-      "Bonus Skills (The \"Nice-to-Haves\") Telemetry Standards: Hands-on experience with OpenTelemetry (OTel), Vector, or similar frameworks for…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/opportunity/8359929?gh_jid=8359929",
-    "posted_at": "2026-12-08T00:16:26Z"
-  },
-  {
-    "id": "ashby-workwhilejobs-6508388e-fc84-42ee-ab1e-a6511fb7ae65",
-    "title": "Senior Analyst, Strategic Finance & FP&A",
-    "company": "Workwhilejobs",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT WORKWHILE WorkWhile is on a mission to help workers earn a better living and live better lives. More than 80 million Americans work hourly jobs - often with unpredictable schedules, near-minimum wages, and few benefits - leading to real financial instability.",
-    "requirements": [
-      "We're fixing that by matching enterprise customers across logistics, food production, retail, hospitality, events, and managed services…",
-      "WorkWhile is evolving from a high-growth temporary labor marketplace into a comprehensive workforce platform for enterprises with fintech…",
-      "The result is a multi-business-model company with a genuinely complex, interesting financial landscape."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/workwhilejobs/6508388e-fc84-42ee-ab1e-a6511fb7ae65",
-    "posted_at": "2026-12-08T00:13:06Z"
-  },
-  {
-    "id": "ashby-lunar-b8fc4c58-9de8-443b-94fb-3321a1591673",
-    "title": "Event Producer",
-    "company": "Lunar",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Us: Lunar is a stealth technology company building a new type of software platform for health systems. We are on a mission to revolutionize healthcare with cutting-edge, AI-powered software designed to help every hospital deliver world-class care for their patients.",
-    "requirements": [
-      "- Guest Experience: Manage invitations, attendee communications, hospitality, and the on-site experience.",
-      "About You: - Excellent organizational and project management skills.",
-      "- Strong interpersonal and communication skills.",
-      "- Resourcefulness and an ability to solve problems independently.",
-      "- Sound judgment and the ability to manage competing priorities."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lunar/b8fc4c58-9de8-443b-94fb-3321a1591673",
-    "posted_at": "2026-12-08T00:12:33Z"
-  },
-  {
-    "id": "ashby-lunar-993634cf-a3db-4842-8f17-0c3e7de2f535",
-    "title": "Events & Experiences",
-    "company": "Lunar",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Us: Lunar is a stealth technology company building a new type of software platform for health systems. We are on a mission to revolutionize healthcare with cutting-edge, AI-powered software designed to help every hospital deliver world-class care for their patients.",
-    "requirements": [
-      "The ideal candidate combines strong creative judgment, exceptional interpersonal skills, and operational ability.",
-      "You should have a natural ability to connect with people, build meaningful relationships, and understand what makes an experience memorable.",
-      "- Experiential Design: Shape the end-to-end attendee experience, from event programming and physical spaces to interactive elements and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lunar/993634cf-a3db-4842-8f17-0c3e7de2f535",
-    "posted_at": "2026-12-08T00:12:22Z"
-  },
-  {
-    "id": "ashby-lunar-88600f79-01fe-44c6-9cbb-f86ace7e6aab",
-    "title": "Video Producer",
-    "company": "Lunar",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Us: Lunar is a stealth technology company building a new type of software platform for health systems. We are on a mission to revolutionize healthcare with cutting-edge, AI-powered software designed to help every hospital deliver world-class care for their patients.",
-    "requirements": [
-      "About You: - Excellent video production and editing skills.",
-      "- Strong visual judgment and storytelling ability.",
-      "- Technical proficiency in cinematography, lighting, and sound.",
-      "- Ability to communicate complex subjects through visual mediums.",
-      "- Strong organizational skills and the ability to manage projects from concept to completion."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lunar/88600f79-01fe-44c6-9cbb-f86ace7e6aab",
-    "posted_at": "2026-12-08T00:11:55Z"
-  },
-  {
-    "id": "ashby-lunar-03237fbf-04a6-40e7-86e5-67924c62bc0b",
-    "title": "Creative Producer",
-    "company": "Lunar",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Us: Lunar is a stealth technology company building a new type of software platform for health systems. We are on a mission to revolutionize healthcare with cutting-edge, AI-powered software designed to help every hospital deliver world-class care for their patients.",
-    "requirements": [
-      "- Ability to develop original concepts and execute them effectively.",
-      "- Strong storytelling and communication skills.",
-      "Our platform is already the core backbone of health systems today, transforming clinical and operational workflows at scale with the…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lunar/03237fbf-04a6-40e7-86e5-67924c62bc0b",
-    "posted_at": "2026-12-08T00:11:42Z"
-  },
-  {
-    "id": "ashby-lunar-6f8fd252-a8ae-43d0-a793-0d2fd09e2ada",
-    "title": "Filmmaker",
-    "company": "Lunar",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Us: Lunar is a stealth technology company building a new type of software platform for health systems. We are on a mission to revolutionize healthcare with cutting-edge, AI-powered software designed to help every hospital deliver world-class care for their patients.",
-    "requirements": [
-      "- Proficiency in cinematography",
-      "Our platform is already the core backbone of health systems today, transforming clinical and operational workflows at scale with the…",
-      "This next-generation platform is a fundamental rebuild of the information infrastructure that runs health systems."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lunar/6f8fd252-a8ae-43d0-a793-0d2fd09e2ada",
-    "posted_at": "2026-12-08T00:11:28Z"
   }
 ]

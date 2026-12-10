@@ -1,5 +1,264 @@
 [
   {
+    "id": "gh-tigera-4762339005",
+    "title": "Field and Event Manager",
+    "company": "Tigera",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Field and Event Manager position at Tigera in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/tigera/jobs/4762339005?gh_jid=4762339005",
+    "posted_at": "2026-12-10T01:23:55Z"
+  },
+  {
+    "id": "gh-brex-8980165002",
+    "title": "GRC Engineer II",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "GRC Engineer II position at Brex in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.brex.com/careers/8980165002?gh_jid=8980165002",
+    "posted_at": "2026-12-10T00:29:04Z"
+  },
+  {
+    "id": "gh-asana-8471258",
+    "title": "Senior Software Engineer, Performance & Scalability",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Performance & Scalability position at Asana in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8471258?gh_jid=8471258",
+    "posted_at": "2026-12-09T23:20:59Z"
+  },
+  {
+    "id": "gh-asana-8367463",
+    "title": "Technical Lead, Performance & Scalability",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Technical Lead, Performance & Scalability position at Asana in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8367463?gh_jid=8367463",
+    "posted_at": "2026-12-09T23:18:27Z"
+  },
+  {
+    "id": "gh-asana-7380414",
+    "title": "Senior Security Engineer, Threat Response",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Senior Security Engineer, Threat Response position at Asana in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/7380414?gh_jid=7380414",
+    "posted_at": "2026-12-09T21:50:48Z"
+  },
+  {
+    "id": "gh-brex-8399566002",
+    "title": "Account Executive, Mid Market",
+    "company": "Brex",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Account Executive, Mid Market position at Brex in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.brex.com/careers/8399566002?gh_jid=8399566002",
+    "posted_at": "2026-12-09T20:59:19Z"
+  },
+  {
+    "id": "ashby-xero-49fc0d24-4d4e-4dc8-a857-53c9665fe5a3",
+    "title": "Senior Software Engineer - Payments Platform",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "The role and its impact Payments Platform is one of Xero’s biggest areas of investment and growth - directly affecting how small businesses pay their people, buy supplies and take on their next opportunity. Here, we build the foundations for collecting and paying money through Xero, helping make…",
+    "requirements": [
+      "You’ll help evolve a growing platform by building reusable, provider-agnostic capabilities across areas such as payment orchestration…",
+      "As a Senior Engineer, you’ll own significant end-to-end initiatives from technical design through to production, helping decide how payment…",
+      "You’ll stay hands-on in production code, work through trade-offs where customer simplicity, financial control, reliability and scalability…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/49fc0d24-4d4e-4dc8-a857-53c9665fe5a3",
+    "posted_at": "2026-12-09T20:35:17Z"
+  },
+  {
+    "id": "ashby-xero-c182a8b2-d16c-49e8-83b5-986dcf924e12",
+    "title": "Senior Software Engineer - Reporting, Insights & Data-In",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "The role and its impact Reporting, Insights and Data-In builds reporting experiences and shared platform capabilities that help small businesses and their advisors understand how their business is performing and answer meaningful financial questions. The team is moving beyond static reports to more…",
+    "requirements": [
+      "- Modernisation alongside delivery: Improve architecture and developer experience incrementally while continuing to deliver customer value.",
+      "- Strong systems thinking and engineering judgement, including the ability to make sound architectural trade-offs across APIs, data sto",
+      "With more than 160 million reports run each month, the work combines customer impact with engineering challenges in performance, financial…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/c182a8b2-d16c-49e8-83b5-986dcf924e12",
+    "posted_at": "2026-12-09T20:34:25Z"
+  },
+  {
+    "id": "ashby-xero-373c29e5-7c03-4584-b83e-c7918242f021",
+    "title": "Senior Software Engineer - Accounting Core",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "The team and its impact Accounting Core builds the foundations behind Xero’s accounting records, helping ensure that when a business records invoices, payments and other activity, its accounting stays accurate and dependable. You’ll help evolve a mature platform by decoupling key accounting…",
+    "requirements": [
+      "- Proficiency in a modern backend stack, such as Java, Kotlin, Go, Python, Ruby or C++, and you are keen to learn C# and",
+      "As a Senior Engineer, you’ll own significant end-to-end initiatives from technical design through to production, helping decide how…",
+      "You’ll stay hands-on in production code, work through trade-offs where accounting-data integrity and scalability matter, and collaborate…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/373c29e5-7c03-4584-b83e-c7918242f021",
+    "posted_at": "2026-12-09T20:34:10Z"
+  },
+  {
+    "id": "ashby-jobber-149f54a9-65ea-4ef0-b8c7-6275487b5de8",
+    "title": "Senior Manager, Lifecycle Marketing (Expansion)",
+    "company": "Jobber",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "THE OPPORTUNITY Jobber is the leading software platform for home and commercial service businesses, with a multi-product platform of AI-driven solutions spanning operations, marketing, and finance. The next chapter is about making sure our customers adopt, expand, and get outsized value from…",
+    "requirements": [
+      "Two things determine whether we get there: how well we grow revenue from our existing customer base, and how well the team behind that…",
+      "We're looking for a Senior Manager, Lifecycle Marketing to own Jobber's Expansion + Operations portfolio: the lifecycle programs that grow…",
+      "Director, Product & Lifecycle Marketing, you'll lead a team that moves the needle on revenue."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/149f54a9-65ea-4ef0-b8c7-6275487b5de8",
+    "posted_at": "2026-12-09T20:25:23Z"
+  },
+  {
+    "id": "gh-evismart-4391073009",
+    "title": "Clinical Account Manager",
+    "company": "Evismart",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Clinical Account Manager position at Evismart in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/evismart/jobs/4391073009",
+    "posted_at": "2026-12-09T19:32:28Z"
+  },
+  {
+    "id": "gh-tipaltisolutions-6285597004",
+    "title": "Senior Strategic Account Manager",
+    "company": "Tipalti",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Senior Strategic Account Manager position at Tipalti in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://tipalti.com/jobs/?gh_jid=6285597004",
+    "posted_at": "2026-12-09T19:31:05Z"
+  },
+  {
+    "id": "gh-abcellera-8230068003",
+    "title": "Lab Operations Assistant",
+    "company": "AbCellera",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Lab Operations Assistant position at AbCellera in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8230068003",
+    "posted_at": "2026-12-09T19:28:34Z"
+  },
+  {
+    "id": "lever-invinity-f25a37bf-3ca3-4470-8250-45f3f34b3c1a",
+    "title": "Support Engineer",
+    "company": "Invinity",
+    "city": "Vancouver, Canada",
+    "job_type": "Contract",
+    "summary": "We are at the beginning of a global energy transformation of a scale not seen in generations. A future low-cost, low-carbon electric grid, serving a world that electrifies everything, is within our reach.",
+    "requirements": [
+      "But so far, none of those solutions have proven the ability to deliver power any time, anywhere, over decades of service: The level of…",
+      "Developed, manufactured and delivered by our teams in Canada and the UK, Invinity’s vanadium flow batteries (or “VFBs”) can be installed…",
+      "The last remaining gap is breaking the link between electricity supply and demand."
+    ],
+    "apply_url": "https://jobs.lever.co/invinity/f25a37bf-3ca3-4470-8250-45f3f34b3c1a",
+    "posted_at": "2026-12-09T18:47:45Z"
+  },
+  {
+    "id": "gh-doordashcanada-8464981",
+    "title": "Account Executive, Enterprise Ad Sales - CPG",
+    "company": "DoorDash Canada",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Account Executive, Enterprise Ad Sales - CPG position at DoorDash Canada in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8464981",
+    "posted_at": "2026-12-09T18:33:34Z"
+  },
+  {
+    "id": "gh-asana-8375542",
+    "title": "Program Manager, R&D Strategy & Ops",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Program Manager, R&D Strategy & Ops position at Asana in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8375542?gh_jid=8375542",
+    "posted_at": "2026-12-09T16:08:18Z"
+  },
+  {
+    "id": "gh-opentable-8977532002",
+    "title": "Account Executive",
+    "company": "OpenTable",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Account Executive position at OpenTable in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/opentable/jobs/8977532002",
+    "posted_at": "2026-12-09T16:01:39Z"
+  },
+  {
+    "id": "gh-dept-8164352",
+    "title": "Social Media Roles (Talent Pool)",
+    "company": "DEPT®",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Social Media Roles (Talent Pool) position at DEPT® in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8164352",
+    "posted_at": "2026-12-09T15:01:21Z"
+  },
+  {
+    "id": "ashby-jobber-5723e3ee-15f5-4fe0-a076-9fe5965593a3",
+    "title": "Web Designer, Experimentation",
+    "company": "Jobber",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "DO YOU WANT YOUR DESIGN WORK TO MAKE AN IMPACT AROUND THE WORLD? Then Jobber might be the place for you.",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience of leading the way, we’ve come a long way from our first customer…",
+      "We’re looking for a Web Designer, Experimentation to join our Jobber Creative Studio department."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/5723e3ee-15f5-4fe0-a076-9fe5965593a3",
+    "posted_at": "2026-12-09T14:39:27Z"
+  },
+  {
     "id": "gh-appnovation-8959294002",
     "title": "Senior QA Engineer (SDET)",
     "company": "Appnovation Technologies",
@@ -2812,313 +3071,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8069424",
     "posted_at": "2026-12-01T18:32:59Z"
-  },
-  {
-    "id": "gh-doordashcanada-6042146",
-    "title": "DashMart Team Member - Vancouver",
-    "company": "DoorDash Canada",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "About the Team DashMart is a store made possible by DoorDash. Customers order their convenience items in the DoorDash app, and our Warehouse Associates pick and pack those orders in a real, brick-and-mortar convenience store.",
-    "requirements": [
-      "Compensation The successful candidate's starting pay will fall within the pay range listed below and is determined based on job-related fact",
-      "DashMart stocks everything from convenience store and grocery store essentials to specialty, artisanal food items",
-      "We partner with everyone from big brands everyones' familiar with to local craftspeople and chefs that maybe only the locals know"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/6042146",
-    "posted_at": "2026-12-01T18:32:59Z"
-  },
-  {
-    "id": "gh-doordashcanada-8230450",
-    "title": "Manager, Sales Compliance",
-    "company": "DoorDash Canada",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "About the Team The Sales Compliance team is responsible for ensuring revenue assurance and designing effective OTC compliance and controls across DoorDash’s and Deliveroo’s Merchant organization. The Sales compliance team is part of the larger Sales Strategy & Operations team, which accelerates prod",
-    "requirements": [
-      "Provide oversight on commission rate changes and new merchant onboardings, ensuring adherence to established controls and policies Guide inv",
-      "This group builds the engine and foundation for DoorDash to achieve the best selection for our platform and grow revenues across all busines",
-      "About the Role We are seeking a Manager, Sales Compliance to build the vision and roadmap for DoorDash and Deliveroo’s Merchant revenue assu"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8230450",
-    "posted_at": "2026-12-01T18:32:59Z"
-  },
-  {
-    "id": "gh-doordashcanada-8412347",
-    "title": "Sr. Associate, Consumer Promotion Strategy, Canada",
-    "company": "DoorDash Canada",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "About the Team DoorDash’s mission is to grow and empower local economies. By building intelligent, last-mile delivery technology for local cities, DoorDash connects people with the local businesses they care about — helping grow businesses and the communities that support those businesses.",
-    "requirements": [
-      "Run experiments and A/B tests to understand incrementality and optimize the consumer lifecycle Perform analysis to balance in-campaign incre",
-      "Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills, p",
-      "The Consumer Promotions Strategy team utilizes insights from data and hypothesis on consumer behavior to conceptualize, launch and optimize"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8412347",
-    "posted_at": "2026-12-01T18:32:59Z"
-  },
-  {
-    "id": "gh-zoominfo-8967100002",
-    "title": "Account Manager I",
-    "company": "ZoomInfo Technologies LLC",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life.",
-    "requirements": [
-      "What You Bring: 2+ year of successful Account Management experience with consistent quota attainment",
-      "The ability to deliver a compelling message that resonates across all levels",
-      "Experience in transactional and solution selling, showcasing your confidence throughout the entire sales cycle",
-      "Outstanding interpersonal and verbal communication skills, coupled with strong organizational abilities",
-      "High energy and a 'can do' attitude, with the ability to balance multiple tasks effortlessly"
-    ],
-    "apply_url": "https://www.zoominfo.com/careers?gh_jid=8967100002",
-    "posted_at": "2026-12-01T16:56:09Z"
-  },
-  {
-    "id": "gh-dept-8385792",
-    "title": "Senior Designer (6 month FTC)",
-    "company": "DEPT®",
-    "city": "Vancouver, Canada",
-    "job_type": "Contract",
-    "summary": "This is a 6 month fixed term employee contract initially, with a strong likelihood of extension. This posting reflects an existing vacancy.",
-    "requirements": [
-      "Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention services across Brand & Media, Ex",
-      "We have been certified B Corp and Climate Neutral since 2021",
-      "In addition, you possess strong problem-solving skills and a track record of success",
-      "Work with minimal processes in place, solving problems by being optimistic and using proactive thought processes and skills",
-      "WHAT YOU BRING: Relevant experience in design and interactive work"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8385792",
-    "posted_at": "2026-12-01T16:42:57Z"
-  },
-  {
-    "id": "gh-brex-8963009002",
-    "title": "Revenue Operations Senior Analyst",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "The ability to translate data into insights is critical as you will work closely with the Revenue Operations business partners, enablement,",
-      "Requirements 2+ years of experience in revenue operations, sales operations, business operations, sales finance, or similar; preferably at a",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, an"
-    ],
-    "apply_url": "https://www.brex.com/careers/8963009002?gh_jid=8963009002",
-    "posted_at": "2026-12-01T16:18:07Z"
-  },
-  {
-    "id": "gh-brex-8964227002",
-    "title": "Support Specialist",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Customer Experience at Brex Customer Experience is where the Brex brand meets the real world",
-      "There will be some in-person training required in our Vancouver office",
-      "Responsibilities Effectively resolve customer inquiries in a considerate and timely manner via, email, phone and chat Become an expert in Br",
-      "However, the starting hourly pay will depend on a number of factors, including the candidate’s location, skills, experience, market demands,"
-    ],
-    "apply_url": "https://www.brex.com/careers/8964227002?gh_jid=8964227002",
-    "posted_at": "2026-12-01T16:18:07Z"
-  },
-  {
-    "id": "gh-brex-8957627002",
-    "title": "Credit Policy & Governance Associate",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Requirements Bachelor's degree in a quantitative or analytical field such as economics, statistics, mathematics, finance, or a related disci",
-      "2 to 3 years of experience in credit risk, policy, audit, strategy, or a related analytical function",
-      "Strong SQL skills: you can independently pull, clean, and analyze large datasets to answer open-ended business questions",
-      "Demonstrated ability to solve complex, multi-variable problems and exercise judgment on method and solution, not just execute a defined anal",
-      "Ability to understand what a credit policy is trying to accomplish and to design how you would measure whether it is working"
-    ],
-    "apply_url": "https://www.brex.com/careers/8957627002?gh_jid=8957627002",
-    "posted_at": "2026-12-01T16:18:06Z"
-  },
-  {
-    "id": "gh-brex-8962401002",
-    "title": "Embedded Implementation Consultant",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "We lead the onboarding experience for companies adopting Brex Empower, helping them shift from outdated processes to a modern, employee-firs",
-      "Maintain deep knowledge of embedded product evolution and serve as the internal authority, educating CSMs, VIP Support, and cross-functional",
-      "Requirements Experience: 2-4+ years in a SaaS customer facing role Domain Knowledge: Familiarity with embedded finance or third-party SaaS i",
-      "Bonus points Experience in Financial, Expense Management, or ERP software",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, an"
-    ],
-    "apply_url": "https://www.brex.com/careers/8962401002?gh_jid=8962401002",
-    "posted_at": "2026-12-01T16:18:06Z"
-  },
-  {
-    "id": "gh-brex-8952012002",
-    "title": "Screening & Transaction Monitoring Associate",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Experience working with external financial partners, auditors, and regulators is valuable",
-      "Responsibilities Review and disposition customer, payment, and vendor screening alerts against OFAC, UN, EU, UK, and other applicable sancti",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, an"
-    ],
-    "apply_url": "https://www.brex.com/careers/8952012002?gh_jid=8952012002",
-    "posted_at": "2026-12-01T16:18:06Z"
-  },
-  {
-    "id": "gh-brex-8963611002",
-    "title": "Engineering Manager, FinCrime Risk",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Requirements 2+ years of engineering management experience directly managing software engineers",
-      "Experience building or leading engineering teams in fraud, financial crime, risk, or a closely related domain",
-      "Strong software engineering fundamentals and experience designing, delivering, and operating reliable production systems",
-      "Experience coaching engineers, supporting career development, and building a collaborative, accountable team",
-      "Strong communication skills and the ability to translate ambiguous business requirements into practical engineering plans"
-    ],
-    "apply_url": "https://www.brex.com/careers/8963611002?gh_jid=8963611002",
-    "posted_at": "2026-12-01T16:18:05Z"
-  },
-  {
-    "id": "gh-brex-8931335002",
-    "title": "Senior Design Recruiter",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "We move quickly, think strategically, and take pride in a thoughtful, welcoming candidate experience from the first contact",
-      "Screen and evaluate portfolios, craft quality, systems thinking and collaboration skills",
-      "Coordinate and facilitate interview processes, including portfolio reviews and design exercises, with a high-quality candidate experience",
-      "Contribute to continuous improvement of recruiting processes, inclusive hiring and candidate experience",
-      "Requirements Proven experience recruiting for design roles (Product Design and Brand Design) in a fast-paced, high-growth environment"
-    ],
-    "apply_url": "https://www.brex.com/careers/8931335002?gh_jid=8931335002",
-    "posted_at": "2026-12-01T16:18:05Z"
-  },
-  {
-    "id": "gh-brex-8935961002",
-    "title": "Senior Product Recruiter",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "We move quickly, think strategically, and take pride in a thoughtful, welcoming candidate experience from the first contact",
-      "Schedule and coordinate interviews, including profile reviews and product case exercises, for a high-quality candidate experience",
-      "Contribute ideas to improve recruiting processes, inclusive hiring and candidate experience",
-      "Requirements At least 2 years of experience recruiting or sourcing for technical roles ideally in-house, in a fast-paced, high-growth enviro",
-      "Solid sourcing skills and familiarity with AI tools, recruiting platforms and product talent networks"
-    ],
-    "apply_url": "https://www.brex.com/careers/8935961002?gh_jid=8935961002",
-    "posted_at": "2026-12-01T16:18:05Z"
-  },
-  {
-    "id": "gh-brex-8918263002",
-    "title": "Commercial Account Executive",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Cross-Functional Collaboration: Work closely with Sales Development, Product, and Underwriting to create a smooth and impactful buyer experi",
-      "Requirements 1+ years of closing experience in B2B SaaS sales, ideally in a high-volume or new business-focused role A high-performing SDR/B",
-      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pa"
-    ],
-    "apply_url": "https://www.brex.com/careers/8918263002?gh_jid=8918263002",
-    "posted_at": "2026-12-01T16:18:04Z"
-  },
-  {
-    "id": "gh-brex-8864170002",
-    "title": "Brex Rotational Program",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Requirements Bachelor’s degree",
-      "Demonstrated experience using AI tools and applying effective prompting skills",
-      "Proven ability to work both independently and in cross-functional teams",
-      "Strong written and verbal communication skills, with the ability to present complex ideas clearly and effectively",
-      "Basic knowledge or proficiency in programming languages such as but not limited to Python, JavaScript, or SQL"
-    ],
-    "apply_url": "https://www.brex.com/careers/8864170002?gh_jid=8864170002",
-    "posted_at": "2026-12-01T16:18:03Z"
-  },
-  {
-    "id": "gh-brex-8914953002",
-    "title": "Director, Performance Marketing",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Requirements 8+ years of experience in performance marketing, paid acquisition, or digital media, with demonstrated experience scaling multi",
-      "Direct experience managing $30M+ in annual paid media spend (~$3M monthly), with measurable impact on customer acquisition and revenue growt",
-      "Proven ability to develop full-funnel media strategies, connecting upper-funnel brand investments to measurable improvements in downstream d",
-      "Deep hands-on expertise in outline video, connected TV, programmatic, and brand media, plus strong paid social experience across LinkedIn an",
-      "Working knowledge of paid search"
-    ],
-    "apply_url": "https://www.brex.com/careers/8914953002?gh_jid=8914953002",
-    "posted_at": "2026-12-01T16:18:03Z"
-  },
-  {
-    "id": "gh-brex-8904121002",
-    "title": "Engineering Manager, Salesforce",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "You will work closely with functional leaders, organizational units, and subject matter experts to identify, develop and deploy new business",
-      "Responsibilities Work collaboratively with functional business units and help translate business requirements into logical technical designs",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, an"
-    ],
-    "apply_url": "https://www.brex.com/careers/8904121002?gh_jid=8904121002",
-    "posted_at": "2026-12-01T16:18:03Z"
-  },
-  {
-    "id": "gh-brex-8907499002",
-    "title": "Fraud Strategy Associate",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "Vendor and Rule Optimization: Design and refine automated detection logic to proactively mitigate risk while maintaining a frictionless expe",
-      "Industry Experience: 3+ years of experience in fraud strategy, risk operations, or data-driven business operations within a financial servic",
-      "Operational Mindset: Proven ability to build scalable processes and manage complex projects from data exploration through to operational rol",
-      "Communication: Exceptional ability to synthesize complex analytical findings into clear, executive-level strategic narratives",
-      "Bonus Points Advanced Certification: Certified Fraud Examiner (CFE) designation"
-    ],
-    "apply_url": "https://www.brex.com/careers/8907499002?gh_jid=8907499002",
-    "posted_at": "2026-12-01T16:18:03Z"
-  },
-  {
-    "id": "gh-brex-8854221002",
-    "title": "Staff Software Engineer, Acquisition",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate",
-    "requirements": [
-      "We operate at the intersection of customer experience, revenue, and operational scale",
-      "Requirements: 8+ years of software engineering experience, with a track record of technical leadership across multiple teams or a large prod",
-      "Demonstrated ability to identify and drive ambiguous, cross-cutting problems to resolution without a narrowly defined charter",
-      "Deep experience designing, building, and operating large-scale backend or full-stack systems in production",
-      "Strong product and business judgment, with the ability to connect technical investments to customer experience, growth, and operational outc"
-    ],
-    "apply_url": "https://www.brex.com/careers/8854221002?gh_jid=8854221002",
-    "posted_at": "2026-12-01T16:18:03Z"
   }
 ]
