@@ -1,5 +1,53 @@
 [
   {
+    "id": "gh-doordashusa-8312492",
+    "title": "Engineering Manager, Discovery Intelligence",
+    "company": "DoorDash USA",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash is looking for an Engineering Manager with an ML background to lead the Personalization engineering team. This team is responsible for building ML ranking and recommendation systems to maximize the value for consumers, merchants, and DoorDash.",
+    "requirements": [
+      "About the Role You will lead a team of world-class ML engineers redefining the personalization experience for DoorDash through cutting-edge…",
+      "You’re excited about this opportunity because you will… Build an intent agent that makes granular predictions of what each consumer is here…",
+      "in Computer Science or equivalent 7+ years of industry experience Minimum of 2 years of leadership experience Broad knowledge of machine…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8312492",
+    "posted_at": "2026-12-11T12:10:56Z"
+  },
+  {
+    "id": "gh-coreweave-4732316006",
+    "title": "Senior Manager SOX Business Process",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Qualifications Bachelor’s degree in Accounting, Finance, Business Administration, or a related field.",
+      "8+ years of SOX compliance experience.",
+      "Proven experience designing, implementing, and managing SOX compliance programs.",
+      "Strong project management skills and the ability to drive accountability in a cross-functional environment.",
+      "Experience working with Workiva."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4732316006&board=coreweave&gh_jid=4732316006",
+    "posted_at": "2026-12-11T11:16:05Z"
+  },
+  {
+    "id": "gh-doordashusa-8473973",
+    "title": "Principal Engineer, Data Platform",
+    "company": "DoorDash USA",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "About the Team Foundations Data builds and runs the data platform behind DoorDash, Wolt and Deliveroo. That platform covers ingestion and streaming, the lakehouse, compute, governance and experimentation, plus the tools people and AI agents use to ask questions of data.",
+    "requirements": [
+      "About the Role As Principal Engineer, Data, you will set the architecture and long-term technical strategy across ingestion, storage…",
+      "We're excited about you because… You have 12+ years of experience building and operating large-scale distributed data systems, with deep…",
+      "You have hands-on experience bringing AI into data platforms or engineering workflows, such as LLM-powered data assistants, governed agent…",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473973",
+    "posted_at": "2026-12-11T07:30:35Z"
+  },
+  {
     "id": "gh-apptronik-6288624004",
     "title": "Software Engineer, ML (MLOps)",
     "company": "Apptronik",
@@ -2011,6 +2059,932 @@
     "posted_at": "2026-12-10T06:54:51Z"
   },
   {
+    "id": "gh-coreweave-4729467006",
+    "title": "Senior Supply Chain Compliance Lead",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "You determine which suppliers and products must do what, collect the data and evidence, submit it to PROs and authorities, and keep the…",
+      "Determine which suppliers and products must do what, and make sure the evidence exists before hardware ships.",
+      "Qualifications: Bachelor’s degree in Engineering, Environmental Science, Supply Chain Management, Business, or a related field.",
+      "Approximately 7–10 years of experience in product compliance, environmental compliance, or regulatory affairs for electrical and electronic…",
+      "Experience building a compliance program from an early stage, including writing processes, defining data and evidence requirements, and…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4729467006&board=coreweave&gh_jid=4729467006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4700154006",
+    "title": "Senior Systems Engineer",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: 3+ years of experience building test infrastructure, systems software, or platform tooling at scale, with real ownership of…",
+      "Fluent in Python, with either proven Rust experience or a strong systems background (Go, C, C++) and a genuine appetite to build in Rust —…",
+      "Preferred: Rust and Kubernetes-native workflow orchestration (e.g., Argo Workflows) experience.",
+      "HPC or large-cluster experience — InfiniBand/RoCE, GPU/accelerator validation, or performance-regression frameworks.",
+      "Slurm or Slurm-on-Kubernetes (SUNK) experience."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4700154006&board=coreweave&gh_jid=4700154006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4717371006",
+    "title": "Senior Systems Engineer, Enterprise AI Platforms",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "You'll be the technical owner for the AI tools our employees use every day, on every surface they ship on: chat assistants, desktop apps…",
+      "The IT-owned share of CoreWeave's internal MCP servers, reusable agent skills, and shared agent configuration (system prompts, AGENTS.md…",
+      "Who You Are: 6+ years in software engineering, site reliability engineering, or IT systems engineering where you built and ran things in…",
+      "2+ years of hands-on experience building with or administering LLM-based products: API integration, prompt and tool design, retrieval…",
+      "Strong software engineering skills in Python, Go, Rust, or TypeScript: you have built services and integrations that other people depended…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4717371006&board=coreweave&gh_jid=4717371006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4701740006",
+    "title": "Senior Systems Engineer, Legal Systems",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Bachelor's degree in Computer Science, Information Systems, Legal Operations, or a related field (or equivalent experience).",
+      "5+ years of experience supporting Legal Systems, CLM platforms, or enterprise workflow tools, with hands-on experience in Ironclad strongly…",
+      "Experience configuring workflow automation, approvals, templates, and permissions in CLM systems.",
+      "Experience with GenAI driven automation and how AI agents or workflows can accelerate system migrations, data mapping, or support processes…",
+      "Experience with system integrations and APIs."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4701740006&board=coreweave&gh_jid=4701740006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4730626006",
+    "title": "Senior Systems Engineer, Virtualization",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: 5+ years building production systems software, platform infrastructure, virtualization, or Linux-based distributed systems.",
+      "Strong Linux systems knowledge, including namespaces, cgroups, scheduling, memory management, filesystems, networking, and process…",
+      "Experience with virtualization technologies such as KVM, QEMU, VFIO, virtio, Kata Containers, KubeVirt, Firecracker, or gVisor.",
+      "Experience building or operating Kubernetes platforms and container runtimes at scale.",
+      "Strong systems programming skills in Go, Rust, C/C++, or a combination thereof."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4730626006&board=coreweave&gh_jid=4730626006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4721022006",
+    "title": "Senior Technical Program Manager",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are You have demonstrated delivery experience with a complex systems implementation or migration involving integrations, data…",
+      "You have experience leading technical programs across multiple business functions and can connect operational needs, enterprise systems…",
+      "You have practical experience using Agile, Scrum, or Kanban to manage delivery, with tools such as Jira and Asana.",
+      "You have proven stakeholder-management experience across operational leaders, technical teams, business system owners, and external…",
+      "You have demonstrated experience resolving priorities across senior stakeholders, managing dependencies across multiple programs, and…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4721022006&board=coreweave&gh_jid=4721022006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4733418006",
+    "title": "Senior Technical Program Manager, Business Continuity Compliance (ISO 22301)",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are 5+ years of directly related experience in business continuity, disaster recovery, or resilience program management, including…",
+      "Strong execution skills.",
+      "You quickly learn and keep up with the domain knowledge needed for new systems and teams, well enough to take an active part in decisions.",
+      "You use customer feedback and commitments, such as contractual business continuity obligations, to shape priorities, and you make sure…",
+      "Experience running an integrated management system alongside ISO/IEC 27001 and related standards."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4733418006&board=coreweave&gh_jid=4733418006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4713653006",
+    "title": "Senior Technical Program Manager – Fleet Delivery & Capacity Management",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Partner with Product, Go-to-Market, and Capacity Planning to translate customer requirements—including instance type, location, quantity…",
+      "Minimum Qualifications Bachelor’s degree in Computer Engineering, Computer Science, or a related technical field, or equivalent practical…",
+      "6+ years of experience in technical program management or related engineering delivery roles, with demonstrated success leading complex…",
+      "Experience translating business and customer requirements into technical delivery plans with clear scope, dependencies, milestones, and…",
+      "Proven ability to lead cross-functional execution, influence without direct authority, and drive prioritization and tradeoff decisions with…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4713653006&board=coreweave&gh_jid=4713653006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4732868006",
+    "title": "Senior Technical Program Manager, Offensive Security",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role: Lead end-to-end program management for internal and external penetration testing of CoreWeave products, features, and…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4732868006&board=coreweave&gh_jid=4732868006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4730704006",
+    "title": "Senior Technical Program Manager, Security Program Operations",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role: Coordinate the security organization’s operating rhythm, including scheduling, input collection, deadlines, and pre-reads…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4730704006&board=coreweave&gh_jid=4730704006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4683488006",
+    "title": "Senior Technology Design Manager - Data Hall Fit Out",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Up to 30% travel required to various data center sites.",
+      "Required Skills: Bachelor's degree in Engineering (Mechanical, Electrical, Network, Low Voltage/Cabling or related field), Architecture, or…",
+      "5+ years of experience in data center engineering or design with a proven track record of successfully completing data center design…",
+      "Strong knowledge of data center white space, including cooling systems, power distribution, network architecture, and LV/IT design.",
+      "Experience with large-scale, high-density data centers and cloud infrastructure, including familiarity with power, cooling, and other…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4683488006&board=coreweave&gh_jid=4683488006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4730047006",
+    "title": "Senior Threat Intelligence Specialist II (Protective Security)",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Mentor and guide junior analysts or engineers (where applicable), share domain knowledge, and contribute to continuous improvement of the…",
+      "Qualifications Bachelor’s degree in International Relations, Security Studies, Political Science, Computer Science, Engineering, or…",
+      "Advanced degree preferred.",
+      "5+ years of experience in threat intelligence, intelligence analysis, physical security, or related domain.",
+      "Deep knowledge of geopolitical risk, state instability, terrorism, organized crime, and regional dynamics."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4730047006&board=coreweave&gh_jid=4730047006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4719916006",
+    "title": "Software and AI Engineer",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are You have 3+ years of programming experience in C++, Go, C#, Java, TypeScript, or Python, building production-grade cloud…",
+      "You have 3+ years of scripting experience in Python or Bash for automation and tooling.",
+      "You have solid experience designing RESTful APIs and event-driven integration architectures.",
+      "You have experience building and deploying production-grade applications and microservices.",
+      "You have experience with cloud environments (AWS, Azure, or GCP), container orchestration, and DevOps and CI/CD practices."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4577764006",
+    "title": "Software Engineer, Kubernetes",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Bring 3+ years of experience in production engineering, SRE, or large-scale infrastructure/platform roles.",
+      "Have a proven track record managing high-uptime, customer-facing systems in a fast-moving environment, with experience delivering…",
+      "Possess experience in monitoring, observability, and incident management using tools like Prometheus, Grafana, Datadog, Splunk, Loki, or…",
+      "Demonstrate knowledge in infrastructure-focused programming—especially in Go and Bash—and hold a deep understanding of Linux systems.",
+      "Excel at troubleshooting complex production issues, from system failures to performance bottlenecks, and approach problems methodically…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4577764006&board=coreweave&gh_jid=4577764006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4692585006",
+    "title": "Solution Specialist, AI Runtime Services",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: 10+ years of experience in distributed systems, ML infrastructure, or production AI engineering, with a track record of…",
+      "5+ years working with AI runtime systems (model serving, inference optimization, containerized workload execution, or real-time ML…",
+      "Deep working knowledge of how AI workloads execute at runtime: serving frameworks, batching strategies, GPU memory management, and the…",
+      "Experience with sandboxed and isolated execution environments (microVM architectures, container runtimes, secure multi-tenant scheduling)…",
+      "Ability to benchmark, explain, and commercially position runtime performance differences across deployment patterns, instance types, and…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4692585006&board=coreweave&gh_jid=4692585006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4714164006",
+    "title": "Sr Data Center Design Manager",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "25% travel required to various data center sites.",
+      "Who You Are: Bachelor's degree in Engineering (MEP discipline preferred).",
+      "Professional Engineer (PE) license is a plus.",
+      "7+ years of experience in data center engineering or design with a proven track record of successfully completing data center design…",
+      "Strong knowledge of data center infrastructure systems, including cooling systems (air-cooled chiller plants, water-cooled chiller plants…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4714164006&board=coreweave&gh_jid=4714164006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4712580006",
+    "title": "Sr Due Diligence Design Engineer",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "This position demands strong engineering judgment, the ability to interpret information across multiple disciplines, and the confidence to…",
+      "Frequent travel to prospective data center locations is required.",
+      "Support site evaluation and feasibility efforts by identifying technical risks, constraints, opportunities, and required upgrades.",
+      "Collaborate with internal SMEs and the broader design team as required—resolving early-stage questions independently where possible and…",
+      "Review site infrastructure capabilities, including power availability, redundancy options, upstream utility constraints, delivery…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4712580006&board=coreweave&gh_jid=4712580006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4712504006",
+    "title": "Sr. Infrastructure Capacity Program Manager, NPI",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Cooling & Power Architecture Transition Planning: Apply working technical knowledge of cooling and power infrastructure to plan for major…",
+      "Who You Are Data center infrastructure technical knowledge to understand and engage credibly in discussions about the products involved —…",
+      "Strong program/project management skills: able to drive cross-functional workstreams, track milestones and risks, hold multiple teams…",
+      "Ideally, experience in cloud hardware or data center infrastructure; at minimum, a demonstrated ability to quickly learn power, cooling…",
+      "Proven experience (typically 5+ years) in data center infrastructure planning, hardware New Product Introduction (NPI), or a related…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4712504006&board=coreweave&gh_jid=4712504006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4709392006",
+    "title": "Sr. Software Engineer II, Sandboxes & Virtualization",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: 3+ years of experience in systems, platform, infrastructure, or production engineering at scale.",
+      "Strong hands-on experience with Kubernetes, container orchestration, and cloud-native architectures, including controllers, operators, or…",
+      "Experience designing, implementing, or operating secure execution environments (container runtimes, sandboxed workloads, or virtualized…",
+      "Practical experience with lightweight virtualization and sandboxing technologies (e.g., Kata Containers, gVisor, KubeVirt, QEMU).",
+      "Experience supporting GPU-accelerated workloads in multi-tenant environments, including GPU scheduling, isolation, device passthrough…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4709392006&board=coreweave&gh_jid=4709392006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4710738006",
+    "title": "Sr. Software Engineer, Sandboxes & Virtualization",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: 3+ years of experience in systems, platform, infrastructure, or production engineering at scale.",
+      "Strong hands-on experience with Kubernetes, container orchestration, and cloud-native architectures, including controllers, operators, or…",
+      "Experience designing, implementing, or operating secure execution environments (container runtimes, sandboxed workloads, or virtualized…",
+      "Practical experience with lightweight virtualization and sandboxing technologies (e.g., Kata Containers, gVisor, KubeVirt, QEMU).",
+      "Experience supporting GPU-accelerated workloads in multi-tenant environments, including GPU scheduling, isolation, device passthrough…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4710738006&board=coreweave&gh_jid=4710738006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4676913006",
+    "title": "Sr. Software Engineer - Source Control And Governance",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the Role We're looking for a software engineer to join our Source Control and Governance team within our Developer Experience group.",
+      "This is a collaborative, high-impact team where your engineering work directly supports our ability to serve enterprise customers and meet…",
+      "What We're Looking For 7+ years of software engineering experience.",
+      "Bachelor's degree in Computer Science or related field.",
+      "Demonstrated mastery of Go or Python, including concurrency primitives, memory management, and performance optimization at scale Experience…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4676913006&board=coreweave&gh_jid=4676913006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4719921006",
+    "title": "Sr. Technical Program Manager, Capacity Delivery",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Qualifications: 10+ years of technical program management experience in a hyperscale cloud, data center, or critical infrastructure…",
+      "Direct experience managing the lifecycle of large-scale data center builds, retrofits, or major capacity expansions.",
+      "Demonstrated ability to lead and influence matrixed, cross-functional technical teams in a fast-paced, ambiguous environment.",
+      "Exceptional communication skills, with the ability to articulate complex technical challenges and project plans to all levels of the…",
+      "Ability to thrive in a fast-paced and dynamic environment, adapting to changing priorities and requirements."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4719921006&board=coreweave&gh_jid=4719921006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4683042006",
+    "title": "Staff Business Systems Engineer – Tax Technology",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "The ideal candidate brings deep expertise in multiple tax engines (Vertex, Avalara, 1Source etc.), with strong indirect tax domain…",
+      "Support global tax determination, tax calculation, exemption certificate management, tax reporting, tax returns, and audit requirements.",
+      "Collaborate with business stakeholders to evaluate new tax regulations and implement required system changes.",
+      "Required Qualifications Bachelor's degree in Information Systems, Computer Science, Finance, Accounting, Business Administration, or a…",
+      "15+ years of experience implementing and supporting enterprise tax technology solutions."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4683042006&board=coreweave&gh_jid=4683042006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4731749006",
+    "title": "Staff Data Center Security Design Manager",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Qualifications: 8+ years of physical security design and/or delivery experience for complex data center or mission-critical infrastructure…",
+      "Deep working knowledge of physical security systems design, including access control, video surveillance, intrusion detection, perimeter…",
+      "Proven ability to lead cross-functional design reviews and page turns with Civil, Architectural, Electrical, and ICT disciplines, and to…",
+      "Experience directing and holding external design consultants accountable to scope, standards, and SLAs.",
+      "Ability to effectively direct Artificial Intelligence (AI) tools to produce high-quality, relevant deliverables at scale."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4731749006&board=coreweave&gh_jid=4731749006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4730623006",
+    "title": "Staff Electrical Engineer",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "We'd love to talk about whether this aligns with your experience and interests and what you’re excited to work on next.",
+      "Who You Are Minimum Qualifications At least 5 years of internal design experience developing complex hardware systems with high-speed…",
+      "Strong skills in electrical board design.",
+      "Proven experience collaborating with interdisciplinary teams on product design from concept to production.",
+      "Experience with server technologies including thermal, mechanical, power, and signal integrity."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4730623006&board=coreweave&gh_jid=4730623006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4702775006",
+    "title": "Staff Engineer, Data Infrastructure Services",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "This individual will work with a team of 6-8 mixed skill engineers and have the opportunity to work on a full range of rewarding challenges…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "You have 15+ years of experience in a software or infrastructure engineering industry.",
+      "You have experience with designing and operating these systems at scale.",
+      "You’re familiar with Kubernetes and have interest or experience with using it for event-driven and/or stateful orchestration."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4702775006&board=coreweave&gh_jid=4702775006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4732325006",
+    "title": "Staff Engineer, Security Products – Cryptography, RKE & Confidential Computing",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "What you’ll bring A bachelor’s degree in Computer Science, Computer Engineering, Mathematics, or a related field, or 8+ years of relevant…",
+      "Deep experience with encryption at rest and key management systems: envelope encryption, key hierarchies, and secure key lifecycle…",
+      "Ability to reason about threat models and failure modes with Security partners.",
+      "Hands-on experience integrating with at least one major KMS, secrets manager, or HSM (AWS KMS, HashiCorp Vault, Azure Key Vault, GCP KMS…",
+      "Experience building or operating externalized or remote key management, such as BYOK/HYOK, customer-managed keys, or a remote key service…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4732325006&board=coreweave&gh_jid=4732325006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4612047006",
+    "title": "Staff Engineer, Storage",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Share your knowledge and mentor other engineers on best practices in building distributed, high-performance systems.",
+      "Who You Are: Bachelor’s, Master’s, or PhD degree in Computer Science, Engineering, or a related field.",
+      "8–10+ years of experience working in storage systems engineering or infrastructure.",
+      "Strong hands-on experience with object storage or distributed filesystems in production environments.",
+      "Experience with one or more storage protocols (e.g."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4612047006&board=coreweave&gh_jid=4612047006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4669836006",
+    "title": "Staff Engineer, Storage (File)",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Share your knowledge and mentor other engineers on best practices in building distributed, high-performance systems.",
+      "Who You Are: Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field.",
+      "10+ years of experience working in storage systems engineering or infrastructure.",
+      "Strong hands-on experience with object storage or distributed filesystems in production environments.",
+      "Experience with one or more storage protocols (e.g."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4669836006&board=coreweave&gh_jid=4669836006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4720733006",
+    "title": "Staff Product Manager, AI Inference",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Qualifications: Experience: 8+ years of experience in product management, with at least 5 years in the cloud services or AI/ML market…",
+      "Technical Knowledge: Hands on practitioner and deep understanding of AI/ML workloads including foundation model inference, inference…",
+      "Leadership: Proven ability to lead cross functional teams, with strong decision-making, project management, and mentoring skills.",
+      "Customer-Centric Approach: Demonstrated experience working closely with customers to identify needs and translate them into product…",
+      "Communication Skills: Excellent verbal and written communication skills with the ability to influence cross-functional teams and…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4720733006&board=coreweave&gh_jid=4720733006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4703191006",
+    "title": "Staff Product Manager - Core Compute Services",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "In this role, you will: Lead the product strategy, roadmap, and execution for CoreWeave's core compute services, including instance…",
+      "MBA or equivalent experience is a plus Preferred: Hands on experience with a large-scale compute or instance service, such as EC2, Google…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4703191006&board=coreweave&gh_jid=4703191006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4671513006",
+    "title": "Staff Product Manager, Data Services",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "In this role, you will own: Product strategy and roadmap across transactional and analytical Data Services, balancing immediate customer…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4671513006&board=coreweave&gh_jid=4671513006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4642612006",
+    "title": "Staff Product Manager, Networking",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "You will partner closely with Engineering, Infrastructure, Sales, Marketing, and Customer Experience teams to deliver highly scalable…",
+      "Who You Are: 5+ years of experience in product management, with a strong focus on networking, infrastructure, or distributed…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4642612006&board=coreweave&gh_jid=4642612006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4727345006",
+    "title": "Staff Security Engineer, Detection Engineering",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "We'd love to talk about whether this aligns with your experience and interests and what you’re excited to work on next.",
+      "Who You Are Minimum Qualifications Proven experience in a Staff-level or Technical Lead capacity, guiding engineering teams and defining…",
+      "Extensive experience designing, and utilizing security data lakes and distributed log ingestion pipelines for high-throughput cloud…",
+      "Proficiency in software development and query languages (Python, Go, SQL, KQL, etc.) to build tooling and automated remediation engines.",
+      "Strong leadership skills with a passion for mentoring junior/mid-level engineers and establishing strong engineering practices."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4727345006&board=coreweave&gh_jid=4727345006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4678600006",
+    "title": "Staff Software Engineer, Developer Experience",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "The Developer Experience (DevEx) team owns the platform, services, and systems that enable every engineer at CoreWeave to build and ship…",
+      "Our scope spans the full developer lifecycle: CI (continuous integration) and build infrastructure, test experience, delivery systems…",
+      "You'll own the hardest problems in developer productivity at CoreWeave, by setting the technical strategy for DevEx, removing systemic…",
+      "Set the long-term architectural direction across CI pipeline infrastructure, test experience, delivery systems, artifact management, and…",
+      "What We're Looking For 10+ years of software engineering experience with significant time spent building and owning production developer…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4678600006&board=coreweave&gh_jid=4678600006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4731675006",
+    "title": "Staff Software Engineer, Full-Stack (Security Products)",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the team The Security Products Experience team builds the web applications customers and internal teams use to run AI infrastructure…",
+      "You will design and build the single-page applications and progressive web apps at the heart of our customer experience, working across the…",
+      "What you’ll bring 10+ years of professional experience building production web applications, with expertise in TypeScript and JavaScript…",
+      "Strong experience with at least one modern framework (React, Vue, Angular, Svelte, or Solid), including its ecosystem for routing, state…",
+      "Proven experience building SPAs at scale, with a solid grasp of browser internals, rendering performance, and client-side architecture."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4731675006&board=coreweave&gh_jid=4731675006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4680390006",
+    "title": "Staff Software Engineer, IAM",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role Technical Strategy & Vision: Partner with Product and Engineering Leadership to translate complex requirements into a…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "You’re an expert in one or more preferred programming languages (Go, TypeScript, Python), and have deep technical knowledge of distributed…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4680390006&board=coreweave&gh_jid=4680390006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4617013006",
+    "title": "Staff Software Engineer, Performance- Weights & Biases",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: 8+ years of experience as a software engineer, with at least 2 years focused on performance optimization, systems scalability…",
+      "Proficiency in at least one of Go, Python, or TypeScript, with strong systems-level debugging and profiling skills.",
+      "Experience designing and implementing load testing, benchmarking, or performance regression frameworks (e.g., Locust, Gatling, k6, custom…",
+      "Experience integrating performance measurement into CI/CD pipelines.",
+      "Ability to design experiments, analyze large datasets, and draw actionable conclusions."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4617013006&board=coreweave&gh_jid=4617013006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4727743006",
+    "title": "Staff Technical Program Manager, Inference",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Bachelor’s degree in a technical field or equivalent practical experience.",
+      "8+ years of technical program management experience in distributed systems, cloud infrastructure, or AI/ML platform engineering.",
+      "Proven experience driving large-scale infrastructure or platform programs from concept to production in complex, cross-functional…",
+      "Excellent written and verbal communication skills, with the ability to align engineering, product, infrastructure, and customer-facing…",
+      "Experience with inference-serving systems, model onboarding workflows, rollout strategies, and observability tooling."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4727743006&board=coreweave&gh_jid=4727743006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4734109006",
+    "title": "Staff Technical Program Manager, SaaS & AI Product Compliance",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "You will decide which certifications matter and when, be accountable for recurring audits, lead first-time certifications, and bring newly…",
+      "Deliver AIUC-1 certification for our AI agent products, and keep it current as the agents evolve.",
+      "As acquired companies and legal entities consolidate, align controls, policies, scope statements, and report entities, so certifications…",
+      "Who You Are 7+ years of directly related experience leading SOC 2, HIPAA, and other compliance programs for SaaS products, including owning…",
+      "Experience taking a product through a first-time certification or attestation, ideally including a framework new to the organization."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4734109006&board=coreweave&gh_jid=4734109006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4713581006",
+    "title": "Staff Technical Sourcing Manager",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "The team works across engineering, product, operations, legal, finance, and the global supply base to secure the hardware, systems, and…",
+      "Leveraging deep industry knowledge and executive-level supplier relationships, you will optimize total cost of ownership across our rapidly…",
+      "Who You Are: 8+ years of experience in technical sourcing, commodity or category management, or supply chain management within data center…",
+      "Bachelor’s degree in Electrical Engineering, Mechanical Engineering, a related technical field, Supply Chain, or Business Administration.",
+      "Equivalent experience in high-tech commodity management will be considered."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4713581006&board=coreweave&gh_jid=4713581006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4712583006",
+    "title": "Staff White Space Design Engineer",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Bachelor's degree in Engineering (Mechanical, Electrical, Network, Low Voltage/Cabling, or related field).",
+      "7+ years of experience in data center design, mission-critical infrastructure engineering, or white space design leadership.",
+      "Direct experience with data center white space infrastructure systems, including PDUs, RPPs, busways, branch circuits, hot aisle…",
+      "Experience working as a consulting engineer, design consultant, or owner’s representative overseeing third-party design consultants.",
+      "Documented knowledge of low-voltage infrastructure systems, including structured cabling, ladder rack, cable tray systems, overhead…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4712583006&board=coreweave&gh_jid=4712583006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4731881006",
+    "title": "Strategic Sourcing Manager - Global Network Acquisition",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Qualifications: Bachelor's degree in Supply Chain, Engineering, Telecommunications, Business, Operations, or a related field.",
+      "10+ years of experience in strategic sourcing, procurement, network infrastructure, or carrier services.",
+      "Direct experience sourcing or managing dark fiber, lit fiber, wavelengths, or telecom network services.",
+      "Experience negotiating contracts and managing commercial relationships with ISPs, carriers, and Tier 1 and regional fiber providers.",
+      "Experience translating technical network requirements into commercial sourcing outcomes."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4731881006&board=coreweave&gh_jid=4731881006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4731400006",
+    "title": "Strategic Sourcing Manager - Modular",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Qualifications: Bachelor’s degree in Procurement, Supply Chain, Engineering, Business, Finance, Operations, or Construction Management.",
+      "5+ years of experience in strategic sourcing, procurement, supply chain, or project delivery.",
+      "Direct experience sourcing critical electrical and mechanical infrastructure or related services.",
+      "Demonstrated experience leading sourcing initiatives, contract negotiations, and supplier management.",
+      "Proven ability to develop long-range category strategies and manage complex stakeholder requirements."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4731400006&board=coreweave&gh_jid=4731400006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4673956006",
+    "title": "Systems Engineer, Legal Systems",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Bachelor's degree in Computer Science, Information Systems, Legal Operations, or a related field (or equivalent experience).",
+      "3+ years of experience supporting Legal Systems, CLM platforms, or enterprise workflow tools, with hands-on experience in Ironclad strongly…",
+      "Experience configuring workflow automation, approvals, templates, and permissions in CLM systems.",
+      "Experience with GenAI driven automation and how AI agents or workflows can accelerate system migrations, data mapping, or support processes…",
+      "Experience with system integrations and APIs."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4673956006&board=coreweave&gh_jid=4673956006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4701730006",
+    "title": "Technical Deployment Lead",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "The Technician must work well with others and will help ensure overall availability and reliability to meet or exceed the defined service…",
+      "data centers , with up to 60% of travel required on a rotational basis.",
+      "What You’ll Do: Nationwide travel to data centers to build and deploy new and ongoing sites Implementation and documentation of a global…",
+      "You are passionate about technology and possess the following qualifications: You have hands-on experience troubleshooting and assembling…",
+      "You are proficient with the Linux operating system."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4701730006&board=coreweave&gh_jid=4701730006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4730695006",
+    "title": "Technical Program Manager, Cloud Security",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role: Drive the blast radius reduction program across AWS, GCP, Azure, SaaS integrations, the CoreWeave cloud, and acquired…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4730695006&board=coreweave&gh_jid=4730695006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4729321006",
+    "title": "Technical Program Manager, Engineering Excellence",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Minimum Qualifications 7+ years of experience in technical program management, infrastructure program management or a similar role in a…",
+      "Proficiency in JIRA, Confluence and other program management and collaboration tools.",
+      "Preferred Qualifications Master's or advanced technical degree.",
+      "Experience with software supply chain security programs such as artifact governance, dependency management, source control hardening or…",
+      "Experience integrating acquired companies onto shared engineering platforms and security standards."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4729321006&board=coreweave&gh_jid=4729321006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4712531006",
+    "title": "Technical Program Manager (TPM) – Global Expansion (Network infrastructure)",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Ensure all active opportunities and programs progress through required intake, review, and approval gates on schedule — flag deviations…",
+      "Minimum Qualifications 5+ years in technical program management, program operations, or strategic analytics within data center, network…",
+      "Working knowledge of network backbone and fiber infrastructure — long-haul and metro fiber, dark fiber and IRU structures, DWDM/optical…",
+      "Proven ability to lead cross-functional teams, influence without direct authority, and drive consensus in a fast-paced environment.",
+      "Exceptional communication, interpersonal, and presentation skills."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4712531006&board=coreweave&gh_jid=4712531006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4715039006",
+    "title": "Technical Support Engineer (Bare Metal)",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "What You’ll Do: The Global Field Organization (GFO) at CoreWeave is dedicated to ensuring every client running AI workloads at scale has a…",
+      "Create and maintain internal documentation, including troubleshooting guides, best practices, and knowledge base articles.",
+      "Who You Are: Experience in data centers, GPU clusters, server deployments, system administration, or hardware troubleshooting.",
+      "Demonstrated experience driving resolutions and continuous improvements across cross-functional environments and teams within a data center…",
+      "Intermediate knowledge of Linux (Ubuntu, CentOS, or similar), including command-line proficiency."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4715039006&board=coreweave&gh_jid=4715039006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4568136006",
+    "title": "Technical Support Engineer III",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "What You’ll Do: The Customer Experience (CX) Organization at CoreWeave is dedicated to ensuring every client running AI workloads at scale…",
+      "In this role, you will: Guide and mentor team members in developing their technical skills and troubleshooting capabilities across all…",
+      "Develop and deliver training sessions to improve the team’s proficiency and efficiency in resolving customer issues.",
+      "Use technical expertise to investigate, debug, and resolve customer-impacting issues with the curiosity required to uncover and understand…",
+      "Lead the creation of knowledge-sharing resources, including documentation, tutorials, and how-to guides."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4568136006&board=coreweave&gh_jid=4568136006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4718612006",
+    "title": "Treasury Accounting Manager",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Create and maintain quarterly deliverable packages with Treasury to ensure information required for close, financial reporting, controls…",
+      "Who You Are Bachelor’s degree in Accounting; CPA and master’s degree strongly preferred.",
+      "6+ years of relevant financial accounting and reporting experience.",
+      "GAAP; experience with derivative and hedge accounting under ASC 815 preferred but not required.",
+      "Background in public accounting, with Big Four experience preferred, and/or relevant industry experience."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4718612006&board=coreweave&gh_jid=4718612006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4727427006",
+    "title": "Vice President & Deputy General Counsel, Energy",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "15+ years of experience at a law firm and/or in-house legal department, with significant experience supporting complex cloud…",
+      "Expertise in and knowledge of State and Federal statutes affecting the power sector, including the Federal Power Act, Public Utility…",
+      "Knowledge of PUC and FERC rules impacting the power sector and administrative procedures.",
+      "Knowledge of Independent System Operators and Regional Transmission Groups, including energy and capacity market participation and power…",
+      "Knowledge of transmission, including interconnection and transmission service agreements."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4727427006&board=coreweave&gh_jid=4727427006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4694168006",
+    "title": "Vice President of Compute Services",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Collaborate with customer-facing teams (Sales, Solutions, Customer Experience) to support complex enterprise deployments and unblock…",
+      "Qualifications: 15+ years of experience in software or infrastructure engineering building and operating production services.",
+      "8+ years of engineering leadership experience, including directly managing other managers and scaling multi-team organizations.",
+      "Experience managing large-scale GPU environments and AI workloads, including the scheduling, utilization and reliability demands that…",
+      "Experience designing and operating distributed systems with high availability, strong correctness requirements, and clear operational…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4694168006&board=coreweave&gh_jid=4694168006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
+    "id": "gh-coreweave-4713646006",
+    "title": "VP, Enterprise Risk & Compliance",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Build and lead the Enterprise Risk team, including hiring, developing, and managing a lean team of risk professionals as the…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "The starting salary will be determined by job-related knowledge, skills, experience, and the market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4713646006&board=coreweave&gh_jid=4713646006",
+    "posted_at": "2026-12-10T06:54:51Z"
+  },
+  {
     "id": "ashby-crusoe-2729de87-1483-4ed3-9cab-4557e57f2aaf",
     "title": "Vice President of Product Management, Infrastructure as a Service (IaaS)",
     "company": "Crusoe",
@@ -2212,6 +3186,40 @@
     "posted_at": "2026-12-09T22:39:55Z"
   },
   {
+    "id": "gh-crestwoodcareers-8217366003",
+    "title": "Occupational Therapist",
+    "company": "Crestwood Behavioral Health",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Are you looking for a meaningful role in behavioral health and have the desire to work with an organization that puts people first? If you have a passion for helping others along their recovery journey, then we invite you to join our Crestwood family!",
+    "requirements": [
+      "For more than 50+ years Crestwood has been committed to creating innovative recovery programs and developing compassionate communities that…",
+      "Our model of care focuses on a personal and self-directed process that empowers the people we serve and helps them to develop the skills to…",
+      "Schedule: Part-Time Qualifications: Bachelor’s or master's degree in occupational therapy.",
+      "To learn more about B Certified Corporations, visit www.bcorp.com The salary range listed below represents the minimum and maximum base pay…",
+      "Final salary offered to the candidate selected for the position will be based on factors including but not limited to candidate's skills…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/crestwoodcareers/jobs/8217366003",
+    "posted_at": "2026-12-09T22:23:56Z"
+  },
+  {
+    "id": "gh-crestwoodcareers-8204076003",
+    "title": "Licensed Vocational Nurse (LVN) | Registered Nurse (RN)",
+    "company": "Crestwood Behavioral Health",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Are you looking for a meaningful role in behavioral health and have the desire to work with an organization that puts people first? If you have a passion for helping others along their recovery journey, then we invite you to join our Crestwood family!",
+    "requirements": [
+      "For more than 50+ years Crestwood has been committed to creating innovative recovery programs and developing compassionate communities that…",
+      "Our model of care focuses on a personal and self-directed process that empowers the people we serve and helps them to develop the skills to…",
+      "Knowledge of general nursing theory and practice.",
+      "Ability to supervise.",
+      "Ability to work cooperatively with other staff members."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/crestwoodcareers/jobs/8204076003",
+    "posted_at": "2026-12-09T22:22:55Z"
+  },
+  {
     "id": "gh-coreweave-4722452006",
     "title": "Knowledge Architect",
     "company": "CoreWeave",
@@ -2327,955 +3335,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/seyond/jobs/5819254004",
     "posted_at": "2026-12-09T20:50:03Z"
-  },
-  {
-    "id": "gh-coreweave-4735208006",
-    "title": "Senior Software Engineer II, Inference – Support / FDE",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "About the role We’re looking for a Deployment Engineer who combines hands-on AI engineering, model optimization, and strong customer-facing…",
-      "What you’ll bring 8+ years of experience in software engineering, ML engineering, AI infrastructure, or a related hands-on technical role.",
-      "Strong Python programming skills and experience with frameworks such as PyTorch, Hugging Face Transformers, or comparable tools.",
-      "Hands-on experience deploying and optimizing AI models in production, particularly LLMs.",
-      "Experience with model-serving frameworks such as vLLM, SGLang, TensorRT-LLM, or similar technologies."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4735208006&board=coreweave&gh_jid=4735208006",
-    "posted_at": "2026-12-09T20:46:15Z"
-  },
-  {
-    "id": "gh-coreweave-4735211006",
-    "title": "Senior Software Engineer I, Inference – Support / FDE",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "About the role We’re looking for a Deployment Engineer who combines hands-on AI engineering, model optimization, and strong customer-facing…",
-      "What you’ll bring 5+ years of experience in software engineering, ML engineering, AI infrastructure, or a related hands-on technical role.",
-      "Strong Python programming skills and experience with frameworks such as PyTorch, Hugging Face Transformers, or comparable tools.",
-      "Hands-on experience deploying and optimizing AI models in production, particularly LLMs.",
-      "Experience with model-serving frameworks such as vLLM, SGLang, TensorRT-LLM, or similar technologies."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4735211006&board=coreweave&gh_jid=4735211006",
-    "posted_at": "2026-12-09T20:42:30Z"
-  },
-  {
-    "id": "gh-seyond-6284332004",
-    "title": "Senior Technical Program Manager - Customer Programs",
-    "company": "Seyond",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Seyond™ is a global leader in high fidelity LiDAR solutions, powering the future of mobility across ADAS, ITS, Robotics, Stationary and Off-Road industries. Seyond delivers a dynamic portfolio of robust, high resolution LiDAR sensors, perception software, and the Seyond ITS Management Platform…",
-    "requirements": [
-      "Success requires technical judgment, clear communication, and the ability to drive cross-functional decisions and deliver against…",
-      "Qualifications and Skills Bachelor’s degree in engineering, computer science, robotics, physics, or a related technical discipline.",
-      "7+ years of relevant experience in technical program management, engineering program management, systems engineering, product development…",
-      "LiDAR or advanced sensor experience is strongly preferred.",
-      "Experience managing requirements, change control, integrated schedules, dependencies, resources, and program risks throughout the…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/seyond/jobs/6284332004",
-    "posted_at": "2026-12-09T20:34:03Z"
-  },
-  {
-    "id": "gh-seyond-6284331004",
-    "title": "Senior LiDAR System Engineer",
-    "company": "Seyond",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Seyond™ is a global leader in high fidelity LiDAR solutions, powering the future of mobility across ADAS, ITS, Robotics, Stationary and Off-Road industries. Seyond delivers a dynamic portfolio of robust, high resolution LiDAR sensors, perception software, and the Seyond ITS Management Platform…",
-    "requirements": [
-      "Experience developing application software, engineering tools, data-processing pipelines, visualization tools, or proof-of-concept…",
-      "Experience developing and evaluating LiDAR integration solutions involving cameras, IMUs, GNSS, radar, computing platforms, or other…",
-      "What Qualifications and Skills Will Help You Succeed?",
-      "Bachelor’s degree in Electrical Engineering, Computer Engineering, Computer Science, Physics, Optics, Robotics, or a related discipline…",
-      "Solid experience with LiDAR, radar, cameras, imaging systems, robotics sensors, or other complex electro-optical sensing systems."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/seyond/jobs/6284331004",
-    "posted_at": "2026-12-09T20:33:44Z"
-  },
-  {
-    "id": "gh-seyond-6284325004",
-    "title": "Staff LiDAR System Engineer",
-    "company": "Seyond",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Seyond™ is a global leader in high fidelity LiDAR solutions, powering the future of mobility across ADAS, ITS, Robotics, Stationary and Off-Road industries. Seyond delivers a dynamic portfolio of robust, high resolution LiDAR sensors, perception software, and the Seyond ITS Management Platform…",
-    "requirements": [
-      "Experience developing application software, engineering tools, data-processing pipelines, visualization tools, or proof-of-concept…",
-      "Experience developing and evaluating LiDAR integration solutions involving cameras, IMUs, GNSS, radar, computing platforms, or other…",
-      "Support strategic customer engagements, technical demonstrations, workshops, and proof-of-concept projects when deep system-level expertise…",
-      "What Qualifications and Skills Will Help You Succeed?",
-      "Bachelor’s degree in Electrical Engineering, Computer Engineering, Computer Science, Physics, Optics, Robotics, or a related discipline…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/seyond/jobs/6284325004",
-    "posted_at": "2026-12-09T20:33:27Z"
-  },
-  {
-    "id": "gh-coreweave-4692003006",
-    "title": "Senior Software Engineer - Performance Optimization",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who you are 5+ years of experience building distributed systems, high-performance computing, or cloud services.",
-      "Hands-on experience with Kubernetes at production scale, CI/CD, and observability stacks (Prometheus, Grafana, OpenTelemetry).",
-      "Experience with performance-critical GPU systems (CUDA, NCCL, RDMA, NVLink/PCIe, memory bandwidth) and model-serving stacks (llm-d, vLLM…",
-      "Nice to have Experience with time-series databases, LSM-based storage engines, or custom data pipelines.",
-      "Experience running MLPerf submissions or similar large-scale audited benchmarks."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4692003006&board=coreweave&gh_jid=4692003006",
-    "posted_at": "2026-12-09T19:44:23Z"
-  },
-  {
-    "id": "gh-onemedical-8433888",
-    "title": "Administrative Assistant (Float)",
-    "company": "One Medical",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "You will remove barriers to care, resulting in a truly exceptional in-office patient experience.",
-      "You are the steward of the space and ensure the look and feel of the office lobby are on brand with the One Medical experience.",
-      "You are a strong team player and use your innovative problem solving skills to tackle various tasks and challenges."
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8433888?gh_jid=8433888",
-    "posted_at": "2026-12-09T19:13:15Z"
-  },
-  {
-    "id": "gh-onemedical-8282116",
-    "title": "Early Career - Family Medicine Physician - Sign - On Bonus Available, 4 days in clinic, 1 day remote",
-    "company": "One Medical",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8282116?gh_jid=8282116",
-    "posted_at": "2026-12-09T19:13:15Z"
-  },
-  {
-    "id": "gh-onemedical-8325987",
-    "title": "Family Medicine Physician - Sign-On Bonus Available - 4 days in clinic, 1 day remote",
-    "company": "One Medical",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About Us One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office.",
-    "requirements": [
-      "We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to…",
-      "Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common…",
-      "Employment type: Full time What you’ll be working on: Managing a patient panel with a broad array of patient needs; conducting a mix of…",
-      "Final determination of starting pay may vary based on factors such as practice experience and patient care schedule.",
-      "All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of…"
-    ],
-    "apply_url": "http://www.onemedical.com/careers/all-departments/8325987?gh_jid=8325987",
-    "posted_at": "2026-12-09T19:13:15Z"
-  },
-  {
-    "id": "gh-prometheusrealestategroup-8230041003",
-    "title": "Assistant Property Manager (Leasing & Experience Manager II) - Shadowbrook, Heatherstone, Parallel",
-    "company": "Prometheus Real Estate Group",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "ABOUT PROMETHEUS Founded in 1965, Prometheus is the largest privately held owner of apartments in the San Francisco Bay Area, with a portfolio of over 13,000 apartments in the Silicon Valley, Portland, and Seattle regions. We invest in real estate long-term and the focus on enduring quality drives…",
-    "requirements": [
-      "We are proud to be a Certified B Corporation, part of a group of companies that meets the highest standards for using business as a force…",
-      "It also means supporting you in your career goals with the very best working experience, and that starts with us having fun in the work we…",
-      "YOUR ROLE AND IMPACT Some companies call them “Assistant Property Managers” or \"Assistant Business Managers\", but at Prometheus our Leasing…",
-      "As a Leasing & Experience Manager, your role is a constant blend of: Neighbor Relations - If you love helping people, building…",
-      "You will present a professional approach to remedy any Neighbor concerns and follow-up as necessary to ensure the Ultimate Neighbor…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8230041003",
-    "posted_at": "2026-12-09T18:59:22Z"
-  },
-  {
-    "id": "gh-databricks-8978977002",
-    "title": "Senior Engineering Manager - Managed Tables",
-    "company": "Databricks",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform…",
-    "requirements": [
-      "As the leader of this team, you will drive the next generation of enterprise-grade, autonomous analytical data systems: Storage lifecycle…",
-      "What We Look For 10+ years of software engineering experience.",
-      "4+ years managing engineering teams, including experience leading managers.",
-      "Experience building and leading teams responsible for high-quality, reliable infrastructure services in complex technical domains such as…",
-      "Proven ability to attract, hire, and coach engineers who meet high technical standards, with a track record of upleveling teams through…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8978977002",
-    "posted_at": "2026-12-09T18:10:55Z"
-  },
-  {
-    "id": "ashby-illumio-f2b92f0a-eb68-49f4-9b90-9980b688b204",
-    "title": "Software Engineer, Cloud Security",
-    "company": "Illumio",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments –…",
-    "requirements": [
-      "Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the…",
-      "LOCATION: 5 ON-SITE DAYS A WEEK IN SUNNYVALE, CA HEADQUARTERS.",
-      "OUR TEAM’S VISION: Our Engineering team has established a culture based on thought leadership, independence, and responsibility."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/illumio/f2b92f0a-eb68-49f4-9b90-9980b688b204",
-    "posted_at": "2026-12-09T17:37:20Z"
-  },
-  {
-    "id": "gh-coreweave-4701490006",
-    "title": "Senior Field Business Development Manager",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "What You'll Do Partner Relationship Management Serve as the primary field liaison for a portfolio of strategic partners, including NVIDIA…",
-      "Candidates must be located in or willing to relocate to one of the following: San Francisco, Sunnyvale New York Travel of approximately…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4701490006&board=coreweave&gh_jid=4701490006",
-    "posted_at": "2026-12-09T17:03:22Z"
-  },
-  {
-    "id": "gh-coreweave-4717065006",
-    "title": "Accounting Enablement Manager",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "The ideal candidate has a strong foundation in accounting processes, hands-on experience with data analysis, strong project management…",
-      "Qualifications: Bachelor’s degree in Accounting, Finance, Business Administration, or a related field required.",
-      "4+ years of data analysis experience, with hands-on experience in master data management, data governance, or data analysis within a…",
-      "Experience developing and enforcing data standards, policies, and procedures across cross-functional teams in a SOX-compliant environment.",
-      "Excellent organizational and time-management skills, and a builder mindset with a focus on delivering scalable and reliable solutions."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4717065006&board=coreweave&gh_jid=4717065006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4705786006",
-    "title": "Account Manager, Engaged - Sunnyvale",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are 6+ years of sales, account management, or customer-facing commercial experience in cloud, infrastructure, SaaS, AI platform, or…",
-      "Experience managing a book or portfolio of multiple active customer accounts simultaneously.",
-      "Experience negotiating and closing commercial deals, including renewals and upsell/expansion.",
-      "Experience consistently meeting or exceeding revenue and retention goals.",
-      "Bachelor’s degree or equivalent practical experience."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4705786006&board=coreweave&gh_jid=4705786006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4709155006",
-    "title": "AI Engineer",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are: - 3+ years of professional software engineering experience, with strong proficiency in Go or Python.",
-      "- Experience taking an AI application from prototype to production use and supporting it afterward.",
-      "- Hands-on experience with agent patterns: tool and function calling, multi-step orchestration, and handling incorrect model output.",
-      "- Experience building and evaluating retrieval systems, including measuring quality against a baseline using held-out data.",
-      "- Experience designing controls for automation that acts on production systems, such as approval steps, idempotency, and audit trails."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4709155006&board=coreweave&gh_jid=4709155006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4708357006",
-    "title": "Associate General Counsel, Product Regulatory",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are: 7+ years of relevant legal experience, including substantial experience counseling complex technology products; a mix of law…",
-      "Demonstrated ability to serve as the senior legal advisor to Product and Engineering leaders and independently resolve novel, high-impact…",
-      "Strong technical fluency and the ability to translate product functionality, system architecture, data flows, model behavior, and technical…",
-      "Experience designing and leading product governance programs, including review and approval frameworks, policies, controls, training…",
-      "Experience conducting international product risk assessments and advising on market entry, product launches, technology transitions, and…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4708357006&board=coreweave&gh_jid=4708357006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4629535006",
-    "title": "Chief of Staff to the CFO",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are: 7-10 years of experience.",
-      "A background in investment banking, private equity, corporate finance, or consulting followed by in-house, operational experience in…",
-      "A bachelor's degree is required.",
-      "An MBA or other relevant advanced degree is preferred.",
-      "Broad background and literacy across financial roles, including experience with financial models, proficiency with accounting principles…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4629535006&board=coreweave&gh_jid=4629535006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4660868006",
-    "title": "Corporate Development Associate",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "The ideal candidate brings strong experience from an investment banking background, thrives in a fast-paced environment, and is excited to…",
-      "In this role you will: Support CoreWeave’s equity capital markets activities , including public equity offerings, convertibles, and PIPE…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4660868006&board=coreweave&gh_jid=4660868006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4718445006",
-    "title": "Counsel, Credits and Incentives Compliance",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Prepare, review, and submit required filings, certifications, and compliance reports to governmental agencies.",
-      "Who You Are: 4+ years of experience with credits and incentives, tax, economic development, or state and local tax (SALT).",
-      "Strong attention to detail and ability to manage complex, multi-jurisdictional requirements.",
-      "Excellent organizational and project management skills.",
-      "Ability to synthesize legal requirements into operational processes."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4718445006&board=coreweave&gh_jid=4718445006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4731395006",
-    "title": "Data Center - Manufacturing Engineering Manager",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Qualifications: 8+ years of experience in manufacturing, supplier engineering, supplier quality, or production operations for complex…",
-      "Hands-on experience evaluating factory capability, production flow, capacity, tooling, assembly processes, and process controls, with…",
-      "Strong experience applying structured problem-solving methods (8D, FMEA, RCA) and statistical process control (SPC) to resolve…",
-      "Experience managing quality for complex mechanical and electrical systems (e.g., generators, switchgear, cooling equipment, power…",
-      "Ability to define, track, and report quality metrics tied to operational and financial impact."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4731395006&board=coreweave&gh_jid=4731395006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4732151006",
-    "title": "Data Center Supply Chain Planning & Procurement Manager",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Qualifications: Bachelor's degree in Supply Chain, Engineering, Business Administration, Operations, or a related field.",
-      "7–10+ years of experience in supply chain planning, procurement, master scheduling, or infrastructure project delivery.",
-      "Direct experience supporting data center construction or critical infrastructure (MEP equipment, OFCI categories).",
-      "Experience using ERP systems (e.g., SAP, Oracle, NetSuite) and APS/planning tools.",
-      "Proven ability to manage the equipment lifecycle from purchase through commissioning."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4732151006&board=coreweave&gh_jid=4732151006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4722350006",
-    "title": "Development Project Manager, Data Center Development",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Coordinate handoff to Construction against defined exit criteria: site control closed; permits secured or sequenced with dated approvals…",
-      "Who You Are 5+ years of relevant project or program management experience in data center, mission-critical, or large-scale capital…",
-      "Working knowledge of entitlement and permitting processes, including AHJ submittals and approval sequencing.",
-      "Experience coordinating due diligence workstreams—including title, survey, geotechnical, and environmental reviews—and tracking closing…",
-      "Proven ability to drive follow-through on agreed deliverables across internal teams and external parties without direct authority."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4722350006&board=coreweave&gh_jid=4722350006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4722819006",
-    "title": "Director, Data Center Engineering",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Culture of Technical Excellence: Foster a culture of innovation, collaboration, technical rigor, knowledge sharing, and continuous…",
-      "Qualifications: Bachelor’s degree in Electrical or Mechanical Engineering, or a related engineering field.",
-      "15+ years of progressively responsible experience in data center engineering, infrastructure design, construction, commissioning, or…",
-      "Demonstrated experience leading, developing, and coordinating multidisciplinary teams of technical engineers and subject matter experts…",
-      "Proven experience developing, maintaining, and governing Basis of Design documents, reference designs, technical standards, engineering…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4722819006&board=coreweave&gh_jid=4722819006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4716538006",
-    "title": "Director, Design Management",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "This individual will supervise, mentor, and develop a team of Design Managers, ensuring they have the direction, resources, processes, and…",
-      "This individual will maintain portfolio-level visibility while remaining capable of engaging directly in complex or distressed projects…",
-      "20% travel required to various data center sites.",
-      "Who You Are Bachelor’s degree in Mechanical, Electrical, Civil, Architectural or a related engineering discipline.",
-      "15+ years of progressively responsible experience in data center design, engineering, design management, construction, or project delivery…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4716538006&board=coreweave&gh_jid=4716538006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4717410006",
-    "title": "Director of Finance, Supply Chain",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Qualifications: Bullet of technical and measurable requirements of the role Bachelor's degree in Finance, Accounting, Economics, Business…",
-      "Meaningful experience supporting supply chain, infrastructure, hardware, manufacturing or other capital-intensive operations.",
-      "Extensive experience with financial modeling tools (e.g.",
-      "Excel, SQL, Tableau) Ability to operate effectively in a fast-growing, ambiguous and highly matrixed environment.",
-      "Strong analytical and strategic thinking skills."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4717410006&board=coreweave&gh_jid=4717410006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4690321006",
-    "title": "Director of Product Marketing, AI Solutions",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "In this role, you will be responsible for: Positioning, Messaging & Narrative Development Lead the development of CoreWeave's positioning…",
-      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4690321006&board=coreweave&gh_jid=4690321006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4720649006",
-    "title": "Director, Product Security",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Qualifications: 10+ years in security or software engineering, with significant time in application security, vulnerability management, or…",
-      "5+ years of security leadership experience, including managing managers and scaling a multi-team organization.",
-      "Experience taking over existing teams and integrating them into one organization.",
-      "Experience operating a vulnerability management program at scale, including metrics, SLAs, and executive reporting, and strong opinions…",
-      "Direct experience with offensive security, either running a red team or penetration testing program or having done the work yourself."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4720649006&board=coreweave&gh_jid=4720649006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4726571006",
-    "title": "Early Careers Recruiter",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "You will help deliver a thoughtful, equitable, and high-quality candidate experience — from initial outreach and campus engagement through…",
-      "Qualifications: [3+] years of recruiting experience, including direct experience supporting internship, university, new graduate, or other…",
-      "Experience managing multiple requisitions and candidate pipelines simultaneously.",
-      "Strong sourcing skills and experience engaging passive and emerging talent.",
-      "Demonstrated ability to build trusted relationships with hiring managers and cross-functional partners."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4726571006&board=coreweave&gh_jid=4726571006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4726581006",
-    "title": "Early Careers Recruiting Coordinator",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "The ideal candidate is highly organized, detail-oriented, comfortable managing a high volume of activity, and committed to creating a…",
-      "Support high-volume interview days and ensure candidates and interview teams have the information and resources needed for a smooth…",
-      "Help coordinate offer and pre-onboarding activities by tracking required approvals, candidate communications, deadlines, and…",
-      "Qualifications: 2+ years of experience in recruiting coordination, talent acquisition, program coordination, or a closely related function…",
-      "Demonstrated experience coordinating a high volume of interviews across multiple teams, locations, or time zones."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4726581006&board=coreweave&gh_jid=4726581006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4703602006",
-    "title": "Engineering Manager, Fleet Engineering",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are 8+ years of professional software engineering experience, including 4+ years managing full-stack teams that ship and operate…",
-      "Experience owning production web services end to end, including performance under load, availability targets, on-call rotations, and…",
-      "Experience hiring, mentoring, and managing engineer performance, including growing engineers into senior and lead roles.",
-      "Strong process-oriented mindset and the ability to document, scale, and optimize complex workflows.",
-      "Bachelor's or Master's degree in Computer Science, Engineering, or equivalent practical experience."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4703602006&board=coreweave&gh_jid=4703602006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4667333006",
-    "title": "Engineering Manager, Launch & Sandboxes",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are 3+ years of engineering management experience, with a track record of shipping infrastructure or platform products 5+ years of…",
-      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams, even if you…",
-      "You care about developer experience and understand that infrastructure teams succeed when their users actually love the tools.",
-      "Pay is based on a number of factors including market location and may vary depending on job-related knowledge, skills, and experience.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4667333006&board=coreweave&gh_jid=4667333006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4732097006",
-    "title": "Engineering Manager, Object Storage (Caching)",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Experience with production inference workloads is highly valued, Experienced managers and tech leads who are ready to manage are both…",
-      "Own the team's operational health, including incidents, on-call and the long-term fixes that follow Work closely with our customers to…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4732097006&board=coreweave&gh_jid=4732097006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4729315006",
-    "title": "Engineering Manager, Object Storage Control Plane",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Key Responsibilities: Lead the engineers who own object storage's control plane services: lifecycle, billing, durability auditing, capacity…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4729315006&board=coreweave&gh_jid=4729315006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4729255006",
-    "title": "Engineering Manager, Security Infrastructure",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are: 5+ years of software engineering experience with production systems at scale 3+ years of engineering management experience…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4729255006&board=coreweave&gh_jid=4729255006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4726736006",
-    "title": "Executive Assistant",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are You have 2–5 years of experience providing executive or administrative support, ideally to Director- or VP-level leaders.",
-      "You have demonstrated experience managing complex calendars and scheduling across time zones.",
-      "You have supported meetings and events, with some light project management experience.",
-      "You bring strong written communication skills, including drafting and editing documents, and provide proactive status updates.",
-      "You’re proficient with Google Suite, Google Calendar, Slack, and Microsoft Office."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4726736006&board=coreweave&gh_jid=4726736006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4730264006",
-    "title": "Executive Assistant",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Travel with the EVP is required as needed, about 10% of the time.",
-      "Proven ability to manage and prioritize day-to-day work, while proactively planning for future needs.",
-      "Qualifications: 5+ years of experience providing executive assistance Highly motivated, organized individual who is able to work…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4730264006&board=coreweave&gh_jid=4730264006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4722475006",
-    "title": "Executive Assistant II",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "The ideal candidate will be a detail-oriented, experienced planner with the demonstrated ability to respond effectively and efficiently…",
-      "The individual in this role must understand business priorities, demonstrate the ability to proactively anticipate needs and drive…",
-      "The successful candidate will possess the ability to complete complex tasks quickly with little to no guidance, react with appropriate…",
-      "The ideal candidate must be able to work successfully in a team environment and build effective working relationships inside and outside…",
-      "Qualifications: 2+ years of experience providing administrative assistance."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4722475006&board=coreweave&gh_jid=4722475006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4720835006",
-    "title": "Finance Manager",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Qualifications: Bachelor's degree in Finance, Accounting, or a related field; MBA or CPA preferred.",
-      "Experience in a senior financial leadership role, preferably within cloud.",
-      "Strong analytical and strategic thinking skills.",
-      "Excellent communication and interpersonal skills.",
-      "Proven ability to lead and develop high-performing teams."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4720835006&board=coreweave&gh_jid=4720835006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-coreweave-4732148006",
-    "title": "Global Supply Manager",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Key Responsibilities: Develop and execute global procurement strategies for racks and rPDUs that align with business goals and operational…",
-      "The starting salary will be determined by job-related knowledge, skills, experience, and the market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4732148006&board=coreweave&gh_jid=4732148006",
-    "posted_at": "2026-12-09T16:49:56Z"
-  },
-  {
-    "id": "gh-doordashusa-7967848",
-    "title": "Principal Machine Learning Engineer, Consumer",
-    "company": "DoorDash USA",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About the Team The Consumer Engineering Team is responsible for helping consumers discover and order everything they love globally. Our work spans the entire consumer journey across homepage, search, store discovery, item exploration, checkout and post checkout.",
-    "requirements": [
-      "We aim to craft a hyper-personalized, delightful and frictionless experience for millions of our customers.",
-      "You will use our robust data and machine learning infrastructure to implement new ML solutions to make the consumer search experience more…",
-      "You will demonstrate a strong command of production level machine learning, experience with solving end-user problems, and collaborate well…",
-      "Scale the team by developing leaders internally and attracting world-class talent Mentor and guide a fast-growing organization in setting…",
-      "10+ years of industry experience developing machine learning models with business impact, and shipping ML solutions to production."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7967848",
-    "posted_at": "2026-12-09T12:19:23Z"
-  },
-  {
-    "id": "gh-doordashusa-8467172",
-    "title": "Associate Manager, Forecasting",
-    "company": "DoorDash USA",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About the Team: The Workforce Demand Forecasting team is part of Global Support and Integrity Operations. We help DoorDash deliver reliable, efficient, and high quality support by translating business activity into demand forecasts and actionable planning insights.",
-    "requirements": [
-      "Our work informs customer experience, workforce investment, operational readiness, and cost.",
-      "Our goal is to provide leaders with the forecasts, insights, and decision frameworks needed to balance service, customer experience, and…",
-      "Success in this role requires advanced SQL skills, strong business acumen, and demonstrated experience improving forecasting, planning, or…",
-      "Candidates must be based in New York, Seattle, San Francisco, Sunnyvale, or Tempe and be able to travel based on business needs.",
-      "We’re excited about you because you: You have a Masters Degree in a Quantitative field +4 yrs of relevant experience OR a Bachelors in a…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8467172",
-    "posted_at": "2026-12-09T10:28:58Z"
-  },
-  {
-    "id": "lever-grailbio-24505e70-c986-4e6e-862e-3cce6fd0cba4",
-    "title": "Biostatistical Manager #5058",
-    "company": "Grailbio",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "Our mission is to detect cancer early, when it can be cured. We are working to change the trajectory of cancer mortality and bring stakeholders together to adopt innovative, safe, and effective technologies that can transform cancer care.",
-    "requirements": [
-      "Monday, Wednesday and Thursdays are required on-site days for collaboration, events, and team activities.",
-      "We are a healthcare company, pioneering new technologies to advance early cancer detection.",
-      "We have built a multi-disciplinary organization of scientists, engineers, and physicians and we are using the power of next-generation…"
-    ],
-    "apply_url": "https://jobs.lever.co/grailbio/24505e70-c986-4e6e-862e-3cce6fd0cba4",
-    "posted_at": "2026-12-09T07:06:18Z"
-  },
-  {
-    "id": "ashby-42dot-8b977eef-1783-44fe-85c9-7397b53e3d67",
-    "title": "Senior Workflow Tools Development Engineer",
-    "company": "42Dot",
-    "city": "Sunnyvale, CA",
-    "job_type": "Part-time",
-    "summary": "WE ARE LOOKING FOR THE BEST ABOUT US 42dot is a mobility AI company committed to solving mobility challenges with software and AI. As the Global Software Center of Hyundai Motor Group, 42dot pioneers the future of mobility by advancing the development of software-defined vehicles.",
-    "requirements": [
-      "- Deep Jira experience: workflows, issue hierarchies, schemes, REST API, bulk automation.",
-      "- Tool integration experience: REST APIs, webhooks, sync between systems of record.",
-      "We develop safety-first, user-centric software-defined vehicle technologies that deliver the latest performance through continuous updates…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/42dot/8b977eef-1783-44fe-85c9-7397b53e3d67",
-    "posted_at": "2026-12-09T03:18:37Z"
-  },
-  {
-    "id": "ashby-42dot-ff1a5908-dca5-474b-a5c9-ef80ace3231a",
-    "title": "Senior Verification Manager",
-    "company": "42Dot",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "WE ARE LOOKING FOR THE BEST ABOUT US 42dot is a mobility AI company committed to solving mobility challenges with software and AI. As the Global Software Center of Hyundai Motor Group, 42dot pioneers the future of mobility by advancing the development of software-defined vehicles.",
-    "requirements": [
-      "Set the standards, review their work, and grow their skills.",
-      "We develop safety-first, user-centric software-defined vehicle technologies that deliver the latest performance through continuous updates…",
-      "By advancing software and AI technology, 42dot envisions a world where everything is connected and moves autonomously through a…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/42dot/ff1a5908-dca5-474b-a5c9-ef80ace3231a",
-    "posted_at": "2026-12-09T02:54:42Z"
-  },
-  {
-    "id": "ashby-42dot-0f953cd9-627d-4f22-b1b2-b46c53776e04",
-    "title": "Senior Functional Safety Engineer",
-    "company": "42Dot",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "WE ARE LOOKING FOR THE BEST ABOUT US 42dot is a mobility AI company committed to solving mobility challenges with software and AI. As the Global Software Center of Hyundai Motor Group, 42dot pioneers the future of mobility by advancing the development of software-defined vehicles.",
-    "requirements": [
-      "- Work with architecture, firmware, verification and partner teams in the US and Korea Qualifications - 10+ years in automotive, with…",
-      "- Experience with partitioned or mixed-ASIL ECU software (AUTOSAR, hypervisor, RTOS with memory protection).",
-      "We develop safety-first, user-centric software-defined vehicle technologies that deliver the latest performance through continuous updates…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/42dot/0f953cd9-627d-4f22-b1b2-b46c53776e04",
-    "posted_at": "2026-12-09T01:52:39Z"
-  },
-  {
-    "id": "ashby-42dot-837b9747-01b0-43d3-bf57-b1bb91412701",
-    "title": "IT Ops Engineer",
-    "company": "42Dot",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "WE ARE LOOKING FOR THE BEST ABOUT US 42dot is a mobility AI company committed to solving mobility challenges with software and AI. As the Global Software Center of Hyundai Motor Group, 42dot pioneers the future of mobility by advancing the development of software-defined vehicles.",
-    "requirements": [
-      "- Request Tracking & DocumentationLog and track every support request so there is a history to review and recurring issues are easy to…",
-      "We develop safety-first, user-centric software-defined vehicle technologies that deliver the latest performance through continuous updates…",
-      "By advancing software and AI technology, 42dot envisions a world where everything is connected and moves autonomously through a…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/42dot/837b9747-01b0-43d3-bf57-b1bb91412701",
-    "posted_at": "2026-12-09T01:45:29Z"
-  },
-  {
-    "id": "gh-coreweave-4714818006",
-    "title": "Senior Engineer II, Storage (File)",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Senior Engineer II, Storage (File) position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4714818006&board=coreweave&gh_jid=4714818006",
-    "posted_at": "2026-12-08T23:38:16Z"
-  },
-  {
-    "id": "gh-coreweave-4664429006",
-    "title": "Senior Engineer II, Object Storage",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Senior Engineer II, Object Storage position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4664429006&board=coreweave&gh_jid=4664429006",
-    "posted_at": "2026-12-08T23:37:58Z"
-  },
-  {
-    "id": "gh-coreweave-4717272006",
-    "title": "Staff Technical Program Manager – Infrastructure Maintenance & Change Management",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Staff Technical Program Manager – Infrastructure Maintenance & Change Management position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4717272006&board=coreweave&gh_jid=4717272006",
-    "posted_at": "2026-12-08T23:23:33Z"
-  },
-  {
-    "id": "ashby-crusoe-40033c38-88a2-4d77-b172-2f9d9d29ffbe",
-    "title": "Senior Endpoint Security Engineer",
-    "company": "Crusoe",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads.",
-    "requirements": [
-      "When you join Crusoe, you join a team that is building the future, faster.",
-      "We're in the midst of the greatest industrial revolution of our time.",
-      "The demand for AI compute is boundless, and power is a bottleneck."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Crusoe/40033c38-88a2-4d77-b172-2f9d9d29ffbe",
-    "posted_at": "2026-12-08T21:34:34Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4539024009",
-    "title": "Lead, Security & Loss Prevention (2nd Shift)",
-    "company": "Fanatics Collectibles",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Lead, Security & Loss Prevention (2nd Shift) position at Fanatics Collectibles in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4539024009",
-    "posted_at": "2026-12-08T21:20:04Z"
-  },
-  {
-    "id": "gh-apptronik-6239229004",
-    "title": "Sr. Software Systems Safety Engineer",
-    "company": "Apptronik",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Sr. Software Systems Safety Engineer position at Apptronik in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6239229004?gh_jid=6239229004",
-    "posted_at": "2026-12-08T20:33:41Z"
-  },
-  {
-    "id": "gh-apptronik-6235159004",
-    "title": "Staff Systems Safety Engineer (Compliance)",
-    "company": "Apptronik",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Staff Systems Safety Engineer (Compliance) position at Apptronik in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6235159004?gh_jid=6235159004",
-    "posted_at": "2026-12-08T20:33:34Z"
-  },
-  {
-    "id": "gh-apptronik-6235161004",
-    "title": "Staff Systems Safety Engineer",
-    "company": "Apptronik",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Staff Systems Safety Engineer position at Apptronik in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6235161004?gh_jid=6235161004",
-    "posted_at": "2026-12-08T20:33:05Z"
-  },
-  {
-    "id": "lever-grailbio-41e7f35a-01a2-46c0-b898-37bb3a8c6e46",
-    "title": "Senior Biostatistician #5044",
-    "company": "Grailbio",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "Our mission is to detect cancer early, when it can be cured. We are working to change the trajectory of cancer mortality and bring stakeholders together to adopt innovative, safe, and effective technologies that can transform cancer care.",
-    "requirements": [
-      "Monday, Wednesday and Thursdays are required on-site days for collaboration, events, and team activities.",
-      "We are a healthcare company, pioneering new technologies to advance early cancer detection.",
-      "We have built a multi-disciplinary organization of scientists, engineers, and physicians and we are using the power of next-generation…"
-    ],
-    "apply_url": "https://jobs.lever.co/grailbio/41e7f35a-01a2-46c0-b898-37bb3a8c6e46",
-    "posted_at": "2026-12-08T20:05:11Z"
-  },
-  {
-    "id": "gh-540-8208429003",
-    "title": "Cybersecurity Lead",
-    "company": "540",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Cybersecurity Lead position at 540 in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/540/jobs/8208429003",
-    "posted_at": "2026-12-08T19:11:25Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4466690009",
-    "title": "Manufacturing Supervisor - 3rd shift (Rollem - Production Line)",
-    "company": "Fanatics Collectibles",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Manufacturing Supervisor - 3rd shift (Rollem - Production Line) position at Fanatics Collectibles in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4466690009",
-    "posted_at": "2026-12-08T18:55:44Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4436475009",
-    "title": "Manufacturing Lead - 3rd shift (Rollem - Production Line)",
-    "company": "Fanatics Collectibles",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Manufacturing Lead - 3rd shift (Rollem - Production Line) position at Fanatics Collectibles in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4436475009",
-    "posted_at": "2026-12-08T18:52:17Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4418588009",
-    "title": "Manufacturing Lead - 3rd shift (Rollem - Production Line)",
-    "company": "Fanatics Collectibles",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Manufacturing Lead - 3rd shift (Rollem - Production Line) position at Fanatics Collectibles in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4418588009",
-    "posted_at": "2026-12-08T18:49:24Z"
   }
 ]

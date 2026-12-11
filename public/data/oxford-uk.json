@@ -1,5 +1,39 @@
 [
   {
+    "id": "gh-ionq-6278302004",
+    "title": "Package Design Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "About IonQ: IonQ, Inc . [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security.",
+    "requirements": [
+      "Work with the Packaging Manufacturing team to define, document and maintain design rules, and flag where a required design needs new…",
+      "Requirements: To be successful, you will need a degree in electrical, electronic, mechanical or materials engineering, physics, or…",
+      "You will be proficient in at least one professional package or layout tool, such as Cadence APD or equivalent.",
+      "Scripting or design automation (for example SKILL, TCL or Python), KLayout, gdsfactory or GDS based mask layout, or a background in…",
+      "Strong working knowledge of manufacturing design rules and design for manufacture and assembly, gained by working directly with a fab…"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6278302004",
+    "posted_at": "2026-12-11T10:04:51Z"
+  },
+  {
+    "id": "gh-ionq-6288369004",
+    "title": "QPU Design for Test Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "About IonQ: IonQ, Inc . [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security.",
+    "requirements": [
+      "Location: Oxford, United Kingdom Job ID: IONQ 1894 The Role: We are seeking a DFT Engineer to bring design-for-test experience to the QPU…",
+      "We particularly value analogue or mixed-signal IC experience and practical DFT or test work beyond integrated circuits.",
+      "Prior quantum computing experience is not required; you will develop that knowledge alongside our specialists.",
+      "Requirements: To be successful in this role, you will bring a bachelor’s degree in electrical or electronic engineering, physics, or a…",
+      "We’re looking for someone with substantial hands-on DFT experience in the semiconductor industry, including having responsibility for…"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6288369004",
+    "posted_at": "2026-12-10T16:05:16Z"
+  },
+  {
     "id": "gh-waymo-8095684",
     "title": "Senior Research Scientist, AI Foundations Recipes",
     "company": "Waymo",

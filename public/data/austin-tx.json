@@ -1,5 +1,584 @@
 [
   {
+    "id": "ashby-paddle-7e0021cb-051f-4207-bb3c-2729bd1c2e34",
+    "title": "Director of Self Serve",
+    "company": "Paddle",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers.",
+    "requirements": [
+      "Getting this right is a genuinely cross-functional endeavour, and your ability to bring people with you will be just as important as your…",
+      "Evolve who and how we onboard through self-serve, how we nurture them through lifecycle stages, and the in-product experience that gets…",
+      "You fundamentally approach the self-serve experience as a product, running structured discovery and experimentation, not defaulting to only…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/paddle/7e0021cb-051f-4207-bb3c-2729bd1c2e34",
+    "posted_at": "2026-12-11T11:16:37Z"
+  },
+  {
+    "id": "gh-vay-5075790101",
+    "title": "Senior Backend Engineer",
+    "company": "Vay",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Ever imagined saying, “I helped launch the future of transportation”? We’re rewriting the rules of urban mobility.",
+    "requirements": [
+      "We've partnered with Kodiak to bring remote-driving technology to autonomous trucks in the US, showcasing our ability to integrate our…",
+      "We’re developing the systems that coordinate vehicles, remote drivers and customers in real time, powering everything from intelligent…",
+      "What you'll be driving Design & Develop: Build and maintain scalable backend systems that support Vay’s growing fleet, customer experience…",
+      "Drive Cross-Functional Collaboration: Partner with engineers across infrastructure, embedded software, mobile and product to design…",
+      "This might be a great fit, if you have Strong Backend Engineering Experience: You’ve designed, built and operated complex backend systems…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/vay/jobs/5075790101",
+    "posted_at": "2026-12-11T10:36:24Z"
+  },
+  {
+    "id": "gh-graphcore-8969340002",
+    "title": "Technical Operations & Delivery Manager",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. We are developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "The Team The Asset & Logistics team supports Data Center Engineering by coordinating the procurement, movement, management and lifecycle of…",
+      "The role leads the Asset & Logistics team and works closely with engineering, construction, facilities, finance, legal, supply chain and…",
+      "Skills and Experience Essential Significant experience in technical procurement, strategic sourcing, supply chain, asset operations…",
+      "Data-center experience, with a good understanding of construction, commissioning and operational requirements and relevant electrical…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8969340002",
+    "posted_at": "2026-12-11T10:33:58Z"
+  },
+  {
+    "id": "gh-map-8923179002",
+    "title": "Director - AI Solution Consulting",
+    "company": "MAP",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are MAP | WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to…",
+    "requirements": [
+      "8+ years of relevant experience in consulting, CX, marketing technology or AI, including meaningful people-management experience and…",
+      "Experience hiring, building and leading teams, with the ability and appetite to establish a new consulting capability from scratch.",
+      "Our 12,000 experts in engineering and platforms, commerce, consulting, content transformation, CRM, and CX work within a unified global…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/map/jobs/8923179002",
+    "posted_at": "2026-12-11T10:20:10Z"
+  },
+  {
+    "id": "gh-graphcore-8949698002",
+    "title": "AI Platform Architect",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "This will require a deep knowledge of the AI industry and significant market competitive analysis including TCO (OPEX / CAPEX) analysis of…",
+      "Candidate Profile Essential: Experience: Demonstrated ability in systems engineering, cloud architecture, or HPC, hardware engineering with…",
+      "Distributed AI Frameworks: Deep practical knowledge of how large models are trained and deployed, including data/tensor/pipeline…",
+      "Orchestration & Containerization: Experience with container orchestration platforms and infrastructure-as-code (IaC) tailored for GPU-heavy…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8949698002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8857642002",
+    "title": "Knowledge Management and Training Project Intern",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Internship",
+    "summary": "About the job Spend your summer turning technical knowledge into tools that help data center teams work with confidence. As a Knowledge Management and Training Project Intern, you will support the Technical Services team in Austin.",
+    "requirements": [
+      "About the job Spend your summer turning technical knowledge into tools that help data center teams work with confidence.",
+      "As a Knowledge Management and Training Project Intern, you will support the Technical Services team in Austin.",
+      "You will help build clear documentation, training materials and knowledge resources for data center engineering environments.",
+      "You will gain practical experience in documentation, training content, knowledge systems and project coordination.",
+      "You will be trusted to organize information, ask useful questions and improve how knowledge is shared."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8857642002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8608955002",
+    "title": "Principal Debug Validation Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Principal Embedded SW/FW Engineer (Bringup) - Austin, Tx, USA Job Summary We have an exciting opportunity to be part of a collaborative, cross-functional development team validating cutting-edge, high-performance AI chips and platforms. You will play a key role in supporting new product…",
+    "requirements": [
+      "In this role, you can leverage our experience and industry knowledge to architect and drive implementation of continuous improvements to…",
+      "Responsibilities and Duties Plan, design, develop and debug silicon validation tests in bare metal C/C++ on FPGA/Emulator prior to first…",
+      "Experience of Arm CPUs, System IP and debug tools.",
+      "Experience of AMBA protocols.",
+      "Experience in Characterization, Failure Analysis, Test Development, Statistical analysis,"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8608955002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8948925002",
+    "title": "Principal Engineer – Security",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Graphcore How often do you get the chance to build a technology that transforms the future of humanity? Graphcore products have set the standard in made-for-AI compute hardware and software, gaining global attention and industry acclaim.",
+    "requirements": [
+      "The role requires strong technical judgement, adaptability and an ability to work effectively across engineering teams.",
+      "Candidate Profile Essential Bachelor’s degree in computer science or a related field, or equivalent practical experience.",
+      "Demonstrated ability to lead complex technical work independently, influence decisions across organizational boundaries, and translate…",
+      "Strong communication and mentoring skills, with the ability to build alignment and develop other engineers.",
+      "Ability to assess security risks and make sound engineering trade-offs across security, reliability, performance and operability."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8948925002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8870804002",
+    "title": "Principal Security Architect",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Graphcore Graphcore is a globally recognized leader in Artificial Intelligence computing systems. The company designs advanced semiconductors and data center hardware that provide the specialized processing power needed to drive AI innovation, while delivering the efficiency required to…",
+    "requirements": [
+      "The company designs advanced semiconductors and data center hardware that provide the specialized processing power needed to drive AI…",
+      "You will be expected to drive and implement policies for key and certificate creation, rotation, and revocation.",
+      "Experience: 10+ years of deep technical experience and proven experience in Public Key Infrastructure, Hardware Security Modules deployment…",
+      "Strong knowledge of encryption technologies, security controls, and compliance frameworks.",
+      "Leadership & Communication: Exceptional ability to distill complex, theoretical security concepts into strict engineering specifications…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8870804002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8871015002",
+    "title": "Principal SLT Test Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Graphcore At Graphcore, we’re building the future of AI compute.We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.As part of the SoftBank Group, backed by…",
+    "requirements": [
+      "About Graphcore At Graphcore, we’re building the future of AI compute.We’re a team of semiconductor, software and AI experts, with deep…",
+      "Responsibilities and Duties Managing a team of engineers to implement SLT test solutions for a multi-die AI Processor product Working with…",
+      "This is a pivotal role and will involve building a team of engineers to develop System Level Test (SLT) capability within the company."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8871015002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8967288002",
+    "title": "Principal UEFI Firmware Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "The company designs advanced semiconductors and data centre hardware that provide the specialised processing power needed to drive AI…",
+      "Candidate Profile Essential Bachelor’s or Master’s degree in Electrical Engineering , Computer Engineering, Computer Science, or related…",
+      "Must have at least 12 years of experience developing UEFI or BIOS firmware for server platforms, including firmware architecture design and…",
+      "Experience developing UEFI firmware for Arm-based server platforms and strong knowledge of the Arm processor architecture are required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8967288002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8870947002",
+    "title": "Senior SLT Test Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "The ideal candidate will have strong technical foundations in semiconductor test and validation, excellent debug skills, and a passion for…",
+      "Minimum Qualifications: Experience in semiconductor test, validation, characterization, post-silicon bring-up, or manufacturing…",
+      "Experience with Python, Tcl, Shell, or similar scripting languages for automation and data analysis.",
+      "Strong debug, problem-solving, root-cause analysis, and data interpretation skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8870947002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8927202002",
+    "title": "Senior Systems Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "Candidate Profile Essential Bachelor’s degree in Electrical Engineering, Computer Engineering, Computer Science, or related discipline.",
+      "7+ years experience with server hardware architectures and board-level debugging.",
+      "Experience analyzing system logs, hardware telemetry, and power/thermal metrics to isolate hardware failures.",
+      "Hands-on experience with HPC systems, AI compute platforms, or rack-scale infrastructure."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8927202002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8841840002",
+    "title": "Site Reliability Engineering Lead",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Graphcore How often do you get the chance to build a technology that transforms the future of humanity? Graphcore products have set the standard in made-for-AI compute hardware and software, gaining global attention and industry acclaim.",
+    "requirements": [
+      "SRE is responsible for the operational capability required to run the platform reliably in production, while partnering with engineering…",
+      "Engineer Reliability Into the Platform: Embed with platform engineering teams during development to gain deep technical knowledge of the…",
+      "Required Skills and Experience Significant experience leading or building an SRE, Production Engineering, Infrastructure Reliability, or…",
+      "Experience taking a new or rapidly evolving platform through production readiness, launch, stabilization, and ongoing operation.",
+      "Experience building and operating sustainable 24x7x365 production support or on-call organizations."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8841840002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8505267002",
+    "title": "Staff Engineer - Server Hardware Compute Blade and Rack Validation Lead",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from a diverse group of backgrounds and bring a broad range of skills and perspectives.",
+      "Candidate Profile Essential: Bachelor’s or Master’s degree or equivalent experience in Computer Engineering, Electrical Engineering…",
+      "Proven track record in system, rack, or embedded validation with leadership experience.",
+      "Strong experience in large-scale hardware validation environments.",
+      "Experience with Linux/server OS and automation using Python/Bash."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8505267002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8927207002",
+    "title": "Staff Hardware Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About us Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "Candidate Profile Essential Bachelor’s degree in Electrical Engineering, Computer Engineering, Computer Science, or related discipline.",
+      "10+ years experience with server hardware architectures and board-level debugging.",
+      "Experience analyzing system logs, hardware telemetry, and power/thermal metrics to isolate hardware failures.",
+      "Hands-on experience with HPC systems, AI compute platforms, or rack-scale infrastructure."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8927207002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8621333002",
+    "title": "Staff Hardware Validation Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "1743 - This position is in Austin, Texas. Position Summary We are seeking an experienced Board-Level Hardware Validation Engineer to define and execute the validation and verification of complex electronic systems throughout the product lifecycle.",
+    "requirements": [
+      "Required Qualifications Bachelor's or Master's degree in Electrical Engineering, Computer Engineering, or related field.",
+      "7+ years (or appropriate level) of board-level hardware validation experience.",
+      "Experience validating high-speed interfaces such as PCIe, USB, Ethernet, DDR, MIPI, SPI, I2C, UART, or similar technologies.",
+      "Hands-on experience with laboratory instrumentation and measurement techniques.",
+      "Experience working with ODMs, contract manufacturers, or external engineering partners."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8621333002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8586161002",
+    "title": "Staff Manufacturing Test Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Manufacturing Test Engineer – Server Hardware Graphcore is a globally recognised leader in Artificial Intelligence computing systems. The company designs advanced semiconductors and data centre hardware that provide the specialised processing power needed to drive AI innovation, while delivering…",
+    "requirements": [
+      "The company designs advanced semiconductors and data centre hardware that provide the specialised processing power needed to drive AI…",
+      "The ideal candidate has strong experience in server hardware manufacturing, Linux-based test environments, diagnostic test coverage…",
+      "This role requires both technical depth and hands-on manufacturing execution experience, with the ability to drive best practices across…",
+      "DIFFERENTIATORS 8+ years of experience in manufacturing test engineering, hardware test engineering, or production test development.",
+      "Experience supporting high-volume server manufacturing or similar complex compute, networking, storage, or data center hardware products."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8586161002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8909256002",
+    "title": "Staff Mechanical Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Graphcore Graphcore is a leading innovator in artificial intelligence computing. We develop hardware, software, and data center infrastructure that provide the specialized processing and systems capabilities needed to advance AI while improving the efficiency required for broad adoption.",
+    "requirements": [
+      "We develop hardware, software, and data center infrastructure that provide the specialized processing and systems capabilities needed to…",
+      "Lead design reviews, resolve technical issues, and document decisions, risks, and required follow-up actions.",
+      "Guide engineers, share technical knowledge, and assess emerging mechanical technologies for future data center deployments.",
+      "What You Will Bring A bachelor's degree or equivalent experience in mechanical engineering or a related discipline.",
+      "Experience crafting or reviewing mechanical systems for data centers, critically important facilities, or comparable infrastructure."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8909256002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8604010002",
+    "title": "Staff SLT Test Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Graphcore At Graphcore, we’re building the future of AI compute. We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.As part of the SoftBank Group, backed by…",
+    "requirements": [
+      "We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and…",
+      "C andidate Profile Essential: Experience in System-Level Test, production test, characterization, or post-silicon validation of complex…",
+      "Knowledge of DFT methodologies including scan, JTAG, BIST, MBIST, boundary scan, and manufacturing test architectures.",
+      "Experience working with OSATs, contract manufacturers, and high-volume manufacturing environments.",
+      "Strong scripting, automation, and debug skills using Python, Tcl, Shell, Perl, or similar languages."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8604010002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-graphcore-8880101002",
+    "title": "Supply Quality Engineer",
+    "company": "Graphcore",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Join the Team at Graphcore Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every…",
+    "requirements": [
+      "Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives.",
+      "Job Summary We are seeking a highly motivated individual with experience in managing supply chain quality in a high-tech manufacturing…",
+      "The Team The Graphcore Quality Team delivers outstanding customer experience and champions sustainable excellence throughout Graphcore.",
+      "Responsibilities and Duties Facilitate APQP activities such as risk assessment, failure mode and effects analysis (FMEA), and control plan…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8880101002",
+    "posted_at": "2026-12-11T09:44:12Z"
+  },
+  {
+    "id": "gh-noxgroup-5479530008",
+    "title": "Field Engineer",
+    "company": "Nox Group",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "At Nox Group, we are dedicated to humanizing construction as one of the fastest-growing industrial enterprises in the US. Nox Group owns and operates Corbins, RMCI, Nox Innovations, and Construction Labels, and our teams set the standard as industry leaders.",
+    "requirements": [
+      "Promptly reports field issues to the Project Engineer and Field Superintendent Track and report weekly quantities of installed materials…",
+      "In order to safely and successfully perform job duties you must be able to: Potentially lift up to 50 pounds Potentially need to do…",
+      "We reserve the right to continually monitor your ability to safely and successfully complete these inherent physical responsibilities and…"
+    ],
+    "apply_url": "https://noxgroup.us/careers/?gh_jid=5479530008",
+    "posted_at": "2026-12-11T08:07:22Z"
+  },
+  {
+    "id": "gh-noxgroup-5500707008",
+    "title": "Electrical Commissioning Manager",
+    "company": "Nox Group",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "At Nox Group, we are dedicated to humanizing construction as one of the fastest-growing industrial enterprises in the US. Nox Group owns and operates Corbins, RMCI, Nox Innovations, and Construction Labels, and our teams set the standard as industry leaders.",
+    "requirements": [
+      "You will play a pivotal role in planning and organizing the electrical commissioning required for the project and ensuring our Electrical…",
+      "Requirements Minimum of 3-5 years of electrical commissioning experience and 10+ years of electrical construction experience.",
+      "Proven experience managing commissioning teams on major industrial projects.",
+      "Ability to handle multiple projects.",
+      "Strong organizational skills."
+    ],
+    "apply_url": "https://noxgroup.us/careers/?gh_jid=5500707008",
+    "posted_at": "2026-12-11T08:06:03Z"
+  },
+  {
+    "id": "gh-doordashusa-8475888",
+    "title": "Strategic Account Development Executive, SMB Ads Sales",
+    "company": "DoorDash USA",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About the Team The SMB Strategic Ads Sales team helps small and mid-sized restaurants grow with DoorDash advertising. We are part of DoorDash's Account Development organization and a new, specialized team focused entirely on advertising, including Sponsored Listings and Promotions.",
+    "requirements": [
+      "You have 5+ years of experience in quota-carrying sales, account management with an expansion target, or business development, ideally with…",
+      "You have demonstrated AI fluency and experience leveraging tools such as Claude, ChatGPT, and Glean to automate prospecting and outreach…",
+      "Applications for this position are accepted on an ongoing basis Compensation Actual compensation within the pay range listed below will be…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8475888",
+    "posted_at": "2026-12-11T06:31:32Z"
+  },
+  {
+    "id": "gh-doordashusa-8468082",
+    "title": "Strategic Account Development Executive - Marketplace",
+    "company": "DoorDash USA",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About the Team On the Marketplace Account Development team, we focus on growing existing DoorDash merchant partnerships by identifying opportunities to increase revenue, drive product adoption, and improve performance on our platform. We take a consultative, data-driven approach to understanding…",
+    "requirements": [
+      "We're excited about you because… You have 5+ years of sales experience , including 3+ years of experience growing and expanding an existing…",
+      "You have direct experience selling digital advertising and promotional solutions , such as paid media, sponsored placements…",
+      "You have experience managing a full-cycle B2B sales process, including discovery, solution selling, objection handling, and closing.",
+      "You have experience building and expanding relationships with existing customers, including business owners, senior executives, and other…",
+      "You have strong analytical skills, including proficiency in Excel or similar reporting tools, and experience using data to identify…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8468082",
+    "posted_at": "2026-12-11T06:31:29Z"
+  },
+  {
+    "id": "gh-2k-7999672003",
+    "title": "Director, Program Delivery",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K , one of the top-selling franchises in the world, and legendary titles like BioShock® , Borderlands® , Mafia , Sid Meier’s Civilization® , and XCOM® , as well as fan favorites…",
+    "requirements": [
+      "This role requires someone equally comfortable setting strategy in the room with executives and rolling up their sleeves to unblock a…",
+      "10+ years in technical program management, technical production, or engineering leadership, including experience managing or leading a team…",
+      "All candidates must be legally authorized to work in the United States without requiring current or future employer sponsorship."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/7999672003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "gh-2k-8214468003",
+    "title": "Manager, FinOps and Observability",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K , one of the top-selling franchises in the world, and legendary titles like BioShock® , Borderlands® , Mafia , Sid Meier’s Civilization ®, and XCOM® , as well as fan favorites…",
+    "requirements": [
+      "The ideal candidate brings strong engineering leadership experience and a strong background in cloud infrastructure, with experience in…",
+      "What Will Make You A Great Fit 5+ years of experience in SRE, platform engineering, cloud infrastructure, FinOps, or related technical…",
+      "Experience mentoring engineers and contributing to hiring and performance decisions.",
+      "Deep hands-on experience with AWS and/or GCP, including how architecture and usage decisions drive cost.",
+      "Hands-on experience in cloud cost management or observability, with working knowledge of the other."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8214468003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "gh-2k-8004977003",
+    "title": "Principal Product Manager, Infrastructure",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are Founded in 2005, 2K Games is a global video game company, publishing titles developed by some of the most influential game development studios in the world. Our studios responsible for developing 2K’s portfolio of world-class games across multiple platforms, include Visual Concepts…",
+    "requirements": [
+      "Through strong communication and reliable delivery, you will inspire trust and confidence in 2K Technology’s ability to solve on behalf of…",
+      "Who We Think Will Be A Great Fit ● 7-10+ years in product or project management, developing and delivering technical software products.",
+      "You have experience aligning others to the vision and accelerating the great ideas of others.",
+      "● Strong oral and written communication skills, with keen attention to detail.",
+      "You have experience presenting to senior management and key stakeholders to drive decisions and win buy-in for your ideas."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8004977003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "gh-2k-8010965003",
+    "title": "Senior Build Systems Engineer",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K , one of the top-selling franchises in the world, and legendary titles like BioShock® , Borderlands® , Mafia , Sid Meier’s Civilization® , and XCOM® , as well as fan favorites WWE® 2K…",
+    "requirements": [
+      "What We Need We are seeking a Senior Build Systems Engineer with 3-5 years+ of relevant experience running production game development…",
+      "The ideal candidate will bring deep technical expertise, a proactive problem-solving mindset, and proven experience troubleshooting complex…",
+      "Must-Haves 3-5 years+ of relevant experience running, optimizing, and maintaining production-level build systems supporting game or…",
+      "Proven hands-on experience migrating existing build pipelines to cloud infrastructure (AWS, Azure, or GCP) with a track record of…",
+      "Strong proficiency in scripting and automation using languages such as Python, C#, Groovy, or similar."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8010965003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "gh-2k-8010003003",
+    "title": "Senior Software Engineer",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are 2K is headquartered in Novato, California and is a wholly owned label of Take-Two Interactive Software, Inc. Founded in 2005, 2K Games is a global video game company, publishing titles developed by some of the most influential game development studios in the world.",
+    "requirements": [
+      "● Optimize infrastructure and runtime costs to deliver a seamless player experience while maintaining operational efficiency.",
+      "What You Bring ● 3–8+ years of experience designing and building backend systems and microservices using Go (Golang) or Java",
+      "● Proficiency with both relational (RDBMS) and NoSQL databases, including schema design and query optimization.",
+      "● Practical experience with CI/CD pipelines and automation tools (e.g., GitHub Actions, Jenkins, ArgoCD).",
+      "● Knowledge of authentication and authorization standards (OpenID Connect, OAuth 2.0, JWT) ● Understanding of secure coding best practices…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8010003003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "gh-2k-7829580003",
+    "title": "Staff Platform Engineer",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K , one of the top-selling franchises in the world, and legendary titles like BioShock® , Borderlands® , Mafia , Sid Meier’s Civilization® , and XCOM® , as well as fan favorites…",
+    "requirements": [
+      "This role is dedicated to treating the platform as a product, with the primary goal of optimizing the experience for internal Game Service…",
+      "Cross-Functional Impact: Exercise the ability to influence without authority across different development teams and studios while…",
+      "Developer Experience (DevEx) Strategy: Identify bottlenecks in the software development lifecycle and build automated solutions to improve…",
+      "Must-Haves Behavioral: Strong \"customer-first\" mindset with a focus on internal developer needs; ability to influence without authority…",
+      "Strategic Influence: Ability to translate long-term business goals into technical roadmaps for the platform team."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/7829580003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "gh-2k-8037627003",
+    "title": "Staff Quality Assurance Engineer",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K , one of the top-selling franchises in the world, and legendary titles like BioShock® , Borderlands® , Mafia , Sid Meier’s Civilization® , and XCOM® , as well as fan favorites…",
+    "requirements": [
+      "Must-Haves A passion for games and an established track record of technical leadership in software architecture, QA engineering, or…",
+      "Bachelor's degree in Computer Science (preferred) or equivalent experience with 7+ years in software engineering, QA architecture, or…",
+      "Expert-level architecture skills in designing complex testing systems, AI SDLC workflows, and agentic orchestration platforms (Kiro Crew…",
+      "Nice-to-Haves Experience as a former manager or tech lead who has intentionally chosen an Individual Contributor path to drive maximum…",
+      "Incumbents will follow any other instructions and will perform other related duties, as may be required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8037627003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "gh-2k-7812716003",
+    "title": "Staff Security Architect",
+    "company": "2K",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K , one of the top-selling franchises in the world, and legendary titles like BioShock® , Borderlands® , Mafia *,* Sid Meier’s Civilization ®, and XCOM® , as well as fan favorites…",
+    "requirements": [
+      "The ideal candidate has hands-on experience designing and operating medium to large enterprise environments, with a genuine interest in…",
+      "Technical skills and experience matter, but so does the ability to collaborate.",
+      "What Will Make You A Great Fit Experience with Linux architectures and enterprise security design, and the ability to explain complex…",
+      "Around 5 years of experience in an engineering-focused role at a medium to large enterprise, including experience mentoring or guiding…",
+      "Working knowledge of the Linux Platform as a Service and its challenges in a retail or product environment."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/7812716003",
+    "posted_at": "2026-12-11T06:31:11Z"
+  },
+  {
+    "id": "ashby-nabihealth-ec9d35db-592d-4c4d-bfe2-e44b5e00990d",
+    "title": "Clinical Partnerships Manager - Austin, TX",
+    "company": "Nabihealth",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Dietitians and therapists welcome. Bring your clinical experience into a career building provider relationships and helping more people access high quality care.",
+    "requirements": [
+      "Bring your clinical experience into a career building provider relationships and helping more people access high quality care.",
+      "WHAT YOU’LL DO - Spend five days per week in the field visiting healthcare practices within an approximately one-hour driving radius…",
+      "Location: Austin, TX."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/nabihealth/ec9d35db-592d-4c4d-bfe2-e44b5e00990d",
+    "posted_at": "2026-12-11T06:15:13Z"
+  },
+  {
+    "id": "gh-clear-8475756",
+    "title": "Director, Business Development - Healthcare (CLEAR1 - B2B)",
+    "company": "CLEAR - Corporate",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "CLEAR is building THE secure identity company of the future. Our mission is to make experiences safer and easier—physically and digitally.",
+    "requirements": [
+      "Land new B2B opportunities and expand to additional opportunities to broaden CLEAR’s network throughout the client’s organization Develop…",
+      "Must be able to “think big” about opportunities while bringing analytical rigor and using data to evaluate those opportunities and having a…",
+      "You possess time-management and prioritization skills and are excited to roll-up your sleeves Willingness to travel as required (up to 50%…",
+      "OTE will vary depending on various factors which include, but are not limited to location, education, skills, experience and performance."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/clear/jobs/8475756",
+    "posted_at": "2026-12-11T03:03:27Z"
+  },
+  {
     "id": "gh-dlrgroup-5446174008",
     "title": "Project Manager",
     "company": "DLR Group",
@@ -24,6 +603,21 @@
     ],
     "apply_url": "https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5075288101",
     "posted_at": "2026-12-11T00:53:54Z"
+  },
+  {
+    "id": "gh-aegworldwide-8970091002",
+    "title": "Contract Administrator - Southwest",
+    "company": "AEG Worldwide",
+    "city": "Austin, TX",
+    "job_type": "Contract",
+    "summary": "For more than 20 years, AEG has played a pivotal role in transforming sports and live entertainment. Annually, we host more than 160 million guests, promote more than 10,000 shows and present more than 22,000 events around the world.",
+    "requirements": [
+      "For more than 20 years, AEG has played a pivotal role in transforming sports and live entertainment.",
+      "Required Qualifications High School Diploma or its equivalency (BA/BS Degree Preferred) 2-4 years Of related work experience Paralegal…",
+      "We are committed to innovation, artistry, and community, and leverage the power of our 300+ venues, leading sports franchises, marquee…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8970091002",
+    "posted_at": "2026-12-11T00:52:10Z"
   },
   {
     "id": "ashby-scribdinc-277cbb34-de20-447d-97e6-dbab1b046265",
@@ -271,6 +865,23 @@
     "posted_at": "2026-12-10T21:58:57Z"
   },
   {
+    "id": "gh-alertmedia-8976487002",
+    "title": "Product Manager",
+    "company": "AlertMedia",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Do work that matters. At AlertMedia , we help organizations protect their people, operations, and brand.",
+    "requirements": [
+      "What you bring to the role: Strong knowledge of the products corporate security teams use to monitor and resolve threats across social…",
+      "Product management experience, ideally in security, threat intelligence, or data-heavy SaaS, or demonstrated ownership of a…",
+      "Advanced written and verbal communication skills, with the ability to hold a technical conversation with Engineering and a strategic one…",
+      "A collaborative, no-ego approach and the ability to manage multiple priorities in a fast-moving environment.",
+      "Bonus Experience building or scaling an intelligence function, including analyst workflow design, reporting standards, and escalation…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alertmedia/jobs/8976487002",
+    "posted_at": "2026-12-10T21:58:50Z"
+  },
+  {
     "id": "gh-optiverus-8142708002",
     "title": "Software Engineer - Research Platform",
     "company": "Optiver",
@@ -323,6 +934,21 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/edlink/448c4c57-cb9a-4a63-b2f4-1e36128a263b",
     "posted_at": "2026-12-10T21:42:34Z"
+  },
+  {
+    "id": "gh-aegworldwide-8896673002",
+    "title": "Assistant Production Manager - United Heritage Hall",
+    "company": "AEG Worldwide",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "For more than 20 years, AEG has played a pivotal role in transforming sports and live entertainment. Annually, we host more than 160 million guests, promote more than 10,000 shows and present more than 22,000 events around the world.",
+    "requirements": [
+      "For more than 20 years, AEG has played a pivotal role in transforming sports and live entertainment.",
+      "Perform other duties responsibilities as deemed appropriate by management and supervisors Required Qualifications High School Diploma or…",
+      "without assistance Ability to stand, walk, and climb stairs for long periods of time Working knowledge of technical aspects of concert…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8896673002",
+    "posted_at": "2026-12-10T21:32:40Z"
   },
   {
     "id": "gh-neuralink-8211056003",
@@ -615,6 +1241,22 @@
     "posted_at": "2026-12-10T20:06:58Z"
   },
   {
+    "id": "gh-alertmedia-8925962002",
+    "title": "Enterprise Customer Success Manager",
+    "company": "AlertMedia",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Do work that matters. At AlertMedia, we help organizations protect their people, operations, and brand.",
+    "requirements": [
+      "What you get to every day: Build strong relationships with our customers in the enterprise category Evaluate risk management for each…",
+      "Candidates must have existing authorization to work in the U.S.",
+      "By applying, you acknowledge that all interviews and assessments must be completed by you and not by another individual acting on your…",
+      "Commitment to community service with opportunities to give back A Best Places to Work company 10 years in a row and numerous other awards…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alertmedia/jobs/8925962002",
+    "posted_at": "2026-12-10T20:00:53Z"
+  },
+  {
     "id": "gh-googlefiber-6185240004",
     "title": "Outside Sales Representative, Residential",
     "company": "gFiber",
@@ -678,6 +1320,23 @@
     ],
     "apply_url": "https://gfiber.com/careers/job/?gh_jid=6017328004",
     "posted_at": "2026-12-10T19:56:13Z"
+  },
+  {
+    "id": "gh-alertmedia-8875582002",
+    "title": "Enterprise Account Director",
+    "company": "AlertMedia",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Do work that matters. At AlertMedia , we help organizations protect their people, operations, and brand.",
+    "requirements": [
+      "Schedule and deliver customized virtual and in-person meetings and product demonstrations to the assigned targets in your territory Work…",
+      "Salesforce experience managing and logging tasks and activities regularly and correctly Accurate forecasting ability Entrepreneurial…",
+      "Candidates must have existing authorization to work in the U.S.",
+      "By applying, you acknowledge that all interviews and assessments must be completed by you and not by another individual acting on your…",
+      "Commitment to community service with opportunities to give back A Best Places to Work company 10 years in a row and numerous other awards…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alertmedia/jobs/8875582002",
+    "posted_at": "2026-12-10T19:53:00Z"
   },
   {
     "id": "gh-spacex-8934419002",
@@ -794,6 +1453,328 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966444002?gh_jid=8966444002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8565650002",
+    "title": "Construction Project Manager (Starlink)",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "The following project management responsibilities are applicable: Provide guidance and input on preliminary scope/customer requests…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8565650002?gh_jid=8565650002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8966448002",
+    "title": "Content Compliance Analyst",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Curate and extract metrics and associated data required under, and as part of, regulatory obligations, such as…",
+      "BASIC QUALIFICATIONS: 3+ years of experience in data analysis, business intelligence, analytics engineering or a quantitative role.",
+      "Experience writing Structured Query Language (SQL) queries against large datasets.",
+      "Experience using Python for data processing or automation.",
+      "PREFERRED SKILLS AND EXPERIENCE: Experience with cloud data warehouses and business intelligence (BI) tools (for example BigQuery…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966448002?gh_jid=8966448002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8955810002",
+    "title": "Corporate Counsel",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "from an accredited law school 6+ years in corporate or M&A at a top-tier law firm or in-house company PREFERRED SKILLS AND EXPERIENCE…",
+      "State Must be able to work extended hours and weekends as needed This role is full time, five days a week, on-site and based in either Palo…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955810002?gh_jid=8955810002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8946246002",
+    "title": "Corporate Paralegal",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "We're seeking someone with outstanding organizational and interpersonal skills, sound judgment, and the ability to thrive in a fast-paced…",
+      "RESPONSIBILITIES: Assist with forming and maintaining entities, particularly international subsidiary and regulatory filings Draft board…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946246002?gh_jid=8946246002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8967228002",
+    "title": "Deal Desk Analyst - Americas",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Partner with Americas sales, legal, finance, and revenue operations to structure, negotiate, and close complex enterprise…",
+      "You don't wait to be told what to think, you come with a perspective and know how to back it up Operate with urgency, ownership, and very…",
+      "Annual Salary: $200,000 - $250,000 USD Your actual level and base salary will be determined on a case-by-case basis and may vary based on…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967228002?gh_jid=8967228002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8971638002",
+    "title": "Design Verification Engineer (Silicon Engineering)",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "DESIGN VERIFICATION ENGINEER (SILICON ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
+      "RESPONSIBILITIES: Responsible for digital ASIC verification at block and system level Write and review test plans, develop test harnesses…",
+      "Python for automation RTL design, chip bring-up, and post-silicon validation experience Ability to work in a dynamic environment with…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8971638002?gh_jid=8971638002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8946366002",
+    "title": "Dispute Analyst, X Money",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "This fast-paced role requires strong analytical skills and collaboration with Fraud, Compliance, and Customer Support teams to deliver…",
+      "RESPONSIBILITIES: Investigate incoming customer disputes across P2P, debit/credit card, and ACH transactions, ensuring compliance with…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946366002?gh_jid=8946366002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8895420002",
+    "title": "Finance Manager",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Identify resource requirements for business groups, including headcount, capital, vehicle refurb/build costs, and…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8895420002?gh_jid=8895420002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8918421002",
+    "title": "Financial Analyst",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Lead forecast of key performance indicators, including spending and resource requirements for assigned business groups…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8918421002?gh_jid=8918421002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8967631002",
+    "title": "Global Supervisor, Law Enforcement Response Team",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "All other duties and responsibilities as required by the business needs.",
+      "BASIC QUALIFICATIONS: Bachelor’s degree.",
+      "5+ years of people management experience, including leading global, distributed teams and mentoring and retaining diverse talent.",
+      "8+ years of experience in law enforcement response, legal process or trust and safety operations, including user information requests and…",
+      "PREFERRED SKILLS AND EXPERIENCE: Advanced degree (JD, MA/MS)."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967631002?gh_jid=8967631002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8948896002",
+    "title": "Global Supply Manager (Compute Infrastructure)",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "Our organization moves quickly, and you must too.",
+      "SpaceX has the unique ability and desire to influence and shape suppliers to be better with us as we challenge our supply chain on cost…",
+      "RESPONSIBILITIES: Own end-to-end sourcing for assigned AI compute categories, which may include GPU/accelerator systems, OEM/ODM rack…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8948896002?gh_jid=8948896002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8946924002",
+    "title": "Global Supply Manager, Data Center Cooling Equipment",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Partner deeply with responsible engineers, thermal architects, and facility teams to co-define commodity strategy…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946924002?gh_jid=8946924002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8949128002",
+    "title": "Global Supply Manager (Network Infrastructure)",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "Our organization moves quickly, and you must too.",
+      "SpaceX has the unique ability and desire to influence and shape suppliers to be better with us as we challenge our supply chain on cost…",
+      "RESPONSIBILITIES: Own end-to-end sourcing for assigned network categories, which may include switches, NICs/DPUs, optical transceivers…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8949128002?gh_jid=8949128002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8946185002",
+    "title": "Infrastructure Security Engineer, Bare Metal & Platform",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Design and implement secure bare-metal and private-cloud architectures (servers, storage, out-of-band management…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946185002?gh_jid=8946185002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8975286002",
+    "title": "Lead, Business Operations (SpaceXSI)",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "We are applying our experience building rockets and spacecraft to develop the world’s most scalable path to superintelligence, to connect…",
+      "outsource choices, and location Identify initiatives for improvement of SpaceX’s operational and cost trajectory, including developing…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8975286002?gh_jid=8975286002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8967917002",
+    "title": "Manager, Technical Support Engineering",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "Ideal candidates are former support engineers with proven leadership experience who thrive in fast-paced startup environments, are…",
+      "RESPONSIBILITIES: Lead, mentor, and grow a team of Technical Support Engineers through coaching, feedback, and career development Serve as…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967917002?gh_jid=8967917002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8800765002",
+    "title": "Physical Design Engineer (Silicon Engineering)",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "PHYSICAL DESIGN ENGINEER (SILICON ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
+      "synthesis, floorplanning, power/ground grid generation, place and route, timing, noise, physical verification, electromigration, voltage…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8800765002?gh_jid=8800765002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8654614002",
+    "title": "Principal DFT Engineer (Silicon Engineering)",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "PRINCIPAL DFT ENGINEER (SILICON ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
+      "Provide post-silicon testing and validation support Responsible for evaluating design readiness for scan insertion through RTL and physical…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8654614002?gh_jid=8654614002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8934421002",
+    "title": "Regional Director, Geo Enterprise",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Hire, develop, and coach a high-performing team of Enterprise Account Executives to meet and exceed revenue targets…",
+      "You coach through live opportunities, not just pipeline reviews Strong operational discipline: you know how to run a forecast, inspect a…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8934421002?gh_jid=8934421002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8946379002",
+    "title": "Safety Trainer, X Money",
+    "company": "SpaceX",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Create and facilitate high-impact learning experiences—including live virtual sessions, in-person workshops, and…",
+      "Experience with Learning Management Systems (LMS), CRM tools, and content authoring software like Articulate 360 or Adobe Captivate Strong…",
+      "Certified Professional in Talent Development (CPTD), Training Industry Certified Professional in Training Management (CPTM) or similar…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946379002?gh_jid=8946379002",
     "posted_at": "2026-12-10T19:50:37Z"
   },
   {
@@ -2047,883 +3028,5 @@
     ],
     "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=4964390101",
     "posted_at": "2026-12-09T18:25:27Z"
-  },
-  {
-    "id": "gh-flyzipline-7677297003",
-    "title": "UAS Technician",
-    "company": "Zipline",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Zipline Zipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere.",
-    "requirements": [
-      "About You and The Role Zipline is seeking Aviation Maintenance Technicians who have sound judgment, excellent interpersonal skills and high…",
-      "Meet continuing training requirements to maintain certifications and qualifications.",
-      "What You'll Bring Basic engineering knowledge: mechanical, electrical and software Mechanical and electrical integration and assembly and…",
-      "Must be able to receive FAA Repairman Certification Ability to lift and or move up to 55 pounds Must have a valid US Driver's License 50%…",
-      "Preferred Qualifications Prior experience in aircraft maintenance or similar technician role Experience in the use of procedure manuals…"
-    ],
-    "apply_url": "https://www.zipline.com/open-roles/7677297003?gh_jid=7677297003",
-    "posted_at": "2026-12-09T18:24:22Z"
-  },
-  {
-    "id": "gh-rubrik-8396497",
-    "title": "Enterprise Account Executive, South TOLA",
-    "company": "Rubrik Job Board",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Rubrik’s sales organization is a united group of elite cross-functional sales professionals that help companies & government entities achieve resilience against cyberattacks, malicious insiders, and operational disruptions. We offer continuous professional development through our world class sales…",
-    "requirements": [
-      "The AE must drive pipeline generation daily while working with Sales Engineers, Sales Development, Channel Development and Rubrik Channel…",
-      "management with feedback about the local market opportunity and identification of new business opportunities and channel partnerships…",
-      "All this while doing something that truly matters, protecting the world's data."
-    ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8396497?gh_jid=8396497",
-    "posted_at": "2026-12-09T18:23:54Z"
-  },
-  {
-    "id": "gh-rubrik-8378651",
-    "title": "SMB Account Executive",
-    "company": "Rubrik Job Board",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Rubrik’s sales organization is a united group of elite cross-functional sales professionals that help companies & government entities achieve resilience against cyberattacks, malicious insiders, and operational disruptions. We offer continuous professional development through our world class sales…",
-    "requirements": [
-      "What you’ll do: Define and execute sales plans for the assigned territory to meet and exceed quota through prospecting, qualifying…",
-      "All this while doing something that truly matters, protecting the world's data.",
-      "Rubrik’s Mid Market Sales Team forms the core of our ambitious go to market strategy and revenue growth engine."
-    ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8378651?gh_jid=8378651",
-    "posted_at": "2026-12-09T18:23:52Z"
-  },
-  {
-    "id": "gh-rubrik-8268237",
-    "title": "Sales Engineering Intern, Summer 2027",
-    "company": "Rubrik Job Board",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "Internship Dates: June 1, 2027 - August 20, 2027 About Rubrik Rubrik (RBRK), the Security and AI Operations Company, leads at the intersection of data protection, cyber resilience, and enterprise AI acceleration. Rubrik Security Cloud delivers complete cyber resilience by securing, monitoring, and…",
-    "requirements": [
-      "We don't just answer technical questions, we shape the required capabilities a deal comes down to.",
-      "During the internship, you’ll have access to: Meaningful projects : The opportunity to translate your education into hands-on professional…",
-      "Program Structure Over 12 weeks, you'll move through three phases: Phase 1 – Foundations (Weeks 1–4): Tech Sales 101, presentation skills…",
-      "Preferred Qualifications & Experience You’ll Need Currently pursuing a Bachelor's degree or Master’s degree Graduating in December 2027 or…",
-      "This could also be an aptitude to learning new things, we will teach the tech Prior customer-facing experience (support, sales, TA roles…"
-    ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8268237?gh_jid=8268237",
-    "posted_at": "2026-12-09T18:23:50Z"
-  },
-  {
-    "id": "gh-rubrik-2146030",
-    "title": "Sales Development Representative",
-    "company": "Rubrik Job Board",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Rubrik's Sales Organization Rubrik's sales team helps enterprises and government entities achieve cyber resilience — protection against cyberattacks, malicious insiders, and operational disruptions. Our One Rubrik selling approach means you'll have cross-functional support, dedicated…",
-    "requirements": [
-      "What You'll Do Prospecting & Pipeline Generation Research target accounts, identify high-potential contacts, and craft personalized…",
-      "What You'll Bring Required: 0–2 years of experience in B2B sales, lead generation, or a customer-facing role (internships and…",
-      "soil required Preferred: Familiarity with Salesforce, Outreach, Orum, or similar sales engagement tools Exposure to cybersecurity or data…"
-    ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.2146030?gh_jid=2146030",
-    "posted_at": "2026-12-09T18:23:47Z"
-  },
-  {
-    "id": "gh-purestorage-8412451",
-    "title": "Account Executive, Portworx (Strategics)",
-    "company": "Everpure",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI…",
-    "requirements": [
-      "IN THIS ROLE YOU WILL: Grow a territory and manage deals from land to expand, doing account planning/selling across our Enterprise…",
-      "A basic technical understanding of the enterprise software, container, cloud native, and storage domains Ability to present Portworx and…",
-      "Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location.",
-      "We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8412451",
-    "posted_at": "2026-12-09T18:21:13Z"
-  },
-  {
-    "id": "gh-asm-4964389101",
-    "title": "Field Service Talent Community (U.S.)",
-    "company": "ASM",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Step into a career with ASM, where cutting edge technology meets collaborative culture. ​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-    "requirements": [
-      "​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-      "As the semiconductor industry continues to experience rapid growth, ASM is proactively building relationships with talented Field Service…",
-      "Associate's degree, Bachelor's degree, military technical training, or equivalent experience in Engineering, Electronics, Mechatronics…",
-      "Excellent communication skills and the ability to build strong customer relationships.",
-      "Ability to work in semiconductor manufacturing and cleanroom environments."
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=4964389101",
-    "posted_at": "2026-12-09T18:21:08Z"
-  },
-  {
-    "id": "gh-asm-5056474101",
-    "title": "Field Service Managers | Lead the Teams Powering Tomorrow",
-    "company": "ASM",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Step into a career with ASM, where cutting edge technology meets collaborative culture. ​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-    "requirements": [
-      "​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-      "What We Are Looking For Experience in Field Service, semiconductor equipment, capital equipment, or complex technical operations.",
-      "Previous people management, technical leadership, or team leadership experience.",
-      "Experience managing customer relationships, technical escalations, and operational priorities.",
-      "Ability to coach, motivate, and develop technical professionals."
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=5056474101",
-    "posted_at": "2026-12-09T18:20:12Z"
-  },
-  {
-    "id": "gh-asm-4964391101",
-    "title": "Field Service Engineers | Engineer What's Next",
-    "company": "ASM",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Step into a career with ASM, where cutting edge technology meets collaborative culture. ​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-    "requirements": [
-      "​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-      "At ASM, you'll have the opportunity to work with advanced semiconductor manufacturing equipment, collaborate with technical experts, and…",
-      "Whether you're transitioning into semiconductor Field Service or looking to expand your existing technical experience, we're interested in…",
-      "What We Are Looking For Associate's degree, Bachelor's degree, military technical training, or equivalent relevant technical experience in…",
-      "Experience troubleshooting complex electrical, mechanical, electronic, or automated systems."
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=4964391101",
-    "posted_at": "2026-12-09T18:18:43Z"
-  },
-  {
-    "id": "gh-disco-8978188002",
-    "title": "IT Security Analyst- US",
-    "company": "DISCO",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Your Impact The Security Analyst is a foundational member of the Information Security team, responsible for executing daily security operations and contributing to the security posture of the environment. This role focuses on alert triage, initial incident response activities, and developing core…",
-    "requirements": [
-      "This role focuses on alert triage, initial incident response activities, and developing core security skills under regular supervision.",
-      "Implementation of security standards, compliance activities and other projects as required.",
-      "Who You Are 1+ year of dedicated Information Security experience required.",
-      "2-3 years working in enterprise IT roles such as System Administrator or HelpDesk.",
-      "Experience managing and maintaining Security or Enterprise IT tools Describe other preferred experience for the position, including length…"
-    ],
-    "apply_url": "https://www.csdisco.com/careers-listing?gh_jid=8978188002",
-    "posted_at": "2026-12-09T18:04:15Z"
-  },
-  {
-    "id": "gh-flyzipline-7679586003",
-    "title": "Site Acquisition Manager, Central",
-    "company": "Zipline",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Zipline Zipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere.",
-    "requirements": [
-      "What You'll Bring 5-7 years of site acquisition / real estate dealmaking experience (distributed infrastructure, retail rollouts, QSR…",
-      "Proven ability to source and close deals end-to-end (not just support).",
-      "Experience driving contracting workflows (LOI → definitive agreement) and managing multiple concurrent redlines with Legal.",
-      "Working knowledge of early feasibility considerations (zoning/land-use, access, utilities, permitting constraints) to qualify sites…",
-      "Strong organizational rigor and CRM discipline; proficiency with a CRM system (e.g., Salesforce or equivalent) for pipeline management and…"
-    ],
-    "apply_url": "https://www.zipline.com/open-roles/7679586003?gh_jid=7679586003",
-    "posted_at": "2026-12-09T17:54:03Z"
-  },
-  {
-    "id": "gh-flyzipline-7765289003",
-    "title": "Site Acquisition Manager - Central",
-    "company": "Zipline",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Zipline Zipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere.",
-    "requirements": [
-      "What You'll Bring 5-7 years of site acquisition / real estate dealmaking experience (distributed infrastructure, retail rollouts, QSR…",
-      "Proven ability to source and close deals end-to-end (not just support).",
-      "Experience driving contracting workflows (LOI → definitive agreement) and managing multiple concurrent redlines with Legal.",
-      "Working knowledge of early feasibility considerations (zoning/land-use, access, utilities, permitting constraints) to qualify sites…",
-      "Strong organizational rigor and CRM discipline; proficiency with a CRM system (e.g., Salesforce or equivalent) for pipeline management and…"
-    ],
-    "apply_url": "https://www.zipline.com/open-roles/7765289003?gh_jid=7765289003",
-    "posted_at": "2026-12-09T17:53:48Z"
-  },
-  {
-    "id": "gh-vercel-6269284004",
-    "title": "Manager, Technical Account Management",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.",
-    "requirements": [
-      "For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.",
-      "What you will do: Lead and coach a team of Technical Account Managers, from hiring and ramp through career growth and the quality of their…",
-      "Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.",
-      "Actual salary will be based on job-related skills, experience, and location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6269284004",
-    "posted_at": "2026-12-09T17:25:05Z"
-  },
-  {
-    "id": "gh-vercel-6280828004",
-    "title": "Marketing Operations Manager",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.",
-    "requirements": [
-      "For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.",
-      "What you'll do: Administer the martech stack, including Customer.io and its integrations with Salesforce, Snowflake, and downstream…",
-      "Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.",
-      "Actual salary will be based on job-related skills, experience, and location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6280828004",
-    "posted_at": "2026-12-09T17:25:05Z"
-  },
-  {
-    "id": "gh-vercel-6248603004",
-    "title": "Manager, Startup Sales - Install Base",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Manager, Startup Sales - Install Base position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6248603004",
-    "posted_at": "2026-12-09T17:25:04Z"
-  },
-  {
-    "id": "gh-vercel-6236991004",
-    "title": "Technical Business Development Representative",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Technical Business Development Representative position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6236991004",
-    "posted_at": "2026-12-09T17:25:04Z"
-  },
-  {
-    "id": "gh-vercel-6123443004",
-    "title": "Commercial Account Executive, Install Base",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Commercial Account Executive, Install Base position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6123443004",
-    "posted_at": "2026-12-09T17:25:03Z"
-  },
-  {
-    "id": "gh-vercel-6120051004",
-    "title": "Head of Professional Services",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Head of Professional Services position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6120051004",
-    "posted_at": "2026-12-09T17:25:03Z"
-  },
-  {
-    "id": "gh-vercel-6119846004",
-    "title": "Head of Solutions Architecture, Startups",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Head of Solutions Architecture, Startups position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6119846004",
-    "posted_at": "2026-12-09T17:25:03Z"
-  },
-  {
-    "id": "gh-vercel-6119765004",
-    "title": "Integrated Campaigns Manager",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Integrated Campaigns Manager position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6119765004",
-    "posted_at": "2026-12-09T17:25:03Z"
-  },
-  {
-    "id": "gh-vercel-6188894004",
-    "title": "Senior Partner Programs Manager",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Partner Programs Manager position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6188894004",
-    "posted_at": "2026-12-09T17:25:03Z"
-  },
-  {
-    "id": "gh-vercel-6112845004",
-    "title": "Senior Technical Account Manager",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Technical Account Manager position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6112845004",
-    "posted_at": "2026-12-09T17:25:03Z"
-  },
-  {
-    "id": "gh-vercel-6188898004",
-    "title": "Strategic Product Partnerships Lead",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Strategic Product Partnerships Lead position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6188898004",
-    "posted_at": "2026-12-09T17:25:03Z"
-  },
-  {
-    "id": "gh-vercel-6011904004",
-    "title": "Performance Marketing Manager",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Performance Marketing Manager position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6011904004",
-    "posted_at": "2026-12-09T17:25:02Z"
-  },
-  {
-    "id": "gh-vercel-5806749004",
-    "title": "Solutions Architect",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Solutions Architect position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5806749004",
-    "posted_at": "2026-12-09T17:25:02Z"
-  },
-  {
-    "id": "gh-vercel-5624231004",
-    "title": "Account Executive, Startups, Greenfield",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Account Executive, Startups, Greenfield position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5624231004",
-    "posted_at": "2026-12-09T17:25:01Z"
-  },
-  {
-    "id": "gh-vercel-5789770004",
-    "title": "Account Executive, Startups, Install Base",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Account Executive, Startups, Install Base position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5789770004",
-    "posted_at": "2026-12-09T17:25:01Z"
-  },
-  {
-    "id": "gh-vercel-5752684004",
-    "title": "Forward-Deployed Engineer",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Forward-Deployed Engineer position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5752684004",
-    "posted_at": "2026-12-09T17:25:01Z"
-  },
-  {
-    "id": "gh-vercel-5065840004",
-    "title": "Business Development Representative, Commercial",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Business Development Representative, Commercial position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5065840004",
-    "posted_at": "2026-12-09T17:25:00Z"
-  },
-  {
-    "id": "gh-vercel-5039945004",
-    "title": "Business Development Representative, Majors",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Business Development Representative, Majors position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5039945004",
-    "posted_at": "2026-12-09T17:25:00Z"
-  },
-  {
-    "id": "gh-vercel-5042166004",
-    "title": "Commercial Account Executive, Greenfield",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Commercial Account Executive, Greenfield position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5042166004",
-    "posted_at": "2026-12-09T17:25:00Z"
-  },
-  {
-    "id": "gh-vercel-5042174004",
-    "title": "Enterprise Account Executive",
-    "company": "Vercel",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Enterprise Account Executive position at Vercel in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5042174004",
-    "posted_at": "2026-12-09T17:25:00Z"
-  },
-  {
-    "id": "gh-inkind-5506610008",
-    "title": "Senior Growth Marketer, AI & Automation",
-    "company": "inKind",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Growth Marketer, AI & Automation position at inKind in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/inkind/jobs/5506610008",
-    "posted_at": "2026-12-09T17:18:27Z"
-  },
-  {
-    "id": "gh-optiverus-8696778002",
-    "title": "Events & Executive Assistant",
-    "company": "Optiver",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Events & Executive Assistant position at Optiver in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.optiver.com/join-us/jobs/8696778002/?gh_jid=8696778002",
-    "posted_at": "2026-12-09T17:03:31Z"
-  },
-  {
-    "id": "gh-optiverus-8375550002",
-    "title": "FPGA Engineer",
-    "company": "Optiver",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "FPGA Engineer position at Optiver in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.optiver.com/join-us/jobs/8375550002/?gh_jid=8375550002",
-    "posted_at": "2026-12-09T17:03:31Z"
-  },
-  {
-    "id": "gh-optiverus-8641352002",
-    "title": "FPGA Engineer Intern (Summer 2027 - Austin)",
-    "company": "Optiver",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "FPGA Engineer Intern (Summer 2027 - Austin) position at Optiver in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.optiver.com/join-us/jobs/8641352002/?gh_jid=8641352002",
-    "posted_at": "2026-12-09T17:03:31Z"
-  },
-  {
-    "id": "gh-optiverus-8451763002",
-    "title": "Graduate Quantitative Researcher, PhD (2027 Start)",
-    "company": "Optiver",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Graduate Quantitative Researcher, PhD (2027 Start) position at Optiver in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.optiver.com/join-us/jobs/8451763002/?gh_jid=8451763002",
-    "posted_at": "2026-12-09T17:03:31Z"
-  },
-  {
-    "id": "gh-optiverus-8538808002",
-    "title": "RF System Engineer",
-    "company": "Optiver",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "RF System Engineer position at Optiver in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.optiver.com/join-us/jobs/8538808002/?gh_jid=8538808002",
-    "posted_at": "2026-12-09T17:03:31Z"
-  },
-  {
-    "id": "gh-optiverus-8521309002",
-    "title": "Senior Software Engineer C++",
-    "company": "Optiver",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer C++ position at Optiver in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.optiver.com/join-us/jobs/8521309002/?gh_jid=8521309002",
-    "posted_at": "2026-12-09T17:03:31Z"
-  },
-  {
-    "id": "gh-optiverus-8925970002",
-    "title": "Software Engineer",
-    "company": "Optiver",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Software Engineer position at Optiver in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.optiver.com/join-us/jobs/8925970002/?gh_jid=8925970002",
-    "posted_at": "2026-12-09T17:03:31Z"
-  },
-  {
-    "id": "gh-doordashusa-8463800",
-    "title": "Manager, S&O Payment Fraud",
-    "company": "DoorDash USA",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team The Fraud team is looking for a Strategy & Operations Manager to reduce the cost of fraud and payments risk and build solutions to protect our platform from would-be fraudsters. You’ll specifically be focused on creating our strategy around Fintech fraud and payments risk as DoorDash…",
-    "requirements": [
-      "Most importantly, you'll help promote the delicate balance between providing our users the best experience possible while keeping bad…",
-      "Read on… You're excited about this opportunity because you will… Establish the strategy of DoorDash's approach to fraud and payments - work…",
-      "You'll grow familiar with our three audiences — Consumers, Dashers and Merchants, and become a point person for understanding user behavior…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8463800",
-    "posted_at": "2026-12-09T08:16:12Z"
-  },
-  {
-    "id": "gh-spacex-8977562002",
-    "title": "Sr. SOC/ASIC Physical Design Engineer (Silicon)",
-    "company": "SpaceX",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "SOC/ASIC PHYSICAL DESIGN ENGINEER (SILICON ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to…",
-      "synthesis, floorplanning, power/ground grid generation, place and route, timing, noise, physical verification, electromigration, voltage…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8977562002?gh_jid=8977562002",
-    "posted_at": "2026-12-09T02:47:05Z"
-  },
-  {
-    "id": "gh-spacex-8974927002",
-    "title": "Business Operations Analyst (SpaceXSI)",
-    "company": "SpaceX",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "BUSINESS OPERATIONS ANALYST (SPACEXSI) One of the most ambitious missions that SpaceX has undertaken to date, SpaceXSI is leveraging our…",
-      "outsource choices, and location Identify initiatives for improvement of SpaceX’s operational and cost trajectory, including developing…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8974927002?gh_jid=8974927002",
-    "posted_at": "2026-12-09T02:34:04Z"
-  },
-  {
-    "id": "gh-natera-6241707004",
-    "title": "Research Associate 1",
-    "company": "Natera",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "POSITION DURATION: This is a six-month contract role located in Austin, TX with the potential to extend or convert to full-time based on performance and business needs. Position Overview: We are seeking a highly motivated and skilled Research Associate I to join our dynamic team in the sample…",
-    "requirements": [
-      "Qualifications: Education : Bachelor’s degree in Biological Sciences, Biotechnology, Molecular Biology, or a related field (preferred).",
-      "Experience : 0-2 years of experience in a laboratory or biorepository setting, with a focus on sample management, biospecimen processing…",
-      "Skills : Strong understanding of biological sample management, including tissue processing, cryopreservation, DNA/RNA extraction, and cell…",
-      "Knowledge of regulatory compliance (HIPAA, GxP, CLIA, IRB).",
-      "Proficiency in data analysis and database management (e.g., Excel, SPSS, R)."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/natera/jobs/6241707004",
-    "posted_at": "2026-12-09T02:29:52Z"
-  },
-  {
-    "id": "gh-natera-6276981004",
-    "title": "Quality Engineer",
-    "company": "Natera",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "POSITION SUMMARY: Quality Engineer supports the quality system processes of the Natera CLIA laboratories and activities associated with CE-IVD kits and software. The QE III works with QE Manager/QA Director to address supplier issues, nonconformances and corrective actions that impact the CLIA…",
-    "requirements": [
-      "PRIMARY RESPONSIBILITIES: Support internal and external audits (CLIA/CAP, ISO 13485, customer) Responsible for CAPA, Deviation, Change…",
-      "or equivalent in science, engineering or related field At least 6 years of experience in medical diagnostic, CLIA laboratory, or Life…",
-      "Demonstrated good judgment, excellent attention to detail, excellent written, verbal communication and interpersonal skills are desired…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/natera/jobs/6276981004",
-    "posted_at": "2026-12-09T02:28:35Z"
-  },
-  {
-    "id": "gh-spacex-8976386002",
-    "title": "Business Operations Manager (SpaceXSI)",
-    "company": "SpaceX",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "We are applying our experience building rockets and spacecraft to develop the world’s most scalable path to superintelligence, to connect…",
-      "outsource choices, and location Identify initiatives for improvement of SpaceX’s operational and cost trajectory, including developing…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8976386002?gh_jid=8976386002",
-    "posted_at": "2026-12-09T02:26:05Z"
-  },
-  {
-    "id": "ashby-base-power-10772e1c-dfad-4161-9e9e-5f34728c4745",
-    "title": "Software Engineer, Infrastructure",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "What We're Looking For: - Experience working on complex or failure-prone systems, with clear opinions on why they broke down and how to…",
-      "- Strong experience in backend or infrastructure engineering within cloud-base",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/10772e1c-dfad-4161-9e9e-5f34728c4745",
-    "posted_at": "2026-12-09T02:15:58Z"
-  },
-  {
-    "id": "ashby-base-power-2fd9d020-3f75-4ea1-bdd7-1fb5d7723ebc",
-    "title": "Embedded Software Engineer, Platform",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "WHAT YOU’LL BRING - Hands-on embedded, Linux, or OS-level software experience with a hardware product across its full lifecycle (prototype…",
-      "- Strong systems programming skills in Go, C++/C, or Rust: data structures, memory and resource management, concurrency, and threading.",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/2fd9d020-3f75-4ea1-bdd7-1fb5d7723ebc",
-    "posted_at": "2026-12-09T02:15:53Z"
-  },
-  {
-    "id": "ashby-base-power-f1faeca1-0545-44d2-87e3-aa74dc88b083",
-    "title": "Software Engineer, Backend - Base Power Platform",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "WHAT YOU'LL BRING - 5+ years building production backend systems.",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
-      "ABOUT THE ROLE You will build the services and APIs behind the Base Power Platform: the software that lets Base and our utility partners…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/f1faeca1-0545-44d2-87e3-aa74dc88b083",
-    "posted_at": "2026-12-09T02:15:41Z"
-  },
-  {
-    "id": "ashby-base-power-b6b2332e-1226-4575-b2c9-9e5258f2540e",
-    "title": "Quantitative Developer Intern",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "- Proficiency in statistics, machine learning, and data-driven decision-making.",
-      "- Strong software engineering skills, including test-driven development and CI/CD workflows.",
-      "- Proficiency in Python and SQL; ability to write clean, maintainable, and scalable code.",
-      "PREFERRED SKILLS - Knowledge of energy markets, energy systems, or wholesale power trading.",
-      "- Experience in commodities, equities, or derivatives trading."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
-    "posted_at": "2026-12-09T02:15:31Z"
-  },
-  {
-    "id": "ashby-base-power-9ed279a2-a39d-4b75-bbee-bff898b448c3",
-    "title": "Software Engineer, Backend - Deployments",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "WHAT YOU'LL BRING - Strong backend engineering experience in Go, Java, TypeScript, or similar languages.",
-      "- Experience designing and operating production services, APIs, and data models.",
-      "- Good engineering judgment, with an ability to balance simplicity, extensibility, and technical rigor."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/9ed279a2-a39d-4b75-bbee-bff898b448c3",
-    "posted_at": "2026-12-09T02:15:27Z"
-  },
-  {
-    "id": "ashby-base-power-71c01bd2-a940-43b1-9522-218204c201be",
-    "title": "Software Engineer, Product - Deployments",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "We're looking for engineers who care about the user experience, enjoy solving ambiguous problems, and take ownership of the products they…",
-      "WHAT YOU’LL DO - Build web and mobile applications using Typescript, React, and React Native that supports Base deployments - Implement…",
-      "WHAT YOU'LL BRING - Strong experience building production applications with TypeScript, React, or React Native or similar frontend…",
-      "- Experience building complex, interactive applications with sophisticated client-side state and asynchronous data.",
-      "- Strong product and UX judgment, with an ability to t"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/71c01bd2-a940-43b1-9522-218204c201be",
-    "posted_at": "2026-12-09T02:15:22Z"
-  },
-  {
-    "id": "ashby-base-power-396ea381-f4ef-4dc7-b79a-9c6ce8783897",
-    "title": "Head of Firmware",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "What You'll Bring - 10+ years writing production firmware for high-reliability embedded systems — ideally in power electronics, energy…",
-      "- Deep experience with C/C++ on MCUs and embedded Linux, real-time cont",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/396ea381-f4ef-4dc7-b79a-9c6ce8783897",
-    "posted_at": "2026-12-09T02:15:17Z"
-  },
-  {
-    "id": "ashby-base-power-d5149c86-5649-48bd-8d30-7708c3e36233",
-    "title": "Senior Software Engineer, Backend",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
-      "ABOUT THE ROLE We're building BaseOS — the operating system that runs the modern power company.",
-      "It coordinates thousands of distributed batteries, powers our internal operations, and enables us to deliver reliable, low-cost electricity…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/d5149c86-5649-48bd-8d30-7708c3e36233",
-    "posted_at": "2026-12-09T02:15:06Z"
-  },
-  {
-    "id": "ashby-base-power-23bc4e94-d63c-4933-926b-edcb69138410",
-    "title": "Software Engineer, Backend",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "WHAT YOU'LL DO - Build and ship: Write, test, and deploy backend services in Golang and Python that power core parts of BaseOS - Own your…",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
-      "ABOUT THE ROLE We're building BaseOS — the operating system that runs the modern power company."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410",
-    "posted_at": "2026-12-09T02:15:00Z"
-  },
-  {
-    "id": "ashby-base-power-77b3a098-6728-4e3b-a2ea-a99249e30ef0",
-    "title": "Embedded Software Engineer, Microcontrollers",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
-      "ABOUT THE ROLE As an Embedded Software Engineer on the Embedded MCU team, you'll own the microcontroller firmware that directly controls…",
-      "You'll write the bare-metal and RTOS software from control logic, state machines, and fault handling down through drivers, BSP/HAL, and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/77b3a098-6728-4e3b-a2ea-a99249e30ef0",
-    "posted_at": "2026-12-09T02:14:55Z"
-  },
-  {
-    "id": "ashby-base-power-5353ea33-57d4-46fa-9a96-e392a3f841bc",
-    "title": "Software Engineering Intern",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "- Demonstrated ability to build and ship working software, through side projects, coursework, or prior internships.",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
-      "ABOUT THE ROLE At Base, we're building BaseOS: the operating system that runs the modern power company."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc",
-    "posted_at": "2026-12-09T02:14:50Z"
-  },
-  {
-    "id": "ashby-base-power-85775865-f676-47b5-85e4-a7b4237f837c",
-    "title": "Embedded Software Engineer",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "The embedded platform you help define must operate safely and reliably across thousands of systems deployed in homes.",
-      "This role requires deep technical judgment, strong systems thinking, and the ability to guide complex engineering decisions that affect the…",
-      "What You'll Bring - 5+ years of experience developing embedded software or firmware.",
-      "- Strong experience designing embedded systems that interact directly with hardware.",
-      "- Experience working with microcontrollers, embedded Linux, or real-time systems."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/85775865-f676-47b5-85e4-a7b4237f837c",
-    "posted_at": "2026-12-09T02:14:40Z"
-  },
-  {
-    "id": "ashby-base-power-0ccc74f5-3330-4379-9faa-6ca1b39d4593",
-    "title": "Software Engineer, Algorithms & Infrastructure",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "WHAT YOU'LL BRING - Strong ability to systematize requirements, define success for ambiguous problems with multiple objectives, and propose…",
-      "- Hands-on experience with AI/ML and",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/0ccc74f5-3330-4379-9faa-6ca1b39d4593",
-    "posted_at": "2026-12-09T02:14:34Z"
-  },
-  {
-    "id": "ashby-base-power-d8f62c73-d754-411e-b30f-99f856659906",
-    "title": "Quantitative Analyst",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "WHAT YOU’LL DO - Improve Base’s price distributions by capturing grid congestion effects, like midday price excursions regularly seen, that…",
-      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
-      "ABOUT THE ROLE ABOUT THE ROLE Quant Analysts build and improve the models that drive Base’s Trading & Risk platform - the system that spans…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/d8f62c73-d754-411e-b30f-99f856659906",
-    "posted_at": "2026-12-09T02:14:25Z"
   }
 ]

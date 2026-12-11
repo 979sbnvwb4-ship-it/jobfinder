@@ -1,5 +1,104 @@
 [
   {
+    "id": "gh-captiveaire-8982615002",
+    "title": "Field Engineer",
+    "company": "CaptiveAire",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Position Summary: The Field Engineer will serve as engineering support for our sales team assisting with construction management and after-sales field support. This role will require frequent travel to job sites throughout a specific territory but will be based at our sales office in the Montreal…",
+    "requirements": [
+      "Position will involve extensive formalized training plus work under a mentor, developing skills and gaining an understanding of CaptiveAire…",
+      "Leader in the industry for over 40 years with innovative technologies, unmatched service, competitive pricing, and rapid lead times.",
+      "Mission: to provide the highest quality products and service to our users at the lowest possible price Strong commitment to the development…",
+      "I love the mindset of continuous learning and pushing the bounds of your capabilities and knowledge.",
+      "Typical tasks include: Estimated 50% to 75% of time spent in the field on job sites Supporting installations and equipment start ups to…"
+    ],
+    "apply_url": "https://www.captiveaire.com/Careers/Opening.asp?id=8982615002&gh_jid=8982615002",
+    "posted_at": "2026-12-11T13:23:40Z"
+  },
+  {
+    "id": "gh-doordashcanada-8464981",
+    "title": "Account Executive, Enterprise Ad Sales - CPG",
+    "company": "DoorDash Canada",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "About the Team The Ad sales team is responsible for the advertising vision, development, and growth of our largest advertising partnerships. The growing DoorDash ads business will quickly become the single best place for merchants and brands to market to local customers, in an ecosystem that…",
+    "requirements": [
+      "You’re excited about this opportunity because you will… Be part of the growing DoorDash Ads & Promos team Lead end-to-end marketing…",
+      "About the Role As an Account Executive, you will build partnerships that create tangible value for both DoorDash and advertisers.",
+      "In this role, you will manage the ads strategy across a focused portfolio of accounts, and drive adoption of our growing ads and promotions…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8464981",
+    "posted_at": "2026-12-11T06:26:37Z"
+  },
+  {
+    "id": "gh-highdive-5287493007",
+    "title": "Gestionnaire de projet (Art conceptuel et sous-traitance) / PM (Concept Art & Outsourcing)",
+    "company": "Highdive",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "Description du poste En tant que gestionnaire de projet (Art conceptuel et sous-traitance), vous dirigerez les mandats d'art conceptuel et d'externalisation de nos projets avec des partenaires internes et externes. Vous serez à la tête de l'équipe d'art conceptuel du projet, guidant la vision…",
+    "requirements": [
+      "Evaluate the evolution of needs for the next few years, in collaboration with our Brands and Recruitment teams.",
+      "The skills we’re looking for: At Least 5 years of experience in production or project management in the video game industry (or other…",
+      "Excellent communication, interpersonal, and presentation skills.",
+      "Why could we be the perfect place for you: We offer the unique experience of being part of the foundation of a new international game team…",
+      "However, proficiency in English is essential for thisrole because the employee will be required to communicate regularly with colleagues…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/highdive/jobs/5287493007",
+    "posted_at": "2026-12-11T05:20:00Z"
+  },
+  {
+    "id": "gh-highdive-5267815007",
+    "title": "Programmeur moteur senior / Senior Engine Programmer",
+    "company": "Highdive",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Programmeur moteur senior Responsabilités: Être une personne avant-gardiste qui aime concevoir de nouvelles architectures/fonctionnalités techniques tout en résolvant des problèmes complexes à travers le moteur et la pile technologique. Gérer et maintenir notre moteur de base tout en aidant aux…",
+    "requirements": [
+      "Qualifications : Bachelor’s degree in computer science, or related-field Minimum of 8 years game industry experience with 1 multi-platform…",
+      "Solid understanding of design patterns and containers is a must Capability to profile and analyze code and optimize it to meet performance…",
+      "Experience integrating code/content between version control systems (internal/external servers) is required Able to work independently and…",
+      "However, proficiency in English is essential for thisrole because the employee will be required to communicate regularly with colleagues…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/highdive/jobs/5267815007",
+    "posted_at": "2026-12-11T05:20:00Z"
+  },
+  {
+    "id": "gh-highdive-5267838007",
+    "title": "Programmeur UI senior / Senior UI Programmer",
+    "company": "Highdive",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Programmeur UI senior Highdive recherche un programmeur généraliste expérimenté pouvant aider l'équipe UI/UX à créer et optimiser les interfaces de jeu, implémenter les menus, l'ATH et les outils UI sur toutes les plateformes, en collaborant avec les concepteurs et les artistes pour garantir la…",
+    "requirements": [
+      "Analyze game design documents, actively challenging design and UX to optimize the intended player experience.",
+      "Apply structural knowledge of ergonomics, UX principles, localization, and accessibility.",
+      "Maintain industry knowledge regarding UI frameworks and innovations.",
+      "Qualifications Bachelor's degree in Computer Science, Computer Engineering, or equivalent.",
+      "Minimum 6 years of C++ programming experience in game development or embedded systems."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/highdive/jobs/5267838007",
+    "posted_at": "2026-12-11T05:20:00Z"
+  },
+  {
+    "id": "gh-highdive-5294638007",
+    "title": "Spécialiste DevOps / DevOps Specialist",
+    "company": "Highdive",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "Le spécialiste DevOps rejoindra notre équipe des Services de production pour maintenir et améliorer les systèmes et services soutenant le travail de développement et de production du studio. Le rôle couvre les déploiements et mises à jour d'applications, la maintenance des machines virtuelles (VM)…",
+    "requirements": [
+      "Qualifications: 3+ years operating production infrastructure in DevOps, platform engineering, SRE, or systems administration with a strong…",
+      "Docker and experience running containerized services in production.",
+      "Scripting with Python or Bash, and experience automating recurring operational tasks.",
+      "Practical experience with VM backups, restores, patching, and service recovery.",
+      "Experience in game development, including tools such as Perforce, TeamCity, or Unreal Engine."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/highdive/jobs/5294638007",
+    "posted_at": "2026-12-11T05:20:00Z"
+  },
+  {
     "id": "gh-drweng-8458666",
     "title": "Technical Program Manager",
     "company": "DRW",
@@ -756,6 +855,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/behavox/jobs/8463214",
     "posted_at": "2026-12-08T15:09:00Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6209690004",
+    "title": "Programmeur senior en recherche, Epic Developer Assistant",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6209690004?gh_jid=6209690004",
+    "posted_at": "2026-12-08T15:01:13Z"
   },
   {
     "id": "gh-doordashcanada-8462127",
@@ -2952,104 +3066,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/directive/6f534ed1-739a-4dfa-9266-9ad1b7712b29",
     "posted_at": "2026-11-30T15:39:12Z"
-  },
-  {
-    "id": "gh-appdirect-8961652002",
-    "title": "Account Executive, PartnerStack",
-    "company": "AppDirect",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "About AppDirect Become a digital, global citizen and enable the new generation of digital entrepreneurs around the world. AppDirect offers a subscription commerce platform to sell any product, through any channel, on any device - as a service.",
-    "requirements": [
-      "3+ years of experience in a B2B sales role, with a proven track record of exceeding quotas Deep expertise in a consultative sales methodolog",
-      "We power millions of subscriptions worldwide for organizations",
-      "We do this by our values-driven culture - one that enables you to Be Seen, Be Yourself, and Do Your Best Work"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/appdirect/jobs/8961652002",
-    "posted_at": "2026-11-30T15:23:52Z"
-  },
-  {
-    "id": "jooble-2149774351469626338",
-    "title": "Receptionist",
-    "company": "Dynamics ATS",
-    "city": "Montreal, Canada",
-    "job_type": "Contract",
-    "summary": "Receptionist JOB-10048118 Anticipated Start Date December 14, 2026 Location Virginia Beach , VA Type of Employment Contract-to-Hire Employer Info They are North America’s largest and most respected construction and engineering...",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jooble.org/jdp/2149774351469626338",
-    "posted_at": "2026-11-30T14:13:38Z"
-  },
-  {
-    "id": "jooble-918695305808067851",
-    "title": "Meat Cutter",
-    "company": "Pete's Frootique & Fine Foods",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Meat Cutter At Pete's Frootique & Fine Foods, we're passionate about delivering the highest-quality fresh products and exceptional customer service. As a Meat Cutter , you'll play a key role in supporting the Meat & Seafood Manager in the daily operations of the department...",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jooble.org/jdp/918695305808067851",
-    "posted_at": "2026-11-30T12:32:42Z"
-  },
-  {
-    "id": "jooble--4400949108992696929",
-    "title": "Cashier Full Time",
-    "company": "Pete's Frootique & Fine Foods",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Cashier As the final point of contact for our customers, the Cashier plays a key role in ensuring every shopping experience ends on a positive note. At Pete's Frootique & Fine Foods, you will provide fast, accurate, and friendly service while helping to maintain our high...",
-    "requirements": [
-      "Cashier As the final point of contact for our customers, the Cashier plays a key role in ensuring every shopping experience ends on a positi"
-    ],
-    "apply_url": "https://jooble.org/jdp/-4400949108992696929",
-    "posted_at": "2026-11-30T12:32:42Z"
-  },
-  {
-    "id": "jooble-8919562913415106950",
-    "title": "Grocery Clerk",
-    "company": "Pete's Frootique & Fine Foods",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Grocery Clerk At Pete's Frootique & Fine Foods, we understand the difference that fresh, local, diverse, and high-quality products make to our customers. We are committed to delivering the finest selection of groceries along with the highest level of customer service ...",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jooble.org/jdp/8919562913415106950",
-    "posted_at": "2026-11-30T12:32:42Z"
-  },
-  {
-    "id": "gh-feverup-5025670101",
-    "title": "Social Media Video Producer (Content Creator)",
-    "company": "FeverUp",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "We’re Fever , the world’s leading tech platform for culture and live entertainment. To democratize access to culture and entertainment.",
-    "requirements": [
-      "Ready to be part of the experience?",
-      "Appear on camera as a presenter when required, conducting interviews and creating audience-focused storytelling content",
-      "Who You Are We're looking for someone who: Possesses native-level proficiency in written and spoken English and French",
-      "Has proven experience producing professional-quality scripted and unscripted videos, supported by a showreel and portfolio of previous work",
-      "Holds a Bachelor's degree or similar in Film, Design, Communication, or a related field"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5025670101",
-    "posted_at": "2026-11-30T11:44:34Z"
-  },
-  {
-    "id": "lever-ajax-2664409a-a01a-4976-b117-d92100696026",
-    "title": "Country Manager - France (relocation)",
-    "company": "Ajax",
-    "city": "Montreal, Canada",
-    "job_type": "Internship",
-    "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale.",
-    "requirements": [
-      "At the same time, the company's certification according to the ISO 14001 standard ensures a minimal impact of production on the environment",
-      "To date, Ajax product portfolio includes 280 devices for intrusion protection, video surveillance, fire and life safety, and comfort and aut",
-      "The company employs 5,000 specialists"
-    ],
-    "apply_url": "https://jobs.lever.co/ajax/2664409a-a01a-4976-b117-d92100696026",
-    "posted_at": "2026-11-30T09:51:34Z"
   }
 ]
