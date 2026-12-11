@@ -1,5 +1,817 @@
 [
   {
+    "id": "ashby-netic-6cf904cf-6859-447d-a6c8-69cdc22ed717",
+    "title": "Forward Deployed Engineer (New Grad)",
+    "company": "Netic",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Netic is the AI revenue engine for essential services who are the backbone of the American economy. With $43M in funding from Founders Fund, Greylock, Hanabi, and Dylan Field who led our Series B, we helped our customers book hundreds of thousands of jobs across services industries in North America.",
+    "requirements": [
+      "What You’ll Bring: - Production systems: Experience building and maintaining production systems using Python (asyncio, FastAPI) and…",
+      "- AI systems: Hands-on experience with LLM, TTS and speech APIs, fine-tuning models, vector databases, RAG, and evaluation frameworks.",
+      "- Performance focus: Ability to meet SLAs, resolve issues, and optimize systems for speed and reliability at scale.",
+      "- Scale mindset: Experience building production monitoring and debugging systems across cloud infrastructure and databases."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717",
+    "posted_at": "2026-12-11T01:20:54Z"
+  },
+  {
+    "id": "gh-calendly-8728555002",
+    "title": "Staff Product Manager, AI Assistant",
+    "company": "Calendly",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Staff Product Manager, AI Assistant position at Calendly in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
+    "posted_at": "2026-12-11T01:20:20Z"
+  },
+  {
+    "id": "ashby-netic-6186933a-249f-4700-a690-ebc621a24baf",
+    "title": "Software Engineer, Product (New Grad)",
+    "company": "Netic",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Netic is the AI revenue engine for essential services who are the backbone of the American economy. With $43M in funding from Founders Fund, Greylock, Hanabi, and Dylan Field who led our Series B, we helped our customers book hundreds of thousands of jobs across services industries in North America.",
+    "requirements": [
+      "What You'll Bring: - Proven product builder: Ability to deliver user‑facing software at scale; you’ve carried features through multiple…",
+      "- Full‑stack fluency: Comfortable with React, TypeScript, Python; experience with databases and cloud infrastructure.",
+      "- AI experience (nice‑to‑have): Hands‑on with LLM APIs, embeddings, or RAG patterns—or hunger to learn fast."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+    "posted_at": "2026-12-11T01:17:41Z"
+  },
+  {
+    "id": "gh-pinterest-8458036",
+    "title": "Sr. Staff Technical Program Manager, Infrastructure",
+    "company": "Pinterest",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Sr. Staff Technical Program Manager, Infrastructure position at Pinterest in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458036",
+    "posted_at": "2026-12-11T01:16:19Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-6014574004",
+    "title": "Senior Manager, Field Performance Engineering, Energy Storage",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Manager, Field Performance Engineering, Energy Storage position at Redwood Materials in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6014574004?gh_jid=6014574004",
+    "posted_at": "2026-12-11T01:16:16Z"
+  },
+  {
+    "id": "gh-planetlabs-8448489",
+    "title": "Intern, Software Engineer - Enterprise AI",
+    "company": "Planet",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "Intern, Software Engineer - Enterprise AI position at Planet in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+    "posted_at": "2026-12-11T01:14:30Z"
+  },
+  {
+    "id": "ashby-marianaminerals-06723e18-2c44-4daa-aa8b-cde75ec53bc9",
+    "title": "Sr./Staff Technical Program Manager, Autonomy",
+    "company": "Marianaminerals",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT MARIANA MINERALS Mariana Minerals is a software-first, vertically integrated minerals company on a mission to supply the critical minerals powering modern energy, AI, and defense technologies. We’re reimagining the minerals supply chain by combining deep industry expertise with advanced…",
+    "requirements": [
+      "The Role Mariana Minerals is looking for a Technical Program Manager to drive our autonomy programs from development to production at the…",
+      "You will own the plan, schedule, and execution for bringing autonomous and tele-operated haul trucks, shovels, loaders, and support…",
+      "This role is the connective tissue of the autonomy effort."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/marianaminerals/06723e18-2c44-4daa-aa8b-cde75ec53bc9",
+    "posted_at": "2026-12-11T01:05:43Z"
+  },
+  {
+    "id": "lever-gridware-43138127-ce56-4744-af0d-2bb06b1c504f",
+    "title": "RF Engineer, Certification & Validation",
+    "company": "Gridware",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About Gridware Gridware is a San Francisco-based technology company dedicated to protecting and enhancing the electrical grid. We pioneered a groundbreaking new class of grid management called active grid response (AGR), focused on monitoring the electrical, physical, and environmental aspects of…",
+    "requirements": [
+      "Role Description We're looking for an RF Engineer to run day-to-day RF validation and certification testing on our devices.",
+      "You'll build test setups, run testing at certification labs, interpret results, and work directly with our EE, firmware, and mechanical…",
+      "This is a good fit for an engineer with solid RF fundamentals who wants broad product experience across cellular, GPS, LoRa, BLE, and…"
+    ],
+    "apply_url": "https://jobs.lever.co/gridware/43138127-ce56-4744-af0d-2bb06b1c504f",
+    "posted_at": "2026-12-11T01:01:58Z"
+  },
+  {
+    "id": "gh-newrelic-5508017008",
+    "title": "Chief of Staff to CEO",
+    "company": "New Relic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Chief of Staff to CEO position at New Relic in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5508017008",
+    "posted_at": "2026-12-11T00:51:35Z"
+  },
+  {
+    "id": "gh-anthropic-5413418008",
+    "title": "Research Counsel",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Research Counsel position at Anthropic in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5413418008",
+    "posted_at": "2026-12-11T00:39:31Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-6219598004",
+    "title": "Staff Field Applications Engineer",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Staff Field Applications Engineer position at Redwood Materials in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6219598004?gh_jid=6219598004",
+    "posted_at": "2026-12-11T00:31:16Z"
+  },
+  {
+    "id": "ashby-scribdinc-277cbb34-de20-447d-97e6-dbab1b046265",
+    "title": "Senior Security Engineer - Corporate Security",
+    "company": "Scribdinc",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "is on a mission to advance human understanding. Our four products — Scribd®, Slideshare®, Everand™, and Fable — help billions of people across the globe move beyond access and into insight, application, and expertise.",
+    "requirements": [
+      "Occasional in-person attendance is required for all Scribd, Inc.",
+      "CULTURE AT SCRIBD, INC.",
+      "We support a culture where our employees can be real and be bold; where we debate and commit as we embrace plot twists; and where every…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/ScribdInc/277cbb34-de20-447d-97e6-dbab1b046265",
+    "posted_at": "2026-12-11T00:24:12Z"
+  },
+  {
+    "id": "gh-reddit-8396679",
+    "title": "Lead Client Partner, Large Customer Sales (Tech / AI)",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Lead Client Partner, Large Customer Sales (Tech / AI) position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8396679",
+    "posted_at": "2026-12-11T00:20:23Z"
+  },
+  {
+    "id": "gh-reddit-8049518",
+    "title": "Client Account Manager, Large Customer Sales (Tech)",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Client Account Manager, Large Customer Sales (Tech) position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8049518",
+    "posted_at": "2026-12-11T00:20:14Z"
+  },
+  {
+    "id": "gh-reddit-8293700",
+    "title": "Senior Client Partner, Mid-Market Sales (Signature Goods)",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Client Partner, Mid-Market Sales (Signature Goods) position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8293700",
+    "posted_at": "2026-12-11T00:20:10Z"
+  },
+  {
+    "id": "gh-reddit-8010425",
+    "title": "Senior Program Manager, Business Process Transformation",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Program Manager, Business Process Transformation position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8010425",
+    "posted_at": "2026-12-11T00:20:06Z"
+  },
+  {
+    "id": "gh-reddit-8212175",
+    "title": "Senior Product Manager, Go-To-Market Systems",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Product Manager, Go-To-Market Systems position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8212175",
+    "posted_at": "2026-12-11T00:20:05Z"
+  },
+  {
+    "id": "gh-reddit-8329278",
+    "title": "Client Account Manager, Startups",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Client Account Manager, Startups position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8329278",
+    "posted_at": "2026-12-11T00:19:13Z"
+  },
+  {
+    "id": "gh-reddit-8429734",
+    "title": "Director, Mid-Market Sales (B2B Services)",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Director, Mid-Market Sales (B2B Services) position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8429734",
+    "posted_at": "2026-12-11T00:19:13Z"
+  },
+  {
+    "id": "gh-reddit-8429757",
+    "title": "Director, Mid-Market Sales (Signature Goods)",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Director, Mid-Market Sales (Signature Goods) position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8429757",
+    "posted_at": "2026-12-11T00:19:13Z"
+  },
+  {
+    "id": "gh-reddit-8372525",
+    "title": "Senior Manager, Mid-Market Sales (Signature Goods)",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Manager, Mid-Market Sales (Signature Goods) position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8372525",
+    "posted_at": "2026-12-11T00:19:13Z"
+  },
+  {
+    "id": "gh-reddit-8114666",
+    "title": "Client Partner, Startups",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Client Partner, Startups position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8114666",
+    "posted_at": "2026-12-11T00:19:12Z"
+  },
+  {
+    "id": "gh-reddit-8441025",
+    "title": "Senior Client Account Executive, Mid-Market Sales (Signature Goods)",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Client Account Executive, Mid-Market Sales (Signature Goods) position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8441025",
+    "posted_at": "2026-12-11T00:19:12Z"
+  },
+  {
+    "id": "gh-reddit-8196990",
+    "title": "Senior Client Partner, Startups",
+    "company": "Reddit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Client Partner, Startups position at Reddit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8196990",
+    "posted_at": "2026-12-11T00:19:12Z"
+  },
+  {
+    "id": "gh-goldenstate-8474433",
+    "title": "Supervisor, Guest Experiences (Part-Time)",
+    "company": "Golden State",
+    "city": "San Francisco, CA",
+    "job_type": "Part-time",
+    "summary": "Supervisor, Guest Experiences (Part-Time) position at Golden State in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/goldenstate/jobs/8474433",
+    "posted_at": "2026-12-11T00:17:02Z"
+  },
+  {
+    "id": "gh-pinterest-8359577",
+    "title": "Staff Systems Engineer, People Data",
+    "company": "Pinterest",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Staff Systems Engineer, People Data position at Pinterest in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577",
+    "posted_at": "2026-12-11T00:14:15Z"
+  },
+  {
+    "id": "gh-goldenstate-8475360",
+    "title": "Building Security Officer",
+    "company": "Golden State",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Building Security Officer position at Golden State in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/goldenstate/jobs/8475360",
+    "posted_at": "2026-12-11T00:04:37Z"
+  },
+  {
+    "id": "gh-ieqcapital-7824510003",
+    "title": "Team Lead, Wealth Management",
+    "company": "IEQ Capital",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Team Lead, Wealth Management position at IEQ Capital in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ieqcapital/jobs/7824510003",
+    "posted_at": "2026-12-10T23:55:07Z"
+  },
+  {
+    "id": "gh-okta-8474698",
+    "title": "Executive Technical Producer",
+    "company": "Okta",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Executive Technical Producer position at Okta in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8474698?gh_jid=8474698",
+    "posted_at": "2026-12-10T23:54:29Z"
+  },
+  {
+    "id": "ashby-perplexity-69a251e2-25be-48d1-b38a-f7282ca034aa",
+    "title": "Commercial Account Manager",
+    "company": "Perplexity",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Perplexity is seeking a proactive Commercial Account Manager to grow and retain our mid-tier customer base. You will own a book of active midsize customer accounts, driving seat expansion, cross-selling Perplexity's full product suite, and securing timely renewals.",
+    "requirements": [
+      "Responsibilities - Own and grow a book of mid-tier customer accounts, focusing on expansion revenue while protecting base renewals…",
+      "This role is ideal for entrepreneurial, resourceful sellers who thrive at higher velocity, love uncovering practical AI use cases across…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Perplexity/69a251e2-25be-48d1-b38a-f7282ca034aa",
+    "posted_at": "2026-12-10T23:52:50Z"
+  },
+  {
+    "id": "gh-okta-8139707",
+    "title": "ISV Success Manager",
+    "company": "Okta",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "ISV Success Manager position at Okta in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/opportunity/8139707?gh_jid=8139707",
+    "posted_at": "2026-12-10T23:41:16Z"
+  },
+  {
+    "id": "gh-kikoff-4547691009",
+    "title": "Senior Video Editor, Paid Social",
+    "company": "Kikoff",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Video Editor, Paid Social position at Kikoff in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kikoff/jobs/4547691009",
+    "posted_at": "2026-12-10T23:29:49Z"
+  },
+  {
+    "id": "ashby-benchling-8592ef12-8e52-4e27-987d-4dcf8352c9f5",
+    "title": "Leader, Enterprise Solutions Architect",
+    "company": "Benchling",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "We are rebuilding biotech for the AI era. When a breakthrough is delayed, the world waits.",
+    "requirements": [
+      "AI has the potential to change this, compressing decades of R&D work into years.",
+      "Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps.",
+      "But that only happens when clean, structured scientific data and AI are built into how science gets done."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/benchling/8592ef12-8e52-4e27-987d-4dcf8352c9f5",
+    "posted_at": "2026-12-10T23:25:57Z"
+  },
+  {
+    "id": "gh-kikoff-4547685009",
+    "title": "Bilingual Copywriter, Paid Social",
+    "company": "Kikoff",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Bilingual Copywriter, Paid Social position at Kikoff in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kikoff/jobs/4547685009",
+    "posted_at": "2026-12-10T23:25:44Z"
+  },
+  {
+    "id": "gh-anthropic-5434691008",
+    "title": "Staff / Senior Physical Security Systems Engineer",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Staff / Senior Physical Security Systems Engineer position at Anthropic in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5434691008",
+    "posted_at": "2026-12-10T23:23:03Z"
+  },
+  {
+    "id": "gh-newlimit-6288829004",
+    "title": "Associate Director, Portfolio & Program Management",
+    "company": "NewLimit",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Associate Director, Portfolio & Program Management position at NewLimit in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newlimit/jobs/6288829004",
+    "posted_at": "2026-12-10T23:22:45Z"
+  },
+  {
+    "id": "gh-doordashusa-8310740",
+    "title": "Manager, Product Partnerships & Business Development",
+    "company": "DoorDash USA",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Manager, Product Partnerships & Business Development position at DoorDash USA in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8310740",
+    "posted_at": "2026-12-10T23:22:16Z"
+  },
+  {
+    "id": "gh-anthropic-5406367008",
+    "title": "Cyber Evaluations Engineer",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Cyber Evaluations Engineer position at Anthropic in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5406367008",
+    "posted_at": "2026-12-10T23:20:37Z"
+  },
+  {
+    "id": "ashby-pariveda-a6900d11-a390-4a21-a2bb-9b2945706872",
+    "title": "Senior Software Engineer",
+    "company": "Pariveda",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Pariveda http://www.parivedasolutions.com is a North American-based, employee-owned professional services firm. We provide strategy and technology services across industries.",
+    "requirements": [
+      "As a mission-driven organization and Certified B Corp, we enable our clients to imagine and do more, whether it’s making next quarter’s…",
+      "You will have an opportunity to expand your knowledge of full software development life cycle, gain direct client exposure, and grow junior…",
+      "You will be eligible for promotion every 12 months - Lead small Pariveda teams and help teammates develop their skills and careers…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/pariveda/a6900d11-a390-4a21-a2bb-9b2945706872",
+    "posted_at": "2026-12-10T23:14:19Z"
+  },
+  {
+    "id": "gh-sigmacomputing-7872793003",
+    "title": "GTM Recruiter - Full Cycle",
+    "company": "Sigma Computing",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "GTM Recruiter - Full Cycle position at Sigma Computing in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7872793003",
+    "posted_at": "2026-12-10T23:14:14Z"
+  },
+  {
+    "id": "gh-philzcoffeecareers-5549517003",
+    "title": "Civic Center - Barista",
+    "company": "Philz Coffee",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Civic Center - Barista position at Philz Coffee in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/philzcoffeecareers/jobs/5549517003",
+    "posted_at": "2026-12-10T23:01:59Z"
+  },
+  {
+    "id": "ashby-airbyte-0fc50764-b7a2-45ab-84a2-80898531f810",
+    "title": "Field Marketing Specialist",
+    "company": "Airbyte",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT AIRBYTE: We’re on a mission to make data available and actionable to everyone, everywhere. With 700+ connectors, our platform powers analytics and gives AI agents the business context they need to do real work.",
+    "requirements": [
+      "More than 25,000 companies, including 20% of the Fortune 500, rely on Airbyte to put their data to work.",
+      "We’re built on open source because we believe companies should have full control over their data.",
+      "A community of 27K members helps shape what we build, and we’re backed by $181M from investors including Benchmark, Accel, Altimeter…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/airbyte/0fc50764-b7a2-45ab-84a2-80898531f810",
+    "posted_at": "2026-12-10T23:00:45Z"
+  },
+  {
+    "id": "ashby-cognition-44b9b03c-929c-43cd-868d-83568826ba62",
+    "title": "Executive Assistant, CSO",
+    "company": "Cognition",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer.",
+    "requirements": [
+      "Our team is extremely talent-dense.",
+      "Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI…",
+      "Building Devin is just the first step—our hardest challenges still lie ahead."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cognition/44b9b03c-929c-43cd-868d-83568826ba62",
+    "posted_at": "2026-12-10T22:59:43Z"
+  },
+  {
+    "id": "gh-gofundme-8380488",
+    "title": "Data Science Intern, Masters or PHD Summer 2027",
+    "company": "GoFundMe",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "Data Science Intern, Masters or PHD Summer 2027 position at GoFundMe in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+    "posted_at": "2026-12-10T22:59:43Z"
+  },
+  {
+    "id": "gh-gofundme-8438752",
+    "title": "Machine Learning Engineer Intern, Summer 2027",
+    "company": "GoFundMe",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "Machine Learning Engineer Intern, Summer 2027 position at GoFundMe in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+    "posted_at": "2026-12-10T22:58:18Z"
+  },
+  {
+    "id": "gh-checkr-8404642",
+    "title": "Administrative Business Partner",
+    "company": "Checkr",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Administrative Business Partner position at Checkr in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/checkr/jobs/8404642",
+    "posted_at": "2026-12-10T22:57:57Z"
+  },
+  {
+    "id": "gh-planetlabs-8460730",
+    "title": "Intern, Financial Planning & Analysis",
+    "company": "Planet",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "Intern, Financial Planning & Analysis position at Planet in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460730",
+    "posted_at": "2026-12-10T22:57:03Z"
+  },
+  {
+    "id": "gh-asana-8154796",
+    "title": "Senior Director, Emerging Products",
+    "company": "Asana",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Director, Emerging Products position at Asana in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8154796?gh_jid=8154796",
+    "posted_at": "2026-12-10T22:53:19Z"
+  },
+  {
+    "id": "gh-oura-4526869009",
+    "title": "Staff Global Returns and Chargeback Manager",
+    "company": "ŌURA",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Staff Global Returns and Chargeback Manager position at ŌURA in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/oura/jobs/4526869009",
+    "posted_at": "2026-12-10T22:51:54Z"
+  },
+  {
+    "id": "ashby-ambiencehealthcare-67f75c93-a356-4b08-b03c-e08a41001d9e",
+    "title": "Chief of Staff, Technology",
+    "company": "Ambiencehealthcare",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About Us: Here at Ambience, we never set out to be just another scribe. We’re building the AI intelligence platform that restores humanity to healthcare and drives meaningful ROI for health systems across the country.",
+    "requirements": [
+      "Ambience was ranked #1 for Improving the Clinician Experience in the KLAS Research Emerging Solutions Top 20 Report, recognized by Fast…",
+      "Required: Willing to work hybrid 3 days a week from the San Francisco office.",
+      "Our technology helps providers focus on delivering great care by removing the administrative burden that pulls them away from patients and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/ambiencehealthcare/67f75c93-a356-4b08-b03c-e08a41001d9e",
+    "posted_at": "2026-12-10T22:46:50Z"
+  },
+  {
+    "id": "gh-mercury-6288891004",
+    "title": "Senior Credit Analyst",
+    "company": "Mercury",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Credit Analyst position at Mercury in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6288891004",
+    "posted_at": "2026-12-10T22:46:01Z"
+  },
+  {
+    "id": "ashby-monaco-7c038d69-5d4d-448f-8c7b-248f41f08ec2",
+    "title": "Fullstack Software Engineer, Frontend",
+    "company": "Monaco",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Monaco is building an AI-native revenue platform that replaces the fragmented GTM stack - CRM, sequencing, call recording, enrichment, pipeline management with one unified system, consolidating 6–10 disconnected tools into a single platform built for the AI era. We launched publicly in Feb 2026…",
+    "requirements": [
+      "THE ROLE We're looking for a Fullstack Software Engineer to help build Monaco's AI-first product experience - the interface revenue teams…",
+      "WHAT YOU'LL BRING - Experience shipping production frontend features end to end.",
+      "- Experience making unreliable or evolving data feel stable and intuitive."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/monaco/7c038d69-5d4d-448f-8c7b-248f41f08ec2",
+    "posted_at": "2026-12-10T22:40:48Z"
+  },
+  {
+    "id": "gh-anthropic-5468548008",
+    "title": "Resale Operations Lead",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Resale Operations Lead position at Anthropic in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5468548008",
+    "posted_at": "2026-12-10T22:35:04Z"
+  },
+  {
+    "id": "ashby-span-bd6fe794-fef8-41a9-9785-e04ba742ead5",
+    "title": "Thermal Engineer",
+    "company": "Span",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "OUR MISSION SPAN IS ENABLING ELECTRIFICATION FOR ALL ⚡ XFRA BY SPAN IS THE FIRST DISTRIBUTED DATA CENTER USING EXISTING INFRASTRUCTURE AND UNDERUTILIZED POWER CAPACITY TO MEET EXPANDING AI COMPUTE DEMAND. THE ROLE You will own the thermal design and system simulation for the XFRA node—an outdoor…",
+    "requirements": [
+      "The node rejects heat from high-power GPUs and CPUs through a heat-pump liquid-cooling loop, must stay within noise and reliability limits…",
+      "About You Required Qualifications - BS or MS in Mechanical Engineering, Thermal Sciences, or a related field.",
+      "- 5+ years designing or simulating thermal systems for products that reject substantial heat outside a controlled environment.",
+      "- Hands-on experience with liquid cooling, heat pumps, or outdoor thermal systems (coolant loops, heat exchangers, outdoor units).",
+      "- Practical system-level modeling (1D/system simulation tools or equivalent) and the ability to use CFD selectively when it changes a…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/span/bd6fe794-fef8-41a9-9785-e04ba742ead5",
+    "posted_at": "2026-12-10T22:34:08Z"
+  },
+  {
+    "id": "gh-boxinc-8384633",
+    "title": "Business Development Representative (San Francisco, CA)",
+    "company": "Box",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Business Development Representative (San Francisco, CA) position at Box in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8384633",
+    "posted_at": "2026-12-10T22:33:55Z"
+  },
+  {
+    "id": "gh-brex-8965492002",
+    "title": "Senior Finance Manager, Marketing",
+    "company": "Brex",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Finance Manager, Marketing position at Brex in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.brex.com/careers/8965492002?gh_jid=8965492002",
+    "posted_at": "2026-12-10T22:33:45Z"
+  },
+  {
+    "id": "ashby-commure-faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+    "title": "Forward Deployed Engineer",
+    "company": "Commure",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating…",
+    "requirements": [
+      "This immersive experience offers you the chance to be at the heart of healthcare technology, contributing to projects that enhance patient…",
+      "Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it.",
+      "Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+    "posted_at": "2026-12-10T22:32:45Z"
+  },
+  {
+    "id": "gh-doordashusa-8396300",
+    "title": "Senior Associate, Commercial Operations",
+    "company": "DoorDash USA",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Senior Associate, Commercial Operations position at DoorDash USA in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8396300",
+    "posted_at": "2026-12-10T22:21:41Z"
+  },
+  {
+    "id": "gh-planetlabs-8460727",
+    "title": "Intern, Content Marketing (Customer Storytelling)",
+    "company": "Planet",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "Intern, Content Marketing (Customer Storytelling) position at Planet in San Francisco, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
+    "posted_at": "2026-12-10T22:19:50Z"
+  },
+  {
+    "id": "ashby-fluidstack-2ba12e97-04d5-4850-96c9-e5447b57fc8e",
+    "title": "Head of Threat-Informed Defense",
+    "company": "Fluidstack",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT FLUIDSTACK We exist to make humanity more free. For most of human history, you farmed or you starved.",
+    "requirements": [
+      "Own things end to end, take on scope without being asked, no permission required to operate outside your core role.",
+      "Technology gave people more time for the things they wanted to do, instead of things they had to do.",
+      "Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fluidstack/2ba12e97-04d5-4850-96c9-e5447b57fc8e",
+    "posted_at": "2026-12-10T22:19:22Z"
+  },
+  {
     "id": "gh-purestorage-8446890",
     "title": "Regional Partner Solution Architect, West",
     "company": "Everpure",
@@ -2286,980 +3098,5 @@
     ],
     "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5992294004?gh_jid=5992294004",
     "posted_at": "2026-12-09T10:01:05Z"
-  },
-  {
-    "id": "gh-figma-6282558004",
-    "title": "Product Manager, Wayfinding",
-    "company": "Figma",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI.",
-    "requirements": [
-      "What you'll do at Figma: Deeply understand the experience, workflows and pain points of how users find and discover work in Figma Reimagine…",
-      "We believe in hiring smart, curious people who are excited to learn and develop their skills.",
-      "If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we…",
-      "Pay Transparency Disclosure Job level and actual compensation will be decided based on factors including, but not limited to, individual…",
-      "Additionally, if hired you will be required to attend in person onboarding."
-    ],
-    "apply_url": "https://boards.greenhouse.io/figma/jobs/6282558004?gh_jid=6282558004",
-    "posted_at": "2026-12-09T09:58:13Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6220901004",
-    "title": "Senior Power Electronics Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Success depends on sound engineering judgment, hands-on lab validation skills, and the ability to resolve ambiguous technical trade-offs…",
-      "Collaborate with cross-functional teams (Mechanical, Controls/Firmware, Supply Chain, Manufacturing, Compliance) to define requirements…",
-      "2-4 years of experience in electrical engineering, with a strong focus on power conversion or energy storage products, ideally for mass…",
-      "Hands-on experience in high-voltage (up to 1.5kVdc and 800Vac) hardware design."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6220901004?gh_jid=6220901004",
-    "posted_at": "2026-12-09T09:30:49Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-5998499004",
-    "title": "Digital Transformation Lead, EPC",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Responsibilities will include: Own and execute the EPC digital roadmap Integrate external software solutions and develop internal solutions…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills.",
-      "Compensation will be commensurate with experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5998499004?gh_jid=5998499004",
-    "posted_at": "2026-12-09T09:30:42Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6007517004",
-    "title": "Senior Systems Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Reinforce system safety and reliability through participation in DFMEAs, risk assessments, and hazard analyses to identify and mitigate…",
-      "Experience with hybrid or electric powertrain development, PV system development, or energy storage systems Proficiency in system modeling…",
-      "Strong communication and collaboration skills.",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6007517004?gh_jid=6007517004",
-    "posted_at": "2026-12-09T08:46:03Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-5998458004",
-    "title": "Solutions Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Desired Qualifications Bachelor’s degree in Electrical Engineering, Mechanical Engineering, or a related technical field.",
-      "Hands-on, “get it done” mindset — willing to travel to a customer site, roll up your sleeves, and figure out what’s needed Ability to…",
-      "Ability to travel up to 30% of time Strong interpersonal and communication skills with the ability to work well cross-functionally but also…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5998458004?gh_jid=5998458004",
-    "posted_at": "2026-12-09T08:45:59Z"
-  },
-  {
-    "id": "ashby-openai-dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
-    "title": "Research Recruiter",
-    "company": "Openai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About our Research Recruiting team We’re a small team of full-cycle recruiters and sourcers working together to bring the world’s best research talent to OpenAI. We get to know researchers and engineers, learn what they want to tackle next and connect them with teams working on everything from…",
-    "requirements": [
-      "What you’ll do - Sit down with research leads to understand where a project is stuck, what a new hire could contribute and how to assess…",
-      "If people with the right experience are working in a different field than you expected, show the team where to look and why.",
-      "One of the best parts of the job is seeing where that work leads."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
-    "posted_at": "2026-12-09T08:24:47Z"
-  },
-  {
-    "id": "ashby-socure-a7d64ca4-56fa-4068-9772-952db5ba5b03",
-    "title": "Head of GTM, Fintech",
-    "company": "Socure",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.",
-    "requirements": [
-      "We hire people who want that level of responsibility.",
-      "People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision.",
-      "If you want predictability or narrow scope, this won’t be your place."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/socure/a7d64ca4-56fa-4068-9772-952db5ba5b03",
-    "posted_at": "2026-12-09T08:20:02Z"
-  },
-  {
-    "id": "gh-doordashusa-8465245",
-    "title": "Strategic Account Development Executive - Platform Innovation",
-    "company": "DoorDash USA",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About the Team The Outside Account Development team expands on existing DoorDash partnerships while identifying opportunities for further engagement, growth, and performance with our most innovative platform products. We collaborate closely with merchants to understand their business needs, uncover…",
-    "requirements": [
-      "Use deep product knowledge to position advanced DoorDash platform tools designed to improve revenue, operations, and brand perception.",
-      "We're excited about you because… You have 3-5 years of closing experience, ideally within a high-volume, fast-paced sales environment…",
-      "Experience in restaurant technology or selling to restaurant operators is highly preferred.",
-      "Experience selling hardware is preferred.",
-      "Successful experience managing a full-cycle outside sales territory."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465245",
-    "posted_at": "2026-12-09T06:36:28Z"
-  },
-  {
-    "id": "gh-anthropic-5468266008",
-    "title": "Content Strategy Lead, Executive Programs",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "This role works cross-functionally with Product & Solutions Marketing, who owns positioning and messaging across industries and products…",
-      "Identify, recruit, develop and certify speakers from Anthropic's executive, product, research, and go-to-market teams.",
-      "Design the experience, not only the presentation.",
-      "Experience coaching senior executives and technical experts as speakers, including giving direct feedback on their material.",
-      "Experience managing people, including hiring and developing a team."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5468266008",
-    "posted_at": "2026-12-09T06:11:51Z"
-  },
-  {
-    "id": "gh-flexport-7450540",
-    "title": "Global Operations Associate",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "This role will focus on driving a first in class customer experience by obsessing over quality and on time performance.",
-      "If you're interested in a fast-paced career with the potential for international experience, this opportunity could offer you unmatched…",
-      "Follow standard operating procedures (SOP) Own the client experience; solving client issues quickly and ensuring smooth operations at…",
-      "Quote and invoice client shipments with responsibility to their P&L Participate in QBR and MBR presentation prep as well as hold client…",
-      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/7450540",
-    "posted_at": "2026-12-09T05:16:21Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-5978342004",
-    "title": "Functional Safety Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Support certification efforts and align product development with functional safety requirements Standards Application & Development: Apply…",
-      "Represent Redwood in standards development activities to help shape emerging requirements for ESS functional safety Certification…",
-      "Maintain strong relationships with certification bodies and industry partners to stay ahead of evolving safety requirements Desired…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5978342004?gh_jid=5978342004",
-    "posted_at": "2026-12-09T05:16:16Z"
-  },
-  {
-    "id": "gh-flexport-8025116",
-    "title": "Senior Financial Analyst, North America Sales & Operations Finance",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "You Should Have: Hard Skills 3-5 years of experience in FP&A, Business Operations, or Data Analytics.",
-      "Logistics or high-growth tech experience is a plus.",
-      "Education: Bachelor’s degree in Finance, Economics, Accounting, or a related field.",
-      "(required) Financial Modeling: Strong financial modeling and Excel/GSheets skills (required).",
-      "Working knowledge of large language models and emerging interoperability standards such as Model Context Protocol."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8025116",
-    "posted_at": "2026-12-09T05:04:50Z"
-  },
-  {
-    "id": "gh-flexport-8403584",
-    "title": "Events Specialist",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "What You’ll Bring 2+ years of experience in event planning, ideally in B2B or tech environments.",
-      "Proven ability to manage logistics for events of varying size and complexity, including customer-facing conferences.",
-      "Strong organizational and project management skills with keen attention to detail.",
-      "Excellent communication and interpersonal skills; comfortable working with stakeholders at all levels.",
-      "Experience working with creative teams and vendors to bring event concepts to life."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8403584",
-    "posted_at": "2026-12-09T05:02:34Z"
-  },
-  {
-    "id": "gh-flexport-7472386",
-    "title": "Enterprise Account Executive",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "The Opportunity: We are seeking an Account Executive with experience in freight, end to end supply chain solutions and fulfillment to build…",
-      "You will Build your book of business by closing net-new customers and/or cross-selling and upselling existing customers that contribute to…",
-      "You succeed when they succeed Competitive and creative drive to win over customers and think outside the box to get a deal done…",
-      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…",
-      "The US base salary range for this position (this does not include bonus, equity and benefits): $91,000 — $125,000 USD The OTE range for…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/7472386",
-    "posted_at": "2026-12-09T05:00:26Z"
-  },
-  {
-    "id": "gh-flexport-7166036",
-    "title": "Business Operations Manager, Office of the CEO",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "You should have: 4 to 6 years in investment banking, private equity, management consulting, a high-growth operating role, or running your…",
-      "The ability to build a financial model from a blank sheet and defend every cell.",
-      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…",
-      "The US base salary range for this position (this does not include bonus, equity and benefits): $160,000 — $180,000 USD The OTE range for…",
-      "By submitting your application, you are agreeing to our use and processing of your data as required."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/7166036",
-    "posted_at": "2026-12-09T04:58:09Z"
-  },
-  {
-    "id": "gh-flexport-8385664",
-    "title": "Trade Advisory Associate",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "You should have: Bachelor's degree from an accredited college/university.",
-      "2-4 years experience working in house, at a customs brokerage, importer, trade industry, preferred.",
-      "Strong data analytical skills, with the ability to analyze large data sets and draw accurate conclusions.",
-      "Extensive experience with Excel, including advanced formulas, pivot tables, lookups, and large data set analysis.",
-      "Experience with workflow automation and data tools such as N8N, python, or equivalent."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8385664",
-    "posted_at": "2026-12-09T04:53:25Z"
-  },
-  {
-    "id": "gh-flexport-8399555",
-    "title": "Account Executive II",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "You should have: 3+ years of experience in account management, direct sales, client success, or a similar client-facing role; logistics…",
-      "Proven ability to independently manage a portfolio of accounts, with measurable retention and expansion results.",
-      "Strong communication and presentation skills; comfortable leading senior stakeholder conversations without support.",
-      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…",
-      "The US base salary range for this position (this does not include bonus, equity and benefits): $67,000 — $92,400 USD The OTE range for this…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8399555",
-    "posted_at": "2026-12-09T04:11:57Z"
-  },
-  {
-    "id": "gh-flexport-8438077",
-    "title": "Technical Recruiter",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "The Opportunity Our Talent team’s mission is to deliver exceptional hiring outcomes by creating an inclusive, engaging experience for…",
-      "Pilot modern recruiting tools (automation, AI-assisted sourcing, outreach personalization) and share what works with the team You Should…",
-      "Working knowledge of the technical landscape: you can tell the difference between roles, languages, and levels, and talk credibly with…",
-      "Strong verbal and written communication skills — you’ll represent Flexport to many early-career candidates.",
-      "Experience hiring in a high-growth or tech-driven environment, or with sourcing automation and AI-assisted tools Why Flexport Hands-on…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8438077",
-    "posted_at": "2026-12-09T04:03:52Z"
-  },
-  {
-    "id": "gh-flexport-7819181",
-    "title": "Staff Software Engineer, Autonomous Freight Systems",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "This team will own Flexport’s client-facing rates platform and the self-serve freight booking experience—two of the highest-leverage…",
-      "Create the tooling and secure AI infrastructure required to expose internal logistics data to LLMs safely.",
-      "You should have LLM Fluency: Experience with agent patterns, RAG, and prompt engineering.",
-      "Agentic Orchestration: Experience with workflow orchestration (e.g., Temporal) and building reliable systems around non-deterministic AI.",
-      "Architecture Leadership: Demonstrated experience leading technical initiatives across multiple teams or systems, specifically in building…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/7819181",
-    "posted_at": "2026-12-09T04:01:09Z"
-  },
-  {
-    "id": "gh-flexport-8044163",
-    "title": "Social Media & Content Manager",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "You should have 5+ years in social media, content marketing, or a closely related role.",
-      "Hands-on experience managing owned media channels, including LinkedIn, Twitter/X, YouTube, Facebook, and Instagram.",
-      "Basic design editing skills.",
-      "Basic video editing skills.",
-      "Bonus: experience building creator or influencer programs, or working in B2B, logistics, or tech."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8044163",
-    "posted_at": "2026-12-09T03:54:45Z"
-  },
-  {
-    "id": "gh-flexport-7975365",
-    "title": "Senior Software Engineer, Autonomous Freight Systems",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "The Opportunity The Autonomous Freight Systems team is a brand new, AI-first engineering team in San Francisco, building Flexport's…",
-      "This is a ground-floor opportunity to build the platform that moves Flexport from an assisted-sales model to a tech-run one for the long…",
-      "You Should Have 5+ years of professional software engineering experience with a proven track record of shipping production-grade systems…",
-      "AI/LLM Hands-On Experience: You have built software that integrates LLMs into real user workflows—not just proof-of-concepts, but…",
-      "Proficiency with deploying, monitoring, and maintaining production services on cloud infrastructure (AWS)."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/7975365",
-    "posted_at": "2026-12-09T03:52:37Z"
-  },
-  {
-    "id": "gh-flexport-8160833",
-    "title": "Senior Security Engineer, Detection & Response",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "You Should Have Typically 5–8 years of experience in detection engineering, incident response, or threat hunting, with real hands-on time…",
-      "Proficiency in at least one programming language (Python, Go, or similar) and comfort writing production-grade detection and automation…",
-      "Experience with a modern SIEM or detection pipeline (Panther, Elastic, Splunk, or similar).",
-      "Practical incident response experience : you've led or played a major role in triaging and closing out real security incidents.",
-      "Nice to have Experience treating detections as code with CI/CD, peer review, and staged rollout."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8160833",
-    "posted_at": "2026-12-09T03:50:08Z"
-  },
-  {
-    "id": "gh-flexport-8348058",
-    "title": "Senior Product Manager, Ops Tech",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "This is a high-impact role for someone who combines strong product instincts with deep analytical skills and comfort navigating complex…",
-      "You will: Own the product strategy and execution roadmap for Ops Tech end-to-end—from problem discovery through launch, adoption, and…",
-      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…",
-      "The US base salary range for this position (this does not include bonus, equity and benefits): $170,880 — $224,280 USD The OTE range for…",
-      "By submitting your application, you are agreeing to our use and processing of your data as required."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8348058",
-    "posted_at": "2026-12-09T03:45:17Z"
-  },
-  {
-    "id": "gh-flexport-8337254",
-    "title": "Senior IT Systems Engineer",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "The candidate will have broad knowledge across IT as a whole, in-depth hands on working knowledge, and a strong security mindset.",
-      "Develop automation scripts and workflows to improve administrative efficiency and user experience (e.g., Python, PowerShell, Okta…",
-      "You Should Have Bachelor's degree in Computer Science or related field (or comparable experience).",
-      "3+ years of experience in supporting SaaS Collaboration tools, Mac and Windows endpoint management.",
-      "Ability to communicate and collaborate effectively across technical and non-technical teams."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8337254",
-    "posted_at": "2026-12-09T03:37:33Z"
-  },
-  {
-    "id": "gh-flexport-8386745",
-    "title": "Senior Growth Marketing Manager",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "What you’ll bring You bring paid media expertise, broad channel knowledge, and technical depth.",
-      "Experience 7+ years of B2B marketing experience reaching mid-market to enterprise buyers, with ownership of marketing-driven pipeline and…",
-      "5+ years of hands-on paid media experience, managing 7 to 8 figure budgets and scaling spend to the efficient frontier.",
-      "2+ years of building with AI, shipping workflows, automations, or internal tools.",
-      "Logistics, supply chain, or technology marketing experience (a plus)."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8386745",
-    "posted_at": "2026-12-09T03:28:38Z"
-  },
-  {
-    "id": "gh-flexport-8337877",
-    "title": "Senior Brand Designer",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "What you’ll bring 5 to 7 years in brand design, visual communication, or a similar creative role, ideally at a fast-moving tech or…",
-      "Deep skill in Figma and Adobe Creative Cloud, comfort in Keynote and Google Slides, and hands-on time with Canva and Claude Design.",
-      "Motion skills in After Effects or a similar tool such as Rive, Lottie, or Jitter, plus the ability to storyboard and direct short video.",
-      "Experience evolving brand guidelines and building templates for people who aren’t designers.",
-      "The project management and communication skills to juggle several workstreams and stakeholders, and the confidence to present your work to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8337877",
-    "posted_at": "2026-12-09T03:27:39Z"
-  },
-  {
-    "id": "gh-anthropic-5505693008",
-    "title": "Finance & Strategy, GTM AMER Sales",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key responsibilities Provide expert guidance, recommendations, and influence to go-to-market stakeholders on financial strategies…",
-      "Annual Salary: $245,000 — $325,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008",
-    "posted_at": "2026-12-09T03:23:22Z"
-  },
-  {
-    "id": "gh-flexport-8347716",
-    "title": "Account Executive, Flexport Capital",
-    "company": "Flexport",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
-    "requirements": [
-      "Each of these customers faces significant working capital burdens that hamper their ability to grow their businesses.",
-      "You Should Have: Experience - 6+ years of experience in sales/sales development for a financial services and/or a technology company.",
-      "Previous startup experience is a plus.",
-      "Data & Tools - Proficiency in Salesforce, Excel, Claude, and other data tools.",
-      "Ability to design dashboards and reporting frameworks to track pipeline growth and buying signals."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8347716",
-    "posted_at": "2026-12-09T03:20:33Z"
-  },
-  {
-    "id": "gh-mixpanel-8461054",
-    "title": "Senior Customer Value Architect",
-    "company": "Mixpanel",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful analytics with AI that knows your business, Mixpanel helps teams see what’s working, diagnose…",
-    "requirements": [
-      "We're Looking For Someone Who Has 6+ years of experience in customer success, consulting, or a related field supporting B2B SaaS accounts…",
-      "Credibility with Director- and VP-level stakeholders, and experience multi-threading accounts and building relationships with executive…",
-      "Deep, hands-on expertise in product analytics, including how a product integrates with a customer's data stack, and the ability to…",
-      "Experience turning product usage into a clear story about customer outcomes and ROI, and building adoption plans that tie daily work to a…",
-      "Hands-on experience with AI or agentic tooling beyond casual use, such as MCP-based workflows or LLM copilots, applied purposefully to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/mixpanel/jobs/8461054",
-    "posted_at": "2026-12-09T02:55:34Z"
-  },
-  {
-    "id": "ashby-astro-mechanica-a7e3accb-656d-403d-84a0-6fed2699827b",
-    "title": "Lead Structures Engineer",
-    "company": "Astro Mechanica",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT US: Astro Mechanica is a vertically integrated aerospace company developing a scalable technology platform to power critical infrastructure, mission operations, and the future of flight. We apply aerospace engineering and quality standards across our products, delivering high performance…",
-    "requirements": [
-      "WHAT YOU'LL DO: - Architect primary and secondary composite and metallic structures, making key decisions on load paths, joints, materials…",
-      "Astro Mechanica is backed by leading venture and strategic investors, including Andreessen Horowitz (a16z), Giant Step Capital, United…",
-      "WHO WE ARE: We’re a team of passionate engineers dedicated to advancing aerospace."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Astro-Mechanica/a7e3accb-656d-403d-84a0-6fed2699827b",
-    "posted_at": "2026-12-09T02:51:45Z"
-  },
-  {
-    "id": "ashby-openai-0f589a54-2a20-48ee-90ac-e89cd39606f4",
-    "title": "Partner Director, Capgemini AMER",
-    "company": "Openai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About the Team OpenAI’s GTM Partnerships team builds a strategic, global partner ecosystem to accelerate customer success, enable responsible enterprise AI adoption, and drive durable growth in support of OpenAI’s mission. We work cross-functionally across Sales, Solutions, Product, Engineering…",
-    "requirements": [
-      "Success requires a strong understanding of how a large global systems integrator operates, commercial discipline, technical fluency, and…",
-      "Global consulting and technology partners help enterprises move from AI strategy to production deployment.",
-      "This role will lead OpenAI’s partnership with Capgemini across the Americas, bringing together Capgemini’s industry, consulting…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4",
-    "posted_at": "2026-12-09T02:37:21Z"
-  },
-  {
-    "id": "ashby-chaidiscovery-c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
-    "title": "Security Engineer, Detection & Response",
-    "company": "Chaidiscovery",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT CHAI DISCOVERY Chai Discovery builds the computer-aided design suite for molecules. Eli Lilly https://endpoints.news/eli-lilly-chai-discovery-sign-ai-software-deal/, GSK https://endpoints.news/chai-discovery-signs-gsk-deal-to-make-biologics-with-ai/, Pfizer…",
-    "requirements": [
-      "AI is reinventing life sciences the same way it reinvented software engineering, and our team is building that future.",
-      "We train frontier models that learn the underlying foundations of biochemical structure and interaction.",
-      "We pair this with a computational workspace to iterate on molecules from idea to medicine, helping scientists move faster and develop…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/chaidiscovery/c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
-    "posted_at": "2026-12-09T02:02:46Z"
-  },
-  {
-    "id": "ashby-mudflap-79ceaeb3-f2a8-4d24-993e-b5b59b192abf",
-    "title": "Corporate Controller",
-    "company": "Mudflap",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "At Mudflap, we're modernizing the $1 trillion trucking industry, the backbone of the U.S. By helping over 100,000 underserved small businesses save over $1.5 billion on fuel, Mudflap has quickly grown into a profitable fintech platform that processes billions in annual payment volume.",
-    "requirements": [
-      "Work Location: This role is based in the SF Bay Area and involves a hybrid work approach, balancing in-office collaboration with the…",
-      "As Corporate Controller, you will report to the CFO and lead Mudflap’s accounting organization, ensuring the accuracy, integrity, and…",
-      "You'll oversee and develop a growing team of accounting professionals, including international accounting teams, while strengthening the…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/mudflap/79ceaeb3-f2a8-4d24-993e-b5b59b192abf",
-    "posted_at": "2026-12-09T02:02:27Z"
-  },
-  {
-    "id": "gh-reddit-8411902",
-    "title": "Program Manager, Learning Management Systems (LMS)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "As the LMS Program Manager, you will support the operational excellence of Reddit's enablement learning ecosystem by managing learning…",
-      "You'll partner closely with Program Managers, Learning Experience Design, Product Marketing, and cross-functional stakeholders to ensure…",
-      "This role serves as the operational backbone of our internal and external training and enables the successful delivery of learning…",
-      "Publish, update, and maintain on-demand learning content, certifications, and learning pathways across Reddit's partner education portfolio.",
-      "Support operational execution for live learning programs, webinars, certifications, and accelerator sessions, including learner enrollment…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8411902",
-    "posted_at": "2026-12-09T01:57:18Z"
-  },
-  {
-    "id": "ashby-airwallex-fd520779-25ce-427e-9082-0856ea194624",
-    "title": "Senior Software Engineer, Spend",
-    "company": "Airwallex",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize…",
-    "requirements": [
-      "WHAT WE'RE LOOKING FOR Essentials - A bachelor’s degree in Computer Science, Software Engineering or a related field.",
-      "- Five or more years of professional software engineering experience.",
-      "We started in Melbourne in 2015 to build the infrastructure global commerce runs on."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/airwallex/fd520779-25ce-427e-9082-0856ea194624",
-    "posted_at": "2026-12-09T01:53:25Z"
-  },
-  {
-    "id": "gh-anthropic-5392856008",
-    "title": "DevOps / AgentOps Engineer, GTM Systems",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key responsibilities Design, build, and operate the CI/CD pipeline for a production Salesforce org and a portfolio of custom internal…",
-      "Annual Salary: $270,000 — $315,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008",
-    "posted_at": "2026-12-09T01:49:16Z"
-  },
-  {
-    "id": "gh-anthropic-5420994008",
-    "title": "Integrations Engineer, GTM Systems",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "You will define what goes in, what must come out, who owns each field and what happens when a step fails.",
-      "Key responsibilities Design, build and run integrations between various GTM systems including Salesforce, billing, data warehouse, partner…",
-      "Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5420994008",
-    "posted_at": "2026-12-09T01:48:58Z"
-  },
-  {
-    "id": "ashby-openai-033f4305-b6ba-4827-9463-46f736ebfb66",
-    "title": "Strategy & Operations, Program Manager",
-    "company": "Openai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About the Team OpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. The Strategy & Operations team is responsible for driving cross-company readiness and response for critical moments and partners across the organization to manage both org and…",
-    "requirements": [
-      "This role requires strong business acumen, sound judgment, and the ability to bring clarity to complex situations, advise senior leaders…",
-      "You might thrive in this role if you have: - 10+ years of experience in strategy and operations, strategic partnerships, business…",
-      "- Experience supporting strategic partnerships or navigating sensitive business issues involving competition and regulation - Strong…",
-      "- Outstanding written and verbal communication skills, including experience preparing executive briefings and recommendations.",
-      "- A proven ability to bring structure to ambiguity, influence with"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/033f4305-b6ba-4827-9463-46f736ebfb66",
-    "posted_at": "2026-12-09T01:48:17Z"
-  },
-  {
-    "id": "gh-sanfranciscocampusforjewishliving-4518059009",
-    "title": "Licensed Vocational Nurse G4 NOC Part-Time",
-    "company": "San Francisco Campus for Jewish Living",
-    "city": "San Francisco, CA",
-    "job_type": "Part-time",
-    "summary": "Nestled in San Francisco's Excelsior neighborhood on a nine-acre campus, the San Francisco Campus for Jewish Living (SFCJL) is the leading senior services organization in Northern California. Our continuum of care includes: the Frank Residences assisted living and memory care; the Jewish Home and…",
-    "requirements": [
-      "WHY WORK WITH US Mission-driven nonprofit organization Competitive compensation and comprehensive benefits Meaningful work that positively…",
-      "Supervise nursing assistants and actively participate in resident care as required.",
-      "Complete all required documentation related to assessments, care planning, physician orders, and evaluations.",
-      "JOB DETAILS Pay Rate: $46.69 per hour Hours: [Full-Time / Part-Time / On-Call], [XX] hours per week Shift Schedule: [AM/PM/NOC] | [Time…",
-      "Current and active LVN license in the state of California."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4518059009",
-    "posted_at": "2026-12-09T01:40:38Z"
-  },
-  {
-    "id": "gh-sanfranciscocampusforjewishliving-4518048009",
-    "title": "Licensed Vocational Nurse G3 NOC Part-Time",
-    "company": "San Francisco Campus for Jewish Living",
-    "city": "San Francisco, CA",
-    "job_type": "Part-time",
-    "summary": "Nestled in San Francisco's Excelsior neighborhood on a nine-acre campus, the San Francisco Campus for Jewish Living (SFCJL) is the leading senior services organization in Northern California. Our continuum of care includes: the Frank Residences assisted living and memory care; the Jewish Home and…",
-    "requirements": [
-      "WHY WORK WITH US Mission-driven nonprofit organization Competitive compensation and comprehensive benefits Meaningful work that positively…",
-      "Supervise nursing assistants and actively participate in resident care as required.",
-      "Complete all required documentation related to assessments, care planning, physician orders, and evaluations.",
-      "JOB DETAILS Pay Rate: $46.69 per hour Hours: [Full-Time / Part-Time / On-Call], [XX] hours per week Shift Schedule: [AM/PM/NOC] | [Time…",
-      "Current and active LVN license in the state of California."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4518048009",
-    "posted_at": "2026-12-09T01:40:07Z"
-  },
-  {
-    "id": "ashby-openai-ef488192-5cf6-4935-a7cf-9fda0c246638",
-    "title": "Abuse Investigator (Threat to Life)",
-    "company": "Openai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About the Team OpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. We believe that achieving our goal requires real world deployment and iteratively updating based on what we learn.",
-    "requirements": [
-      "This requires a deep understanding of our products and data, experience investigating threat actors, and the ability to respond to…",
-      "You’ll need experience investigating sophisticated and harmful threats and the ability to navigate ambiguous signals in a complex and…",
-      "You’ll need a proven ability to quickly learn new processes, systems and team dynamics while thriving in ambiguous, rapidly changing, and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638",
-    "posted_at": "2026-12-09T01:14:11Z"
-  },
-  {
-    "id": "gh-figma-6282461004",
-    "title": "Content Strategist",
-    "company": "Figma",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI.",
-    "requirements": [
-      "This role requires both creative storytelling skills and a data-driven approach.",
-      "What you’ll do at Figma: Scope, manage, and execute content-driven campaigns Write and edit core campaign content, like reports, eBooks…",
-      "We believe in hiring smart, curious people who are excited to learn and develop their skills.",
-      "If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we…",
-      "Pay Transparency Disclosure Job level and actual compensation will be decided based on factors including, but not limited to, individual…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/figma/jobs/6282461004?gh_jid=6282461004",
-    "posted_at": "2026-12-09T01:08:32Z"
-  },
-  {
-    "id": "ashby-opal-9dbb1c1f-30c2-442b-8276-e20a66b6a742",
-    "title": "Product Designer (Contract)",
-    "company": "Opal",
-    "city": "San Francisco, CA",
-    "job_type": "Contract",
-    "summary": "About Opal Security: At Opal, we're building modern identity governance for the AI era—intelligent access management that empowers enterprises to move fast while staying secure. Our mission is to bring clarity, control, and confidence to complex enterprise environments, helping teams govern access…",
-    "requirements": [
-      "You will shape how security and engineering teams experience our product.",
-      "- Own the visual design: make sure the key message on the landing experience is front and center, and the rest of the page supports it.",
-      "The Role: Identity governance is having a moment."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Opal/9dbb1c1f-30c2-442b-8276-e20a66b6a742",
-    "posted_at": "2026-12-09T01:01:21Z"
-  },
-  {
-    "id": "gh-digitalocean98-8083892",
-    "title": "Senior Manager, Product Marketing",
-    "company": "DigitalOcean",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
-    "requirements": [
-      "What You'll Add to DigitalOcean: 12+ years in product marketing, much of it at developer-platform, cloud-infrastructure or…",
-      "Experience as a peer to product and engineering leaders.",
-      "Experience equipping sales teams to win large, technical deals.",
-      "Experience leading a product marketing team and hiring strong people into it.",
-      "Strongly preferred: experience with product-led, self-serve growth, where most customers sign up and buy without talking to sales."
-    ],
-    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8083892",
-    "posted_at": "2026-12-09T01:01:16Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-5823618004",
-    "title": "Senior Service Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Essential Duties and Responsibilities Acts as the primary technical escalation point for the operations and maintenance organization for…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills.",
-      "Compensation will be commensurate with experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5823618004?gh_jid=5823618004",
-    "posted_at": "2026-12-09T01:01:04Z"
-  },
-  {
-    "id": "gh-anthropic-5505985008",
-    "title": "Research Counsel, Bio & Life Sciences",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "The ideal candidate has advised on biomedical research, drug development (discovery up through clinical trials), and/or general healthcare…",
-      "Minimum qualifications Hold a law degree (JD, LLB, or equivalent) and meet the local licensing requirements to work as in-house counsel…",
-      "Substantial experience advising on clinical trials, drug or device development, biomedical research, or life sciences regulation, whether…",
-      "Practical, creative problem-solving: the ability to apply legal requirements to fast-changing, deeply technical work, with an understanding…",
-      "Exceptional communication and analytical skills, technical fluency, and the ability to navigate ambiguous and uncharted legal territory…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505985008",
-    "posted_at": "2026-12-09T00:55:23Z"
-  },
-  {
-    "id": "gh-faire-8880835002",
-    "title": "Strategy & Operations Senior Associate",
-    "company": "Faire",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline.",
-    "requirements": [
-      "Identify opportunities, develop hypotheses, execute in-depth analyses and make recommendations to Faire’s leadership team based on your…",
-      "You can execute on complex analyses, define KPIs, size opportunity areas, and measure and report on performance across the business…",
-      "You have the natural curiosity and intellectual horsepower to deeply understand new topics and pick up new skills in a very short time.",
-      "Actual base pay will be determined based on permissible factors such as transferable skills, work experience, market demands, and primary…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/faire/jobs/8880835002?gh_jid=8880835002",
-    "posted_at": "2026-12-09T00:51:53Z"
-  },
-  {
-    "id": "lever-glide-37e1696d-9922-4b34-b534-a66b891465ff",
-    "title": "Senior Manager of Facilities",
-    "company": "Glide",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Glide GLIDE is a nationally recognized center for social justice, dedicated to fighting systemic injustices, creating pathways out of poverty and crisis, and transforming lives. Through its integrated comprehensive services, advocacy initiatives, and inclusive community, GLIDE empowers…",
-    "requirements": [
-      "We’re looking for someone who built their career in skilled trades, construction, or hands-on commercial property management and has…",
-      "They train and coach staff in the field, give regular written feedback, and use written professional development plans to build skills and…",
-      "Weekend and evening work is frequently required for repairs or renovations"
-    ],
-    "apply_url": "https://jobs.lever.co/glide/37e1696d-9922-4b34-b534-a66b891465ff",
-    "posted_at": "2026-12-09T00:48:42Z"
-  },
-  {
-    "id": "ashby-benchling-1d4fdb83-de22-49b2-b275-2401e450232f",
-    "title": "Head of Admin Platform",
-    "company": "Benchling",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "We are rebuilding biotech for the AI era. When a breakthrough is delayed, the world waits.",
-    "requirements": [
-      "AI has the potential to change this, compressing decades of R&D work into years.",
-      "Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps.",
-      "But that only happens when clean, structured scientific data and AI are built into how science gets done."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/benchling/1d4fdb83-de22-49b2-b275-2401e450232f",
-    "posted_at": "2026-12-09T00:47:42Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6214312004",
-    "title": "Senior HR Business Partner",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "This role applies complete knowledge of HR principles, practices, and employment standards to address a wide range of people and…",
-      "Work is performed independently, with review at key decision points, and requires strong judgment, influencing skills, and the ability to…",
-      "Responsibilities Partner with managers and leaders to support day-to-day people strategy aligned with organizational priorities and…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6214312004?gh_jid=6214312004",
-    "posted_at": "2026-12-09T00:45:55Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-5835346004",
-    "title": "Senior Field Quality Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Essential Duties and Responsibilities Serves as the primary point of contact for field-identified quality issues across operating BESS…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills.",
-      "Compensation will be commensurate with experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5835346004?gh_jid=5835346004",
-    "posted_at": "2026-12-09T00:45:47Z"
-  },
-  {
-    "id": "ashby-braintrust-838acd20-0881-476d-b09d-568ef52cfdf1",
-    "title": "GTM Recruiter",
-    "company": "Braintrust",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE COMPANY Braintrust is the agent observability platform. By actively applying intelligence to agent traces and automatically surfacing the most critical patterns, Braintrust gives teams the visibility to understand how agents behave in production and the tools to improve them.",
-    "requirements": [
-      "WHAT YOU'LL DO - Own full-cycle recruiting for Marketing, Product, and Operations, from sourcing through offer acceptance, with a strong…",
-      "- Identify and execute opportunities to improve our recruiting strategy, interview process, employer brand, and candidate experience as we…",
-      "IDEAL CANDIDATE CREDENTIALS - 5+ years of full-cycle recruiting experience supporting GTM roles across Marketing and Operations, ideally…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Braintrust/838acd20-0881-476d-b09d-568ef52cfdf1",
-    "posted_at": "2026-12-09T00:43:56Z"
-  },
-  {
-    "id": "ashby-quanta-62d2cd5f-5faf-48ed-ab11-1bd9f22f217e",
-    "title": "Engineering Manager",
-    "company": "Quanta",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "We're building a new system of record for finance, one that understands not just the numbers, but the business context behind them. At its core is our Operational Ledger: a financial data layer that preserves every event, calculation, policy, source, and decision behind the financials, rather than…",
-    "requirements": [
-      "We've spent years closing the books for real, fast-growing companies and turning what we learn into product.",
-      "Questions that once took weeks to answer become as routine as a Google search: Why did margins change?",
-      "Which customers are actually profitable?"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/quanta/62d2cd5f-5faf-48ed-ab11-1bd9f22f217e",
-    "posted_at": "2026-12-09T00:42:31Z"
-  },
-  {
-    "id": "gh-concentric-4716179006",
-    "title": "Residential Security Agent (Night Shift - San Francisco, CA)",
-    "company": "Concentric",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Are you interested in joining an organization with a global reach? In a world of shifting threats, Concentric is your trusted ally.",
-    "requirements": [
-      "Provide a high standard of customer service delivery for clients, guests, and staff Ensure client deliverables are met across the full…",
-      "REQUIRED QUALIFICATIONS All required licenses and certification requirements, including: Currently this is an unarmed position.",
-      "Current CA state guard card Must have current CPR/AED/First Aid certificate A successful track record operating within a high-touch…",
-      "Valid Driver’s License Agent must be of a physical standard to be able to: Patrol a large, sprawling property almost entirely on foot…",
-      "Assist client if injured or need evacuating PREFERRED QUALIFICATIONS Operational experience with residential security teams, executive…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/concentric/jobs/4716179006",
-    "posted_at": "2026-12-09T00:33:17Z"
-  },
-  {
-    "id": "ashby-neara-01f8afc7-0924-46a1-b41f-db2def66699e",
-    "title": "Director, Customer Success",
-    "company": "Neara",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Imagine having the power to stress-test an entire power grid against a hurricane or thunderstorm before the clouds even gather. That is the reality we are creating at Neara.",
-    "requirements": [
-      "We use advanced machine learning to create engineering-grade, physics enabled digital twins of electricity grids across four continents…",
-      "By simulating extreme weather and structural stress at a network-wide scale, we empower the world’s largest utilities to pinpoint risks…",
-      "Our team is a collection of brilliant minds who are fanatical about making a tangible difference in the real world, utilising AI and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/neara/01f8afc7-0924-46a1-b41f-db2def66699e",
-    "posted_at": "2026-12-09T00:33:00Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6238341004",
-    "title": "Software Validation Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "You will transition our validation processes from manual intervention to a fully automated, scalable framework V&V Strategy: Define and…",
-      "You should be proficient with standard lab equipment (oscilloscopes, power supplies, electronic loads) and digital protocols like CAN, SPI…",
-      "You have a track record of finding critical edge cases in complex state machines and control loops Infrastructure: Experience with Git…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6238341004?gh_jid=6238341004",
-    "posted_at": "2026-12-09T00:30:58Z"
-  },
-  {
-    "id": "gh-anthropic-5506000008",
-    "title": "Research Engineer / Scientist, Pretraining Alignment",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key Responsibilities Conduct research in areas such as pretraining data-filtering and datamix design, understanding how pretraining affects…",
-      "Annual Salary: $500,000 — $850,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
-    "posted_at": "2026-12-09T00:30:56Z"
-  },
-  {
-    "id": "gh-anthropic-5468947008",
-    "title": "Research Engineer / Scientist, Pretraining",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key Responsibilities Conduct research and implement solutions in areas such as model architecture, algorithms, data processing, and…",
-      "Annual Salary: $500,000 — $850,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008",
-    "posted_at": "2026-12-09T00:22:18Z"
-  },
-  {
-    "id": "gh-anthropic-4973067008",
-    "title": "Data Infra Engineer, Pretraining",
-    "company": "Anthropic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Responsibilities Design and implement data processing infrastructure for large language model training (highly performant, reproducible…",
-      "Annual Salary: $500,000 — $850,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/4973067008",
-    "posted_at": "2026-12-09T00:20:39Z"
-  },
-  {
-    "id": "ashby-krea-01717154-6926-4446-95bc-a54ce2b98b71",
-    "title": "AI Growth Specialist (BDR)",
-    "company": "Krea",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT KREA At Krea, we are building next-generation AI creative tools. We're dedicated to making AI intuitive and controllable for creatives - our mission is to build tools that empower human creativity, not replace it.",
-    "requirements": [
-      "WHAT YOU'LL DO - Conduct research to identify and prioritize target accounts across creative, marketing, production, and technology teams…",
-      "We believe AI is a new medium that allows us to express ourselves through various formats - text, images, video, sound, and even 3D.",
-      "We're building better, smarter, and more controllable tools to harness this medium."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/krea/01717154-6926-4446-95bc-a54ce2b98b71",
-    "posted_at": "2026-12-09T00:19:56Z"
   }
 ]

@@ -1,5 +1,445 @@
 [
   {
+    "id": "gh-asteralabs-4762860005",
+    "title": "Senior Package SIPI Engineer",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "3+ years of progressive experience in Signal and Power Integrity (SIPI) modeling, analysis, and optimization across the chip–package–board…",
+      "Proficiency in EM extraction and modeling using tools such as ANSYS HFSS, SIwave, 3DLayout, Keysight ADS, and ability to develop accurate…",
+      "Experience in developing high-performance packages such as FCBGA/FCCSP and advanced packages such as chiplet and 2.5D with the focus on…",
+      "Basic experience in developing IC packages for 200G/400G connectivity, targeting PCIe, Ethernet, or other high-speed SerDes protocols, with…",
+      "Required experience : Experience in extracting and analyzing package S-parameter model for high-speed interfaces."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4762860005",
+    "posted_at": "2026-12-11T00:45:22Z"
+  },
+  {
+    "id": "gh-archer56-7817935003",
+    "title": "Staff Software Engineer - UAS Programs",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "Required Qualifications Bachelor’s degree in computer engineering, electrical engineering, computer science, aerospace engineering, or a…",
+      "citizen, national, lawful permanent resident, asylee, or refugee) Preferred Qualifications Experience with flight control or GNC software…",
+      "government security clearance (may be required in the future) At Archer, we aim to attract, retain, and motivate talent with the skills and…",
+      "Actual compensation offered will be determined by job-related knowledge, skills, and experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/7817935003",
+    "posted_at": "2026-12-10T23:50:48Z"
+  },
+  {
+    "id": "gh-asteralabs-4762862005",
+    "title": "Principal Package Technology Integrator",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "in Materials Science, Chemical Engineering, Electrical Engineering, Mechanical Engineering, Physics, or a related discipline; advanced…",
+      "12+ years of experience in advanced-package technology development, process integration, or process engineering, including 2.5D/3D…",
+      "Demonstrated experience authoring package design rules, POR specifications, or PDK-equivalent collateral.",
+      "Experience qualifying new package technologies or bringing OSAT, foundry, or substrate suppliers to production readiness.",
+      "Experience defining test vehicles, process-monitor structures, DOEs, or qualification plans to validate process windows and design rules."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4762862005",
+    "posted_at": "2026-12-10T23:20:45Z"
+  },
+  {
+    "id": "gh-antora-6284054004",
+    "title": "Director, Supply Chain - EPC",
+    "company": "Antora Energy",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Antora Energy delivers affordable, reliable energy to industry, data centers, and the grid. Our thermal batteries turn low-cost electricity into always-on heat and power, without supply-constrained critical minerals or multi-year construction timelines.",
+    "requirements": [
+      "Key Qualifications At least 8+ years in procurement or supply chain for capital projects, including BOP equipment for power, process or…",
+      "EPC experience: has run procurement at an EPC firm on major power, energy or industrial projects, for both equipment and construction…",
+      "Experience leading procurement or supply chain teams; leading managers who run their own teams is a plus.",
+      "Proficient with long-term agreements, and has worked on complex commercial contracts for equipment and services.",
+      "AI proficiency: uses AI in daily work and has built or specified tools a whole team uses, with human review and a controlled system of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/antora/jobs/6284054004",
+    "posted_at": "2026-12-10T22:42:51Z"
+  },
+  {
+    "id": "gh-samsungsemiconductor-8225670003",
+    "title": "Senior Staff Firmware Engineer",
+    "company": "Samsung Semiconductor",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications across all open jobs within a 6-month period. Advancing the World’s Technology Together Our technology solutions power the tools you use every day--including…",
+    "requirements": [
+      "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications…",
+      "FW implementation for customer specific features What You Bring BS in Computer Science or related technical field with 15+ of relevant…",
+      "Strong knowledge in NVMe / OCP specification.",
+      "Strong experience in C/C++ for embedded systems is required.",
+      "Strong experience with UART/JTAG/ICE debuggers, firmware debugging and protocol analyzers Good verbal and written skills for communication…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8225670003",
+    "posted_at": "2026-12-10T22:10:53Z"
+  },
+  {
+    "id": "gh-asteralabs-4690430005",
+    "title": "Principal Product Applications Engineer – Memory & CXL",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "Experience with CXL and related high-speed technologies is highly relevant.",
+      "Firmware or platform software experience is valuable, but not required.",
+      "Help identify opportunities to improve product functionality and customer deployment experience.",
+      "What You Bring Required Significant hands-on experience with DDR/DRAM and memory subsystems in server, datacenter, SoC, controller…",
+      "Experience with memory bring-up, debug, validation, integration, or system-level troubleshooting"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4690430005",
+    "posted_at": "2026-12-10T21:25:49Z"
+  },
+  {
+    "id": "gh-welbehealth-8977464002",
+    "title": "Home Health LVN",
+    "company": "WelbeHealth",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "WelbeHealth’s PACE program helps seniors stay in their homes and communities by providing comprehensive medical care and community-based services. We serve the most vulnerable seniors with better quality and compassion in a value-based model.",
+    "requirements": [
+      "On the day-to-day, you will: Provide and document in-person supervision and instruction to Home Care Assistants and Home Health Aides…",
+      "Actual compensation will be determined based on experience and relevant qualifications.",
+      "In this spirit, please note that we have a vaccination policy for all our employees and proof of vaccination, or a vaccine declination form…",
+      "WelbeHealth maintains required infection control and PPE standards and has requirements relevant to all team members regarding vaccinations."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/welbehealth/jobs/8977464002",
+    "posted_at": "2026-12-10T21:00:28Z"
+  },
+  {
+    "id": "ashby-lambda-e895a9a8-5c88-4f7c-9217-cc5953d3d89d",
+    "title": "Head of Total Rewards",
+    "company": "Lambda",
+    "city": "San Jose, CA",
+    "job_type": "Full-time",
+    "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers.",
+    "requirements": [
+      "Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence.",
+      "If you'd like to build the world's best AI cloud, join us.",
+      "*Note: This position requires presence in our San Francisco, San Jose, or Bellevue office location 4 days per week; Lambda’s designated…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Lambda/e895a9a8-5c88-4f7c-9217-cc5953d3d89d",
+    "posted_at": "2026-12-10T20:22:17Z"
+  },
+  {
+    "id": "lever-rocketship-f9eb21c9-aba8-4f3a-a7c5-b083b5f94cac",
+    "title": "Principal",
+    "company": "Rocketship",
+    "city": "San Jose, CA",
+    "job_type": "Full-time",
+    "summary": "At Rocketship Public Schools, we believe in the infinite possibility of human potential. We believe that every student deserves the right to dream, to discover, and to develop their unique potential and it is our responsibility and our privilege to unleash the potential inside every Rocketeer we…",
+    "requirements": [
+      "Our non-profit network of public elementary charter schools propels student achievement, develops exceptional educators, and partners with…",
+      "We are a collective of parents, teachers, leaders, and students working together to transform the future for underserved communities across…",
+      "At Rocketship Public Schools, we are unleashing potential."
+    ],
+    "apply_url": "https://jobs.lever.co/rocketship/f9eb21c9-aba8-4f3a-a7c5-b083b5f94cac",
+    "posted_at": "2026-12-10T20:01:52Z"
+  },
+  {
+    "id": "lever-hopeservices-02a6891e-e1db-49a2-970a-55157b5fd7ed",
+    "title": "Administrative Assistant",
+    "company": "Hopeservices",
+    "city": "San Jose, CA",
+    "job_type": "Full-time",
+    "summary": "Are you a person who enjoys helping others? Are you currently seeking fulfillment in your professional life?",
+    "requirements": [
+      "Hope Services is Silicon Valley’s leading provider of services to people with developmental disabilities and mental health needs.",
+      "We seek candidates who share our inspirations & aspirations.",
+      "Selection of staff is made on a competitive basis, and we are committed to promoting diversity, equity, inclusion & belonging at all…"
+    ],
+    "apply_url": "https://jobs.lever.co/hopeservices/02a6891e-e1db-49a2-970a-55157b5fd7ed",
+    "posted_at": "2026-12-10T19:48:36Z"
+  },
+  {
+    "id": "gh-skhynixamerica-5508093008",
+    "title": "Technical Program Manager, AIDC Infrastructure Delivery",
+    "company": "SK hynix America",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
+    "requirements": [
+      "Minimum Qualifications: Bachelor's degree in any field of study, or equivalent combination of education and relevant work experience.",
+      "8+ years of technical program management, including data center, hardware infrastructure, or construction-adjacent programs.",
+      "Experience managing multi-vendor programs with contractors, integrators, and OEMs.",
+      "Preferred Qualifications: Experience delivering a new data center, data hall, or AI cluster from build to go-live.",
+      "PMP or equivalent certification."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5508093008",
+    "posted_at": "2026-12-10T19:43:36Z"
+  },
+  {
+    "id": "gh-skhynixamerica-5507933008",
+    "title": "Sr. Manager, AI Data Center Infrastructure Operations",
+    "company": "SK hynix America",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
+    "requirements": [
+      "Coordinate receiving, inspection, and asset records with the asset management function Minimum Qualifications: BS degree in Computer…",
+      "10+ years in data center operations and deployment, including 4+ years leading operations or vendor teams.",
+      "Experience operating high-density GPU or HPC environments at a hyperscaler, colocation provider, neocloud, or OEM.",
+      "Working knowledge of data center power and cooling: UPS, switchgear, chillers, CDUs, and liquid cooling.",
+      "Experience writing and enforcing SOPs, MOPs, and change-control processes."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5507933008",
+    "posted_at": "2026-12-10T19:43:26Z"
+  },
+  {
+    "id": "gh-skhynixamerica-5508086008",
+    "title": "Sr. Infrastructure Operations Engineer",
+    "company": "SK hynix America",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
+    "requirements": [
+      "Minimum Qualifications: 7+ years of hands-on data center infrastructure operations.",
+      "Strong hands-on experience with GPU servers, cabling, firmware, troubleshooting, and RMA.",
+      "Working knowledge of Linux, Kubernetes, and data center networking.",
+      "Preferred Qualifications: BS degree in Computer Science, Engineering, or a related technical field.",
+      "Experience in a GPU or HPC environment at a cloud provider, neocloud, or OEM."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5508086008",
+    "posted_at": "2026-12-10T19:43:14Z"
+  },
+  {
+    "id": "gh-skhynixamerica-5508069008",
+    "title": "AI Network Architect",
+    "company": "SK hynix America",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
+    "requirements": [
+      "Minimum Qualifications: BS degree in Computer Science, Engineering, or a related technical field.",
+      "10+ years in data center networking, with significant experience on HPC or GPU cluster fabrics.",
+      "Hands-on design experience with InfiniBand or RoCEv2 at scale (NVIDIA Quantum or Spectrum-X, Arista, or equivalent).",
+      "Strong knowledge of leaf-spine design, BGP, EVPN-VXLAN, and out-of-band management.",
+      "Experience reviewing and accepting third-party network designs and builds."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5508069008",
+    "posted_at": "2026-12-10T19:43:04Z"
+  },
+  {
+    "id": "gh-skhynixamerica-5508080008",
+    "title": "AI Compute & Storage Architect",
+    "company": "SK hynix America",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
+    "requirements": [
+      "Minimum Qualifications: BS degree in Computer Science, Engineering, or a related technical field.",
+      "10+ years in server, GPU/HPC, or storage system architecture.",
+      "Hands-on experience with current NVIDIA or AMD accelerator platforms and their rack-scale power and cooling needs.",
+      "Experience with parallel or high-performance storage (for example Lustre, Weka, VAST, or DDN).",
+      "Experience reviewing and accepting third-party hardware designs and deliveries."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5508080008",
+    "posted_at": "2026-12-10T19:42:56Z"
+  },
+  {
+    "id": "gh-asteralabs-4762028005",
+    "title": "Benefits Program Manager",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "regulatory and country statutory requirements, while maintaining the compliance calendar Create communications content for assigned…",
+      "We know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively…",
+      "Astera Labs’ Intelligent Connectivity Platform integrates CXL®, Ethernet, NVLink, PCIe®, and UALink™ semiconductor-based technologies with…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4762028005",
+    "posted_at": "2026-12-10T19:40:51Z"
+  },
+  {
+    "id": "ashby-lambda-bfab13db-5bf0-4712-a495-7538e3c8af20",
+    "title": "Senior Manager, Supply Chain Systems & Operations Excellence",
+    "company": "Lambda",
+    "city": "San Jose, CA",
+    "job_type": "Full-time",
+    "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers.",
+    "requirements": [
+      "The ideal candidate is a hands-on transformation leader who combines deep Supply Chain domain expertise with strong enterprise systems…",
+      "Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence.",
+      "If you'd like to build the world's best AI cloud, join us."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Lambda/bfab13db-5bf0-4712-a495-7538e3c8af20",
+    "posted_at": "2026-12-10T19:15:27Z"
+  },
+  {
+    "id": "gh-archer56-8035779003",
+    "title": "Sr. Systems Engineer, Development Assurance",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "About The Team Join our Aircraft Development Assurance team, the group responsible for building the foundational engineering playbook that…",
+      "In this pivotal individual-contributor role, you will define, deploy, and continuously improve the development lifecycle processes and PLM…",
+      "You will partner closely with engineering teams and digital tooling specialists to translate aerospace certification standards (including…",
+      "What You’ll Do: Develop & Deploy the Aircraft Certification Playbook: Build, deploy, and govern our cross-program Systems Engineering…",
+      "Define Artifact Standards & Workflows: Author practical templates, quality gates, and structured problem-solving workflows used across…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8035779003",
+    "posted_at": "2026-12-10T18:54:15Z"
+  },
+  {
+    "id": "gh-archer56-8039676003",
+    "title": "Director, Strategic Digital Technology",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "It calls for sound judgment, discretion, and the ability to lead through influence as well as authority.",
+      "What You'll Need 12+ years of progressive experience in strategy, technology operations, program or portfolio management, digital…",
+      "5+ years leading teams, portfolios, or great cross-functional efforts at the manager level or above.",
+      "Experience running executive operating rhythms, such as planning cycles, business reviews, and governance forums.",
+      "Strong financial skills, including budgeting, forecasting, and investment prioritization."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8039676003",
+    "posted_at": "2026-12-10T18:51:50Z"
+  },
+  {
+    "id": "gh-thinkacademyus-8042312003",
+    "title": "Part Time Front Desk & Operations Assistant",
+    "company": "Think Academy US",
+    "city": "San Jose, CA",
+    "job_type": "Part-time",
+    "summary": "Title: Part Time Front Desk & Operations Assistant Location: Cupertino / Los Altos (Occasional support across sites) Type: Part Time Work Schedule: 20- 25 hrs/week, Tue-Fri Flexible, Sat & Sun availability required (With flexible half day for weekend) Start Date: ASAP Compensation: $20–25/hour…",
+    "requirements": [
+      "Title: Part Time Front Desk & Operations Assistant Location: Cupertino / Los Altos (Occasional support across sites) Type: Part Time Work…",
+      "Qualifications Strong communication and customer service skills; enjoys working with families and students.",
+      "Experience in administrative work, retail, hospitality, or education support is a plus."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thinkacademyus/jobs/8042312003",
+    "posted_at": "2026-12-10T18:25:04Z"
+  },
+  {
+    "id": "gh-samsungsemiconductor-8228677003",
+    "title": "Senior Software Engineer",
+    "company": "Samsung Semiconductor",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications across all open jobs within a 6-month period. Advancing the World’s Technology Together Our technology solutions power the tools you use every day--including…",
+    "requirements": [
+      "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications…",
+      "To succeed in this role, you will need proven experience in embedded software development and integration, and the ability to work…",
+      "A Bachelor's degree is required.",
+      "Experience in GNSS product development is a plus.",
+      "Manager Software Engineering Merge large embedded C/C++ code drops from several teams into stable release baselines Resolve merge conflicts…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8228677003",
+    "posted_at": "2026-12-10T17:26:03Z"
+  },
+  {
+    "id": "gh-airsculpt-8222827003",
+    "title": "Licensed Vocational Nurse (LVN)",
+    "company": "AirSculpt",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About Us AirSculpt® is a next-generation body contouring treatment designed to optimize both comfort and precision, available exclusively at AirSculpt offices. This minimally invasive procedure removes unwanted fat, tightens skin, and can transfer fat to enhance other areas, sculpting targeted…",
+    "requirements": [
+      "Our ideal candidate is a vibrant individual with a passion for patient care, dedicated to ensuring a positive and enjoyable experience for…",
+      "Exceptional communication skills are essential for success in our collaborative, fast-paced, and demanding work environment.",
+      "Completing all required documentation accurately, in a timely manner, and thoroughly in accordance with company standards Communicating…",
+      "Full compensation packages are based on candidate experience and relevant licenses or certifications."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/airsculpt/jobs/8222827003",
+    "posted_at": "2026-12-10T17:25:11Z"
+  },
+  {
+    "id": "gh-antora-6284068004",
+    "title": "Lead Production Welder",
+    "company": "Antora Energy",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Antora Energy delivers affordable, reliable energy to industry, data centers, and the grid. Our thermal batteries turn low-cost electricity into always-on heat and power, without supply-constrained critical minerals or multi-year construction timelines.",
+    "requirements": [
+      "We are looking for someone with five or more years of TIG welding experience who has led or trained other welders in a similar production…",
+      "Review the daily build plan with the Production Welding Supervisor, assign work to welders by skill and qualification, track progress…",
+      "Key Qualifications 5+ years of professional TIG welding experience, including thin-gauge and precision work.",
+      "Proven stainless steel experience.",
+      "Aluminum and Inconel experience strongly preferred."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/antora/jobs/6284068004",
+    "posted_at": "2026-12-10T17:24:42Z"
+  },
+  {
+    "id": "gh-antora-6284059004",
+    "title": "Production Welder",
+    "company": "Antora Energy",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Antora Energy delivers affordable, reliable energy to industry, data centers, and the grid. Our thermal batteries turn low-cost electricity into always-on heat and power, without supply-constrained critical minerals or multi-year construction timelines.",
+    "requirements": [
+      "As a Production Welder, you will build your skills and your career alongside a team that is building our products.",
+      "We are looking for someone with TIG welding experience who has worked in a production or fabrication environment and wants to keep growing…",
+      "Key Qualifications 2+ years of professional TIG welding experience, including thin-gauge work.",
+      "Stainless steel welding experience.",
+      "Aluminum experience is a plus."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/antora/jobs/6284059004",
+    "posted_at": "2026-12-10T17:24:01Z"
+  },
+  {
+    "id": "gh-veeamsoftware-4888441101",
+    "title": "Senior Engineer, Hyperscale Analytics",
+    "company": "Veeam Software",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for…",
+    "requirements": [
+      "What You’ll Do Transactional & Analytical Systems: Design and implement highly scalable OLTP systems for real-time workloads and OLAP…",
+      "When determining compensation, Veeam takes into consideration factors such as experience, education, skills, and geographic zone.",
+      "By submitting your application, you confirm that the information provided, including any supporting documents, is complete and accurate to…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4888441101",
+    "posted_at": "2026-12-10T15:22:32Z"
+  },
+  {
+    "id": "gh-hippo70-8979666002",
+    "title": "Senior Manager, Performance Marketing",
+    "company": "Hippo Insurance",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Manager, Performance Marketing Location: Austin, TX | Dallas, TX | Morristown, NJ | San Jose, CA (Hybrid) Reporting to: Director, Performance Marketing About Hippo: Hippo was built on a promise: make homeownership effortless. Nearly a decade later, that mission still drives us.",
+    "requirements": [
+      "What You'll Do: Own hands-on management of performance marketing channels, including Media Alpha, Quote Wizard, Google, Meta, and others as…",
+      "Exact compensation may vary based on several job-related factors that are unique to each candidate, including but not limited to: skill…",
+      "We use technology and data to help our customers stay ahead of problems and protect what matters most."
+    ],
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8979666002?gh_jid=8979666002",
+    "posted_at": "2026-12-10T15:09:56Z"
+  },
+  {
+    "id": "gh-veeamsoftware-5007325101",
+    "title": "Staff Security Engineer, App Security & Compliance",
+    "company": "Veeam Software",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for…",
+    "requirements": [
+      "What You’ll Bring 8+ years in security, with substantial experience in application or product security for SaaS or cloud-native platforms.",
+      "Strong coding and code-review skills in one or more languages such as Go, Python, Java, or TypeScript, with the ability to validate…",
+      "Deep knowledge of multi-tenant cloud security across AWS, Azure, or GCP, including IAM, Kubernetes, secrets, tenant isolation, and…",
+      "Hands-on experience securing LLM-powered applications, including prompt injection, retrieval leakage, agent authorization, and model supply…",
+      "Demonstrated experience building or materially improving a secure SDLC across multiple engineering teams."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5007325101",
+    "posted_at": "2026-12-10T14:56:49Z"
+  },
+  {
     "id": "gh-veterinaryemergencygroupst-6229961004",
     "title": "Emergency Veterinary Assistant (Relief) - San Jose, CA",
     "company": "Veterinary Emergency Group (VEG)",
@@ -684,6 +1124,22 @@
     "posted_at": "2026-12-09T15:40:14Z"
   },
   {
+    "id": "gh-welbehealth-8802221002",
+    "title": "Activities Coordinator",
+    "company": "WelbeHealth",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "WelbeHealth’s PACE program helps seniors stay in their homes and communities by providing comprehensive medical care and community-based services. We serve the most vulnerable seniors with better quality and compassion in a value-based model.",
+    "requirements": [
+      "On the day-to-day, you will: Conduct engagement assessments to establish the social and therapeutic needs, preferences, and goals of…",
+      "Actual compensation will be determined based on experience and relevant qualifications.",
+      "In this spirit, please note that we have a vaccination policy for all our employees and proof of vaccination, or a vaccine declination form…",
+      "WelbeHealth maintains required infection control and PPE standards and has requirements relevant to all team members regarding vaccinations."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/welbehealth/jobs/8802221002",
+    "posted_at": "2026-12-09T15:40:14Z"
+  },
+  {
     "id": "ashby-tenex-57ebd252-99c9-4559-930e-450477ba2472",
     "title": "Senior Technical Program Manager",
     "company": "Tenex",
@@ -729,6 +1185,21 @@
     ],
     "apply_url": "https://www.weareroku.com/jobs/7991425?gh_jid=7991425",
     "posted_at": "2026-12-09T08:05:17Z"
+  },
+  {
+    "id": "gh-roku-7296799",
+    "title": "Senior Direct Procurement Manager",
+    "company": "Roku",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Teamwork makes the stream work. Roku is changing how the world watches TV Roku is the #1 TV streaming platform in the U.S., Canada, and Mexico, and we've set our sights on powering every television in the world.",
+    "requirements": [
+      "We offer you the opportunity to delight millions of TV streamers around the world while gaining meaningful experience across a variety of…",
+      "Compensation packages are based on factors unique to each candidate, including but not limited to skill set, certifications, and specific…",
+      "Were excited if you have Bachelor's degree in Supply Chain Management, Engineering, Business, or a related field (MBA or Master's a plus)…"
+    ],
+    "apply_url": "https://www.weareroku.com/jobs/7296799?gh_jid=7296799",
+    "posted_at": "2026-12-09T08:02:14Z"
   },
   {
     "id": "lever-hopeservices-6a834f88-53e3-4722-99ee-794b80021c1b",
@@ -2470,406 +2941,6 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4727604005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4743072005",
-    "title": "Senior Manager, Global Environmental Health & Safety",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Manager, Global Environmental Health & Safety position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4743072005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4743073005",
-    "title": "Senior Manager, Global Safety & Security",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Manager, Global Safety & Security position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4743073005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4715728005",
-    "title": "Senior Oracle Fusion Financials Architect",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Oracle Fusion Financials Architect position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4715728005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4672620005",
-    "title": "Senior Principal Digital Design Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Principal Digital Design Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4672620005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4704532005",
-    "title": "Senior Principal Engineer - FW/SW Development",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Principal Engineer - FW/SW Development position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4704532005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4687560005",
-    "title": "Senior Principal Engineering Program Manager",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Principal Engineering Program Manager position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4687560005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4720171005",
-    "title": "Senior Principal Engineer, Network Modeling Lead",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Principal Engineer, Network Modeling Lead position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4720171005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4739394005",
-    "title": "Senior Principal Executive Recruiter",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Principal Executive Recruiter position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4739394005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4696244005",
-    "title": "Senior Principal Photonics Test Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Principal Photonics Test Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4696244005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4757408005",
-    "title": "Senior/Principal System Validation Engineer (AI Fabric Switches)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior/Principal System Validation Engineer (AI Fabric Switches) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4757408005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4696478005",
-    "title": "Senior Principal Technologist – Memory",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Principal Technologist – Memory position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4696478005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4756339005",
-    "title": "Senior System Validation Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior System Validation Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4756339005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4759444005",
-    "title": "Senior Technical Sourcer (Contract)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Contract",
-    "summary": "Senior Technical Sourcer (Contract) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759444005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4695147005",
-    "title": "Serdes Failure Analysis Engineer (NCG)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Serdes Failure Analysis Engineer (NCG) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4695147005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4717607005",
-    "title": "Sr Principal Sourcing Manager – Silicon Technologies",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Sr Principal Sourcing Manager – Silicon Technologies position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4717607005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4663875005",
-    "title": "STA Physical Design Engineer, Senior Principal",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "STA Physical Design Engineer, Senior Principal position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4663875005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4748148005",
-    "title": "Synthesis & STA Engineer – High-Speed SerDes",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Synthesis & STA Engineer – High-Speed SerDes position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4748148005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4679263005",
-    "title": "System Validation Engineer - All Levels (AI Fabric Switches)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "System Validation Engineer - All Levels (AI Fabric Switches) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4679263005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4738463005",
-    "title": "Tech Lead, Digital Design Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Tech Lead, Digital Design Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4738463005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4737856005",
-    "title": "Tech Lead Engineer, Design Verification",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Tech Lead Engineer, Design Verification position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4737856005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4720848005",
-    "title": "Tech Lead Optical Test Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Tech Lead Optical Test Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4720848005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4748103005",
-    "title": "Technical Lead Digital Design Engineer (AI Fabric)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Technical Lead Digital Design Engineer (AI Fabric) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4748103005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4760699005",
-    "title": "Lead System Validation Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Key Responsibilities Validation Strategy and Execution Lead system validation for Astera Labs products used in AI and cloud-scale data…",
-      "We know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively…",
-      "Astera Labs’ Intelligent Connectivity Platform integrates CXL®, Ethernet, NVLink, PCIe®, and UALink™ semiconductor-based technologies with…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760699005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4760206005",
-    "title": "Principal DFT Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Required Qualifications: Bachelor's degree in Electrical Engineering, Computer Engineering, or a related field.",
-      "Minimum 8 years of relevant DFT or semiconductor design-and-test experience.",
-      "Hands-on experience with DFT/EDA tools for test insertion, pattern generation, verification, or diagnostics.",
-      "Working knowledge of 2.5D/3D packaging techniques, backside bus implications for test and diagnosis, and DFT methodologies for 3D designs.",
-      "Strong analytical and problem-solving skills, with the ability to independently troubleshoot unfamiliar DFT integration and tool-related…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760206005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4760207005",
-    "title": "Senior DFT Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Required Qualifications Bachelor's degree in Electrical Engineering, Computer Engineering, or a related field.",
-      "Minimum 2 years of relevant DFT or semiconductor design-and-test experience.",
-      "Hands-on experience with DFT/EDA tools for test insertion, pattern generation, verification, or diagnostics.",
-      "Strong analytical and problem-solving skills, with the ability to independently troubleshoot unfamiliar DFT integration and tool-related…",
-      "Preferred Qualifications Master's degree or PhD in Electrical Engineering, Computer Engineering, or a related field."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760207005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4756283005",
-    "title": "Senior Firmware Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Basic Qualifications Bachelor’s degree in Electrical Engineering, Computer Engineering, Computer Science, or related field (Master’s…",
-      "2-5 years of experience with strong fundamentals in embedded systems, computer architecture, and low-level software.",
-      "Proven experience developing firmware for complex SoC or silicon-based products in Server, Storage, Networking, or Accelerator environments.",
-      "Proficiency in C (required) and Python; C++ experience is a plus.",
-      "Ability to work cross-functionally in a fast-paced, highly technical environment."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4756283005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4747554005",
-    "title": "Sr. Software Engineer - Manufacturing Data & Test Infrastructure",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Basic Qualifications Bachelor's degree in Computer Science, Computer Engineering, Electrical Engineering, or a rated field 3+ years…",
-      "We know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively…",
-      "Astera Labs’ Intelligent Connectivity Platform integrates CXL®, Ethernet, NVLink, PCIe®, and UALink™ semiconductor-based technologies with…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4747554005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4756289005",
-    "title": "Lead Firmware Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Basic Qualifications Bachelor’s degree in Electrical Engineering, Computer Engineering, Computer Science, or related field (Master’s…",
-      "3-8 years of experience with strong fundamentals in embedded systems, computer architecture, and low-level software.",
-      "Proven experience developing firmware for complex SoC or silicon-based products in Server, Storage, Networking, or Accelerator environments.",
-      "Proficiency in C (required) and Python; C++ experience is a plus.",
-      "Ability to work cross-functionally in a fast-paced, highly technical environment."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4756289005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4755798005",
-    "title": "Principal Applications Engineer- Ethernet",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Key Responsibilities Customer Technical Engagement Support customer evaluation and deployment of Taurus Ethernet Signal Conditioners +…",
-      "Salary range is $160,000 to $200,000 depending on experience, level, and business need.",
-      "We know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively…",
-      "We know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4755798005",
     "posted_at": "2026-12-08T03:08:50Z"
   }
 ]
