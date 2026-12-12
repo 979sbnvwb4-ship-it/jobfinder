@@ -15,6 +15,23 @@
     "posted_at": "2026-12-12T01:19:02Z"
   },
   {
+    "id": "gh-rubrik-7942501",
+    "title": "Senior Machine Learning Engineer",
+    "company": "Rubrik Job Board",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About the Team & Role: We're building SAGE , Rubrik's Semantic AI Governance Engine, which is the first system designed to monitor, govern, and remediate autonomous AI agents in real time. SAGE powers Rubrik Agent Cloud: enterprises define governance policies in natural language, and SAGE's custom…",
+    "requirements": [
+      "Minimum Requirements for the Position Education: A Bachelor's degree (or higher) in Computer Science, Machine Learning, Computer…",
+      "Specialized Technical Knowledge: 2+ years of professional ML experience with demonstrable end-to-end production ownership; you have taken…",
+      "Proficiency in Python and PyTorch (or equivalent) for production-grade training and evaluation.",
+      "Hands-on experience training, fine-tuning, or distilling language models or classifiers in a production setting, including SFT and at least…",
+      "Production experience with serving frameworks (vLLM, SGLang, TensorRT-LLM, or equivalent), including optimization involving continuous…"
+    ],
+    "apply_url": "https://www.rubrik.com/company/careers/departments/job.7942501?gh_jid=7942501",
+    "posted_at": "2026-12-12T00:05:15Z"
+  },
+  {
     "id": "gh-heygen-5255664007",
     "title": "Applied AI Engineer, Video Agent",
     "company": "HeyGen",
@@ -98,6 +115,21 @@
     "posted_at": "2026-12-11T21:47:53Z"
   },
   {
+    "id": "gh-acryldata-5317686007",
+    "title": "Senior Product Manager - Context for AI",
+    "company": "DataHub",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "DataHub is an AI & Data Context Platform adopted by over 3,000 enterprises, including Apple, CVS Health, Netflix, and Visa. Innovated jointly with a thriving open-source community of 13,000+ members, DataHub's metadata graph provides in-depth context of AI and data assets with best-in-class…",
+    "requirements": [
+      "In this role, you can expect to: Define the vision, goals, strategy, tactics, and roadmap for our suite of products Study, research, and…",
+      "Competitive compensation We offer salaries that reflect your skills, experience, and the impact you make.",
+      "The context platform market is expected to grow from $1B to $9B in the next five years—and we’re leading the way."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/acryldata/jobs/5317686007",
+    "posted_at": "2026-12-11T21:27:07Z"
+  },
+  {
     "id": "gh-spsnorthamerica-5501595008",
     "title": "Front Desk Receptionist",
     "company": "SPS North America",
@@ -147,6 +179,22 @@
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946356002?gh_jid=8946356002",
     "posted_at": "2026-12-11T20:01:23Z"
+  },
+  {
+    "id": "gh-arcinstitute-6290535004",
+    "title": "Research Associate II, Hsu Lab",
+    "company": "Arc Institute",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Arc Institute Arc Institute is an independent nonprofit research organization at the interface of artificial intelligence and biology, working to accelerate scientific progress and understand the root causes of complex diseases. Founded in 2021 and based in Palo Alto, Arc partners with…",
+    "requirements": [
+      "Whether it's gaining knowledge in a new field or learning a new lab technique, you never stop being curious and routinely enjoy stepping…",
+      "You explicitly wish to use this experience to gain entry into a PhD program and can commit to a minimum of two years to build a portfolio…",
+      "Assist with research planning, execution, analysis, troubleshooting, and data interpretation with a high degree of independence and…",
+      "Requirements BS/MS or equivalent professional experience in cell and molecular biology, biochemistry, or bioengineering BS degree with 2+…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/arcinstitute/jobs/6290535004",
+    "posted_at": "2026-12-11T19:42:19Z"
   },
   {
     "id": "gh-summittherapeutics-4548532009",
@@ -277,6 +325,54 @@
     ],
     "apply_url": "https://www.workato.com/careers?gh_jid=8326092002#open-roles",
     "posted_at": "2026-12-11T17:57:52Z"
+  },
+  {
+    "id": "gh-workato-8154474002",
+    "title": "Staff Product Manager (AI-Powered Developer Experience)",
+    "company": "Workato",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in…",
+    "requirements": [
+      "Responsibilities As Staff Product Manager for AI-Powered Developer Experience , you will own the customer-facing authoring, testing and…",
+      "Enable Advanced Integration Patterns Support complex enterprise patterns including scatter-gather and asynchronous processing Build…",
+      "Built on more than a decade of running mission-critical processes for over half the Fortune 500 – including Nasdaq, Cisco, Vodafone…"
+    ],
+    "apply_url": "https://www.workato.com/careers?gh_jid=8154474002#open-roles",
+    "posted_at": "2026-12-11T17:57:32Z"
+  },
+  {
+    "id": "gh-workato-8116160002",
+    "title": "Staff Product Manager (Enterprise & AI Governance)",
+    "company": "Workato",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in…",
+    "requirements": [
+      "Requirements Qualifications / Experience / Technical Skills Essential Experience 7+ years product management experience in enterprise B2B…",
+      "Knowledge of enterprise IT governance frameworks (ITIL, COBIT, NIST) and regulatory requirements (SOC 2, GDPR, HIPAA, SOX).",
+      "Experience with policy-as-code implementation and enterprise integration patterns.",
+      "SQL proficiency for governance analytics and compliance reporting.",
+      "Knowledge of agentic AI systems and autonomous workflow governance challenges."
+    ],
+    "apply_url": "https://www.workato.com/careers?gh_jid=8116160002#open-roles",
+    "posted_at": "2026-12-11T17:57:27Z"
+  },
+  {
+    "id": "gh-rubrik-8303682",
+    "title": "Senior Manager, Quoting Strategy & Operations",
+    "company": "Rubrik Job Board",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About the team: Our team sits at the center of how Rubrik goes to market. We own the quote-to-cash experience for Sales, Deal Desk, and Finance, from renewals and replacements to approvals and new commercial models.",
+    "requirements": [
+      "We own the quote-to-cash experience for Sales, Deal Desk, and Finance, from renewals and replacements to approvals and new commercial…",
+      "We're building the next generation AI-powered quoting experience that gives reps accurate quotes quickly, without manual cases or guesswork.",
+      "What you'll do: Own the roadmap and delivery for Quote-to-Cash systems and AI-enabled quoting, in line with GTM strategy and product…",
+      "Within the range, the salary offered will be determined by work location and additional factors, including job-related skills, experience…"
+    ],
+    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8303682?gh_jid=8303682",
+    "posted_at": "2026-12-11T15:40:12Z"
   },
   {
     "id": "gh-aidashinc-4444781009",
@@ -2978,330 +3074,238 @@
     "posted_at": "2026-12-10T19:50:37Z"
   },
   {
-    "id": "gh-ahrefsjobs-6286065004",
-    "title": "Executive Assistant to the CEO",
-    "company": "Ahrefs",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Keep our CEO’s days running smoothly and organised. Ahrefs helps marketers get their brands found online, in search, in AI answers and on social.",
-    "requirements": [
-      "We’ve been bootstrapped and profitable for fifteen years, with no investors and no board, and we have offices in Singapore, Tokyo, Palo…",
-      "Good to have Experience at a company with teams in several countries.",
-      "Our tools run on the largest search and AI datasets on the web."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ahrefsjobs/jobs/6286065004",
-    "posted_at": "2026-12-10T02:58:45Z"
-  },
-  {
-    "id": "gh-ahrefsjobs-6286064004",
-    "title": "VP of Operations",
-    "company": "Ahrefs",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Ahrefs helps marketers get their brands found online, in search, in AI answers and on social. Our tools run on the largest search and AI datasets on the web.",
-    "requirements": [
-      "We’ve been bootstrapped and profitable for fifteen years, with no investors and no board, and we have offices in Singapore, Tokyo, Palo…",
-      "Good to have Experience running or overseeing infrastructure, data centres or customer support.",
-      "We’ve grown by keeping teams small and letting people own their work."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ahrefsjobs/jobs/6286064004",
-    "posted_at": "2026-12-10T02:52:45Z"
-  },
-  {
-    "id": "gh-endorlabs-4762342005",
-    "title": "Sr Data Engineer / Analyst",
-    "company": "Endor Labs",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Location: Palo Alto, CA (Hybrid 3 days per week) About Us AI coding is the largest use case of enterprise AI adoption today, as is evident from the success of Anthropic on Claude Code, Cursor’s $60B exit to SpaceX, and Cognition’s $48B valuation. The bottleneck now has moved from code generation to…",
-    "requirements": [
-      "It runs inside the harness where coding agents work, through hooks, skills and MCP, so the controls sit outside the model and every agent…",
-      "Build core data models and certified metric definitions for product usage, licensing and seats, scan activity, AI and infrastructure cost…",
-      "What You Bring to the Table 5+ years of data engineering experience, with at least one warehouse or data platform you owned in production…",
-      "Hands-on pipeline experience: change data capture, batch and streaming ingestion, backfills, idempotent loads, and schema evolution.",
-      "Snowflake, Databricks or Redshift experience transfers."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/endorlabs/jobs/4762342005",
-    "posted_at": "2026-12-10T01:54:23Z"
-  },
-  {
-    "id": "gh-altentechnologyusa-5253151007",
-    "title": "Staff Technical Program Manager — Android Framework & Projection Certification",
-    "company": "ALTEN Technology USA",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "We’re ALTEN Technology USA, an engineering company helping clients bring groundbreaking ideas to life—from advancing space exploration and life-saving medical devices to building autonomous electric vehicles. With 3,000+ experts across North America, we partner with leading companies in aerospace…",
-    "requirements": [
-      "Location: Palo Alto, CA The Staff Technical Program Manager for Android Framework, Apps, and CarPlay/Android Auto Certification will lead…",
-      "This role carries end-to-end accountability for planning, technical dependency management, partner coordination, issue triage, and…",
-      "The role serves as the primary program-level interface between engineering, product teams, validation organizations, suppliers, and…",
-      "Responsibilities Build and maintain integrated execution plans for Android Automotive OS framework, middleware, system apps, projection…",
-      "Lead CarPlay and Android Auto certification readiness, including test planning, requirement traceability, issue triage, exception…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5253151007",
-    "posted_at": "2026-12-10T01:46:48Z"
-  },
-  {
-    "id": "gh-midihealth-4728600005",
-    "title": "Senior Data Analyst - Clinician Experience",
-    "company": "Midi Health",
-    "city": "Palo Alto, CA",
-    "job_type": "Full-time",
-    "summary": "📍 Hybrid, Palo Alto or San Francisco (Hybrid – 2 days/week in office) Reports to: Director Data Science + Analytics Job Type: Full-time W2 About the Role We are looking for a highly analytical and business-minded Senior Data Analyst to design, build, and own the end-to-end analytical framework for…",
-    "requirements": [
-      "What You Bring Technical Skills Advanced SQL & Data Modeling: Expert-level SQL skills for querying, transforming, and modeling complex…",
-      "Python Proficiency: Advanced skills in Python for statistical analysis, cohort modeling, survival analysis, and text/sentiment processing.",
-      "Data Visualization & BI: Proven ability to design intuitive, executive-ready dashboards in modern BI tools (e.g., Looker, Tableau, PowerBI).",
-      "Modern Analytics Stack & AI Tools: Experience with cloud data warehouses (Snowflake, BigQuery, Databricks) and active adoption of modern AI…",
-      "Behavioral & Lifecycle Analytics: Experience with cohort analysis, retention modeling, and constructing behavioral/qualitative scoring…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/midihealth/jobs/4728600005",
-    "posted_at": "2026-12-10T01:33:39Z"
-  },
-  {
-    "id": "gh-midihealth-4751720005",
-    "title": "Data Scientist, Clinical Outcomes",
-    "company": "Midi Health",
-    "city": "Palo Alto, CA",
-    "job_type": "Full-time",
-    "summary": "📍 Hybrid, Palo Alto or San Francisco (Hybrid – 2 days/week in office) Reports to: Director Data Science + Analytics Job Type: Full-time W2 About the Role We are looking for a pragmatic, hands-on Data Scientist to build and own the quantitative foundation for our clinical care delivery, patient…",
-    "requirements": [
-      "What You Bring Technical Skills Programming & Querying: Advanced proficiency in SQL for data manipulation alongside strong Python skills…",
-      "Machine Learning & Modeling: Practical experience applying clustering (segmentation), regression/classification, and survival analysis…",
-      "NLP & Modern LLM Workflows: Hands-on experience with NLP techniques and LLM frameworks (e.g., transformers, Claude API, etc.) to parse…",
-      "Causal Inference Fundamentals: Solid working knowledge of quasi-experimental design, propensity score matching, and counterfactual…",
-      "Cross-Functional Communication: Ability to translate technical modeling outcomes into clear, intuitive insights for Clinical Operations and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/midihealth/jobs/4751720005",
-    "posted_at": "2026-12-10T01:32:50Z"
-  },
-  {
-    "id": "gh-heygen-5322347007",
-    "title": "Procurement Operations Manager",
-    "company": "HeyGen",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "About HeyGen At HeyGen, our mission is to make visual storytelling accessible to all. Over the last decade, visual content has become the preferred method of information creation, consumption, and retention.",
-    "requirements": [
-      "But the ability to create such content, in particular videos, continues to be costly and challenging to scale.",
-      "Manage the vendor and software lifecycle Track license counts, renewal dates and notice periods across HeyGen's software portfolio so…",
-      "Experience 5 to 7+ years in procurement operations, purchasing or vendor operations, including time at a high-growth technology company.",
-      "Experience building or substantially rebuilding a procurement function: policy, approval matrix, intake and a procure-to-pay implementation.",
-      "Working knowledge of accrual accounting as it applies to purchasing: accruals and reversals, service period and cutoff, prepaid versus…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/heygen/jobs/5322347007",
-    "posted_at": "2026-12-10T00:51:06Z"
-  },
-  {
-    "id": "gh-tripactions-7253232",
-    "title": "Senior Revenue Operations Analyst, Data Quality",
-    "company": "Navan",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Navan is modernizing the infrastructure of business travel, expense, and spend management — and data is central to that mission. We are seeking a Senior Revenue Operations Analyst, Data Quality to own the integrity and trustworthiness of our go-to-market data, enabling Sales, Marketing, and Revenue…",
-    "requirements": [
-      "What You’ll Do: Own all phases of GTM data quality projects from project planning through execution and completion Define and maintain data…",
-      "Can confidently pass a live SQL interview assessment 3+ years interfacing with Salesforce or similar CRM platforms 3+ years managing…",
-      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…",
-      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…"
-    ],
-    "apply_url": "https://navan.com/careers/openings?gh_jid=7253232",
-    "posted_at": "2026-12-10T00:37:17Z"
-  },
-  {
-    "id": "gh-tripactions-8465512",
-    "title": "Senior GTM Engineer",
-    "company": "Navan",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "About the Role We are hiring a highly technical, business-savvy Senior GTM Engineer to help build the next generation of Navan’s GTM systems. This hands-on role connects AI, data, and revenue execution.",
-    "requirements": [
-      "Implement the controls required for production agents, including evaluations, human review, observability, error handling, permissions…",
-      "What We’re Looking For: 6+ years of progressive experience in GTM Engineering, Business Systems, Solutions Engineering, Growth Engineering…",
-      "At least 2 years of hands-on experience building and deploying LLM-powered agents, copilots, or automations used by business teams in a…",
-      "Proficiency in at least one production programming language such as Python, TypeScript, JavaScript, or Apex, plus working knowledge of SQL.",
-      "Strong hands-on experience with APIs, webhooks, JSON, authentication, data mapping, and integration troubleshooting."
-    ],
-    "apply_url": "https://navan.com/careers/openings?gh_jid=8465512",
-    "posted_at": "2026-12-10T00:33:37Z"
-  },
-  {
-    "id": "gh-tripactions-8465507",
-    "title": "Senior Deal Desk Analyst",
-    "company": "Navan",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "About the Role Navan is seeking a Sr. Analyst of Deal Strategy to collaborate closely with our sales team in driving deal negotiations.",
-    "requirements": [
-      "What You’ll Do: Develop in-depth knowledge of Navan licensing and pricing models to provide deal structuring and quoting support to our…",
-      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…",
-      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…",
-      "To determine a successful candidate’s starting pay, we carefully consider a variety of factors, including primary work location, an…"
-    ],
-    "apply_url": "https://navan.com/careers/openings?gh_jid=8465507",
-    "posted_at": "2026-12-10T00:31:46Z"
-  },
-  {
-    "id": "gh-upwork-8221084003",
-    "title": "Executive Assistant to Chief Operating and Legal Officer",
-    "company": "Upwork",
-    "city": "Palo Alto, CA",
-    "job_type": "Contract",
-    "summary": "Upwork Inc.’s (Nasdaq: UPWK) family of companies connects businesses with global, AI-enabled talent across every contingent work type including freelance, fractional, and payrolled. This portfolio includes the Upwork Marketplace, which connects businesses with on-demand access to highly skilled…",
-    "requirements": [
-      "With access to professionals spanning more than 10,000 skills across AI & machine learning, software development, sales & marketing…",
-      "This is an opportunity to work at the center of Upwork's legal, information security, platform engineering, payments, trust and safety, and…",
-      "You will have access to sensitive information and must handle delicate situations with thoughtfulness and maturity.",
-      "This includes domestic and international itineraries, aviation, ground transportation, accommodations, and real-time adjustments, ensuring…",
-      "Plan and execute executive meetings, leadership offsites, and special events , managing scheduling, venues, vendors, materials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/upwork/jobs/8221084003",
-    "posted_at": "2026-12-10T00:28:45Z"
-  },
-  {
-    "id": "gh-quantifind-8224461",
-    "title": "Data Scientist",
-    "company": "Quantifind",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "Who You Are You are a data scientist, an experienced quantitative thinker who wants to develop further as both a data scientist and an engineer. You are skilled at finding the precise mathematical kernels of real-world business challenges faced by leading international financial institutions.",
-    "requirements": [
-      "You want to apply your expertise in statistics and computer science using Quantifind’s state-of-the-art infrastructure to solve problems in…",
-      "You are excited to work at a fast-growing company where you will have the chance to expand your scientific and engineering skills in new…",
-      "You are passionate about maintaining the high scientific and engineering standards required to enable your peers.",
-      "Above all, you are a curious and independent problem solver who is motivated to find a place where your skills can have a real impact.",
-      "You are an excellent communicator with the ability to distill complex concepts into clear and effective verbal and written presentations."
-    ],
-    "apply_url": "https://www.quantifind.com/open-positions/?gh_jid=8224461",
-    "posted_at": "2026-12-09T23:52:28Z"
-  },
-  {
-    "id": "gh-quantifind-8241359",
-    "title": "Associate Data Scientist",
-    "company": "Quantifind",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Who You Are You are a quantitative thinker who wants to develop further as both a data scientist and an engineer. You are skilled at finding the precise mathematical kernels of real-world problems and want to bring that talent to bear on the business questions facing the world’s leading financial…",
-    "requirements": [
-      "You are excited to work at a fast-paced startup where you will have a chance to expand your scientific and engineering skills to new areas.",
-      "You are passionate about maintaining the high scientific and engineering standards required to enable your peers.",
-      "Above all, you are a curious and independent problem solver who is motivated to find a place where your skills can have real impact.",
-      "What A Great Candidate Looks Like: MS or higher in the following areas: Statistics, Mathematics, or Computer Science At least 1 year of…",
-      "Experience using supervised and unsupervised statistical techniques such as regression, classification, and clustering Experience with…"
-    ],
-    "apply_url": "https://www.quantifind.com/open-positions/?gh_jid=8241359",
-    "posted_at": "2026-12-09T23:51:58Z"
-  },
-  {
-    "id": "gh-workato-8935884002",
-    "title": "Embedded Account Executive",
-    "company": "Workato",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in…",
-    "requirements": [
-      "In this role, you will also be responsible to: Manage the entire sales process from prospecting to close Meet and exceed annual and…",
-      "Built on more than a decade of running mission-critical processes for over half the Fortune 500 – including Nasdaq, Cisco, Vodafone…",
-      "For more information, visit workato.com Why join us?"
-    ],
-    "apply_url": "https://www.workato.com/careers?gh_jid=8935884002#open-roles",
-    "posted_at": "2026-12-09T22:49:18Z"
-  },
-  {
-    "id": "gh-arcinstitute-6252141004",
-    "title": "EH&S Lead",
-    "company": "Arc Institute",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "About Arc Institute Arc Institute is an independent nonprofit research organization at the interface of artificial intelligence and biology, working to accelerate scientific progress and understand the root causes of complex diseases. Founded in 2021 and based in Palo Alto, Arc partners with…",
-    "requirements": [
-      "You will design solutions that satisfy overlapping local, state, and federal requirements, and serve as Arc’s primary point of contact for…",
-      "Act as primary point of contact for regulatory and certifying agencies and government authorities.",
-      "Requirements Bachelor’s degree in industrial hygiene, biology, chemistry, environmental science, occupational safety and health, or a…",
-      "Master’s degree preferred.",
-      "8+ years of laboratory experience, including 5 years in EH&S, with a minimum of 2 years leading and developing EH&S programs."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/arcinstitute/jobs/6252141004",
-    "posted_at": "2026-12-09T21:52:17Z"
-  },
-  {
-    "id": "gh-bridgebio-5321602007",
-    "title": "Sr. Manager, Market Insights",
-    "company": "BridgeBio Pharma",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Mavericks Wanted When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement...read on In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia…",
-    "requirements": [
-      "This individual will report to the Director of Commercial Analytics & Insights Responsibilities: Insights Generation Collaborate with all…",
-      "The final salary offered to a successful candidate will depend on several factors that may include but are not limited to the type and…",
-      "For BridgeBio Full-Time U.S Based Roles: Financial & Rewards Market-leading compensation 401(k) with employer match Employee Stock Purchase…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bridgebio/jobs/5321602007",
-    "posted_at": "2026-12-09T20:41:17Z"
-  },
-  {
-    "id": "gh-bridgebio-5207243007",
-    "title": "Senior Manager, Sales Operations",
-    "company": "BridgeBio Pharma",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Mavericks Wanted When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement...read on In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia…",
-    "requirements": [
-      "Who You Are 5+ years of progressive sales operations experience in the pharmaceutical or biotech industry, with a demonstrated track record…",
-      "The final salary offered to a successful candidate will depend on several factors that may include but are not limited to the type and…",
-      "For BridgeBio Full-Time U.S Based Roles: Financial & Rewards Market-leading compensation 401(k) with employer match Employee Stock Purchase…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bridgebio/jobs/5207243007",
-    "posted_at": "2026-12-09T20:40:46Z"
-  },
-  {
-    "id": "gh-spacex-8946377002",
-    "title": "Program Manager, Prohibited & Regulated Content",
+    "id": "gh-spacex-8975105002",
+    "title": "Electrical Hardware Engineer - Optical, Satellites (Starlink)",
     "company": "SpaceX",
     "city": "Palo Alto, CA",
     "job_type": "Other",
     "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
     "requirements": [
-      "RESPONSIBILITIES: Drive priorities, measures, and system health for regulated and prohibited content, and continuously improve execution…",
+      "Drive system trades, requirements capture, componentselection, analysis, schematic capture, PCB layout, prototyping, hardware bring-up…",
       "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
       "Government export regulations, applicant must be a (i) U.S.",
       "§ 1158, or be eligible to obtain the required authorizations from the U.S."
     ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946377002?gh_jid=8946377002",
-    "posted_at": "2026-12-09T19:21:09Z"
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8975105002?gh_jid=8975105002",
+    "posted_at": "2026-12-10T19:50:37Z"
   },
   {
-    "id": "gh-rubrik-8412766",
-    "title": "Product Management Intern (MSP), Winter 2027",
-    "company": "Rubrik Job Board",
+    "id": "gh-spacex-8972637002",
+    "title": "Security Engineer (Application Security)",
+    "company": "SpaceX",
     "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "Internship Duration: January - May 2027 About Rubrik Rubrik (RBRK), the Security and AI Operations Company, leads at the intersection of data protection, cyber resilience, and enterprise AI acceleration. Rubrik Security Cloud delivers complete cyber resilience by securing, monitoring, and…",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
     "requirements": [
-      "Getting the MSP experience right is both a product challenge and a business strategy challenge.",
-      "During the internship, you’ll have access to: Meaningful projects : the opportunity to translate your education into hands-on professional…",
-      "Must Have Qualifications: Educational Background: Currently pursuing an MBA or Master’s in Computer Science, Engineering, Information…",
-      "Skills & Interests: Technical Skills & Experience: Experience analyzing complex technical systems, enterprise software, or cloud…",
-      "Comfortable engaging in technical discussions around system architecture, multi-tenancy models, APIs, and platform design; programming…"
+      "We must protect the confidentiality, integrity, and availability of systems and processes across the enterprise, and defend against loss of…",
+      "BASIC QUALIFICATIONS: Bachelor's degree in computer science or another STEM discipline; OR 2+ years of professional experience in security…",
+      "Experience with Python, Go, C#, C/C++, or Rust.",
+      "Experience designing and implementing security solutions for operating systems, distributed systems, or other enterprise / large-scale…",
+      "PREFERRED SKILLS AND EXPERIENCE: Offensive application security experience, such as web application penetration testing, bug bounty, or…"
     ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766",
-    "posted_at": "2026-12-09T18:23:55Z"
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8972637002?gh_jid=8972637002",
+    "posted_at": "2026-12-10T19:50:37Z"
   },
   {
-    "id": "gh-rubrik-8429777",
-    "title": "Staff AI Engineer, Enterprise Agentic Systems",
-    "company": "Rubrik Job Board",
+    "id": "gh-spacex-8972642002",
+    "title": "Security Engineer (Platform Security)",
+    "company": "SpaceX",
     "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "About the Role We are looking for a Staff AI Engineer to join Rubrik's Applied AI Apps org and set the technical direction for how production-grade, full-stack applications, APIs and AI agents are built for our internal Business teams. This is a hands-on, high-leverage role: you will take large…",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
     "requirements": [
-      "The ideal candidate combines deep full-stack engineering fundamentals with a systems mindset for reliability, scale and cost, and has spent…",
-      "We are targeting 10+ years of overall software engineering experience; this is flexible for candidates who demonstrate staff-level scope…",
-      "Experience you'll need: Education & Experience: Bachelor's or Master's degree in Computer Science, Engineering, or equivalent practical…",
-      "10+ years of hands-on software engineering experience across full-stack engineering (flexible based on demonstrated staff-level scope and…",
-      "2+ years of hands-on experience building, integrating and operating AI agent powered applications (agentic workflows, tool-calling, RAG…"
+      "We must protect the confidentiality, integrity, and availability of systems and processes across the enterprise, and defend against loss of…",
+      "BASIC QUALIFICATIONS: Bachelor's degree in computer science or another STEM discipline; OR 2+ years of professional experience in security…",
+      "Experience with Python, Go, C#, C/C++, or Rust.",
+      "Experience designing and implementing security solutions for operating systems, distributed systems, or other enterprise / large-scale…",
+      "PREFERRED SKILLS AND EXPERIENCE: Writing, shipping, and operating security platform software."
     ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777",
-    "posted_at": "2026-12-09T18:23:54Z"
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8972642002?gh_jid=8972642002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8959567002",
+    "title": "Software Engineer, Super Intelligence",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "SOFTWARE ENGINEER, SUPER INTELLIGENCE RESPONSIBILITIES: Collaborate on algorithms, data, and hardware co-design necessary to train the…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8946309002",
+    "title": "Sr. Model Engineer, Voice",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Design, build, and maintain large-scale distributed data pipelines that ingest, process, and annotate real-world and…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946309002?gh_jid=8946309002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8829677002",
+    "title": "Sr. Network Engineer, AI Infrastructure (Starshield)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "Contribute to various tools for rapid deployments (ZTP/custom provisioning tools) Improve network performance and reliability based upon…",
+      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
+      "Must be willing to travel domestically and globally in the future when needed Must be available for on-call rotations Must be willing to…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8829677002?gh_jid=8829677002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8946224002",
+    "title": "Sr. Network Engineer, High-Speed Interconnects (ML Infrastructure)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Design, validate, and productize high-speed copper and optical connectivity solutions for AI clusters (100k+ GPU scale)…",
+      "in electrical engineering, photonics, or physics PREFERRED SKILLS AND EXPERIENCE: Experience in a module design role or in a hyperscale…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946224002?gh_jid=8946224002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8957296002",
+    "title": "Sr. Network Security Engineer",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "You will thrive in a fast-paced, challenging environment, demonstrating adaptability, excellent multitasking skills, and the drive to…",
+      "RESPONSIBILITIES: Serve as a subject matter expert in network security, particularly firewalls, VPNs, IDS/IPS, routing protocols (e.g…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957296002?gh_jid=8957296002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8688019002",
+    "title": "Sr. Product Sales Manager (High Speed Connectivity)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "This role is part of a high velocity team with extremely high expectations – the role requires a strong balance of business and technical…",
+      "RESPONSIBILITIES: Leverage experience in carrier Ethernet, dedicated internet access (DIA), and IP transit to identify and develop…",
+      "BASIC QUALIFICATIONS: Bachelor’s degree in a STEM or Business discipline or 5+ years of professional working experience in lieu of a degree.",
+      "5+ years of professional experience in technical sales or product management.",
+      "5+ years of professional experience with enterprise network infrastructure."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8688019002?gh_jid=8688019002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8688016002",
+    "title": "Sr. Product Sales Manager (Starlink Fixed Site)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "This role is part of a high velocity team with extremely high expectations – the role requires a strong balance of business and technical…",
+      "RESPONSIBILITIES: Leverage experience in fixed sites, retail, residential complexes, and commercial buildings to identify and develop…",
+      "BASIC QUALIFICATIONS: Bachelor’s degree in a STEM or Business discipline or 5+ years of professional working experience in lieu of a degree.",
+      "5+ years of professional experience in technical sales or product management.",
+      "5+ years of professional experience with enterprise network infrastructure."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8688016002?gh_jid=8688016002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8815815002",
+    "title": "Sr. Product Security Engineer (Starlink)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "PRODUCT SECURITY ENGINEER (STARLINK) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the…",
+      "Ideally, you have notable skills in one or more of the following: Software engineering Applied cryptography Network security Operating…",
+      "RESPONSIBILITIES: Design and build security infrastructure for Starlink, including cryptographic services and other security-critical…",
+      "Python, C++, Golang) Experience designing and implementing security solutions for operating systems, distributed systems, or other…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8815815002?gh_jid=8815815002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8672784002",
+    "title": "Sr. RAN Software Engineer (Starlink Mobile)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "This role requires strong software engineering skills to build scalable test automation frameworks and work directly with other software…",
+      "RESPONSIBILITIES: Lead the design, development, and maintenance of CI/CD test automation frameworks for eNB/gNB feature validation…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8672784002?gh_jid=8672784002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8642084002",
+    "title": "Sr. RFIC Design Engineer (RFIC Engineering)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RFIC DESIGN ENGINEER (RFIC ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink…",
+      "RESPONSIBILITIES: Design, simulate and model RF/analog/mixed-signal circuits and systems Derive specifications for the RFIC subsystems and…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8642084002?gh_jid=8642084002",
+    "posted_at": "2026-12-10T19:50:37Z"
+  },
+  {
+    "id": "gh-spacex-8642096002",
+    "title": "Sr. RFIC Layout Designer (RFIC Engineering)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RFIC LAYOUT DESIGNER (RFIC ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink…",
+      "RESPONSIBILITIES: Work with the integrated circuit designers and chip leads to determine the chip floor plan; this includes strategies for…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8642096002?gh_jid=8642096002",
+    "posted_at": "2026-12-10T19:50:37Z"
   }
 ]

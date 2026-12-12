@@ -1,5 +1,54 @@
 [
   {
+    "id": "gh-archer56-8216757003",
+    "title": "Staff Electrical Modeling & Integration Engineer",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "What you’ll do: Model the powertrain HV bus: ripple, resonance versus module tolerances, short circuits, and pre-charge, discharge, and…",
+      "Actual compensation offered will be determined by factors such as job-related knowledge, skills, and experience.",
+      "We are dedicated to cultivating an equitable and inclusive environment that embraces our differences, and supports and celebrates all of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8216757003",
+    "posted_at": "2026-12-12T03:09:01Z"
+  },
+  {
+    "id": "gh-didi-8477977",
+    "title": "Machine Learning Engineer - Agentic AI",
+    "company": "DiDi Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About The Company DiDi's autonomous driving unit was established in 2016 with the mission of developing Level 4 autonomous driving (AD) technology to make transportation safer and more efficient. In August 2019, the unit became an independent company, DiDi Autonomous Driving, dedicated to advanced…",
+    "requirements": [
+      "They then evaluate the results, diagnose failures, and turn verified fixes into reusable skills and data for the next round.",
+      "Curate a reusable skill library.",
+      "Verified fixes become knowledge that later tasks can build on, with checks that a skill actually helps before it is promoted.",
+      "Qualifications Strong background in machine learning, such as deep learning, reinforcement learning, or decision-making systems Hands-on…",
+      "Individual compensation within the range depends on several factors, including work location, job-related skills, relevant experience, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/didi/jobs/8477977",
+    "posted_at": "2026-12-12T02:11:45Z"
+  },
+  {
+    "id": "gh-didi-8477976",
+    "title": "Software Engineer / Sr. Software Engineer, Planning Selection Autonomy",
+    "company": "DiDi Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About the Company DiDi's autonomous driving unit was established in 2016 with the mission of developing Level 4 autonomous driving (AD) technology to make transportation safer and more efficient. In August 2019, the unit became an independent company, DiDi Autonomous Driving, dedicated to advanced…",
+    "requirements": [
+      "Strong proficiency in C++ and Python for implementing complex, real-time algorithms.",
+      "Related experience in one or more of the following: behavioral planning, motion planning, behavior and world environment reasoning…",
+      "Preferred Qualifications PhD or internship experience related to robotics planning system designs",
+      "Knowledge of vehicle dynamics and longitudinal/lateral control systems.",
+      "Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/didi/jobs/8477976",
+    "posted_at": "2026-12-12T02:09:40Z"
+  },
+  {
     "id": "gh-asteralabs-4762908005",
     "title": "Tech Lead, Product Engineering",
     "company": "Astera Labs",
@@ -416,6 +465,23 @@
     "posted_at": "2026-12-10T23:50:48Z"
   },
   {
+    "id": "gh-asteralabs-4756277005",
+    "title": "Principal Program Manager, Information Systems",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "The ideal candidate combines a strong technical foundation with exceptional leadership, communication, and stakeholder management skills.",
+      "Required Qualifications Bachelor's de gree in Computer Science , Information Systems, Engineering, or related field.",
+      "10+ years of program management or technology leadership experience.",
+      "Excellent stakeholder management, communication, and leadership skills.",
+      "Preferred Qualifications MBA or relevant master's degree; PMP, PgMP , Agile, Scrum, or SAFe certifications."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4756277005",
+    "posted_at": "2026-12-10T23:21:48Z"
+  },
+  {
     "id": "gh-asteralabs-4762862005",
     "title": "Principal Package Technology Integrator",
     "company": "Astera Labs",
@@ -707,6 +773,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/thinkacademyus/jobs/8042312003",
     "posted_at": "2026-12-10T18:25:04Z"
+  },
+  {
+    "id": "gh-asteralabs-4697866005",
+    "title": "Principal Product Application Engineer - PCIe",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "You'll combine deep technical expertise with customer-facing skills to solve complex system-level challenges, create compelling technical…",
+      "Key Responsibilities Customer Technical Engagement Serve as the primary technical resource for customers during pre-sales evaluation and…",
+      "We know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4697866005",
+    "posted_at": "2026-12-10T17:40:04Z"
   },
   {
     "id": "gh-samsungsemiconductor-8228677003",
@@ -2947,71 +3028,6 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4736478005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4759254005",
-    "title": "Principal EPM",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal EPM position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759254005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4756285005",
-    "title": "Principal Firmware Engineer (PCIe)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Firmware Engineer (PCIe) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4756285005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4736480005",
-    "title": "Principal Hardware NPI Program Manager",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Hardware NPI Program Manager position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4736480005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4757446005",
-    "title": "Principal NPI Planner",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal NPI Planner position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4757446005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4759280005",
-    "title": "Principal PCS/PMA RTL Design Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal PCS/PMA RTL Design Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759280005",
     "posted_at": "2026-12-08T03:08:50Z"
   }
 ]

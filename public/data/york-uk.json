@@ -1,5 +1,103 @@
 [
   {
+    "id": "gh-mongodb-7870876",
+    "title": "Senior Software Engineer, Query Optimization",
+    "company": "MongoDB",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Join the MongoDB Server Query Optimization team, and help us build a world-class distributed open-source query optimizer. Our team plays a crucial role in the experience and performance of data processing.",
+    "requirements": [
+      "Our team plays a crucial role in the experience and performance of data processing.",
+      "Candidate Profile 5+ years of experience in data management systems, distributed systems, or large-scale backend engineering Experience…",
+      "While direct experience in query optimization is a massive bonus, it is not a prerequisite.",
+      "Help us build a world-class query optimization system Research state-of-the art query systems to inform our design Leverage deep knowledge…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7870876",
+    "posted_at": "2026-12-12T09:10:26Z"
+  },
+  {
+    "id": "ashby-prosper-ai-7ff57a2e-954b-4541-98fd-d93fdb78ec6d",
+    "title": "GTM Strategy & Operations Associate",
+    "company": "Prosper Ai",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT PROSPER AI Prosper is building the most advanced conversational AI agents for healthcare: human-like phone agents that handle the administrative work draining the system, including claims status checks, benefit verification, prior authorizations, patient scheduling and balance reminders. Our…",
+    "requirements": [
+      "The role suits someone a few years into consulting who wants to own execution and a number, working next to the sales team that has to hit…",
+      "Find where a program loses people between first touch and meeting, fix it, and take on more programs as you’re ready - Report on what each…",
+      "Headquartered in New York with offices in Barcelona and Madrid, we work with dozens of large and enterprise healthcare organizations, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d",
+    "posted_at": "2026-12-12T09:00:48Z"
+  },
+  {
+    "id": "gh-pelago-5296771007",
+    "title": "Paid Media Contractor",
+    "company": "Pelago",
+    "city": "York, UK",
+    "job_type": "Contract",
+    "summary": "Pelago is the leading specialty substance use care provider, built on the belief that effective treatment means matching care intensity to what each member actually needs rather than defaulting to the most expensive intervention. Our programs guide members through every stage of the substance use…",
+    "requirements": [
+      "What we’re looking for Proven, recent hands-on experience building and optimizing campaigns in Meta Ads Manager and Google Ads.",
+      "Experience executing paid acquisition in health care or another highly regulated sector is required.",
+      "Ability to distinguish media execution problems from creative, product, landing-page, eligibility, or measurement constraints.",
+      "Helpful experience Geographic market pilots, contextual targeting, and acquisition without first-party customer-list uploads.",
+      "Experience across additional digital platforms, such as Reddit, YouTube, programmatic/display, streaming audio, or CTV, is valuable."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pelago/jobs/5296771007",
+    "posted_at": "2026-12-12T05:00:26Z"
+  },
+  {
+    "id": "gh-adyen-8445331",
+    "title": "Senior Manager, Global Retail Strategy",
+    "company": "Adyen",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
+    "requirements": [
+      "The ideal candidate will have experience in payments, fintech or financial services; retail experience is a plus, not a requirement.",
+      "Executive relationship management: Act as executive sponsor for major global retail brands, helping them optimize payment flows and…",
+      "Who you are 6+ years relevant experience in strategy, consulting, corporate strategy, business development, venture building or a…",
+      "Experience in, and interest in, GTM strategy, and an effective partner to Sales, Account management and Product, with a record of earning…",
+      "Self-directed and curious with the ability to structure unclear problems and make progress with incomplete information."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8445331",
+    "posted_at": "2026-12-12T04:09:29Z"
+  },
+  {
+    "id": "ashby-cognition-b290d3fd-92a3-4f09-95c1-95c2531ff68e",
+    "title": "Paralegal",
+    "company": "Cognition",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer.",
+    "requirements": [
+      "Our team is extremely talent-dense.",
+      "Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI…",
+      "Building Devin is just the first step—our hardest challenges still lie ahead."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cognition/b290d3fd-92a3-4f09-95c1-95c2531ff68e",
+    "posted_at": "2026-12-12T02:33:48Z"
+  },
+  {
+    "id": "gh-axon-8008876003",
+    "title": "Mission Engineer II - Saratoga",
+    "company": "Axon",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Develop broad knowledge of the Axon ecosystem and deeper expertise in the products deployed at your agency.",
+      "Understand when you can solve the problem yourself and when deeper Product or Engineering partnership is required.",
+      "What You Bring Required Typically 3–5+ years of experience in solutions engineering, software engineering, systems, technical consulting…",
+      "Foundational software engineering capability and demonstrated experience building technical solutions.",
+      "Working knowledge of APIs, scripting/ programming, data, testing, debugging, and modern development practices."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8008876003",
+    "posted_at": "2026-12-12T01:49:36Z"
+  },
+  {
     "id": "gh-peregrinetechnologies-4763237005",
     "title": "Director, Community Engagement",
     "company": "Peregrine Technologies",
@@ -222,6 +320,23 @@
     "posted_at": "2026-12-11T23:02:04Z"
   },
   {
+    "id": "gh-braze-8458612",
+    "title": "Lead UX Researcher",
+    "company": "Braze",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
+    "requirements": [
+      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
+      "Increasingly, that means helping teams rethink how marketers get work done and what the ideal experience looks like in an agentic-first…",
+      "In this role, you will: Lead research on Braze's key strategic bets, owning the research agenda for problem spaces that span multiple…",
+      "Your exact offer may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and…",
+      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8458612",
+    "posted_at": "2026-12-11T22:54:23Z"
+  },
+  {
     "id": "ashby-pearlhealth-906f934d-ff5c-4b07-aa90-298689c4942f",
     "title": "Senior Software Engineer",
     "company": "Pearlhealth",
@@ -347,6 +462,22 @@
     "posted_at": "2026-12-11T21:40:25Z"
   },
   {
+    "id": "gh-schrdinger-8012015003",
+    "title": "Materials Science Machine Learning Scientist",
+    "company": "Schrödinger",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Schrödinger seeks a Materials Science Machine Learning Product Manager to join us in our mission to transform the discovery of materials and therapeutics. As a member of the Materials Science (MS) Machine Learning (ML) team, you’ll manage the development of AI and ML products, combining deep domain…",
+    "requirements": [
+      "As a member of the Materials Science (MS) Machine Learning (ML) team, you’ll manage the development of AI and ML products, combining deep…",
+      "Who will love this job: A scientist with background and enthusiasm for materials modeling using computational chemistry An experienced…",
+      "Actual compensation package is dependent on a number of factors, including, for example, experience, education, degrees held, market data…",
+      "People who work with us have a high degree of engagement, a commitment to working effectively in teams, and a passion for the company's…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
+    "posted_at": "2026-12-11T21:37:58Z"
+  },
+  {
     "id": "gh-sofi-8232878003",
     "title": "Senior People Business Partner",
     "company": "SoFi",
@@ -379,6 +510,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8438980",
     "posted_at": "2026-12-11T21:32:55Z"
+  },
+  {
+    "id": "gh-schrdinger-8233125003",
+    "title": "Postdoctoral Fellow, Machine Learning Force Fields",
+    "company": "Schrödinger",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "We’re seeking a Postdoctoral Fellow in Machine Learning (ML) to join us in our mission to transform the discovery of therapeutics and materials. As a member of our Materials Science team, you’ll develop state-of-the-art ML force fields which will be applied to impactful applications in materials…",
+    "requirements": [
+      "Who will love this job: A machine learning enthusiast with a background in physical science An innovator who’s driven to leverage technical…",
+      "Actual compensation package is dependent on a number of factors, including, for example, experience, education, degrees held, market data…",
+      "People who work with us have a high degree of engagement, a commitment to working effectively in teams, and a passion for the company's…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/schrdinger/jobs/8233125003",
+    "posted_at": "2026-12-11T21:28:43Z"
   },
   {
     "id": "ashby-semgrep-2e90cf93-a43e-4aaa-850e-126ba558ba34",
@@ -771,6 +917,105 @@
     "posted_at": "2026-12-11T20:21:43Z"
   },
   {
+    "id": "gh-datadog-8417469",
+    "title": "Certification Program Lead",
+    "company": "Datadog",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "As Certification Program Lead, you will join the Customer Education and Training team and will take ownership of the strategy, execution, and expansion of our current certification initiatives. Your core mission will be to elevate the Datadog Certified practitioner program into the leading industry…",
+    "requirements": [
+      "As Certification Program Lead, you will join the Customer Education and Training team and will take ownership of the strategy, execution…",
+      "Your core mission will be to elevate the Datadog Certified practitioner program into the leading industry credential for individuals and…",
+      "Partner with engineering and product teams to keep certification criteria accurate as Datadog evolves.",
+      "Work with Datadog Partner teams on the development and delivery of certification exams for the Datadog Partner Network.",
+      "Envision, plan, and build promotion and engagement programs to recognize multiple-certified individuals."
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469",
+    "posted_at": "2026-12-11T20:18:54Z"
+  },
+  {
+    "id": "gh-datadog-8139662",
+    "title": "Developer Advocate - Service Management",
+    "company": "Datadog",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "We are a team of engineers that translate our real-world experience to help our user communities solve problems. With a focus on service management, helping teams respond to incidents, run on-call, and automate their operations, you will work with practitioners and leaders across the industry and…",
+    "requirements": [
+      "We are a team of engineers that translate our real-world experience to help our user communities solve problems.",
+      "This is a unique opportunity to use both your engineering and creative storytelling skills to shape the landscape in cloud observability…",
+      "building demos, public speaking, blogging, documentation, webinars, open source, research reports and more Partner with product engineering…",
+      "Approximately 2+ years of experience in storytelling and creating compelling content e.g.",
+      "You have publicly available writing samples, blog posts, demos, or recordings of presentations on technical topics You are comfortable with…"
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662",
+    "posted_at": "2026-12-11T20:18:54Z"
+  },
+  {
+    "id": "gh-datadog-8284995",
+    "title": "Regional Manager, Sales Engineering - Key Accounts (East)",
+    "company": "Datadog",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "As a Regional Manager, Sales Engineering, you will lead a team of Sales Engineers and frontline leaders, driving technical execution, operational excellence, and team development across your region. You’ll act as a force multiplier by owning team performance, shaping execution standards, and…",
+    "requirements": [
+      "What You’ll Do: Lead, coach, and develop a team of Sales Engineers, driving performance, engagement, and long-term career growth through…",
+      "If you’re passionate about technology and want to grow your skills, we encourage you to apply.",
+      "Actual compensation is based on factors such as the candidate's skills, qualifications, and experience."
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/8284995/?gh_jid=8284995",
+    "posted_at": "2026-12-11T20:18:54Z"
+  },
+  {
+    "id": "gh-datadog-8418089",
+    "title": "Senior Developer Advocate, OpenTelemetry",
+    "company": "Datadog",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Developer Advocates at Datadog are engineers who share their expertise with practitioners across the community, customers and non-customers alike. Our Senior Developer Advocates are technical leaders and mentors who own projects, connect teams, and help engineers solve real-world challenges.",
+    "requirements": [
+      "It’s an opportunity to deepen your impact in OTel while strengthening the tools, shared knowledge, and community that everyone builds on.",
+      "Who You Are: You have 10+ years of software engineering experience, ideally working with distributed systems, observability, or open-source…",
+      "You have 3+ years of experience creating technical content across several formats, with publicly available writing, presentations…",
+      "You work hands-on with AI applications and agentic workflows, ideally with experience instrumenting or observing them.",
+      "If you’re passionate about technology and want to grow your experience, we encourage you to apply."
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089",
+    "posted_at": "2026-12-11T20:18:54Z"
+  },
+  {
+    "id": "gh-datadog-7917340",
+    "title": "Senior Sales Engineer - Majors (East)",
+    "company": "Datadog",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.",
+    "requirements": [
+      "This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive…",
+      "that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives Full ownership of the…",
+      "Experience mentoring peers or contributing to team enablement initiatives Demonstrated capability of utilizing AI tooling and scaling it…",
+      "If you’re passionate about technology and want to grow your skills, we encourage you to apply.",
+      "Actual compensation is based on factors such as the candidate's skills, qualifications, and experience."
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/7917340/?gh_jid=7917340",
+    "posted_at": "2026-12-11T20:18:54Z"
+  },
+  {
+    "id": "gh-datadog-8141240",
+    "title": "Senior Security Sales Engineer",
+    "company": "Datadog",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.",
+    "requirements": [
+      "This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive…",
+      "What You’ll Do: Own the sales process in partnership with Account Executives by leading and shaping the technical strategy across…",
+      "If you’re passionate about technology and want to grow your skills, we encourage you to apply.",
+      "Actual compensation is based on factors such as the candidate's skills, qualifications, and experience."
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240",
+    "posted_at": "2026-12-11T20:18:54Z"
+  },
+  {
     "id": "ashby-elevenlabs-27e92957-374f-409a-b787-166b10e0f042",
     "title": "Hyperscaler & Systems Integrator Partner Manager (North America)",
     "company": "Elevenlabs",
@@ -939,6 +1184,709 @@
     ],
     "apply_url": "https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10",
     "posted_at": "2026-12-11T19:36:06Z"
+  },
+  {
+    "id": "ashby-openai-e4d3b6d8-3db2-46aa-becf-0ca92f1a8799",
+    "title": "Technical Investigator, Misalignment",
+    "company": "Openai",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "About the Team OpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. We believe that achieving our goal requires real world deployment and iteratively updating based on what we learn.",
+    "requirements": [
+      "The Intelligence and Investigations team supports this by identifying and investigating misuses of our products – especially new and…",
+      "This enables our partner teams to develop data-backed policies and safety mitigations.",
+      "Precisely understanding how models behave in real-world conditions allows us to safely enable users to build useful things with our…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/openai/e4d3b6d8-3db2-46aa-becf-0ca92f1a8799",
+    "posted_at": "2026-12-11T19:27:49Z"
+  },
+  {
+    "id": "ashby-socure-66285a16-e1ef-43a0-8865-e25e143aea51",
+    "title": "Staff Backend Engineer",
+    "company": "Socure",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.",
+    "requirements": [
+      "WHAT YOU WILL DO - Provide technical leadership by designing and implementing complex core components and distributed systems, and by…",
+      "We hire people who want that level of responsibility.",
+      "People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/66285a16-e1ef-43a0-8865-e25e143aea51",
+    "posted_at": "2026-12-11T19:25:03Z"
+  },
+  {
+    "id": "gh-braze-8477296",
+    "title": "Manager, Technical Account Management",
+    "company": "Braze",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
+    "requirements": [
+      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
+      "Your deep product expertise, people leadership experience, and ability to drive org-wide initiatives will be critical to scaling the TAM…",
+      "Key Objectives Drive value, retention, and adoption of Braze’s product across your team’s customer portfolios Lead a team of TAMs, each…",
+      "Coach your team to own escalations independently, reserving your direct involvement for the most complex situations Services Retention and…",
+      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8477296",
+    "posted_at": "2026-12-11T19:23:59Z"
+  },
+  {
+    "id": "lever-destinationknot-31157e14-37d8-472b-b371-1c87fbc0d3ef",
+    "title": "Resort Reservation Specialist | Fully Remote",
+    "company": "Destinationknot",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Job Title: Cruise & Resort Reservation Specialist Location: Remote Are you passionate about travel and eager to build a rewarding career from anywhere? Join our team as an Cruise & Resort Reservation Specialist and help clients create unforgettable travel experiences while enjoying flexible hours…",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://jobs.lever.co/destinationknot/31157e14-37d8-472b-b371-1c87fbc0d3ef",
+    "posted_at": "2026-12-11T19:07:07Z"
+  },
+  {
+    "id": "gh-alloy-8982140002",
+    "title": "Strategic Finance Manager, Product",
+    "company": "Alloy",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Alloy is where you belong! Alloy is the AI-powered identity and fraud prevention platform that accelerates onboarding, stops fraud, and scales compliance across the customer lifecycle so financial organizations can grow without limits.",
+    "requirements": [
+      "Own gross margin reporting and forecasting, including a driver-based COGS forecast across direct technology, third-party data, and services…",
+      "When the data you need is messy or missing, you still get to a defensible answer Ability to partner with Engineering teams and translate…",
+      "You dig beneath the surface of every number, question assumptions, and keep asking \"why\" Nice-to-haves: Highly preferred: SQL experience.",
+      "You can write your own queries in Snowflake to pull client- and product-level usage, billing, and cost data, and you're comfortable working…",
+      "Below is the anticipated starting base compensation range for this role; however, pay may vary depending on job-related knowledge…"
+    ],
+    "apply_url": "https://www.alloy.com/about/jobs/detail?gh_jid=8982140002&gh_jid=8982140002",
+    "posted_at": "2026-12-11T19:04:25Z"
+  },
+  {
+    "id": "lever-destinationknot-e21ac9e0-033e-4b00-9b31-2cdb6ed9c731",
+    "title": "Remote Travel Booking Specialist",
+    "company": "Destinationknot",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Job Title: Remote Travel Booking Specialist Location: Remote (US) We are a full-service travel planning company that helps individuals, couples, families, and groups book unforgettable vacation experiences. From all-inclusive resorts and cruises to personalized itineraries, were committed to…",
+    "requirements": [
+      "In this work-from-home role, you'll assist clients with researching, planning, and booking travel arrangements while ensuring a positive…",
+      "We are looking for an organized, self-motivated, and travel-loving Remote Travel Booking Specialist to join our remote team.",
+      "Ideal candidates are proactive, enjoy helping others, and are excited to work in a flexible, service-focused environment."
+    ],
+    "apply_url": "https://jobs.lever.co/destinationknot/e21ac9e0-033e-4b00-9b31-2cdb6ed9c731",
+    "posted_at": "2026-12-11T19:00:35Z"
+  },
+  {
+    "id": "lever-destinationknot-6068d620-f3c7-497c-9f6b-a202d0e4fc42",
+    "title": "Remote Entry Level Sports Travel & Event Coordinator",
+    "company": "Destinationknot",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Title: Entry Level Sports Travel & Event Coordinator - Plan Memorable Sports Travel Experiences Are you a sports enthusiast with a passion for event coordination? We are looking for an Entry-Level Sports Travel & Event Coordinator to help organize and manage travel and event logistics for sports…",
+    "requirements": [
+      "If you are detail-oriented, customer-focused, and love combining sports and travel, this is the perfect role for you!",
+      "About Us: We specialize in organizing sports travel packages and events, providing seamless experiences for teams, athletes, and sports…",
+      "As an Entry-Level Sports Travel & Event Coordinator, you will play a vital role in ensuring that all travel arrangements and event…"
+    ],
+    "apply_url": "https://jobs.lever.co/destinationknot/6068d620-f3c7-497c-9f6b-a202d0e4fc42",
+    "posted_at": "2026-12-11T18:56:02Z"
+  },
+  {
+    "id": "ashby-kalshi-4da85d90-0315-45ef-a5c4-4542c8c3f825",
+    "title": "Global Treasury",
+    "company": "Kalshi",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset.",
+    "requirements": [
+      "Kalshi fought for years and legalized prediction markets in the US for the first time in history, is currently the fastest growing…",
+      "We believe prediction markets have the potential to be the largest financial market because they turn anything into a financial position.",
+      "- Our vision: well… build the largest financial market on the planet."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/kalshi/4da85d90-0315-45ef-a5c4-4542c8c3f825",
+    "posted_at": "2026-12-11T18:52:42Z"
+  },
+  {
+    "id": "gh-sofi-8232873003",
+    "title": "Investor Relations Manager",
+    "company": "SoFi",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Employee Applicant Privacy Notice Who we are: Shape a brighter financial future with us. Together with our members, we’re changing the way people think about and interact with personal finance.",
+    "requirements": [
+      "To be successful in this role, you will draw from your strong financial skills, expertise within the financial services industry, your…",
+      "What you’ll do: Work with Head of Investor Relations to build and execute a best-in-class investor relations program Manage analyst…",
+      "Final base pay offer will be determined based on individual factors such as the candidate’s experience, skills, and location."
+    ],
+    "apply_url": "https://sofi.com/careers/job/8232873003?gh_jid=8232873003",
+    "posted_at": "2026-12-11T18:43:08Z"
+  },
+  {
+    "id": "lever-destinationknot-67ce2920-5e84-4239-bb2d-f555ca15589f",
+    "title": "Hospitality Customer Service – Hotel Reservations (Remote)",
+    "company": "Destinationknot",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Hospitality Customer Service – Hotel Reservations (Remote) Remote (U.S.-Based) About the Role: Join our team and assist clients with booking and managing hotel reservations. You’ll provide excellent customer service, offer detailed information on hotel options, and ensure a smooth reservation…",
+    "requirements": [
+      "Key Responsibilities: Assist clients in selecting and booking hotels Share accurate details on amenities, pricing, and availability Manage…"
+    ],
+    "apply_url": "https://jobs.lever.co/destinationknot/67ce2920-5e84-4239-bb2d-f555ca15589f",
+    "posted_at": "2026-12-11T18:43:07Z"
+  },
+  {
+    "id": "lever-destinationknot-03ae52d7-b1b2-41d6-a58e-9671da29242c",
+    "title": "Fully Remote | Customer Service – Booking Vacations",
+    "company": "Destinationknot",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Job Title: Customer Service – Booking Hotels | Work From Home Job Type: Flexible Schedule | Remote Work About Us: We are a trusted travel planning company specializing in personalized vacations, hotel accommodations, cruises, and group travel. We’re committed to delivering excellent customer…",
+    "requirements": [
+      "Position Overview: We are looking for friendly, detail-oriented individuals to join our team as Customer Service Representatives focused on…",
+      "In this remote role, you will assist clients with researching, planning, and securing hotel accommodations that fit their preferences and…",
+      "This position is ideal for those who enjoy helping people, love travel, and thrive in a virtual work environment."
+    ],
+    "apply_url": "https://jobs.lever.co/destinationknot/03ae52d7-b1b2-41d6-a58e-9671da29242c",
+    "posted_at": "2026-12-11T18:42:11Z"
+  },
+  {
+    "id": "gh-fartherfinance-4570587005",
+    "title": "Senior Software Engineer, Platform Security & Reliability",
+    "company": "Farther",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Company Description Farther is a rapidly growing RIA that combines expert advisors with cutting-edge technology - delivering a comprehensive, tailored wealth management experience. Farther’s founders are leaders and innovators from the private wealth industry who possess a unique blend of…",
+    "requirements": [
+      "Company Description Farther is a rapidly growing RIA that combines expert advisors with cutting-edge technology - delivering a…",
+      "Your Impact Own how the platform is accessed: API authentication and authorization patterns, IAM policy design, account and network…",
+      "We’re backed by top-tier venture capital firms, fintech investors, and industry leaders."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fartherfinance/jobs/4570587005",
+    "posted_at": "2026-12-11T18:38:44Z"
+  },
+  {
+    "id": "gh-lolablankets-4548521009",
+    "title": "Integrated Marketing Campaign Manager",
+    "company": "Lola Blankets",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "About the Role Lola Blankets is a fast-growing comfort and lifestyle brand on a mission to make the world a cozier place. We are seeking an Integrated Marketing Campaign Manager to be responsible for campaign execution.",
+    "requirements": [
+      "Capture actuals and learnings, and feed them back into toolkits, templates, and the next planning cycle Maintain and improve campaign…",
+      "Qualifications Required 3-5 years of experience in integrated marketing, campaign management, marketing operations, or program management…",
+      "Strong project management skills, including building plans, managing dependencies, and keeping many workstreams moving at once.",
+      "Ability to turn input from several teams into one clear, executable brief.",
+      "Proficiency with project management tools (such as Asana, Monday, Notion, or Smartsheet) and Google Workspace."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lolablankets/jobs/4548521009",
+    "posted_at": "2026-12-11T18:25:21Z"
+  },
+  {
+    "id": "gh-databricks-8871484002",
+    "title": "Enterprise Account Executive, Healthcare",
+    "company": "Databricks",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "SLSQ427R822 As a Strategic Enterprise Account Executive at Databricks, you are a strategic sales professional experienced in selling into Large Healthcare & Payer accounts. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decision…",
+    "requirements": [
+      "You will come with an informed point of view on Big Data, Advanced Analytics, and AI, which will help to guide your successful execution…",
+      "Prior customer relationships with CIOs, program managers, and essential decision makers Simply articulate intricate cloud technologies 7+…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8871484002",
+    "posted_at": "2026-12-11T18:21:42Z"
+  },
+  {
+    "id": "gh-thetradedesk-5321963007",
+    "title": "Senior Business Development Director",
+    "company": "The Trade Desk",
+    "city": "York, UK",
+    "job_type": "Internship",
+    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
+    "requirements": [
+      "Who you are: 10+ years in business development, partnerships, channel or account leadership; adtech or martech experience required.",
+      "Direct experience growing relationships with large MSPs, agencies, holding companies or other channel partners.",
+      "Experience structuring and negotiating large spend commitments or JBPs.",
+      "Ability to influence without authority in a matrixed organization.",
+      "Experience at a DSP, SSP, MSP, agency trading desk or other ad tech company."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5321963007",
+    "posted_at": "2026-12-11T18:20:37Z"
+  },
+  {
+    "id": "gh-toggleai-5312043007",
+    "title": "Backend Engineer (Go), Enterprise - New York",
+    "company": "Reflexivity",
+    "city": "York, UK",
+    "job_type": "Internship",
+    "summary": "Backend Software Engineer, Golang - New York You build backend systems that stay up when things get ugly. You care about correctness, performance, and clarity over cleverness.",
+    "requirements": [
+      "Who You Are (Must-Haves) 5 plus years backend engineering experience Strong Golang and Azure experience in production systems Experience…",
+      "You want your code to power decisions involving real money.",
+      "If you have only worked on internal tools or low-impact services, this is not the role."
+    ],
+    "apply_url": "https://reflexivity.firststage.co/jobs?gh_jid=5312043007",
+    "posted_at": "2026-12-11T18:17:05Z"
+  },
+  {
+    "id": "gh-stripe-8477185",
+    "title": "Staff Software Engineer, Core Infrastructure",
+    "company": "Stripe",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
+    "requirements": [
+      "Responsibilities Design, build, and maintain distributed cloud infrastructure and platform services Work on scaling, automation…",
+      "Minimum requirements 10+ years of professional experience in a software development role Proven track record of building large scale, cloud…",
+      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead."
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8477185",
+    "posted_at": "2026-12-11T18:02:22Z"
+  },
+  {
+    "id": "ashby-kalshi-c7dd31f7-4326-494b-91e8-2e9fb4ccf7da",
+    "title": "Influencer Operations - X",
+    "company": "Kalshi",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset.",
+    "requirements": [
+      "Kalshi fought for years and legalized prediction markets in the US for the first time in history, is currently the fastest growing…",
+      "We believe prediction markets have the potential to be the largest financial market because they turn anything into a financial position.",
+      "- Our vision: well… build the largest financial market on the planet."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/kalshi/c7dd31f7-4326-494b-91e8-2e9fb4ccf7da",
+    "posted_at": "2026-12-11T17:59:56Z"
+  },
+  {
+    "id": "ashby-kalshi-17d92532-3fd8-4a82-a2a3-914968ac4545",
+    "title": "Influencer Operations - Instagram and TikTok",
+    "company": "Kalshi",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset.",
+    "requirements": [
+      "Kalshi fought for years and legalized prediction markets in the US for the first time in history, is currently the fastest growing…",
+      "We believe prediction markets have the potential to be the largest financial market because they turn anything into a financial position.",
+      "- Our vision: well… build the largest financial market on the planet."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/kalshi/17d92532-3fd8-4a82-a2a3-914968ac4545",
+    "posted_at": "2026-12-11T17:58:08Z"
+  },
+  {
+    "id": "gh-mongodb-8413989",
+    "title": "Senior Solutions Architect (Real Time Analytics)",
+    "company": "MongoDB",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Senior Solutions Architect (Real-Time Analytics Specialist) The worldwide data management software market is massive (According to IDC, the data management software market is forecast to be $94 billion in 2023 growing to approximately $153 billion in 2027, representing a 13% compound annual growth…",
+    "requirements": [
+      "We are the leading developer data platform and the first database provider to IPO in over 20 years.",
+      "The Specialist SA team supports MongoDB’s expansion of product offerings and features by providing deep knowledge and subject matter…",
+      "As an ideal candidate, you will have 2+ years of experience with open-source analytical databases such as ClickHouse or DuckDB.",
+      "3+ years of software development experience or pre-sales experience with enterprise software Excellent communication skills Solid…",
+      "C, C++, C#, Java, etc) Excellent presentation and interpersonal skills A Bachelor’s degree or equivalent work experience Ability to travel…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8413989",
+    "posted_at": "2026-12-11T17:55:03Z"
+  },
+  {
+    "id": "gh-accordion-8379919",
+    "title": "Corporate Development Associate",
+    "company": "Accordion",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "This new hire will partner with the Corporate Development Vice President and the Head of Corporate Development to: Assist with the full M&A…",
+      "Experience with the sell-side process is a must, and experience leading introductory and diligence calls directly with management teams and…",
+      "This position must be based in our NYC office and is a hybrid role with the flexibility to work remotely 2 days a week.",
+      "What You’ll Do Pipeline and Sourcing – Build and maintain a prioritized funnel of targets aligned to strategic themes; triage inbound…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8379919",
+    "posted_at": "2026-12-11T17:33:49Z"
+  },
+  {
+    "id": "gh-accordion-8435380",
+    "title": "Technology Service Desk Analyst (Contract-to-Hire)",
+    "company": "Accordion",
+    "city": "York, UK",
+    "job_type": "Contract",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "What You’ll Do Monitor the incoming service desk queue and review new tickets promptly Categorize and route tickets using established…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
+      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8435380",
+    "posted_at": "2026-12-11T17:33:13Z"
+  },
+  {
+    "id": "gh-accordion-8434416",
+    "title": "Marketing Associate",
+    "company": "Accordion",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "This position must be based in our NYC office and is a hybrid role with the flexibility to work remotely 2 days a week.",
+      "Alliance and partner marketing Execute joint marketing plans and partner programs for Accordion alliance partners; maintain project…",
+      "Required Minimum 3 to 4 years of experience in marketing, events, communications, or a related role Technology fluent, with a track record…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
+      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8434416",
+    "posted_at": "2026-12-11T17:32:35Z"
+  },
+  {
+    "id": "gh-accordion-8477076",
+    "title": "Associate",
+    "company": "Accordion",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "By combining extensive operational FP&A experience, data and technology skills, and a proprietary engagement model, we develop and…",
+      "Get ready to: Design a singular finance function that can serve all three businesses; including headcount, budget, and specific roles and…",
+      "PowerBI) to manage, simplify, analyze, and present large and complex datasets Transactional finance experience, as well as an understanding…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
+      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8477076",
+    "posted_at": "2026-12-11T17:31:13Z"
+  },
+  {
+    "id": "gh-accordion-8458261",
+    "title": "Transactions, Associate",
+    "company": "Accordion",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "We provide private equity buyers and sellers with a broad continuum of knowledge and tools for diligence, merger planning and post-merger…",
+      "The team combines Integration Management Office (IMO) / Separation Management Office (SMO) expertise with deep Finance & Accounting, Data &…",
+      "What You’ll Do: Support client teams and larger, more complex projects in planning and executing operational diligence, merger integration…",
+      "VP Finance, Controller or CFO) helpful but not required You Are: Excited to be part of a growing team, with a focus on driving future…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8458261",
+    "posted_at": "2026-12-11T17:29:46Z"
+  },
+  {
+    "id": "gh-accordion-8458353",
+    "title": "Transactions, Vice President",
+    "company": "Accordion",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
+    "requirements": [
+      "We provide private equity buyers and sellers with a broad continuum of knowledge and tools for diligence, merger planning and post-merger…",
+      "The team combines Integration Management Office (IMO) / Separation Management Office (SMO) expertise with deep Finance & Accounting, Data &…",
+      "This position is not eligible for immigration sponsorship What You’ll Do: Lead client teams and support larger, more complex projects in…",
+      "VP Finance, Controller or CFO) helpful but not required You Are: Excited to be part of a growing team, with a focus on driving future…",
+      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8458353",
+    "posted_at": "2026-12-11T17:29:26Z"
+  },
+  {
+    "id": "ashby-modernfi-3a6ee2f6-a8f8-479a-83e4-b80ccdbb6474",
+    "title": "Forward Deployed Engineer",
+    "company": "Modernfi",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "THE OPPORTUNITY ModernFi is seeking a Forward Deployed Engineer to lead the technical onboarding of financial institutions onto our platform throughout each client's implementation journey. In this essential role, you will sit on the Engineering team and work across functions to ensure every…",
+    "requirements": [
+      "THE ROLE RESPONSIBILITIES - Lead technical onboarding of new institutions to the ModernFi platform — from account setup to configuration…",
+      "As the technical cornerstone of each client implementation, you will drive client success by setting up infrastructure, configuring…",
+      "Your work will be instrumental in helping banks and credit unions integrate, configure, and adopt ModernFi for their specific needs…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/modernfi/3a6ee2f6-a8f8-479a-83e4-b80ccdbb6474",
+    "posted_at": "2026-12-11T17:23:30Z"
+  },
+  {
+    "id": "ashby-zip-f00a472f-d919-401a-992d-8b6595f2d558",
+    "title": "Senior Manager, GTM Strategy & Operations",
+    "company": "Zip",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT ZIP Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before.",
+    "requirements": [
+      "The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more.",
+      "Together they’ve saved over $8 billion and processed over $500 billion in spend.",
+      "Zip’s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/zip/f00a472f-d919-401a-992d-8b6595f2d558",
+    "posted_at": "2026-12-11T17:18:50Z"
+  },
+  {
+    "id": "ashby-tennr-35e4db16-9ca2-4532-acf3-176a2ce983b0",
+    "title": "Product Engineer",
+    "company": "Tennr",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "COMPANY DESCRIPTION Today, when you go to your doctor and get referred to a specialist, your doctor sends out a referral and tells you, “They’ll be in touch soon.” So you wait. Sometimes days, weeks, or even months.",
+    "requirements": [
+      "Because too often providers are overwhelmed with the painstakingly tedious work required to get paid by insurance companies.",
+      "Powered by proprietary models, Tennr handles the complex paperwork that gets patients through the door and providers paid, helping…",
+      "ROLE DESCRIPTION We’re hiring a Product Engineer (Full Stack) who can take ideas from concept to reality and deliver solutions that truly…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/tennr/35e4db16-9ca2-4532-acf3-176a2ce983b0",
+    "posted_at": "2026-12-11T17:10:11Z"
+  },
+  {
+    "id": "gh-alphafmcroles-8496421002",
+    "title": "Senior Manager - Hedge & Credit Accounting Implementations Lead",
+    "company": "Alpha Financial Markets Consulting",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "About Alpha Alternatives Alpha Alternatives, a part of Alpha Group, is a fast-growing global consulting firm focused on digital and operational transformation in the alternative investment industry, including private equity, real estate, private debt, credit, and infrastructure. We are recognized…",
+    "requirements": [
+      "You will serve as a primary subject matter expert across hedge fund and private credit technology, operations, and administrator…",
+      "Responsibilities Lead end-to-end advisory engagements for hedge fund and private credit clients spanning system selection, implementation…",
+      "or comparable alternatives Prior consulting or advisory experience - able to structure problems, build deliverables, and present to senior…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphafmcroles/jobs/8496421002",
+    "posted_at": "2026-12-11T17:07:10Z"
+  },
+  {
+    "id": "gh-try-picnic-7916829002",
+    "title": "Tower Ambassador, Picnic - New York City",
+    "company": "Picnic Delivery",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Who we are At Picnic, we’re reinventing the way employees experience lunch at work. By partnering with top local restaurants and batching hundreds of orders, we make it easy for companies to offer high-quality, individually packed meals, without fees or tips.",
+    "requirements": [
+      "Who we are At Picnic, we’re reinventing the way employees experience lunch at work.",
+      "Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.",
+      "Qualifications: Ability to lift up to 30 pounds and navigate stairs.",
+      "iPhone or Android Smartphone Effective communication skills in person and electronically.",
+      "Proficiency in English needed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/7916829002",
+    "posted_at": "2026-12-11T17:04:00Z"
+  },
+  {
+    "id": "gh-mejuri-4735812006",
+    "title": "Stylist (Retail) (Part-time)",
+    "company": "Mejuri",
+    "city": "York, UK",
+    "job_type": "Part-time",
+    "summary": "Since 2015, Mejuri has reimagined what fine jewelry can be in a modern world—shifting it from a traditional gift to to a personal choice rooted in self-expression. Founded by third-generation jeweller Noura Sakkijha, the brand was built on a simple idea: fine jewelry shouldn’t require a special…",
+    "requirements": [
+      "The Role: A Stylist at Mejuri is more than a salesperson—it’s a pivotal role in delivering an exceptional, personalized shopping experience…",
+      "Through expert product knowledge, a deep understanding of style, and a passion for storytelling, you’ll guide customers in discovering…",
+      "Join us in redefining luxury—one customer, one team member, and one exceptional experience at a time.",
+      "Customer: STACK : Lead by example and validate the quality of the in-store customer experience by communicating, training, and upholding…",
+      "Services : Ensure positive customer experience and promotion of services offerings including piercing, engraving, and other offerings."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mejuri/jobs/4735812006",
+    "posted_at": "2026-12-11T17:03:08Z"
+  },
+  {
+    "id": "gh-braze-8226604",
+    "title": "Senior Software Engineer I, Product Partnerships",
+    "company": "Braze",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
+    "requirements": [
+      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
+      "Responsibilities: Take ownership of large-scale projects, from expanding our e-commerce offerings to optimizing the performance and…",
+      "Your exact offer may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and…",
+      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…",
+      "Braze is also proudly certified as a Great Place to Work® in the U.S., the UK, Australia, and Singapore."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8226604",
+    "posted_at": "2026-12-11T17:01:22Z"
+  },
+  {
+    "id": "ashby-podium-automation-460aee7d-f64d-44fd-a1b6-d13b48b3b05a",
+    "title": "Assembly Technician I",
+    "company": "Podium Automation",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Podium Automation http://www.podiumautomation.com/ is reimagining industrial control panel manufacturing through software-enabled design and automated fabrication. We're building technology to create a new industrial supply chain - reducing lead times for critical electrical equipment from months…",
+    "requirements": [
+      "We've raised over $23M from top-tier investors including Construct Capital, Andreessen Horowitz, Transition Ventures, Sunflower Capital…",
+      "We are seeking an Assembly Technician I to join a nimble, fast-paced team at the front lines of our factory, building and testing…",
+      "You will have the opportunity to work in a variety of different operations from enclosure modification through wiring through final testing."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/podium-automation/460aee7d-f64d-44fd-a1b6-d13b48b3b05a",
+    "posted_at": "2026-12-11T17:00:42Z"
+  },
+  {
+    "id": "gh-via-8009379002",
+    "title": "Strategy & Operations Principal",
+    "company": "Via",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Via is using technology to transform transportation around the world. From changing a single person’s daily commute to reducing humanity’s collective environmental footprint — we’ve got huge goals.",
+    "requirements": [
+      "Who You Are: You bring 6+ years of high-impact experience and leadership across management consulting, high-growth startups, or complex…",
+      "An MBA or advanced degree is a strong plus, though grit and a track record of execution matter most.",
+      "You are a proven people manager with experience leading, coaching, and developing teams.",
+      "Compensation and Benefits: Final salary will be determined by the candidate’s experience, knowledge, and skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8009379002",
+    "posted_at": "2026-12-11T16:55:48Z"
+  },
+  {
+    "id": "gh-ddome-8981512002",
+    "title": "Senior Customer Success Manager - New York",
+    "company": "DataDome",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "⭐ Join DataDome at a once-in-a-career moment, as we build industry leading AI Agentic cybersecurity solutions on top of our industry-leading bot protection platform. Customer Success Manager, you’ll partner with the world’s largest enterprises to drive measurable impact, shape their success…",
+    "requirements": [
+      "Drive product adoption and value realization by maintaining deep product knowledge and guiding customers on best practices, features, and…",
+      "Collaborate cross-functionally with Product, Marketing, Support, and Sales to deliver a seamless customer experience.",
+      "5+ years in a Customer Success Management role Experience in cybersecurity and/or SaaS environments is a plus Strong business acumen with…",
+      "Experience protection that outperforms with DataDome."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ddome/jobs/8981512002",
+    "posted_at": "2026-12-11T16:52:33Z"
+  },
+  {
+    "id": "ashby-equal-ventures-65ccfcfe-0f90-4041-9064-24f017551c6d",
+    "title": "Spring/Summer MBA Internships (2027)",
+    "company": "Equal Ventures",
+    "city": "York, UK",
+    "job_type": "Internship",
+    "summary": "We're excited to share that we're opening a few spots for MBA interns to join our team in Spring and Summer 2027. This opportunity offers direct exposure to early-stage venture investing, giving interns a chance to learn from and work alongside our team on research and diligence efforts.",
+    "requirements": [
+      "We especially encourage individuals with prior experience in one of our core focus areas to apply: Retail, Supply Chain, Insurance, or…",
+      "IDEAL CANDIDATE - Intellectually Curious — Insatiable thirst for knowledge on how / why things work - Professional — Takes immense pride in…",
+      "We will follow up directly if your background and experience is a fit."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/equal-ventures/65ccfcfe-0f90-4041-9064-24f017551c6d",
+    "posted_at": "2026-12-11T16:39:48Z"
+  },
+  {
+    "id": "gh-stepstone-7574998",
+    "title": "Vice President / Director - Asset-Based Finance, Private Debt",
+    "company": "StepStone Group",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "We are global private markets specialists delivering tailored investment solutions, advisory services, and impactful, data driven insights to the world’s investors. Leveraging the power of our platform and our peerless intelligence across sectors, strategies, and geographies, we help identify the…",
+    "requirements": [
+      "A deep understanding of private markets and experience in executing ABF single transactions is required.",
+      "Qualifications BA/BS in Business, Finance, Economics, or Accounting Demonstrated track record of academic and professional success…",
+      "Actual pay may vary depending on job-related factors that can include location, education, skill, and experience.",
+      "Our organizational community features multiple Employment Resource Groups as well as mentorship programs to enhance the employee experience…",
+      "Candidates must be at least 18 years old to apply."
+    ],
+    "apply_url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=7574998",
+    "posted_at": "2026-12-11T16:39:15Z"
+  },
+  {
+    "id": "ashby-openai-079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
+    "title": "Growth - Digital Marketing (Business)",
+    "company": "Openai",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "About the Team The Growth team drives user and revenue growth across ChatGPT’s consumer and business segments as well as other OpenAI products worldwide. We operate across the full funnel - from awareness and acquisition through activation, retention, and expansion - using a combination of global…",
+    "requirements": [
+      "About the Role We are hiring a B2B Paid Marketing leader to own and scale global acquisition across channels, including Paid Search, Paid…",
+      "This leader will define channel strategy across self-serve and sales-assisted journeys, develop programs for distinct business segments…",
+      "You will partner closely with Sales, GTM, product marketing, lifecycle, product, engineering, data science, finance, design, and marketing…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
+    "posted_at": "2026-12-11T16:38:48Z"
+  },
+  {
+    "id": "ashby-baseten-ee81ef97-b9b6-480c-ab01-4952150b264e",
+    "title": "Analytics Engineer - GTM",
+    "company": "Baseten",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASETEN Baseten brings inference, training, and execution together on one platform, Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in – from…",
+    "requirements": [
+      "REQUIREMENTS - 5+ years of experience in analytics engineering, data analysis, revenue analytics or a related role, ideally at a…",
+      "- Advanced SQL and dbt skills, with a record of building production-grade models, tests, documentation, and lineage in a cloud data…",
+      "- Hands-on experience with usage-based billing or metering platforms such as Orb and payment platforms such as"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e",
+    "posted_at": "2026-12-11T16:36:36Z"
+  },
+  {
+    "id": "gh-keplergroup-8476711",
+    "title": "Enterprise Growth Director, Retail Media",
+    "company": "Kepler Group",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "About Kepler: Kepler is a leading omnichannel, full-funnel, full-service agency, powered by the proprietary Kip platform, specializing in media, creative, and data. We are at the forefront of digital innovation, helping our clients navigate the ever-evolving landscape of retail media, commerce, AI…",
+    "requirements": [
+      "Qualifications: 8+ years of experience in digital advertising sales, with a proven track record of closing complex, multi-million dollar…",
+      "Communication: Exceptional presentation skills and the ability to explain complex data and technical features in \"ordinary terms\" for…",
+      "Entrepreneurial Grit: A \"do what it takes\" mindset with the ability to thrive in a fast-paced, high-growth environment."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/keplergroup/jobs/8476711",
+    "posted_at": "2026-12-11T16:33:40Z"
+  },
+  {
+    "id": "gh-mercury-6273729004",
+    "title": "Senior Product Designer - Personal Banking",
+    "company": "Mercury",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "In 1883, Warren Johnson patented the first electric room thermostat — a small dial that could sense a room's temperature and adjust the furnace to match it. Before that, keeping a building warm meant someone shoveling coal by hand, checking a thermometer, and guessing.",
+    "requirements": [
+      "A side project, a growing family, a first rental, a goal years out — each has its own rhythm, and money should shape itself around that…",
+      "What you'll do: Own Personal Banking's core experiences Rethink what personal finance can look like as technology and customer needs…",
+      "New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6273729004",
+    "posted_at": "2026-12-11T16:21:52Z"
+  },
+  {
+    "id": "gh-semafor-4763099005",
+    "title": "Deputy Editor of Live Journalism",
+    "company": "Semafor",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that…",
+    "requirements": [
+      "10+ years of experience in business journalism, with a deep understanding of how US and global business leaders and their teams operate A…",
+      "Our editors and reporters distill the most important stories from all over in formats that uncover the forces shaping the stories, explain…",
+      "As a global platform, Semafor recognizes that smart people can disagree and that informed readers need to understand alternative points of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/semafor/jobs/4763099005",
+    "posted_at": "2026-12-11T16:16:33Z"
+  },
+  {
+    "id": "ashby-big-leap-health-2245905d-0d02-4e9a-a8cc-bb34af9e696b",
+    "title": "Senior Specialty Benefits Navigator (New York City)",
+    "company": "Big Leap Health",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "About Big Leap Health: Big Leap Health’s mission is to transform access to mental healthcare by empowering clinics to easily launch and scale interventional psychiatry practices, specializing in cutting-edge treatments such as Spravato (esketamine) and Transcranial Magnetic Stimulation (TMS). We're…",
+    "requirements": [
+      "Engage the Patient Access Manager whenever leadership intervention or strategic partner alignment is required.",
+      "Founded by industry leaders in mental health and healthcare technology, Big Leap Health is backed by top-tier investors and driven by a…",
+      "Join us in pioneering the future of mental health."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/big-leap-health/2245905d-0d02-4e9a-a8cc-bb34af9e696b",
+    "posted_at": "2026-12-11T16:09:57Z"
+  },
+  {
+    "id": "ashby-big-leap-health-2edba856-a173-4865-ad0e-576ff775700e",
+    "title": "Senior Specialty Benefits Navigator",
+    "company": "Big Leap Health",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "About Big Leap Health: Big Leap Health’s mission is to transform access to mental healthcare by empowering clinics to easily launch and scale interventional psychiatry practices, specializing in cutting-edge treatments such as Spravato (esketamine) and Transcranial Magnetic Stimulation (TMS). We're…",
+    "requirements": [
+      "Engage the Patient Access Manager whenever leadership intervention or strategic partner alignment is required.",
+      "Founded by industry leaders in mental health and healthcare technology, Big Leap Health is backed by top-tier investors and driven by a…",
+      "Join us in pioneering the future of mental health."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/big-leap-health/2edba856-a173-4865-ad0e-576ff775700e",
+    "posted_at": "2026-12-11T16:09:03Z"
   },
   {
     "id": "gh-financialtimes33-5042359101",
@@ -2166,943 +3114,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8394001",
     "posted_at": "2026-12-10T20:00:43Z"
-  },
-  {
-    "id": "gh-animalmedicalcenter-5317420008",
-    "title": "Internal Medicine Specialist",
-    "company": "Schwarzman Animal Medical Center",
-    "city": "York, UK",
-    "job_type": "Internship",
-    "summary": "The Schwarzman Animal Medical Center (AMC) is seeking an experienced, board-certified Veterinary Internal Medicine Specialist to join our Internal Medicine Department as a Senior Veterinarian . This opportunity is designed for an accomplished internist who has established strong clinical expertise…",
-    "requirements": [
-      "The Schwarzman Animal Medical Center (AMC) is seeking an experienced, board-certified Veterinary Internal Medicine Specialist to join our…",
-      "The ideal candidate will bring 3–5+ years of post-residency specialty practice experience , demonstrated confidence managing complex…",
-      "Minimum Qualifications Candidates must meet the following qualifications: DVM, VMD, or equivalent veterinary degree from an accredited…",
-      "Demonstrated experience independently managing complex referral and specialty Internal Medicine cases Strong clinical judgment and advanced…",
-      "Our Internal Medicine team includes board-certified specialists, dedicated hospitalists, residents, interns, licensed veterinary…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/animalmedicalcenter/jobs/5317420008",
-    "posted_at": "2026-12-10T20:00:35Z"
-  },
-  {
-    "id": "gh-akqa-8474121",
-    "title": "Senior Content Strategist - Freelance",
-    "company": "AKQA",
-    "city": "York, UK",
-    "job_type": "Contract",
-    "summary": "At AKQA (part of WPP) we believe in the imaginative application of art and science to create beautiful ideas, products and services. With an entrepreneurial and collaborative approach, we design adaptive digital services and applications that capture the imagination, delivering impressive returns…",
-    "requirements": [
-      "In this role, the Freelance Senior Content Strategist will support end-to-end content experience strategy for a flagship digital platform…",
-      "ROLE REQUIREMENTS 8+ years of experience in content strategy for digital products, apps, and web platforms, with a portfolio that…",
-      "That's why we’ve adopted a hybrid approach including required in-office days."
-    ],
-    "apply_url": "https://www.akqa.com/jobs/8474121/?gh_jid=8474121",
-    "posted_at": "2026-12-10T19:59:58Z"
-  },
-  {
-    "id": "lever-destinationknot-e8a130bf-77cb-4ab6-9dcc-0e1fd92702aa",
-    "title": "Remote Hotel Reservations Specialist | Entry Level",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Location: Remote (U.S.) Employment Type: Flexible Remote Position Industry: Travel & Hospitality About the Role: We are expanding its remote travel division and seeking detail-oriented individuals to assist guests with hotel reservations, itinerary coordination, and high-level client support…",
-    "requirements": [
-      "You’ll help clients select accommodations, manage reservations, and ensure every travel experience is smooth from start to finish.",
-      "Key Responsibilities: Process and confirm hotel bookings through preferred travel partners Communicate with clients regarding rates…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/e8a130bf-77cb-4ab6-9dcc-0e1fd92702aa",
-    "posted_at": "2026-12-10T19:59:56Z"
-  },
-  {
-    "id": "lever-destinationknot-d1d51396-cbff-477d-8c7b-f4cec273be64",
-    "title": "Online Vacation Coordinator - No Experience Needed",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About the Role: We are seeking a detail-oriented Online Vacation Coordination Assistant to support clients with their travel planning needs. This position focuses on providing excellent customer service, organizing trip information, and assisting with preparing accurate vacation details.",
-    "requirements": [
-      "This is a remote position that requires strong communication skills and the ability to work independently.",
-      "Responsibilities: • Assist clients with trip coordination and general vacation planning support • Research destination information…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/d1d51396-cbff-477d-8c7b-f4cec273be64",
-    "posted_at": "2026-12-10T19:53:01Z"
-  },
-  {
-    "id": "lever-destinationknot-a2a76f78-440b-497e-a3a1-dd049be3d3e3",
-    "title": "Online - Booking & Scheduling Coordinator",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Position Overview: We are seeking an organized and detail-oriented Booking & Scheduling Specialist to support clients with coordinating travel arrangements and managing reservation timelines. This fully remote role focuses on confirming bookings, maintaining accurate records, and ensuring smooth…",
-    "requirements": [
-      "Key Responsibilities: Coordinate and confirm travel reservations, including hotels, cruises, and vacation packages Manage scheduling…",
-      "This is an entry-level opportunity within the travel industry.",
-      "Structured onboarding and ongoing training are provided."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/a2a76f78-440b-497e-a3a1-dd049be3d3e3",
-    "posted_at": "2026-12-10T19:46:46Z"
-  },
-  {
-    "id": "lever-destinationknot-193dc70f-6031-495b-a35b-fea65ece6f34",
-    "title": "Online Hotel Reservations Support Specialist",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Location: Remote (U.S.) Employment Type: Flexible Remote Position Industry: Travel & Hospitality About the Role: We are expanding its remote travel division and seeking detail-oriented individuals to assist guests with hotel reservations, itinerary coordination, and high-level client support…",
-    "requirements": [
-      "You’ll help clients select accommodations, manage reservations, and ensure every travel experience is smooth from start to finish.",
-      "Key Responsibilities: Process and confirm hotel bookings through preferred travel partners Communicate with clients regarding rates…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/193dc70f-6031-495b-a35b-fea65ece6f34",
-    "posted_at": "2026-12-10T19:46:06Z"
-  },
-  {
-    "id": "gh-thetradedesk-5303417007",
-    "title": "Director, Technical Account Management",
-    "company": "The Trade Desk",
-    "city": "York, UK",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "Thoughtfully identify future leaders of the business and grow talent on the team by developing the strengths of individuals for the next…",
-      "Must enjoy developing technical talent around a consulting practice.",
-      "Must have the skills to develop leaders.",
-      "Superb attention to detail is an absolute must.",
-      "Experience with a formal project management method is a plus."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5303417007",
-    "posted_at": "2026-12-10T19:45:06Z"
-  },
-  {
-    "id": "ashby-candidhealth-7baa50a0-9133-4f83-8b4e-6ce80ebf7015",
-    "title": "Product Marketing Manager",
-    "company": "Candidhealth",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "At Candid Health, we’re searching for a Product Marketing Manager to craft the narrative for Candid Health’s product roadmap and articulate the differentiated benefit we bring to our customers as a transformative autonomous revenue cycle automation platform. As a key strategic investment for the…",
-    "requirements": [
-      "WHO YOU ARE - You have meaningful experience working within dedicated Product Marketing (PMM) roles, specifically in the Enterprise B2B…",
-      "This is an opportunity to get in at the ground floor of designing and building something exciting and new in a customer-centric, scalable…",
-      "WHAT YOU’LL DO - Partner closely with Marketing, Product, Sales, Customer Success, and Partnerships to understand Candid Health’s GTM needs."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/candidhealth/7baa50a0-9133-4f83-8b4e-6ce80ebf7015",
-    "posted_at": "2026-12-10T19:40:53Z"
-  },
-  {
-    "id": "lever-destinationknot-67cfb93d-1f65-49cc-a589-77eafe0e9d9f",
-    "title": "Work From Home | Hotel Reservationist | Entry Level",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Job Title: Work From Home – Online Hotel Reservationist (Entry Level) Employment Type: Remote About Us: We are a premier travel company focused on delivering tailored travel planning services, including hotel accommodations, all-inclusive vacations, romantic getaways, and luxury escapes. We are…",
-    "requirements": [
-      "Key Responsibilities: Search and recommend hotel accommodations based on client preferences and travel dates Assist with quoting…",
-      "Job Description: We are seeking a dependable, entry-level Online Hotel Reservationist to assist in handling hotel bookings for our travel…",
-      "This work-from-home position is ideal for someone looking to break into the travel industry, enjoys helping others, and is detail-oriented."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/67cfb93d-1f65-49cc-a589-77eafe0e9d9f",
-    "posted_at": "2026-12-10T19:30:36Z"
-  },
-  {
-    "id": "gh-via-8912266002",
-    "title": "Strategy & Operations - Launch",
-    "company": "Via",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Via is using technology to transform transportation around the world. From changing a single person’s daily commute to reducing humanity’s collective environmental footprint — we’ve got huge goals.",
-    "requirements": [
-      "The decisions you make here will shape how the market runs for years.",
-      "About the Role: Launch & Service Performance Own and manage launch of new Via services, from technology implementation to operational setup…",
-      "You plan ahead, manage risks and design processes that prevent things from going wrong and, if they still do, you find what’s going wrong…",
-      "You're equally comfortable in a spreadsheet as in the field Partner and stakeholder sophistication: You know how to manage relationships…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8912266002",
-    "posted_at": "2026-12-10T19:29:53Z"
-  },
-  {
-    "id": "gh-via-8554767002",
-    "title": "Expansion (Launch)",
-    "company": "Via",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Via is using technology to transform transportation around the world. From changing a single person’s daily commute to reducing humanity’s collective environmental footprint — we’ve got huge goals.",
-    "requirements": [
-      "What You’ll Do: Launch new Via deployments, take full ownership in ensuring every aspect of new deployments is executed on time at the…",
-      "As part of the Expansion Team, you will launch new Via markets around the world and ensure the success of the day-to-day management of our…",
-      "This role requires a willingness to travel 2-3 times per quarter on average."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8554767002",
-    "posted_at": "2026-12-10T19:28:49Z"
-  },
-  {
-    "id": "lever-destinationknot-bf4fa608-26ad-4e9b-9ffc-a1a7e8c95612",
-    "title": "Work From Home Travel Planner",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About Us We provide personalized travel planning services for leisure and group travel. We believe in creating memorable journeys while supporting our team’s professional growth.",
-    "requirements": [
-      "Key Responsibilities Consult with clients to design itineraries Research and book accommodations, activities, and tours Ensure accurate…",
-      "Role Overview We are hiring Work From Home Travel Planners throughout Ireland.",
-      "This role involves helping clients plan tailored holidays with flights, hotels, and experiences."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/bf4fa608-26ad-4e9b-9ffc-a1a7e8c95612",
-    "posted_at": "2026-12-10T19:28:39Z"
-  },
-  {
-    "id": "lever-destinationknot-d08af928-a7cd-41d6-90cb-55104dcc17ce",
-    "title": "Virtual Personal Travel Assistant | Fully Remote",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Job Title: Virtual Personal Travel Assistant Company: Destination Knot Employment Type: Remote About Us: Destination Knot is a full-service travel company dedicated to delivering curated, stress-free vacation planning services. From luxury getaways to family vacations and milestone celebrations…",
-    "requirements": [
-      "From luxury getaways to family vacations and milestone celebrations, our team is committed to creating personalized travel experiences…",
-      "Key Responsibilities: Assist with booking confirmations, itinerary updates, and document preparation Help manage calendars, payment…",
-      "Job Description: We are seeking a motivated and client-focused Virtual Personal Travel Assistant to join our remote team."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/d08af928-a7cd-41d6-90cb-55104dcc17ce",
-    "posted_at": "2026-12-10T19:27:49Z"
-  },
-  {
-    "id": "gh-dataiku-6288503004",
-    "title": "Enterprise Account Executive",
-    "company": "Dataiku",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require.",
-    "requirements": [
-      "What you'll need to be successful - 5+ years experience in software field sales Strong belief in a customer centric selling philosophy and…",
-      "Compensation and Benefits The final compensation package for this role will be determined during the interview process and is based on a…",
-      "If you experience something out of the ordinary or suspect fraudulent activity, please review our page on identifying and reporting…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dataiku/jobs/6288503004",
-    "posted_at": "2026-12-10T19:27:27Z"
-  },
-  {
-    "id": "lever-destinationknot-c6c476cf-832f-4ba4-b47c-dd1575854013",
-    "title": "Reservations & Client Support Coordinator",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Position Overview: We are seeking a reliable and detail-oriented Reservations & Client Support Coordinator to assist with reservation coordination and client support in a remote environment. This role focuses on managing scheduling requests, maintaining accurate records, and providing professional…",
-    "requirements": [
-      "This role focuses on managing scheduling requests, maintaining accurate records, and providing professional support to ensure a smooth and…",
-      "Key Responsibilities: Coordinate and support reservation and scheduling requests Assist clients with updates, changes, and confirmations…",
-      "This position is well suited for individuals who are organized, communicative, and comfortable working within established systems and…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/c6c476cf-832f-4ba4-b47c-dd1575854013",
-    "posted_at": "2026-12-10T19:22:34Z"
-  },
-  {
-    "id": "lever-destinationknot-717a2d25-6eca-4c6b-8cce-d40027749569",
-    "title": "Reservation Support Specialist | Remote",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Job Overview: Destination Knot is seeking a detail-oriented Remote Reservation Support Specialist to assist with client reservation requests and provide administrative support related to booking and scheduling services. This is a remote support role focused on customer service, coordination, and…",
-    "requirements": [
-      "Key Responsibilities: Assist with reservation and scheduling requests submitted by clients Support booking coordination across various…",
-      "This position is ideal for individuals who are organized, professional, and comfortable working independently in a remote setting."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/717a2d25-6eca-4c6b-8cce-d40027749569",
-    "posted_at": "2026-12-10T19:21:45Z"
-  },
-  {
-    "id": "ashby-airwallex-f831e9d3-0f30-47fd-b75b-a02bbbd5cd30",
-    "title": "Senior Customer Insights Strategist",
-    "company": "Airwallex",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize…",
-    "requirements": [
-      "WHAT WE'RE LOOKING FOR Essentials - At least 8 years of relevant experience in customer insights, user research, market research, or…",
-      "- Experience in fintech, payments, or B2B SaaS; experience at a top consulting firm is also considered.",
-      "- Strong analytical skills, with the ability to synthesize qualitative and quantitative signals into clear business recommendations.",
-      "- Experience standing up new processes or programs in ambiguous environments."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/airwallex/f831e9d3-0f30-47fd-b75b-a02bbbd5cd30",
-    "posted_at": "2026-12-10T19:21:22Z"
-  },
-  {
-    "id": "ashby-goodie-ai-e5761c53-41cc-42ee-bf6a-6029b643604a",
-    "title": "Growth Marketing Intern",
-    "company": "Goodie Ai",
-    "city": "York, UK",
-    "job_type": "Internship",
-    "summary": "About Goodie AI: Goodie helps leading brands win AI search. As billions of people use ChatGPT, Perplexity, Gemini, and other AI systems to discover products and make buying decisions, brands need a way to understand and influence how they’re represented.",
-    "requirements": [
-      "This category didn’t exist two years ago – we were early, and we’re defining it.",
-      "- Hands-on marketing experience: a past internship, a campus organization, a personal brand, a side project, or a business you helped grow.",
-      "- Hands-on experience with AI tools (ChatGPT, Claude) for research and drafting, and the judgment to check what they produce.",
-      "Bonus /nice-to-haves: - Some knowledge of SEO, AEO, or GEO"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/goodie-ai/e5761c53-41cc-42ee-bf6a-6029b643604a",
-    "posted_at": "2026-12-10T19:21:16Z"
-  },
-  {
-    "id": "lever-destinationknot-3a77c702-d846-4c76-bf65-0e7cfd184629",
-    "title": "Remote Customer Service Agent | Travel Booker",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Job Title: Remote Customer Service Agent | Travel Booker About Destination Knot: At Destination Knot, we create stress-free and unforgettable travel experiences for individuals, couples, families, and groups. Whether it’s an all-inclusive resort, luxury cruise, or custom vacation itinerary, our…",
-    "requirements": [
-      "Key Responsibilities: Support clients in booking hotels, resorts, cruises, flights, and vacation packages Provide personalized travel…",
-      "Position Overview: We are looking for a motivated, detail-oriented Remote Customer Service Agent | Travel Booker to join our team.",
-      "In this role, you will assist clients with researching, planning, and booking travel experiences while providing excellent customer service…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/3a77c702-d846-4c76-bf65-0e7cfd184629",
-    "posted_at": "2026-12-10T19:05:35Z"
-  },
-  {
-    "id": "gh-celonis-8204779003",
-    "title": "Senior Value Engineer — Global Digital Travel",
-    "company": "Celonis",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
-    "requirements": [
-      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
-      "Powered by our Context Model—a living digital twin that unifies process data, business knowledge, and operational intelligence—we turn AI’s…",
-      "What We Value Track Record of Impact: 4+ years of rigorous experience in technical pre-sales, customer success, or consulting…",
-      "Academic Background: A Bachelor’s Degree is required; a focus in Computer Science, Engineering, Mathematics, or a related analytical field…",
-      "Outsized Impact (Preferred Qualifications) Financial Services Domain Expertise: Intimate, functional knowledge of complex financial and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8204779003?gh_jid=8204779003",
-    "posted_at": "2026-12-10T18:58:05Z"
-  },
-  {
-    "id": "gh-towerresearchcapital-8463781",
-    "title": "Vendor Data Manager",
-    "company": "Tower Research Capital",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams.",
-    "requirements": [
-      "Responsibilities Leading and developing a team of data analysts and data engineers, providing clear priorities, regular feedback, and…",
-      "We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities.",
-      "Tower is home to some of the world’s best systematic trading and engineering talent."
-    ],
-    "apply_url": "https://www.tower-research.com/open-positions/?gh_jid=8463781",
-    "posted_at": "2026-12-10T18:57:54Z"
-  },
-  {
-    "id": "lever-destinationknot-edfb8b7d-5aaa-4988-a53b-3d031eaf9118",
-    "title": "Online | Travel Appointment Coordinator",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About Us We are a trusted travel services company dedicated to providing personalized planning for vacations, cruises, and getaways. We pride ourselves on offering excellent client support and customized travel solutions while building a strong community of hospitality professionals.",
-    "requirements": [
-      "This position is ideal for individuals with strong communication skills and an interest in hospitality, customer service, or travel.",
-      "Qualifications Strong communication and interpersonal skills.",
-      "Detail-oriented with the ability to manage multiple schedules and client needs.",
-      "Customer service experience preferred; hospitality or travel industry knowledge a plus."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/edfb8b7d-5aaa-4988-a53b-3d031eaf9118",
-    "posted_at": "2026-12-10T18:55:24Z"
-  },
-  {
-    "id": "gh-celonis-8016341003",
-    "title": "Senior Value Engineer — Financial Services & Asset Management",
-    "company": "Celonis",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
-    "requirements": [
-      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
-      "What We Value Track Record of Impact: 4+ years of rigorous experience in technical pre-sales, customer success, or consulting…",
-      "Academic Background: A Bachelor’s Degree is required; a focus in Computer Science, Engineering, Mathematics, or a related analytical field…",
-      "Outsized Impact (Preferred Qualifications) Financial Services Domain Expertise: Intimate, functional knowledge of complex financial and…",
-      "Applied Engineering: Proficiency in Python and modern ML ecosystems (LangChain, pandas, sklearn, PyTorch), alongside foundational data…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8016341003?gh_jid=8016341003",
-    "posted_at": "2026-12-10T18:55:01Z"
-  },
-  {
-    "id": "gh-celonis-7765909003",
-    "title": "Senior Value Engineer - Banking",
-    "company": "Celonis",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
-    "requirements": [
-      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
-      "What We Value Track Record of Impact: 4+ years of rigorous experience in technical pre-sales, customer success, or consulting…",
-      "Academic Background: A Bachelor’s Degree is required; a focus in Computer Science, Engineering, Mathematics, or a related analytical field…",
-      "Outsized Impact (Preferred Qualifications) Financial Services Domain Expertise: Intimate, functional knowledge of complex financial and…",
-      "Applied Engineering: Proficiency in Python and modern ML ecosystems (LangChain, pandas, sklearn, PyTorch), alongside foundational data…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7765909003?gh_jid=7765909003",
-    "posted_at": "2026-12-10T18:53:42Z"
-  },
-  {
-    "id": "ashby-uipath-61d61f2c-3131-454e-a36c-79ef7adbfe90",
-    "title": "Senior Product Manager, Industry Solutions – Finance",
-    "company": "Uipath",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "LIFE AT UIPATH The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power.",
-    "requirements": [
-      "To make that happen, we need people who are curious, self-propelled, generous, and genuine.",
-      "People who love being part of a fast-moving, fast-thinking growth company.",
-      "And people who care—about each other, about UiPath, and about our larger purpose."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/uipath/61d61f2c-3131-454e-a36c-79ef7adbfe90",
-    "posted_at": "2026-12-10T18:49:51Z"
-  },
-  {
-    "id": "lever-destinationknot-c204568c-98db-40b7-a267-2d810c338d50",
-    "title": "Online Travel Coordinator | Fully Remote",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Job Title: Remote Travel Coordinator About Destination Knot: At Destination Knot, we specialize in curating unforgettable travel experiences that simplify the planning process and elevate every journey. From dream vacations to group getaways and corporate retreats, we deliver personalized, seamless…",
-    "requirements": [
-      "Key Responsibilities: Coordinate and manage full travel itineraries, including flights, hotels, transportation, and excursions Communicate…",
-      "Our team is growing, and we’re looking for passionate individuals who love to help others explore the world.",
-      "Position Overview: We are seeking a detail-oriented and service-driven Remote Travel Coordinator to support clients with travel planning…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/c204568c-98db-40b7-a267-2d810c338d50",
-    "posted_at": "2026-12-10T18:48:56Z"
-  },
-  {
-    "id": "gh-braze-8430754",
-    "title": "Marketing Analytics Lead",
-    "company": "Braze",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
-    "requirements": [
-      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
-      "Who You Are Experience: 6+ years of data analytics experience, preferably in B2B SaaS marketing (funnel measurement, pipeline attribution…",
-      "Technical Fluency: Proficient in SQL, Salesforce reporting, and Tableau or Looker; strong working knowledge of Snowflake and data…",
-      "Storytelling & Executive Presence: Proven ability to turn complex data into a clear narrative for senior stakeholders, and are comfortable…",
-      "Cross-Functional Collaboration: Experience partnering with Sales, Marketing, and Engineering/BI teams to build frameworks that guide…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8430754",
-    "posted_at": "2026-12-10T18:47:50Z"
-  },
-  {
-    "id": "gh-bridgewater89-8976360002",
-    "title": "Production Specialist",
-    "company": "Bridgewater Associates",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About the Client Service Department The goal of Client Service is to build and grow meaningful relationships with the world’s largest, most sophisticated investors and help clients achieve their goals through high quality return streams and tailored insights. To this end, we deeply understand the…",
-    "requirements": [
-      "Minimum Qualifications Proficiency in Microsoft Office and willing to learn AI tools for prepress, imposition, and administrative work…",
-      "By understanding reality clearly, we can identify the gap between where we are and where we want to be—and use that knowledge to learn and…",
-      "We help our clients broaden their understanding of our investment process, strategies and performance as well as deepen their understanding…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bridgewater89/jobs/8976360002",
-    "posted_at": "2026-12-10T18:39:09Z"
-  },
-  {
-    "id": "lever-destinationknot-a17cdfcb-593e-4e33-a2e7-82d1009bc513",
-    "title": "Hospitality Customer Service – Hotel Reservations Remote",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Job Title: Hospitality Customer Service – Hotel Reservations (Remote) Job Type: Flexible Schedule | Remote Work About Us: We are a professional travel planning company dedicated to creating exceptional travel experiences for clients around the globe. We specialize in hotel accommodations, cruises…",
-    "requirements": [
-      "This position is ideal for individuals who enjoy working with people, have excellent communication skills, and want flexibility in their…",
-      "Key Responsibilities: Communicate with clients to understand their hotel needs, preferences, and budgets Provide accurate information about…",
-      "Position Overview: We are seeking friendly, detail-oriented individuals to join our team as Hospitality Customer Service Representatives…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/a17cdfcb-593e-4e33-a2e7-82d1009bc513",
-    "posted_at": "2026-12-10T18:36:31Z"
-  },
-  {
-    "id": "ashby-peec-cbb03db0-03b4-42f2-87cf-17aefdd15eb5",
-    "title": "Workplace Manager",
-    "company": "Peec",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT PEEC AI Peec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended. People increasingly discover products and make buying decisions through ChatGPT, Gemini, and Google’s AI Overviews instead of traditional…",
-    "requirements": [
-      "You’ll have the autonomy and accountability to run the office independently, set a high standard for the employee experience, and build the…",
-      "WHAT YOU’LL DO - Own the entire office experience: Take accountability for a welcoming, well-run workplace, including facilities, supplies…",
-      "Peec gives marketing teams the data to see exactly that: how visible their brand is across AI platforms, how they compare to competitors…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/peec/cbb03db0-03b4-42f2-87cf-17aefdd15eb5",
-    "posted_at": "2026-12-10T18:36:21Z"
-  },
-  {
-    "id": "gh-celonis-7817246003",
-    "title": "Lead Value Engineer - Insurance",
-    "company": "Celonis",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
-    "requirements": [
-      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
-      "Powered by our Context Model—a living digital twin that unifies process data, institutional knowledge, and operational intelligence—we turn…",
-      "What We Value Track Record of Strategic Ownership: 7–10 years of highly relevant experience demonstrating direct ownership of multiple…",
-      "Academic Background: A degree in Engineering, Computer Science, Mathematics, Business Analytics, a comparable technical field, or a…",
-      "Outsized Impact (Preferred Qualifications) Advanced Credentials: Lean Six Sigma (LSS) Black Belt, Lean/Six Sigma, Advanced Data Analytics…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7817246003?gh_jid=7817246003",
-    "posted_at": "2026-12-10T18:33:35Z"
-  },
-  {
-    "id": "lever-destinationknot-7266707f-738f-487f-9f88-279d13bfc74b",
-    "title": "Fully Remote | Client Service Associate – Travel Industry",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Position Overview: We are seeking a Client Service Associate to support customers with travel coordination, reservation assistance, and overall service excellence. This fully remote role is ideal for individuals who enjoy working with people, staying organized, and ensuring smooth travel…",
-    "requirements": [
-      "No prior travel experience is required.",
-      "Key Responsibilities: Assist clients with vacation research, travel options, and itinerary coordination Support the reservation process for…",
-      "This is an entry-level opportunity within the travel industry."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/7266707f-738f-487f-9f88-279d13bfc74b",
-    "posted_at": "2026-12-10T18:27:22Z"
-  },
-  {
-    "id": "gh-celonis-7995431003",
-    "title": "Lead Value Engineer - Banking",
-    "company": "Celonis",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
-    "requirements": [
-      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
-      "What We Value Hybrid Strategic Trajectory: 7–10 years of experience navigating unstructured enterprise problems through one of two proven…",
-      "Deep Banking Domain Expertise: Authoritative knowledge across 2+ core disciplines: Credit Risk & Underwriting, Wealth Management/Advisory…",
-      "Outsized Impact (Preferred Qualifications) Advanced Credentials: Lean Six Sigma (LSS) Black Belt, Lean/Six Sigma, Advanced Data Analytics…",
-      "Please note that the base salary range is a guideline, and that the actual total compensation offer will be determined based on various…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7995431003?gh_jid=7995431003",
-    "posted_at": "2026-12-10T18:21:53Z"
-  },
-  {
-    "id": "ashby-plaid-19f01e49-1284-42a7-88e2-c6d60a3c531e",
-    "title": "Sales Engineer - Enterprise",
-    "company": "Plaid",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products.",
-    "requirements": [
-      "We believe that the way people interact with their finances will drastically improve in the next few years.",
-      "You'll bring deep knowledge of the fintech ecosystem and a clear view of how enterprises can get the most from Plaid's three core…",
-      "RESPONSIBILITIES - Serve as the lead technical advisor for Enterprise accounts, from discovery through solution design, evaluation, and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/plaid/19f01e49-1284-42a7-88e2-c6d60a3c531e",
-    "posted_at": "2026-12-10T18:19:30Z"
-  },
-  {
-    "id": "ashby-vertice-1e0ad341-d425-4e33-859d-32372b9190ef",
-    "title": "Business Development Manager",
-    "company": "Vertice",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Our mission is to make enterprise procurement effortless. Technology is one of the biggest line items in any enterprise budget, yet buying it still means months of back-and-forth across Finance, Legal and IT.",
-    "requirements": [
-      "Vertice is the AI procurement platform changing that.",
-      "Our agentic workflows, autonomous negotiation agents, and expert buyers help finance and procurement teams in 100+ countries buy smarter…",
-      "Customers including ARM, Brex and Santander rely on us, and with over $75bn in spend processed, we consistently deliver 20%+ savings while…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/vertice/1e0ad341-d425-4e33-859d-32372b9190ef",
-    "posted_at": "2026-12-10T18:14:18Z"
-  },
-  {
-    "id": "gh-stripe-7769005",
-    "title": "Engineering Manager, Terminal",
-    "company": "Stripe",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "With Terminal, businesses can unify their in-person and online experiences, unlocking payments use cases that are right for their business…",
-      "Enterprise features—on-reader forms, tipping, gift cards Payment features—DCC, surcharge, multi-capture Point-of-sale…",
-      "Minimum requirements A strong technical background with 5+ years of experience in engineering leadership across mobile , API , and backend…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=7769005",
-    "posted_at": "2026-12-10T17:51:38Z"
-  },
-  {
-    "id": "ashby-kira-6a983396-b071-41cb-9090-8e87f5690d3a",
-    "title": "Senior Applied AI Engineer",
-    "company": "Kira",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Kira is building the AI operating system for education. A student's learning experience shapes what they go on to achieve and how they see their own potential well outside of the classroom, and we are working to make that experience an effective one for every student.",
-    "requirements": [
-      "A student's learning experience shapes what they go on to achieve and how they see their own potential well outside of the classroom, and…",
-      "You'll build foundations rather than maintain them: the eval infrastructure, data flywheel, and model strategy you set up will shape how…",
-      "Kira makes this possible by bringing all of the data a school needs into one platform, including course content, lessons, tests, tutoring…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/kira/6a983396-b071-41cb-9090-8e87f5690d3a",
-    "posted_at": "2026-12-10T17:45:22Z"
-  },
-  {
-    "id": "lever-destinationknot-7e44d979-6b50-428e-8739-7e0c7e539fc6",
-    "title": "Entry Level | Online Scheduling Coordinator",
-    "company": "Destinationknot",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Job Title: Online Virtual Scheduling Assistant – Remote About Us: We are a dynamic travel company committed to delivering seamless and personalized travel planning experiences. We specialize in luxury vacations, destination weddings, honeymoons, cruises, and family getaways.",
-    "requirements": [
-      "Key Responsibilities: Coordinate and manage calendars for multiple travel advisors Schedule client consultations and supplier meetings Send…",
-      "Our team thrives on organization, service, and a shared love of travel.",
-      "Job Description: We are looking for a reliable and detail-oriented Online Virtual Scheduling Assistant to support our team of travel…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/7e44d979-6b50-428e-8739-7e0c7e539fc6",
-    "posted_at": "2026-12-10T17:40:55Z"
-  },
-  {
-    "id": "gh-alloy-8981013002",
-    "title": "Technical Recruiter",
-    "company": "Alloy",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Alloy is where you belong! Alloy is the AI-powered identity and fraud prevention platform that accelerates onboarding, stops fraud, and scales compliance across the customer lifecycle so financial organizations can grow without limits.",
-    "requirements": [
-      "Why we’re hiring Alloy's People team brings recruiting together with executive assistants, HRBPs, People systems and operations, and…",
-      "Execute the day-to-day of programs like campus recruiting, from outreach and events to candidate follow-up, with guidance from senior…",
-      "Below is the anticipated starting base compensation range for this role; however, pay may vary depending on job-related knowledge…",
-      "We are committed to an inclusive interview experience and provide reasonable accommodations to applicants with visible and invisible…"
-    ],
-    "apply_url": "https://www.alloy.com/about/jobs/detail?gh_jid=8981013002&gh_jid=8981013002",
-    "posted_at": "2026-12-10T17:39:42Z"
-  },
-  {
-    "id": "gh-celonis-8008440003",
-    "title": "Lead Value Engineer - Asset & Wealth Management",
-    "company": "Celonis",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
-    "requirements": [
-      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
-      "Who You Are: The Ideal Background You are a strategic leader with 7-10 years of experience navigating unstructured enterprise problems.",
-      "To be successful in this role, you must possess a hybrid background that bridges institutional financial services and elite business…",
-      "Domain Expertise: Deep knowledge in 2+ areas across Credit Risk & Underwriting, Wealth Management/Advisory, Payments & Clearing, Capital…",
-      "Education & Certifications B.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8008440003?gh_jid=8008440003",
-    "posted_at": "2026-12-10T17:33:36Z"
-  },
-  {
-    "id": "gh-celonis-8231506003",
-    "title": "Deployment Engineer",
-    "company": "Celonis",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into…",
-    "requirements": [
-      "At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of…",
-      "The Work You’ll Do Initiate and Connect Conduct business discovery workshops to translate customers’ strategic objectives into high-impact…",
-      "Translate domain knowledge into scalable solution patterns, reference architectures, and best practices that the broader team can leverage…",
-      "While AI agents will generate first results quickly, you need to ensure that the operational solutions you build in Celonis are robust…",
-      "Platform skills: Advanced in SQL, additional experience in Python is highly preferred."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8231506003?gh_jid=8231506003",
-    "posted_at": "2026-12-10T13:41:13Z"
-  },
-  {
-    "id": "gh-figma-6277975004",
-    "title": "Customer Support Specialist",
-    "company": "Figma",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI.",
-    "requirements": [
-      "What you'll do at Figma: Resolve customer tickets in Zendesk, mostly by email, and troubleshoot technical issues across the Figma product…",
-      "We believe in hiring smart, curious people who are excited to learn and develop their skills.",
-      "If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we…",
-      "Pay Transparency Disclosure Job level and actual compensation will be decided based on factors including, but not limited to, individual…",
-      "Additionally, if hired you will be required to attend in person onboarding."
-    ],
-    "apply_url": "https://boards.greenhouse.io/figma/jobs/6277975004?gh_jid=6277975004",
-    "posted_at": "2026-12-10T13:30:53Z"
-  },
-  {
-    "id": "ashby-plaid-74e02aa0-abad-46e5-9280-53f0a3d82335",
-    "title": "Named Enterprise Account Executive, Marketplaces",
-    "company": "Plaid",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products.",
-    "requirements": [
-      "We believe that the way people interact with their finances will drastically improve in the next few years.",
-      "Our sales team at Plaid drives success through high ownership of product knowledge, vertical expertise, and customer-specific problem…",
-      "Plaid powers the tools millions of people rely on to live a healthier financial life."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/plaid/74e02aa0-abad-46e5-9280-53f0a3d82335",
-    "posted_at": "2026-12-10T13:15:33Z"
-  },
-  {
-    "id": "gh-fanduel-8399439",
-    "title": "Commercial Manager - Casino",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "THE POSITION Our roster has an opening with your name on it We are looking for a manager to join our team. You will turn data into actionable insights that shape decisions across FanDuel Group.",
-    "requirements": [
-      "THE GAME PLAN Everyone on our team has a part to play Manage commercial reporting and analyses to derive insights that better inform the…",
-      "The applicable salary range for this position is $121,000- $151,000 USD, which is dependent on a variety of factors including relevant…",
-      "You will work alongside a group of analysts through various individual and team assignments to continually evolve the various tools…"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8399439",
-    "posted_at": "2026-12-10T12:58:39Z"
-  },
-  {
-    "id": "gh-xtxmarketstechnologies-8226746003",
-    "title": "Trading Analyst",
-    "company": "XTX Markets",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "The Firm XTX Markets is a leading algorithmic trading firm. We build models that forecast prices for more than 53,000 financial instruments across equities, fixed income, currencies, and commodities.",
-    "requirements": [
-      "Essential Attributes Position requires a bachelor’s degree in mathematics, Statistics, Computer Science, Finance, or a closely related…",
-      "Experience must include a minimum of: 2 years of experience with automated trading systems, systematic trading strategies, and market…",
-      "Our questions and interview processes are tailored to each role, and we encourage applicants to avoid websites that falsely claim to know…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/xtxmarketstechnologies/jobs/8226746003",
-    "posted_at": "2026-12-10T12:38:36Z"
-  },
-  {
-    "id": "lever-convelio-d2e4b113-f3e7-4a9d-ab23-de4a959360ad",
-    "title": "Storage and Site Logistics Associate",
-    "company": "Convelio",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Convelio is a licensed freight forwarding startup evolving at the intersection of Tech, Logistics and the Art World. The startup specialises in the global shipping & storage of high-end goods: paintings, sculptures, basically any valuable or bulky merchandise, alongside market leading SaaS…",
-    "requirements": [
-      "Our mission is to become a tech-driven company in a traditional industry, and therefore make the shipping & storage of bulky and valuable…",
-      "We currently serve a wide range of customers from art galleries, antique dealers, auction houses, online platforms to interior designers."
-    ],
-    "apply_url": "https://jobs.lever.co/convelio/d2e4b113-f3e7-4a9d-ab23-de4a959360ad",
-    "posted_at": "2026-12-10T12:26:46Z"
-  },
-  {
-    "id": "gh-ddome-8959930002",
-    "title": "Account Manager",
-    "company": "DataDome",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Join one of the fastest-growing cybersecurity companies protecting the world's largest digital brands from AI-driven fraud and automated attacks. You'll own a greenfield territory that includes many of the most innovative technology, ecommerce, and digital-native companies in the world.",
-    "requirements": [
-      "Drive the best customer experience as trusted advisor throughout the Customer journey.",
-      "Engage customers into co-writing customer stories and sharing their feedback and experience on peer to peer review sites (eg G2.com ).",
-      "At least 5-7 years in a business oriented and client facing positions such as Account Management or Customer Success roles Proven…",
-      "You x Director of Account Management - you will then meet the hiring manager and assess together how your experience and skill set will…",
-      "Final offer depends on location, experience, and skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ddome/jobs/8959930002",
-    "posted_at": "2026-12-10T11:48:41Z"
-  },
-  {
-    "id": "gh-ddome-8889114002",
-    "title": "Commercial Counsel",
-    "company": "DataDome",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "⭐ About the team: DataDome delivers real-time bot and agent trust management, giving businesses complete visibility and control over all traffic—human, bot, or AI. Named a Leader in The Forrester Wave™ for Bot And Agent Trust Management Q2 2026, DataDome is trusted by enterprises like Etsy, PayPal…",
-    "requirements": [
-      "5 - 10+ years of experience practicing law at a law firm, in-house, or both, ideally in the technology space.",
-      "Final offer depends on location, experience, and skills.",
-      "Experience protection that outperforms with DataDome."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ddome/jobs/8889114002",
-    "posted_at": "2026-12-10T11:48:41Z"
-  },
-  {
-    "id": "gh-ddome-8933937002",
-    "title": "Customer Marketing Specialist",
-    "company": "DataDome",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "⭐ About the team: DataDome delivers real-time bot and agent trust management, giving businesses complete visibility and control over all traffic—human, bot, or AI. Named a Leader in The Forrester Wave™ for Bot And Agent Trust Management Q2 2026, DataDome is trusted by enterprises like Etsy, PayPal…",
-    "requirements": [
-      "3–5 years of experience in customer marketing, advocacy, or content marketing in B2B tech; cybersecurity is a plus.",
-      "Strong writing and interviewing skills, with experience producing customer stories, case studies, and video testimonials.",
-      "Excellent project management skills; able to juggle multiple programs and stakeholders and deliver on time.",
-      "Experience working with Account Management, Customer Success, or Sales teams.",
-      "Experience protection that outperforms with DataDome."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ddome/jobs/8933937002",
-    "posted_at": "2026-12-10T11:48:41Z"
-  },
-  {
-    "id": "gh-ddome-8958367002",
-    "title": "Director of Business Development",
-    "company": "DataDome",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About the role and the team: Reporting directly to the U.S. Head of Sales, you will be joining a high-performing team of professionals spread across the U.S., a group fully dedicated to bringing in new customers and fueling DataDome’s rapid growth.",
-    "requirements": [
-      "This team has been the driving force behind our exponential expansion in recent years, so get ready to join a rocket ship!",
-      "Required Proven experience managing both outbound BDR teams and closing (quota-carrying) Account Executives in a SaaS environment 5+ years…",
-      "Hold a Bachelor’s degree in Business, Marketing, or a related field, or equivalent professional experience Bonus points if you have...",
-      "Experience with Salesforce, Outreach, Nooks, Gong and Sales Navigator Experience in Bot Management or the cybersecurity industry Experience…",
-      "Head of Sales and assess together how your experience and skill set will allow you to outperform in this role."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ddome/jobs/8958367002",
-    "posted_at": "2026-12-10T11:48:41Z"
-  },
-  {
-    "id": "ashby-solveintelligence-00c9f2b2-673a-4c24-a9c7-3802af46cc09",
-    "title": "US Full Stack Engineer (Back-End Leaning)",
-    "company": "Solveintelligence",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "At Solve Intelligence, we aren’t just \"using\" AI - we are building the proprietary algorithms that define the future of Intellectual Property. We have real paying users, massive traction, and a mission to build a billion-dollar company.",
-    "requirements": [
-      "- Full-Stack Impact: While focused on AI, you’ll work across the stack (Python, Postgres, React) to ensure our research translates into a…",
-      "🏗️ The Role: Full Stack Engineer.",
-      "(Back-End Leaning) We are looking for a super-talented engineer to help us build state-of-the-art AI products extremely fast."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09",
-    "posted_at": "2026-12-10T11:29:14Z"
-  },
-  {
-    "id": "gh-buynomics-4277669101",
-    "title": "SaaS Business Development Representative (m/f/d)",
-    "company": "Buynomics",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "This is a remote role for individuals located in the Greater New York Area. About Buynomics: Buynomics is the next-generation SaaS company in pricing and product optimization.",
-    "requirements": [
-      "Your experience and proactive approach will enhance Buynomics’ reach and support our rapid growth across diverse, international markets.",
-      "Stay Current: Maintain a strong knowledge of Buynomics’ offerings, industry trends, and the challenges facing potential customers.",
-      "What you'll need: Experience: At least 1 year of full-time experience in sales, marketing, BDR roles, or internships in these areas.",
-      "Strong Communication Skills: Confidence in cold and warm calling to present Buynomics, identify needs, and overcome objections.",
-      "Languages: Fluent English is required; Spanish, or another European language is a strong advantage."
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/buynomics/jobs/4277669101",
-    "posted_at": "2026-12-10T10:51:00Z"
-  },
-  {
-    "id": "gh-sentinellabs-7687876003",
-    "title": "Future Opportunity: Commercial Account Executive",
-    "company": "SentinelOne",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Our Purpose At SentinelOne, we are driven by a clear purpose: to give the advantage to those who secure our future. As AI reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever.",
-    "requirements": [
-      "Drive revenue growth across your assigned territory through a mix of inbound leads, outbound prospecting, and partner-driven opportunities…",
-      "4+ years of success in a high-tech cybersecurity sales role A track record of consistently hitting or exceeding quota Experience selling to…",
-      "When you join SentinelOne, your work helps protect global enterprises, critical infrastructure, and the technologies shaping tomorrow."
-    ],
-    "apply_url": "https://www.sentinelone.com/jobs/?gh_jid=7687876003",
-    "posted_at": "2026-12-10T10:17:54Z"
-  },
-  {
-    "id": "gh-agoda-8364830",
-    "title": "Market Manager, Project Management",
-    "company": "Agoda",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world.",
-    "requirements": [
-      "Get to Know Our Team: We believe travel allows people to enjoy, learn, and experience more of the amazing world we live in.",
-      "Escalate and help resolve operational or product issues that impact partner experience or regional performance.",
-      "Required Qualifications: Bachelor’s degree in business, or a related field, or equivalent professional experience.",
-      "3-5+ years of experience in account management, business operations, strategy, analytics, consulting, project management, or a related…",
-      "Strong analytical and problem-solving skills with the ability to translate data into actionable business insights."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8364830",
-    "posted_at": "2026-12-10T09:36:40Z"
-  },
-  {
-    "id": "gh-agoda-8284247",
-    "title": "Strategic Account Manager, Hotel Programs",
-    "company": "Agoda",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world.",
-    "requirements": [
-      "Get to Know Our Team: We believe travel allows people to enjoy, learn, and experience more of the amazing world we live in.",
-      "Escalate and help resolve operational or product issues that impact partner experience or regional performance.",
-      "Required Qualifications: Bachelor’s degree in business, or a related field, or equivalent professional experience.",
-      "3-5+ years of experience in account management, business operations, strategy, analytics, consulting, project management, or a related…",
-      "Strong analytical and problem-solving skills with the ability to translate data into actionable business insights."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8284247",
-    "posted_at": "2026-12-10T09:36:40Z"
-  },
-  {
-    "id": "gh-agoda-8340762",
-    "title": "Strategic Account Manager, Programs",
-    "company": "Agoda",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world.",
-    "requirements": [
-      "Get to Know Our Team: We believe travel allows people to enjoy, learn, and experience more of the amazing world we live in.",
-      "Escalate and help resolve operational or product issues that impact partner experience or regional performance.",
-      "Required Qualifications: Bachelor’s degree in business, or a related field, or equivalent professional experience.",
-      "3-5+ years of experience in account management, business operations, strategy, analytics, consulting, project management, or a related…",
-      "Strong analytical and problem-solving skills with the ability to translate data into actionable business insights."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8340762",
-    "posted_at": "2026-12-10T09:36:40Z"
-  },
-  {
-    "id": "ashby-lio-0838cc7d-54b0-411a-894c-9d6bfcfb8e16",
-    "title": "Value Engineering",
-    "company": "Lio",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "THE OPPORTUNITY AI is fundamentally changing how enterprises operate. As AI agents become capable of executing increasingly complex workflows, enterprise customers expect more than presentations—they want to see working solutions inside their own environments.",
-    "requirements": [
-      "WHAT YOU'LL DO In this role, you will: - Build prototypes, proof-of-concepts, and custom solutions that demonstrate the value of our…",
-      "WHAT'S NOT REQUIRED You don't need experience in procurement software or every technology in our stack.",
-      "We're much more interested in strong technical fundamentals, curiosity, ownership, and your ability to solve customer problems than in…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lio/0838cc7d-54b0-411a-894c-9d6bfcfb8e16",
-    "posted_at": "2026-12-10T09:12:06Z"
-  },
-  {
-    "id": "ashby-dualentry-f35aa031-5dc1-44ae-9df3-160005b66c31",
-    "title": "Launcher",
-    "company": "Dualentry",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT DUALENTRY DualEntry is building the OS for finance. Every business needs a financial system of record, yet the world's largest fintech market ($220B+) still runs on software from the 1990s, with no new entrants in 30 years.",
-    "requirements": [
-      "Every business needs a financial system of record, yet the world's largest fintech market ($220B+) still runs on software from the 1990s…",
-      "In just 2 years we've raised $100M+ from Lightspeed, Khosla Ventures, Contrary and Google Ventures and earned the trust of customers from…",
-      "WHAT IT TAKES - No conventional experience required - Builder mindset - First-principles thinker - “why does this even exist?\" - AI native…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/dualentry/f35aa031-5dc1-44ae-9df3-160005b66c31",
-    "posted_at": "2026-12-10T09:10:50Z"
-  },
-  {
-    "id": "ashby-dualentry-c1e1d8bb-4539-4b12-998f-3346b310dfe7",
-    "title": "Special Projects Product Manager",
-    "company": "Dualentry",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT DUALENTRY DualEntry is building the OS for finance. Every business needs a financial system of record, yet the world's largest fintech market ($220B+) still runs on software from the 1990s, with no new entrants in 30 years.",
-    "requirements": [
-      "Every business needs a financial system of record, yet the world's largest fintech market ($220B+) still runs on software from the 1990s…",
-      "In just 2 years we've raised $100M+ from Lightspeed, Khosla Ventures, Contrary and Google Ventures and earned the trust of customers from…",
-      "WHERE YOU'LL CREATE IMPACT - Drive the full product lifecycle for a new product area, from discovery and definition through launch and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/dualentry/c1e1d8bb-4539-4b12-998f-3346b310dfe7",
-    "posted_at": "2026-12-10T09:10:30Z"
-  },
-  {
-    "id": "gh-dataiku-6274163004",
-    "title": "Senior Employment Counsel",
-    "company": "Dataiku",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require.",
-    "requirements": [
-      "7+ years of employment law experience, ideally a mix of law firm and in-house experience at a technology or SaaS company.",
-      "Deep knowledge of U.S.",
-      "Experience independently advising on U.S.",
-      "Clear, practical judgment and the ability to turn legal risk into actionable business advice.",
-      "#LI-Hybrid #LI-AN1 Compensation and Benefits The final compensation package for this role will be determined during the interview process…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dataiku/jobs/6274163004",
-    "posted_at": "2026-12-10T08:47:12Z"
   }
 ]
