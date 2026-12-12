@@ -1,5 +1,966 @@
 [
   {
+    "id": "gh-neuralink-6584996003",
+    "title": "Software Engineer, Infrastructure",
+    "company": "Neuralink",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Neuralink: We are creating devices that enable a bi-directional interface with the brain. These devices allow us to restore movement to the paralyzed, restore sight to the blind, and revolutionize how humans interact with their digital world.",
+    "requirements": [
+      "We run a mixture of cloud-based and on-prem systems and have a user base spanning from highly technically proficient engineers to…",
+      "Tech Stack: Rust, Python Terraform Bazel and Nix Kubernetes GitLab CI AWS Ubuntu, Fedora Focus: Developing the foundations for teams to…",
+      "Enhancing developer experience with robust tooling and build-system infrastructure.",
+      "Qualifications: Experience using IAC tools such as Terraform, Docker, Packer, Ansible, Cloud-Init, Kickstart.",
+      "Working knowledge of compiled languages, ideally Rust, Go, or C/C++."
+    ],
+    "apply_url": "https://boards.greenhouse.io/neuralink/jobs/6584996003?gh_jid=6584996003",
+    "posted_at": "2026-12-12T00:18:11Z"
+  },
+  {
+    "id": "lever-alimentiv-2-362ee407-aef4-4841-8e44-1b5b5aba7975",
+    "title": "Sr. Director, Data Sciences",
+    "company": "Alimentiv 2",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD…",
+    "requirements": [
+      "GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic…",
+      "We operate as a private, profit-with-purpose company, channeling our commercial success back into scientific research, technology, and our…",
+      "With approximately 700 people across multiple countries and three service lines, we are growing deliberately, and the capability of our…"
+    ],
+    "apply_url": "https://jobs.lever.co/alimentiv-2/362ee407-aef4-4841-8e44-1b5b5aba7975",
+    "posted_at": "2026-12-11T23:17:42Z"
+  },
+  {
+    "id": "ashby-base-power-55bd1f2b-9a56-4db0-8867-137f0a8ca5ad",
+    "title": "Hardware Systems Integration Engineer",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "- Support certification by making sure the integrated system meets UL and IEEE requirements.",
+      "- 5+ years of hardware development, with heavy system integration work.",
+      "PREFERRED SKILLS - Li-ion or LFP battery systems: BMS design, charging, and safety systems.",
+      "- Product certification and regulatory approvals."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/55bd1f2b-9a56-4db0-8867-137f0a8ca5ad",
+    "posted_at": "2026-12-11T23:07:18Z"
+  },
+  {
+    "id": "ashby-base-power-36bc5298-e2f1-4346-b984-ffca5f643f29",
+    "title": "Senior Electrical Engineer, Power Electronics",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "This role is for someone who has spent years deep in power electronics and multi-function distributed ECU system design - someone who has…",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE We are looking for a senior level electronics design engineer to own and drive the electrical architecture of Base's energy…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/36bc5298-e2f1-4346-b984-ffca5f643f29",
+    "posted_at": "2026-12-11T22:54:43Z"
+  },
+  {
+    "id": "ashby-base-power-54c0cfe7-aaac-4d65-a45a-80807a2ee30b",
+    "title": "Head of Electrical Engineering",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "WHAT YOU'LL BRING - 7+ years designing electrical systems for energy storage, inverters, EV charging, motor drives, or similar high-power…",
+      "PREFERRED SKILLS - BSEE or higher with a power electronics focus.",
+      "- Designing products for UL, CSA, and IEC certification."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/54c0cfe7-aaac-4d65-a45a-80807a2ee30b",
+    "posted_at": "2026-12-11T22:54:05Z"
+  },
+  {
+    "id": "ashby-braintrust-0943de54-e727-4370-90f1-5c7a3cccf738",
+    "title": "Regional Sales Director, Enterprise",
+    "company": "Braintrust",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE COMPANY Braintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them.",
+    "requirements": [
+      "Candidates must be located in the region.",
+      "IDEAL CANDIDATE CREDENTIALS - Proven sales leadership experience building and managing enterprise sales teams in high-growth SaaS or…",
+      "- Strong skills with pipeline tools and CRM systems.",
+      "- Ability to translate technical product value into business outcomes — especially in AI, developer tooling, or engineering platforms."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Braintrust/0943de54-e727-4370-90f1-5c7a3cccf738",
+    "posted_at": "2026-12-11T22:53:57Z"
+  },
+  {
+    "id": "gh-pitchbookdata-4718467006",
+    "title": "Portfolio Analyst, Private Capital",
+    "company": "PitchBook Data",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "At PitchBook, a Morningstar company, we are always looking forward. We continue to innovate, evolve, and invest in ourselves to bring out the best in everyone.",
+    "requirements": [
+      "Primary Job Responsibilities: Collect and organize financial statements to ensure accurate and efficient data management Collaborate with…",
+      "Limited corporate travel may be required to remote offices or other business meetings and events.",
+      "We’re deeply collaborative and thrive on the excitement, energy, and fun that reverberates throughout the company."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4718467006",
+    "posted_at": "2026-12-11T22:45:49Z"
+  },
+  {
+    "id": "gh-iconcareers-6290789004",
+    "title": "Staff Mechanical Engineer",
+    "company": "ICON",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "This role is based at ICON’s Austin, TX location and will report to the XXX on ICON’s XXX team. RESPONSIBILITIES: Create design solutions with excellent engineering and documentation processes.",
+    "requirements": [
+      "Must be willing to perform a wide range of tasks on a daily basis (e.g.",
+      "12+ years of professional work experience as a Mechanical Engineer.",
+      "Demonstrated knowledge of component manufacturing processes (including machining, rapid prototyping, etc.).",
+      "Demonstrated experience leading large system development projects.",
+      "Proficiency using parametric solid modeling and CAD software to design and document parts and assemblies."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/iconcareers/jobs/6290789004",
+    "posted_at": "2026-12-11T22:25:28Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4426010009",
+    "title": "Engineering Manager, Client Platform (iOS, Android, and Web) REMOTE",
+    "company": "Fanatics Collectibles",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Qualifications Required 8+ years of professional software engineering experience 2+ years of experience managing and developing engineers…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4426010009",
+    "posted_at": "2026-12-11T22:10:53Z"
+  },
+  {
+    "id": "ashby-commure-61965fb1-439b-4d66-9d75-ab7b0197b705",
+    "title": "Senior Forward Deployed Engineer",
+    "company": "Commure",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating…",
+    "requirements": [
+      "This immersive experience offers you the chance to be at the heart of healthcare technology, contributing to projects that enhance patient…",
+      "Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it.",
+      "Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705",
+    "posted_at": "2026-12-11T22:06:32Z"
+  },
+  {
+    "id": "gh-newrelic-5436245008",
+    "title": "GTM AI Engineer (Automation & AI)",
+    "company": "New Relic",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
+    "requirements": [
+      "This role requires 2+ years of experience in GTM systems, revenue operations, or sales architecture at a fast-moving company Built or…",
+      "Pay within this range varies by work location and may also depend on job-related factors such as an applicant’s skills, qualifications, and…",
+      "Our hiring process In compliance with applicable law, all persons hired will be required to verify identity and eligibility to work and to…",
+      "Note: Our stewardship of the data of thousands of customers means that a criminal background check is required to join New Relic."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5436245008",
+    "posted_at": "2026-12-11T22:00:39Z"
+  },
+  {
+    "id": "lever-luxurypresence-43581e0f-78cb-43ab-868a-566d2f670e39",
+    "title": "Head of Training & Enablement - Austin, TX",
+    "company": "Luxurypresence",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue.",
+    "requirements": [
+      "When ramp time, win rates, or retention fall short somewhere, you'll find the skill gap behind it, build the plan to close it, and show the…",
+      "You must be AI-forward: we expect you to use AI to build content and analyze performance faster than a traditional enablement team can.",
+      "What You'll Own Performance diagnosis and priorities Analyze performance data across each GTM function to find where results fall short…"
+    ],
+    "apply_url": "https://jobs.lever.co/luxurypresence/43581e0f-78cb-43ab-868a-566d2f670e39",
+    "posted_at": "2026-12-11T21:59:15Z"
+  },
+  {
+    "id": "gh-vestwell-8225680003",
+    "title": "Account Executive",
+    "company": "Vestwell",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Vestwell is a financial technology company powering the modern savings economy. Founded in 2016, the New York City-based fintech platform removes traditional barriers to saving, making it accessible, efficient, and approachable for everyone.",
+    "requirements": [
+      "As an ideal candidate, you bring proven experience in a consultative business development or client advisory role within a growth-oriented…",
+      "Requirements The Necessities 2+ years in a B2B sales, preferably in retirement, FinTech, payroll, or a similar industry Ability to carry a…",
+      "Self-starter who can operate well in a collaborative team environment Good knowledge of Salesforce, comfort level with other Sales…",
+      "Proven ability to prioritize multiple projects and tasks, adapt to changing needs, and tackle new challenges daily!",
+      "The Extras: Startup and/or financial services experience Understanding of the defined contribution space is a plus!"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8225680003",
+    "posted_at": "2026-12-11T21:49:28Z"
+  },
+  {
+    "id": "gh-digitalocean98-8351046",
+    "title": "Associate Cloud Support Engineer",
+    "company": "DigitalOcean",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
+    "requirements": [
+      "What You’ll Add to DigitalOcean 0–2 years of experience in technical support, DevOps, systems administration, cloud engineering, or a…",
+      "Working knowledge of Kubernetes fundamentals (pods, deployments, services, kubectl).",
+      "Clear written and verbal communication, with the ability to explain technical topics simply.",
+      "Ability to work both independently and collaboratively in a remote environment.",
+      "Bonus Points For Hands-on experience with a cloud provider (DigitalOcean, AWS, GCP, Azure) through projects, labs, or certifications."
+    ],
+    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046",
+    "posted_at": "2026-12-11T21:24:57Z"
+  },
+  {
+    "id": "gh-fivetran-7796453003",
+    "title": "Account Manager (Austin)",
+    "company": "Fivetran",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+    "requirements": [
+      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+      "This is a full-time position, and candidates must be located in Austin and able to work in the office two days a week (Tuesday and…",
+      "Work cross-functionally with Customer Success Managers, Sales Engineers, Marketing, Product and other teams to drive a positive customer…",
+      "Tools you'll use: Salesforce, Catalyst, Slack, Looker, Sigma, Clari, Hex, Workday, Zendesk, Gong, Outreach, G Suite, Jira, ChatGPT, Claude…",
+      "Hands-on experience with Salesforce (SFDC) is required."
+    ],
+    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7796453003",
+    "posted_at": "2026-12-11T21:22:46Z"
+  },
+  {
+    "id": "gh-fivetran-7796447003",
+    "title": "Account Executive, Mid-Market (Austin)",
+    "company": "Fivetran",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+    "requirements": [
+      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+      "This is a full-time position, and candidates must be located in location and able to work in the office two days a week (Tuesday and…",
+      "What you'll do Own the full sales cycle from lead to close, including detailed discovery, product demonstrations, executive alignment, and…",
+      "Within the range, individual compensation is determined by additional factors, including job-related skills, experience, relevant education…",
+      "We will work with you to provide reasonable accommodations to facilitate your participation and ensure a fair and accessible interview…"
+    ],
+    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7796447003",
+    "posted_at": "2026-12-11T21:18:42Z"
+  },
+  {
+    "id": "gh-fivetran-8215273003",
+    "title": "Account Executive, Commercial (Austin)",
+    "company": "Fivetran",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+    "requirements": [
+      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+      "This is a full-time position, and candidates must be located in Austin and able to work in the office three days a week (Tuesday, Wednesday…",
+      "What you'll do Manage an efficient, high-velocity sales cycle tailored for Commercial accounts (0–500 employees), driving short sales…",
+      "Within the range, individual compensation is determined by additional factors, including job-related skills, experience, relevant education…",
+      "We will work with you to provide reasonable accommodations to facilitate your participation and ensure a fair and accessible interview…"
+    ],
+    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215273003",
+    "posted_at": "2026-12-11T21:16:06Z"
+  },
+  {
+    "id": "ashby-canals-e6a070be-a0ca-4b8b-85c3-c753b62a458d",
+    "title": "Senior Software Engineer - USA",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "What We’re Looking For - Senior-level experience as a backend engineer building scalable, high-performance systems.",
+      "- Experience working independently in a fast-paced, product-focused environment.",
+      "- Ability to guide and unblock other engineers, providing thoughtful code reviews and architectural feedback.",
+      "- Previous experience in high-growth startups or small teams is a plus."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/e6a070be-a0ca-4b8b-85c3-c753b62a458d",
+    "posted_at": "2026-12-11T21:15:56Z"
+  },
+  {
+    "id": "gh-gomotive-8943190002",
+    "title": "Sr. Manager, SDR Enablement Business Partners",
+    "company": "Motive",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system.",
+    "requirements": [
+      "You'll own SDR skills after ramp, SDR accreditation paths, and SDR activations, and lead a team of three in Pakistan (two SDR Enablement…",
+      "Build and run SDR accreditation paths (6- or 12-month programs in quarterly skill cycles, with badges that mark progress) that bridge to…",
+      "Add the Motive layer to the external early-career skills content SDRs use, aligned to the Motive Value Architecture, and keep the SDR Role…",
+      "Partner with Role Readiness, which owns SDR onboarding, so new SDRs move from certified into your accreditation cadence, and with the…",
+      "What We're Looking For: 4 to 7 years in sales enablement, sales development leadership, or sales training at a fast-growing B2B SaaS…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gomotive/jobs/8943190002",
+    "posted_at": "2026-12-11T21:14:00Z"
+  },
+  {
+    "id": "ashby-canals-05f2cd0f-377f-41eb-85bc-4a18d486f16c",
+    "title": "Account Executive",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "WHAT YOU'LL BRING - Typically, 5-7+ years experience closing millions in sales across one or more fast-growing B2B SaaS startups - Proven…",
+      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
+      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/05f2cd0f-377f-41eb-85bc-4a18d486f16c",
+    "posted_at": "2026-12-11T21:11:02Z"
+  },
+  {
+    "id": "ashby-canals-41f839c3-d392-4db7-b03e-f457b95da6ca",
+    "title": "Account Executive",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "WHAT YOU'LL BRING - Typically, 5-7+ years experience closing millions in sales across one or more fast-growing B2B SaaS startups - Proven…",
+      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
+      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/41f839c3-d392-4db7-b03e-f457b95da6ca",
+    "posted_at": "2026-12-11T21:10:20Z"
+  },
+  {
+    "id": "ashby-canals-cb67c17c-982d-4a47-9f7b-5bf7efa6f594",
+    "title": "Account Executive",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "WHAT YOU'LL BRING - Typically, 5-7+ years experience closing millions in sales across one or more fast-growing B2B SaaS startups - Proven…",
+      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
+      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/cb67c17c-982d-4a47-9f7b-5bf7efa6f594",
+    "posted_at": "2026-12-11T21:09:37Z"
+  },
+  {
+    "id": "ashby-canals-4778e5a2-24b5-4294-a046-7457bf88d6e7",
+    "title": "Customer Success Manager",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "WHAT YOU'LL BRING - Typically, 5-8 years in Customer Success for a B2B SaaS product.",
+      "- Experience working in an early-stage startup and building playbooks, processes, or systems from scratch.",
+      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/4778e5a2-24b5-4294-a046-7457bf88d6e7",
+    "posted_at": "2026-12-11T21:08:45Z"
+  },
+  {
+    "id": "ashby-canals-f7683fa5-bd05-4136-8c71-ab66c5e3d8bd",
+    "title": "Sales Manager",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "WHAT YOU'LL DO - Lead, coach, and develop a team of Account Executives - Conduct regular pipeline reviews, forecast calls, and deal…",
+      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
+      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/f7683fa5-bd05-4136-8c71-ab66c5e3d8bd",
+    "posted_at": "2026-12-11T21:08:07Z"
+  },
+  {
+    "id": "ashby-canals-7afe3dd8-1fd8-494c-8b1f-42a9348ee8ef",
+    "title": "Strategic Account Executive",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "WHAT YOU’LL DO - Identify and pursue high-value accounts across the verticals Canals serves - Build account plans that map stakeholders…",
+      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
+      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/7afe3dd8-1fd8-494c-8b1f-42a9348ee8ef",
+    "posted_at": "2026-12-11T21:05:41Z"
+  },
+  {
+    "id": "ashby-canals-c5975d7a-5bbe-42f0-93f0-3f017af96b65",
+    "title": "Strategic Sales Manager",
+    "company": "Canals",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
+    "requirements": [
+      "You’ll also join customer conversations when your experience and presence can help move a deal forward.",
+      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
+      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/canals/c5975d7a-5bbe-42f0-93f0-3f017af96b65",
+    "posted_at": "2026-12-11T21:04:45Z"
+  },
+  {
+    "id": "gh-alertmedia-8961255002",
+    "title": "Lifecycle Marketing Manager",
+    "company": "AlertMedia",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Do work that matters. At AlertMedia, we help organizations protect their people, operations, and brand.",
+    "requirements": [
+      "What you bring Required 3+ years of B2B marketing experience (SaaS preferred), with ownership of email or nurture programs.",
+      "Hands-on experience with Marketo or a comparable marketing automation platform, enough to understand how programs are built, tracked, and…",
+      "Working knowledge of Salesforce CRM, including campaign tracking, lead flow, and pipeline reporting.",
+      "Strong project management skills: you can set an objective, build a timeline and plan, and keep collaborators on track.",
+      "You have experience building and managing projects using Wrike, Asana, Monday, or a similar project management platform."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alertmedia/jobs/8961255002",
+    "posted_at": "2026-12-11T20:59:05Z"
+  },
+  {
+    "id": "gh-thesciongroupllc-8787872002",
+    "title": "Leasing Consultant",
+    "company": "The Scion Group",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Want to learn more about The Scion Group? Check out our website.",
+    "requirements": [
+      "Your Opportunity Scion is paving a path in student living and the Experience Team Member (ETM) is essential to our commitment to…",
+      "This role demands exceptional interpersonal and problem-solving skills and stellar work ethic.",
+      "Your Responsibilities Customer Experience & Sales Prioritize interactions and communication with customers.",
+      "Assist with planning, promoting and executing customer experience initiatives, engagement initiatives, and additional marketing…",
+      "Property Administration Demonstrate proficiency with general community, market and policy knowledge."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thesciongroupllc/jobs/8787872002",
+    "posted_at": "2026-12-11T20:57:13Z"
+  },
+  {
+    "id": "gh-thesciongroupllc-8782783002",
+    "title": "Porter",
+    "company": "The Scion Group",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Want to learn more about The Scion Group? Check out our website.",
+    "requirements": [
+      "This position may also be required to assist with general maintenance needs, cleaning and moving services.",
+      "Assist in snow removal at property, as required.",
+      "Maintain required property uniform and present a professional appearance and attitude.",
+      "What We Require High school/GED or trade school diploma and one year of full-time experience in some aspect of lawn/grounds maintenance, or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thesciongroupllc/jobs/8782783002",
+    "posted_at": "2026-12-11T20:57:13Z"
+  },
+  {
+    "id": "lever-restaurant365-a7fd0528-5518-4345-b2ea-988e94381699",
+    "title": "Manager, Customer Support",
+    "company": "Restaurant365",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Restaurant365 is transforming how restaurants run their businesses. Today, we help more than 50,000 restaurant locations manage their finances, operations, and people.",
+    "requirements": [
+      "This role owns team performance, development, product feedback and the quality of the customer experience.",
+      "As AI changes what's possible, we're reimagining how restaurant back offices operate—automating routine work, helping teams make better…",
+      "We're transforming how we work, too."
+    ],
+    "apply_url": "https://jobs.lever.co/restaurant365/a7fd0528-5518-4345-b2ea-988e94381699",
+    "posted_at": "2026-12-11T20:45:01Z"
+  },
+  {
+    "id": "gh-alertmedia-8969243002",
+    "title": "Strategic Customer Success Manager",
+    "company": "AlertMedia",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Do work that matters. At AlertMedia, we help organizations protect their people, operations, and brand.",
+    "requirements": [
+      "Build strong relationships with our customers in the enterprise category Evaluate risk management for each customer and proactively strive…",
+      "Proven ability to work with all members of our team (sales, software development, and product management) The desire and ability to learn…",
+      "Candidates must have existing authorization to work in the U.S.",
+      "By applying, you acknowledge that all interviews and assessments must be completed by you and not by another individual acting on your…",
+      "Commitment to community service with opportunities to give back A Best Places to Work company 10 years in a row and numerous other awards…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alertmedia/jobs/8969243002",
+    "posted_at": "2026-12-11T20:44:04Z"
+  },
+  {
+    "id": "gh-captiveaire-8983726002",
+    "title": "Commercial HVAC Service Technician - Austin",
+    "company": "CaptiveAire",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "*$2000 Signing Bonus* Service Area: Austin, TX and surrounding area Salary Staring at $65k /year and up based on experience Monthly bonus based on productivity and profits / Overtime potential Why Work for CaptiveAire? Nation’s leading manufacturer of commercial kitchen ventilation systems, and now…",
+    "requirements": [
+      "*$2000 Signing Bonus* Service Area: Austin, TX and surrounding area Salary Staring at $65k /year and up based on experience Monthly bonus…",
+      "Leader in the industry for over 40 years with innovative technologies, unmatched service, competitive pricing, and rapid lead times.",
+      "Customer Care: Communicate clearly and professionally with facility managers, property owners, and team members regarding system status…",
+      "Qualifications & Requirements Experience: Minimum 2 years of hands-on experience servicing commercial HVAC systems, or related experience.",
+      "Certifications Valid Driver’s License with a clean driving record ( required ) OSHA 10 Certification (suggested) EPA Universal…"
+    ],
+    "apply_url": "https://www.captiveaire.com/Careers/Opening.asp?id=8983726002&gh_jid=8983726002",
+    "posted_at": "2026-12-11T20:26:02Z"
+  },
+  {
+    "id": "gh-vercel-5806749004",
+    "title": "Solutions Architect",
+    "company": "Vercel",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.",
+    "requirements": [
+      "For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.",
+      "What you'll do Lead technical discovery with Sales, qualify use cases, and design target architectures for AI agents and web applications…",
+      "Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.",
+      "Actual OTE will be based on job-related skills, experience, and location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5806749004",
+    "posted_at": "2026-12-11T20:21:43Z"
+  },
+  {
+    "id": "gh-weinsteinproperties-8414590",
+    "title": "Maintenance Technician - Make Ready",
+    "company": "Weinstein Properties",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Maintenance Technician – Make Ready 📍 Austin, TX (Tech Ridge) | Locations: Bexley at Tech Ridge Apartments Why You’ll Want This Job Weinstein Properties is looking for a Maintenance Technician - Make Ready to join our team. This is a stable, long-term opportunity at a well-maintained community with…",
+    "requirements": [
+      "What We Offer Our Maintenance Technicians Pay: starting at $20/hour | $21/hour (if you are or when you become EPA certified) On-call pay…",
+      "Strong customer service mindset and pride in your work Ability to work independently while being a reliable team player Comfortable working…",
+      "If you’re looking for stability, growth, and a team that values your skills, we’d love to talk.",
+      "What We Offer Our Maintenance Technicians Pay: starting at $20/hour | $21/hour (if you are or when you become EPA certified) On-call pay…",
+      "Strong customer service mindset and pride in your work Ability to work independently while being a reliable team player Comfortable working…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/weinsteinproperties/jobs/8414590",
+    "posted_at": "2026-12-11T20:14:36Z"
+  },
+  {
+    "id": "gh-hypori-6207976004",
+    "title": "Senior Software Engineer – Frontend-Focused Full-Stack",
+    "company": "Hypori",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Hypori is the enterprise data isolation platform that enables secure access anywhere. Teams need AI and other tools that work with their most sensitive data.",
+    "requirements": [
+      "Hypori is a 2026 Deloitte Technology Fast 500 company, #16 on the Washington Business Journal’s 2026 Fastest Growing Companies list, and a…",
+      "User experience is part of this role, not a separate team, so you will work directly with product managers and Console users on interface…",
+      "Responsibilities Shape the end-to-end user experience of the Hypori Console: gather stakeholder feedback, define interaction patterns and…",
+      "citizen or lawful permanent resident (Green Card holder); Hypori is not able to offer visa sponsorship for this role Location: remote Who…",
+      "We are dedicated to investing in the tools and skills required to be strong, collaborative colleagues and people managers to help build and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hypori/jobs/6207976004",
+    "posted_at": "2026-12-11T20:13:56Z"
+  },
+  {
+    "id": "gh-hypori-6223722004",
+    "title": "Senior Engineer - Desktop Application",
+    "company": "Hypori",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Hypori is the enterprise data isolation platform that enables secure access anywhere. Teams need AI and other tools that work with their most sensitive data.",
+    "requirements": [
+      "Hypori is a 2026 Deloitte Technology Fast 500 company, #16 on the Washington Business Journal’s 2026 Fastest Growing Companies list, and a…",
+      "Responsibilities Design and implement new functionality for the Hypori Client app on Windows Reconcile product requirements with a proven…",
+      "Hypori is not able to offer visa sponsorship for this role Location: remote Who You Are Urgency: You move with a keen sense of urgency and…",
+      "We are dedicated to investing in the tools and skills required to be strong, collaborative colleagues and people managers to help build and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hypori/jobs/6223722004",
+    "posted_at": "2026-12-11T20:12:36Z"
+  },
+  {
+    "id": "gh-hypori-5823225004",
+    "title": "Senior Engineer - Cloud Platforms",
+    "company": "Hypori",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Hypori is the enterprise data isolation platform that enables secure access anywhere. Teams need AI and other tools that work with their most sensitive data.",
+    "requirements": [
+      "Hypori is a 2026 Deloitte Technology Fast 500 company, #16 on the Washington Business Journal’s 2026 Fastest Growing Companies list, and a…",
+      "This role requires a solid understanding of SecDevOps processes and tooling, strong experience in building up Infrastructure as code…",
+      "Develop deep domain expertise in high-compliance industries and apply this knowledge to architect secure, compliant mobile solutions that…",
+      "Continuously evaluate and introduce emerging technologies, frameworks, and tools that improve the performance, maintainability, and user…",
+      "Qualifications: Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field; advanced certifications a plus 10+…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hypori/jobs/5823225004",
+    "posted_at": "2026-12-11T20:11:47Z"
+  },
+  {
+    "id": "gh-anthropic-5399225008",
+    "title": "Supply Chain Manager, Data Center Infrastructure Equipment",
+    "company": "Anthropic",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Annual Salary: $320,000 — $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills.",
+      "Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5399225008",
+    "posted_at": "2026-12-11T20:08:41Z"
+  },
+  {
+    "id": "gh-hippo70-8382050002",
+    "title": "Program Business Director",
+    "company": "Hippo Insurance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Title : Program Business Director Location : Morristown, NJ / Dallas, TX / Austin, TX / San Jose, CA Reports To : Chief Program & Underwriting Officer, Spinnaker About Hippo: Hippo was built on a promise: make homeownership effortless. Nearly a decade later, that mission still drives us.",
+    "requirements": [
+      "underwriting guidelines, forms development, claims operations) Key Program Audit responsibilities include: Conduct underwriting audits and…",
+      "Exact compensation may vary based on several job-related factors that are unique to each candidate, including but not limited to: skill…",
+      "We use technology and data to help our customers stay ahead of problems and protect what matters most."
+    ],
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8382050002?gh_jid=8382050002",
+    "posted_at": "2026-12-11T20:02:26Z"
+  },
+  {
+    "id": "gh-hippo70-8975174002",
+    "title": "Portfolio Management Director",
+    "company": "Hippo Insurance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Title: Portfolio Management Director Location: Morristown, NJ / Austin, TX (Hybrid) Reporting to: President, Reinsurance & Portfolio Management About Hippo: Hippo was built on a promise: make homeownership effortless. Nearly a decade later, that mission still drives us.",
+    "requirements": [
+      "What You'll Do: Portfolio risk oversight Provide independent oversight of portfolio risk across lines, geographies, and programs Flag when…",
+      "Exact compensation may vary based on several job-related factors that are unique to each candidate, including but not limited to: skill…",
+      "We use technology and data to help our customers stay ahead of problems and protect what matters most."
+    ],
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8975174002?gh_jid=8975174002",
+    "posted_at": "2026-12-11T20:02:02Z"
+  },
+  {
+    "id": "gh-hippo70-8961489002",
+    "title": "Insurance Product Manager, Homeowners",
+    "company": "Hippo Insurance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Role: Homeowner Product Manager, Insurance Product Management Department: Insurance Product Management Reports To: Sr. Manager, Insurance Product Management (Insurance) About Hippo: Hippo was built on a promise: make homeownership effortless.",
+    "requirements": [
+      "As a Countrywide Homeowner PM, you’ll work cross-functionally with Sales, Marketing, Underwriting, Actuarial, and our external partners to…",
+      "Must Haves Bachelor’s degree in insurance, business, economics, actuarial science, or a related analytical field.",
+      "5+ years of personal lines insurance experience, with exposure to the Homeowners line.",
+      "Demonstrated experience in support roles for state or line of business teams Proven track record in corporate functions such as Product…",
+      "Demonstrated ability to contribute through reporting, analytics, research, and bringing it all together in the form of a comprehensive…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8961489002?gh_jid=8961489002",
+    "posted_at": "2026-12-11T20:01:38Z"
+  },
+  {
+    "id": "gh-hippo70-8978896002",
+    "title": "Product Manager, Data",
+    "company": "Hippo Insurance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Title : Product Manager, Data Location : Austin, TX Reporting to : Lead Product Manager, Data About Hippo: Hippo was built on a promise: make homeownership effortless. Nearly a decade later, that mission still drives us.",
+    "requirements": [
+      "Must Haves: 3+ years of experience in data or technology roles, including 2+ years as a product manager building data products, data…",
+      "Demonstrated ability to translate ambiguous business problems into shipped solutions with measurable impact.",
+      "Experience delivering cross-org projects, building alignment with technical and business stakeholders across teams.",
+      "Hands-on experience using AI tools to meaningfully change how you work - for example, faster analysis, better prototypes or sharper…",
+      "Experience running agile delivery (Scrum or Kanban) with engineering teams."
+    ],
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8978896002?gh_jid=8978896002",
+    "posted_at": "2026-12-11T20:00:59Z"
+  },
+  {
+    "id": "gh-commvault-5446875008",
+    "title": "Partner Business Representative - SHI",
+    "company": "Commvault",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Recruitment Fraud Alert We’ve learned that scammers are impersonating Commvault team members—including HR and leadership—via email or text. These bad actors may conduct fake interviews and ask for personal information, such as your social security number.",
+    "requirements": [
+      "Ideal candidates will have a proven track record in partnership management within a SaaS,Security environment, exceptional negotiation…",
+      "**Must be located in Austin, TX to be considered for role.** What you’ll do… Manage and build on existing partner relationships Collaborate…",
+      "Strong commercial awareness with the ability to identify and develop opportunities Excellent verbal and written communication skills Meet…",
+      "At Commvault we use broad salary ranges in our job postings to reflect the diverse levels of expertise and experience among our candidates…",
+      "The specific salary offered will be determined based on your unique qualifications, including your relevant experience, skills, and the…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5446875008",
+    "posted_at": "2026-12-11T19:44:47Z"
+  },
+  {
+    "id": "gh-avride-4049513009",
+    "title": "Electrical Design Engineer",
+    "company": "Avride",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About the Team At Avride, we design and build cutting-edge hardware for self-driving cars and autonomous delivery robots. Our mission is to create reliable, intelligent systems that connect seamlessly with our autonomous platforms — ensuring safety, scalability, and innovation on every level.",
+    "requirements": [
+      "What You'll Need Bachelor’s or Master’s degree in Electrical Engineering or a related field.",
+      "3–6 years of experience in automotive, robotics, or industrial automation.",
+      "Working knowledge of automotive and industrial communication protocols.",
+      "Proficiency with EPLAN, SolidWorks Electrical, or similar ECAD tools.",
+      "Experience creating production-ready documentation and collaborating with suppliers or contract manufacturers."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4049513009",
+    "posted_at": "2026-12-11T19:34:34Z"
+  },
+  {
+    "id": "gh-tenstorrent-5324520007",
+    "title": "Senior Linux Platform Engineer, RISC-V",
+    "company": "Tenstorrent",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "A seasoned Linux engineer with deep production experience across RHEL, Rocky Linux, and Ubuntu.",
+      "Experience, skills, education, background and location all impact the actual offer made.",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5324520007",
+    "posted_at": "2026-12-11T19:30:49Z"
+  },
+  {
+    "id": "gh-googlefiber-6290532004",
+    "title": "Customer Relations Specialist",
+    "company": "gFiber",
+    "city": "Austin, TX",
+    "job_type": "Internship",
+    "summary": "At gFiber, we believe that great internet has the power to drive innovation, strengthen communities, enable the impossible, and do all the everyday things that make all of our world go round. And the job of creating better internet is never done - so we’re growing!",
+    "requirements": [
+      "Collaborating with various teams, you will drive effective solutions and provide critical insights to leadership on enhancing the customer…",
+      "You must possess the flexibility to work varied schedules, potentially including non-standard hours to effectively connect with customers…",
+      "Utilize insights gathered to develop data-backed recommendations for specific process improvements, agent training enhancements, knowledge…",
+      "At a minimum we'd like you to have: 3 years of experience in Internet Service Provider (ISP) operations.",
+      "Experience in contact center or customer service."
+    ],
+    "apply_url": "https://gfiber.com/careers/job/?gh_jid=6290532004",
+    "posted_at": "2026-12-11T19:27:27Z"
+  },
+  {
+    "id": "gh-neuralink-6348008003",
+    "title": "BCI Field Engineer",
+    "company": "Neuralink",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About Neuralink: We are creating devices that enable a bi-directional interface with the brain. These devices allow us to restore movement to the paralyzed, restore sight to the blind, and revolutionize how humans interact with their digital world.",
+    "requirements": [
+      "As the bridge between the users and other engineers, there are two general roles field engineers serve: Understand and communicate user…",
+      "behavioral, BCI performance, and electrophysiological data) Run non-human primate (NHP) BCI research sessions Required Qualifications…",
+      "Your actual base pay will be determined by your job-related skills, experience, and relevant education or training."
+    ],
+    "apply_url": "https://boards.greenhouse.io/neuralink/jobs/6348008003?gh_jid=6348008003",
+    "posted_at": "2026-12-11T19:26:44Z"
+  },
+  {
+    "id": "ashby-teza-technologies-a4a5bc0e-1ea5-403d-a1e0-ad4c7f553751",
+    "title": "Systematic Portfolio Manager, Energy",
+    "company": "Teza Technologies",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "We're looking for an experienced Portfolio Manager to build and scale systematic trading strategies across global energy markets. This role is ideal for someone who combines strong knowledge of energy markets with a quantitative mindset.",
+    "requirements": [
+      "This role is ideal for someone who combines strong knowledge of energy markets with a quantitative mindset.",
+      "Basic Requirements - Experience across multiple energy markets, including power, natural gas, crude oil, or refined products.",
+      "- Several years of experience managing or researching systematic energy or commodity strategies.",
+      "- Strong quantitative background with experience applying statistical or machine learning techniques to financial markets.",
+      "- Excellent Python programming skills and the ability to work with large datasets."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/teza-technologies/a4a5bc0e-1ea5-403d-a1e0-ad4c7f553751",
+    "posted_at": "2026-12-11T19:25:47Z"
+  },
+  {
+    "id": "gh-affinipay1-4735473006",
+    "title": "Account Executive",
+    "company": "8am",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "It's a new day with a new opportunity at 8am! Account Executive, SMB Team | Downtown Austin, TX (Hybrid) We’re hiring Account Executives to bring our product suite to small and mid-sized law firms.",
+    "requirements": [
+      "for 13 years in a row, and as a result, our teams continue to grow as well!",
+      "What You’ll Do Own the full sales cycle from outbound prospecting and product demos to deal negotiation and close, with support from…",
+      "The ability to act as a consultant and get prospects to think differently about their business Why 8am At 8am, our culture is shaped by the…"
+    ],
+    "apply_url": "https://www.8am.com/openings/?gh_jid=4735473006",
+    "posted_at": "2026-12-11T19:25:02Z"
+  },
+  {
+    "id": "lever-restaurant365-ccd8a4e9-2303-45d8-979f-018cc1c9b9b5",
+    "title": "FP&A Manager R&D",
+    "company": "Restaurant365",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Restaurant365 is transforming how restaurants run their businesses. Today, we help more than 50,000 restaurant locations manage their finances, operations, and people.",
+    "requirements": [
+      "A well-qualified candidate will have strong business partnering skills, comfort working with technical stakeholders, and an analytical…",
+      "As AI changes what's possible, we’re reimagining how restaurant back offices operate—automating routine work, helping teams make better…",
+      "AI is changing how we build products, solve problems, and deliver results for our customers."
+    ],
+    "apply_url": "https://jobs.lever.co/restaurant365/ccd8a4e9-2303-45d8-979f-018cc1c9b9b5",
+    "posted_at": "2026-12-11T19:15:04Z"
+  },
+  {
+    "id": "lever-restaurant365-dd7b6bda-1e4f-4214-a697-b18794cff267",
+    "title": "FP&A Manager GTM",
+    "company": "Restaurant365",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Restaurant365 is transforming how restaurants run their businesses. Today, we help more than 50,000 restaurant locations manage their finances, operations, and people.",
+    "requirements": [
+      "As AI changes what's possible, we're reimagining how restaurant back offices operate—automating routine work, helping teams make better…",
+      "We're transforming how we work, too.",
+      "AI is changing how we build products, solve problems, and deliver results for our customers."
+    ],
+    "apply_url": "https://jobs.lever.co/restaurant365/dd7b6bda-1e4f-4214-a697-b18794cff267",
+    "posted_at": "2026-12-11T19:12:55Z"
+  },
+  {
+    "id": "gh-affinipay1-4735653006",
+    "title": "Lead Analyst, Revenue Operations",
+    "company": "8am",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "It's a new day with a new opportunity at 8am! About the role: You'll be the analytical engine behind how 8am forecasts, plans, and measures its revenue.",
+    "requirements": [
+      "for 13 years in a row, and as a result, our teams continue to grow as well!",
+      "About you: 5+ years in revenue operations, sales or marketing analytics, business operations, or GTM analytics, ideally in a high-growth…",
+      "Experience working with data through BI tools (such as Tableau).",
+      "Hands-on experience with CRM data and reporting, Salesforce preferred, including lead, opportunity, account, and campaign data.",
+      "Demonstrated experience using AI tools and automation to improve analytics and reporting workflows."
+    ],
+    "apply_url": "https://www.8am.com/openings/?gh_jid=4735653006",
+    "posted_at": "2026-12-11T19:08:36Z"
+  },
+  {
+    "id": "gh-doordashusa-8464216",
+    "title": "Senior Manager, Account Management",
+    "company": "DoorDash USA",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About the Team The Account Management team drives growth, retention, and long-term success for DoorDash’s most strategic restaurant partners. We sit at the intersection of merchant experience, revenue growth, and operational excellence, partnering closely with Sales, Product, and Strategy.",
+    "requirements": [
+      "We sit at the intersection of merchant experience, revenue growth, and operational excellence, partnering closely with Sales, Product, and…",
+      "Given the regional scope and importance of proximity to our teams and partners in these areas, candidates must be comfortable with travel…",
+      "Candidates must be comfortable with travel and on-the-ground presence in region to effectively lead teams, manage escalations, and build…",
+      "We’re excited about you because… You have 8+ years of experience in account management, sales, consulting, or a related field, including 3+…",
+      "Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8464216",
+    "posted_at": "2026-12-11T19:06:21Z"
+  },
+  {
+    "id": "gh-vestwell-8211079003",
+    "title": "Associate, Investment Operations",
+    "company": "Vestwell",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Vestwell is a financial technology company powering the modern savings economy. Founded in 2016, the New York City-based fintech platform removes traditional barriers to saving, making it accessible, efficient, and approachable for everyone.",
+    "requirements": [
+      "The job requires keen attention to detail and ability to track multiple projects and communicate with 3rd parties across multiple platforms.",
+      "The job responsibilities will include but are not limited to: Partnering with our plan sales and implementations teams to vet and implement…",
+      "From there, the process varies by role but typically includes a skills or experience-based assessment, such as a coding interview…",
+      "Attention California residents: In the course of conducting our business and complying with federal, state, and local government…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8211079003",
+    "posted_at": "2026-12-11T19:03:38Z"
+  },
+  {
+    "id": "gh-doordashusa-8436893",
+    "title": "Live Operations Supervisor, DoorDash for Business",
+    "company": "DoorDash USA",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash for Business provides meal solutions to companies. Meal Manager is an automated meal program for offices.",
+    "requirements": [
+      "You have 5+ years of experience in operations, customer support, or a similar real-time, client-facing environment, ideally at a tech or…",
+      "You have 2+ years of experience managing a frontline team (10+ people) or team leads.",
+      "Nice to have Experience in food service, hospitality, catering, or delivery logistics.",
+      "Experience with B2B or enterprise customer-facing operations.",
+      "Experience with workforce management, including scheduling and forecasting."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8436893",
+    "posted_at": "2026-12-11T19:00:55Z"
+  },
+  {
+    "id": "gh-googlefiber-6284273004",
+    "title": "Incident Manager, Network Operations Center",
+    "company": "gFiber",
+    "city": "Austin, TX",
+    "job_type": "Internship",
+    "summary": "At gFiber, we believe that great internet has the power to drive innovation, strengthen communities, enable the impossible, and do all the everyday things that make all of our world go round. And the job of creating better internet is never done - so we’re growing!",
+    "requirements": [
+      "At a minimum we’d like you to have: Bachelor’s degree in Computer Science, Engineering, telecommunications, a related field, or equivalent…",
+      "1 year of experience in incident management (coordinating outage response, escalations, and stakeholder communications) in a network or…",
+      "Experience with network monitoring, ticketing systems, triaging escalation tools, and troubleshooting tools.",
+      "Ability to work non-standard working hours including nights, weekends, holidays, and differing work rotations/shifts.",
+      "It’s preferred if you have: Experience in incident management, including leading war room calls, driving communication with stakeholders…"
+    ],
+    "apply_url": "https://gfiber.com/careers/job/?gh_jid=6284273004",
+    "posted_at": "2026-12-11T18:54:24Z"
+  },
+  {
+    "id": "gh-thegialliancemanagementllccompany-5069450008",
+    "title": "Gastroenterology Advanced Physician, Austin, TX",
+    "company": "The Specialty Alliance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Discover the advantages of Advanced Independent Practice - Austin Gastroenterology (AG) - powered by GI Alliance. As a member of GI Alliance (GIA), Austin Gastroenterology (AG) is supported by the nation’s leading patient-focused, excellence-driven gastroenterology network that is physician-led.",
+    "requirements": [
+      "Practice Opportunities: Primarily Physician Owned and Operated - Private Practice Employed Position for the first 2 years, with Partnership…",
+      "Protected salary with bonus potential for the first 2 years 3rd year partnership track with ASC ownership buy in potential, additional…",
+      "This partnership empowers AG to deliver superior, individualized patient care by leveraging GI Alliance’s robust, world-class business and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/5069450008",
+    "posted_at": "2026-12-11T18:44:02Z"
+  },
+  {
+    "id": "gh-thegialliancemanagementllccompany-4747756008",
+    "title": "Gastroenterology Hospitalist Physician, Austin, TX",
+    "company": "The Specialty Alliance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Discover the advantages of Advanced Independent Practice - Austin Gastroenterology (AG)- powered by GI Alliance. As a member of GI Alliance (GIA), Austin Gastroenterology (AG) is supported by the nation’s leading patient-focused, excellence-driven gastroenterology network that is physician-led.",
+    "requirements": [
+      "Practice Opportunities: Primarily Physician Owned and Operated - Private Practice Employed Position for the first 2 years, with Partnership…",
+      "Protected salary with bonus potential for the first 2 years 3rd year partnership track with ASC ownership buy-in potential, additional…",
+      "This partnership empowers AG to deliver superior, individualized patient care by leveraging GI Alliance’s robust, world-class business and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/4747756008",
+    "posted_at": "2026-12-11T18:44:02Z"
+  },
+  {
+    "id": "gh-thegialliancemanagementllccompany-4988166008",
+    "title": "Urologic Surgeon Physician, Austin, TX",
+    "company": "The Specialty Alliance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Discover the advantages of Advanced Independent Practice - Urology Austin - powered by Urology Alliance. As a member of Urology Alliance (UA), Urology Austin is supported by the nation’s leading patient-focused, excellence-driven urology network that is physician-led.",
+    "requirements": [
+      "This partnership empowers Urology Austin to deliver superior, individualized patient care by leveraging The Specialty Alliance’s robust…",
+      "Practice Opportunities: Employed Position with Partnership Track Local Autonomy with National Resources Generous Financial Package…",
+      "Every decision we make is anchored in strengthening patient care."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/4988166008",
+    "posted_at": "2026-12-11T18:44:02Z"
+  },
+  {
+    "id": "gh-thegialliancemanagementllccompany-5326630008",
+    "title": "Urology APP (NP or PA), Austin, TX",
+    "company": "The Specialty Alliance",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Discover the advantages of Advanced Independent Practice - Urology Austin - powered by Urology Alliance. As a member of Urology Alliance (UA), Urology Austin is supported by the nation’s leading patient-focused, excellence-driven physician-led urology network.",
+    "requirements": [
+      "Job Description : Provide scheduled patient services under the direct supervision and responsibility of a physician in both a hospital &…",
+      "This partnership empowers Urology Austin to deliver superior, individualized patient care by leveraging Urology Alliance’s robust…",
+      "Every decision we make is anchored in strengthening patient care."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/5326630008",
+    "posted_at": "2026-12-11T18:44:02Z"
+  },
+  {
     "id": "ashby-paddle-7e0021cb-051f-4207-bb3c-2729bd1c2e34",
     "title": "Director of Self Serve",
     "company": "Paddle",
@@ -2096,937 +3057,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/4140679007",
     "posted_at": "2026-12-10T03:06:36Z"
-  },
-  {
-    "id": "gh-verkada-5226332007",
-    "title": "Enterprise Development Representative (December 2026 Grads)",
-    "company": "Verkada",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Enterprise Development Representative (December 2026 Grads) position at Verkada in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5226332007",
-    "posted_at": "2026-12-10T03:06:36Z"
-  },
-  {
-    "id": "gh-verkada-5271481007",
-    "title": "Enterprise Solutions Engineer, State",
-    "company": "Verkada",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Enterprise Solutions Engineer, State position at Verkada in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5271481007",
-    "posted_at": "2026-12-10T03:06:36Z"
-  },
-  {
-    "id": "gh-verkada-5315245007",
-    "title": "Regional Field Marketing Manager, Central",
-    "company": "Verkada",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Regional Field Marketing Manager, Central position at Verkada in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5315245007",
-    "posted_at": "2026-12-10T03:06:36Z"
-  },
-  {
-    "id": "gh-verkada-5226851007",
-    "title": "Regional Sales Manager, Mid-Market, Austin",
-    "company": "Verkada",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Regional Sales Manager, Mid-Market, Austin position at Verkada in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5226851007",
-    "posted_at": "2026-12-10T03:06:36Z"
-  },
-  {
-    "id": "gh-verkada-5082756007",
-    "title": "Senior Product Counsel",
-    "company": "Verkada",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Product Counsel position at Verkada in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5082756007",
-    "posted_at": "2026-12-10T03:06:36Z"
-  },
-  {
-    "id": "gh-verkada-5302824007",
-    "title": "Senior Recruiter - Marketing",
-    "company": "Verkada",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Recruiter - Marketing position at Verkada in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5302824007",
-    "posted_at": "2026-12-10T03:06:36Z"
-  },
-  {
-    "id": "ashby-base-power-2d187af3-8c98-453f-a97c-a5410c42fee2",
-    "title": "Sales Development Representative",
-    "company": "Base Power",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
-    "requirements": [
-      "- Reach prospects via outbound campaigns and demonstrate that you are proficient and creative in the communication technology space.",
-      "What You'll Bring - 0-2 years of experience in a high volume sales role.",
-      "- Excellent verbal and written communication skills.",
-      "- Proven ability to build rapport and establish trust quickly.",
-      "- Ability to manage a high volume of inbound leads efficiently."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/base-power/2d187af3-8c98-453f-a97c-a5410c42fee2",
-    "posted_at": "2026-12-10T02:42:43Z"
-  },
-  {
-    "id": "gh-digitalocean98-8470974",
-    "title": "Accounting Manager",
-    "company": "DigitalOcean",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Accounting Manager position at DigitalOcean in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8470974",
-    "posted_at": "2026-12-10T02:22:48Z"
-  },
-  {
-    "id": "gh-natera-6274494004",
-    "title": "Senior Technical Product Manager",
-    "company": "Natera",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Technical Product Manager position at Natera in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/natera/jobs/6274494004",
-    "posted_at": "2026-12-10T01:12:42Z"
-  },
-  {
-    "id": "gh-eositsolutions-8969910002",
-    "title": "Network Engineer Tier 2",
-    "company": "EOS",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Network Engineer Tier 2 position at EOS in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://eosits.com/company/careers/?gh_jid=8969910002",
-    "posted_at": "2026-12-10T00:57:13Z"
-  },
-  {
-    "id": "gh-xometry-5205716007",
-    "title": "Manufacturing Solutions Engineer, Aerospace & Defense",
-    "company": "Xometry",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers…",
-    "requirements": [
-      "This role supports Sales by providing perspective, feedback, and sharing knowledge learned from the front lines of the aerospace and…",
-      "How You'll Contribute: Customer Engagement and Sales: Partner with Account Executives to drive account growth and retention Discover…",
-      "Deep familiarity with the methods, materials, culture and products of organizations such as Lockheed Martin, Northrop Grumman, Blue Origin…",
-      "Composites, Plastics, Harnesses and Sheet Metal Fab are bonuses Familiarity with ISO9001, AS9100d, ITAR, NIST and other common and critical…",
-      "This must extend into remote/digital environments."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/xometry/jobs/5205716007",
-    "posted_at": "2026-12-10T00:16:57Z"
-  },
-  {
-    "id": "gh-spacex-8904060002",
-    "title": "Sr. Financial Analyst",
-    "company": "SpaceX",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Lead forecast of key performance indicators (KPIs), including spending and resource requirements for assigned business…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8904060002?gh_jid=8904060002",
-    "posted_at": "2026-12-09T23:51:03Z"
-  },
-  {
-    "id": "ashby-langchain-6cdbaec8-ddf1-4f05-84f5-5d5d32e8a7fe",
-    "title": "Regional Director, Enterprise Sales (South Central)",
-    "company": "Langchain",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT US At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible.",
-    "requirements": [
-      "Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at…",
-      "We've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia…",
-      "As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/langchain/6cdbaec8-ddf1-4f05-84f5-5d5d32e8a7fe",
-    "posted_at": "2026-12-09T23:38:39Z"
-  },
-  {
-    "id": "gh-tripactions-8471314",
-    "title": "Senior Deal Desk Analyst",
-    "company": "Navan",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "About the Role Navan is seeking a Sr. Analyst of Deal Strategy to collaborate closely with our sales team in driving deal negotiations.",
-    "requirements": [
-      "What You’ll Do: Develop in-depth knowledge of Navan licensing and pricing models to provide deal structuring and quoting support to our…",
-      "This role is responsible for managing contract negotiations, aligning customer needs with Navan's strategic priorities, and partnering with…",
-      "All final decisions are made by human recruiters and hiring managers."
-    ],
-    "apply_url": "https://navan.com/careers/openings?gh_jid=8471314",
-    "posted_at": "2026-12-09T23:32:22Z"
-  },
-  {
-    "id": "gh-hippo70-8974829002",
-    "title": "Senior Manager, Pricing Actuary",
-    "company": "Hippo Insurance",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Manager, Pricing Actuary position at Hippo Insurance in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8974829002?gh_jid=8974829002",
-    "posted_at": "2026-12-09T23:32:08Z"
-  },
-  {
-    "id": "ashby-fluidstack-6da5fc86-c891-46e4-86df-7e9b14e345b9",
-    "title": "Cx, QA, & Field Engineer, Fire Protection",
-    "company": "Fluidstack",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT FLUIDSTACK We exist to make humanity more free. For most of human history, you farmed or you starved.",
-    "requirements": [
-      "Own things end to end, take on scope without being asked, no permission required to operate outside your core role.",
-      "Technology gave people more time for the things they wanted to do, instead of things they had to do.",
-      "Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/fluidstack/6da5fc86-c891-46e4-86df-7e9b14e345b9",
-    "posted_at": "2026-12-09T23:17:55Z"
-  },
-  {
-    "id": "gh-apptronik-6266502004",
-    "title": "Manufacturing Test Engineer - Robotic Hands",
-    "company": "Apptronik",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
-    "requirements": [
-      "SKILLS AND REQUIREMENTS Hands-on experience designing, deploying, and maintaining automated test systems for a manufacturing or production…",
-      "Proficiency writing production-grade Python for test automation, data logging, analysis, and traceability.",
-      "Experience designing test fixtures and test methods, including pass/fail criteria, gauge repeatability and reproducibility (GR&R), and…",
-      "Experience with motor, actuator, or sensor testing and calibration, with enough electrical and firmware fluency to diagnose drive and…",
-      "Strong cross-disciplinary debugging ability across mechanical, electrical, and firmware domains, using data-driven root-cause analysis."
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6266502004?gh_jid=6266502004",
-    "posted_at": "2026-12-09T22:54:41Z"
-  },
-  {
-    "id": "gh-apptronik-5988698004",
-    "title": "Staff Test Engineer - Actuators",
-    "company": "Apptronik",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
-    "requirements": [
-      "SKILLS AND REQUIREMENTS Required Qualifications Direct hands-on experience testing and characterizing actuators, motors, or gearboxes —…",
-      "Experience with motor bringup and calibration workflows, with enough firmware and electrical fluency to diagnose calibration and drive…",
-      "Strong cross-disciplinary debugging ability across mechanical, electrical, and firmware domains.",
-      "Demonstrated experience designing test methods and procedures — including pass/fail criteria and handoff documentation — not just executing…",
-      "Ability to read and interpret electrical schematics, mechanical drawings, and motor datasheets."
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/5988698004?gh_jid=5988698004",
-    "posted_at": "2026-12-09T22:53:30Z"
-  },
-  {
-    "id": "gh-apptronik-5801942004",
-    "title": "Staff Wire Harness Engineer",
-    "company": "Apptronik",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
-    "requirements": [
-      "This role requires a rare blend of deep electrical knowledge , mechanical integration, and strategic leadership.",
-      "SKILLS AND REQUIREMENTS Subject Matter Expertise: Expert-level knowledge of High-Speed Data and High-Power distribution within a single…",
-      "E-CAD Mastery: Advanced proficiency in Zuken E3.series, Siemens Capital, or SolidWorks Electrical, including database management and…",
-      "Communication: Ability to distill complex technical trade-offs into actionable recommendations for executive leadership.",
-      "EDUCATION and/or EXPERIENCE Experience: Bachelor’s or Master’s degree in EE, ME, or Robotics with 8+ years of experience in complex…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/5801942004?gh_jid=5801942004",
-    "posted_at": "2026-12-09T22:50:28Z"
-  },
-  {
-    "id": "gh-apptronik-6266318004",
-    "title": "Senior Manager, Hardware Test",
-    "company": "Apptronik",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
-    "requirements": [
-      "SKILLS AND REQUIREMENTS 10+ years in hardware test, validation or reliability engineering, including 3+ years managing engineers, ideally…",
-      "Hands-on experience testing and characterizing electromechanical systems (actuators, motors, gearboxes, or robotic hands/grippers)…",
-      "Experience building or leading a reliability program, including life testing, failure analysis and failure-mode tracking.",
-      "Strong cross-disciplinary debugging ability across mechanical, electrical and firmware domains, with the judgment to run root-cause…",
-      "Experience planning test equipment, fixtures and lab capacity, including budgets and build vs buy decisions."
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6266318004?gh_jid=6266318004",
-    "posted_at": "2026-12-09T22:49:05Z"
-  },
-  {
-    "id": "gh-opensesame-8313424",
-    "title": "AI Product Builder Intern",
-    "company": "OpenSesame",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "About OpenSesame OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning pathways. We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced capabilities…",
-    "requirements": [
-      "About OpenSesame OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning…",
-      "We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced…",
-      "Apply now and bring your creativity, energy, and problem-solving skills to OpenSesame."
-    ],
-    "apply_url": "https://boards.greenhouse.io/opensesame/jobs/8313424?gh_jid=8313424",
-    "posted_at": "2026-12-09T22:47:46Z"
-  },
-  {
-    "id": "gh-asm-4893973101",
-    "title": "Senior Engineer, Field Process",
-    "company": "ASM",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Step into a career with ASM, where cutting edge technology meets collaborative culture. ​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-    "requirements": [
-      "​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-      "Document key learnings during NPI and ensure effective knowledge transfer to local service and manufacturing teams.",
-      "What we are looking for MS degree + 4 years of experience, OR PhD + 0 years of experience in materials science, chemical engineering, or…",
-      "Experience processing, developing, or characterizing thin films in thermal ALD, plasma ALD, plasma CVD, Epitaxy, or LPCVD reactors.",
-      "Strong troubleshooting and structured problem-analysis skills (KT, FMEA, Ishikawa, 7‑step, etc.)."
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=4893973101",
-    "posted_at": "2026-12-09T22:47:08Z"
-  },
-  {
-    "id": "gh-apptronik-6118867004",
-    "title": "Senior Electrical Engineer - Dexterity",
-    "company": "Apptronik",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
-    "requirements": [
-      "SKILLS AND REQUIREMENTS Experience with end effectors/end of arm tooling (EOAT), prosthetics, wearables, motor drives, firmware…",
-      "Experience with developing and maintaining CAD design rules.",
-      "Experience with product lifecycle management and PLM systems such as Arena and TeamCenter.",
-      "Proven experience designing, prototyping, and debugging PCB/PCBAs as well as interfacing with manufacturing groups during release/build.",
-      "Experience with electronics lab tools and simulation tools (ex: LTSpice, PSpice)."
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6118867004?gh_jid=6118867004",
-    "posted_at": "2026-12-09T22:42:19Z"
-  },
-  {
-    "id": "gh-apptronik-6254162004",
-    "title": "Senior Manager, Systems Test",
-    "company": "Apptronik",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life. Our flagship humanoid robot, Apollo, is built to collaborate thoughtfully with people, starting with critical industries such as manufacturing and logistics, with future…",
-    "requirements": [
-      "SKILLS AND REQUIREMENTS - Experience leading a test or QA team for complex electromechanical, robotic, or embedded systems, including…",
-      "- Hands-on experience designing and executing system-level tests, both manual and automated, on integrated hardware and software products.",
-      "- Experience building automated test infrastructure and fixtures, including robotic or electromechanical rigs, and proficiency in Python…",
-      "- Strong cross-disciplinary debugging ability across mechanical, electrical, firmware, and software, with the discipline to reproduce…",
-      "- Ability to read and interpret electrical schematics, mechanical drawings, and requirements specifications."
-    ],
-    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6254162004?gh_jid=6254162004",
-    "posted_at": "2026-12-09T22:41:44Z"
-  },
-  {
-    "id": "gh-ambiqmicroinc-4510496009",
-    "title": "Sr. Staff Project/Program Manager",
-    "company": "Ambiq Micro, Inc.",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Company Overview Ambiq is on a mission to enable intelligence everywhere — powering the AI edge revolution with the world's lowest-power semiconductor solutions. Built on our proprietary sub- and near-threshold technology, our chips deliver multi-fold improvements in energy efficiency without…",
-    "requirements": [
-      "Key Responsibilities Integrated planning and schedule control Build and maintain an integrated project schedule with milestones…",
-      "Qualifications BSEE or MSEE with 8–12 years of hands-on Technical Project or Program Mgmt experience in the semiconductor design space Deep…",
-      "Experience coordinating complex cross-functional schedules with technical dependencies, external deliverables, and firm milestones.",
-      "Ability to understand engineering handoffs and ask effective questions without taking ownership of technical decisions from engineering…",
-      "Strong planning, follow-up, written communication, and facilitation skills; able to make schedule and priority impacts clear to both…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4510496009",
-    "posted_at": "2026-12-09T22:39:58Z"
-  },
-  {
-    "id": "ashby-red-oak-691962e0-adcb-4d0d-a234-1db6ef82e7c6",
-    "title": "Senior Product Marketing Manager",
-    "company": "Red Oak",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "Red Oak · Austin, TX · Hybrid, minimum three days in the office · Reports to CMO · 10–20% travel SUMMARY As Red Oak’s product marketer, you’ll own how our products are positioned, launched and adopted. You’ll lead go-to-market for new capabilities end to end, partnering with Marketing, Product…",
-    "requirements": [
-      "ABOUT RED OAK Red Oak is the compliance connectivity platform for financial services.",
-      "The platform brings content, review, distribution, communications supervision, and archiving together in one system.",
-      "Asset managers, RIAs, and broker-dealers use Red Oak to create and approve marketing content, distribute it to more than 300 wealth…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/red-oak/691962e0-adcb-4d0d-a234-1db6ef82e7c6",
-    "posted_at": "2026-12-09T21:54:33Z"
-  },
-  {
-    "id": "gh-doordashusa-8384214",
-    "title": "Manager, Sales Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team Our sales and success teams are the heart and soul of DoorDash, helping us partner with top merchants (think restaurants, grocers, convenience stores, retailers) across the country to grow their revenue and help them operate even better. As DoorDash grows both in scale and scope of…",
-    "requirements": [
-      "As DoorDash grows both in scale and scope of offering, the strength of our sales engine and organizational structure must grow with it.",
-      "We’re excited about you because… You have 6+ years of experience in sales strategy and operations, revenue operations, consulting, business…",
-      "LLMs, AI-assisted coding and automation) and have used them to automate workflows, speed up analysis, or improve data quality, with the…",
-      "We expect this position to be filled by 01/13/27 Compensation The successful candidate’s starting pay will fall within the pay range listed…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384214",
-    "posted_at": "2026-12-09T21:52:32Z"
-  },
-  {
-    "id": "gh-orchard-8967857002",
-    "title": "Brokerage Growth Associate",
-    "company": "Orchard",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Orchard Orchard is radically simplifying the way people buy and sell their homes. For the average American, the home purchase and sale process takes months, creates anxiety, and is filled with uncertainty and hassle.",
-    "requirements": [
-      "Orchard has reimagined the end-to-end experience of buying and selling, from innovative home search tools to find the perfect home to the…",
-      "Orchard customers manage the entire experience through a personalized online dashboard, while also getting the support of best-in-class…",
-      "We'd Love to Hear From You if You Have: 2+ years of experience in inside sales, outbound prospecting, cold calling, recruiting or…",
-      "The ability to start conversations with people you don't know, build rapport quickly and generate interest over the phone.",
-      "The ability to stay consistent through rejection and the ups and downs of prospecting."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/8967857002",
-    "posted_at": "2026-12-09T21:51:35Z"
-  },
-  {
-    "id": "gh-gersonlehrmangroup-8195902003",
-    "title": "Associate, Business Development - Enterprise Technology",
-    "company": "GLG",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Associate, Business Development – Enterprise Technology San Francisco, Austin, or New York GLG is the world's insight network. We connect business leaders with experts who have the knowledge and experience they need to make better, faster decisions.",
-    "requirements": [
-      "We connect business leaders with experts who have the knowledge and experience they need to make better, faster decisions.",
-      "This is an opportunity for someone with BDR experience who is ready to hit the ground running, learn GLG's platform and the enterprise…",
-      "What You'll Do • Execute high-volume email and outbound outreach campaigns targeting enterprise technology prospects to generate qualified…",
-      "Logging everything, keep records clean, and understand why good data matters for the whole team • Experience using email sequencing tools…",
-      "No pre-determined limits on vacation time, plus 10 company holidays 401(k) and Roth 401(k) plans with an employer match (subject to annual…"
-    ],
-    "apply_url": "https://glginsights.com/careers/jobs/8195902003?gh_jid=8195902003",
-    "posted_at": "2026-12-09T21:51:27Z"
-  },
-  {
-    "id": "gh-gersonlehrmangroup-8042597003",
-    "title": "Enterprise Account Executive - Global Corporate",
-    "company": "GLG",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "The Enterprise Account Executive is a key client-facing role on GLG’s Corporate Sales team based in New York, San Francisco, or Austin that plays a vital part in GLG's relationships with Technology companies in the Americas. The Enterprise Account Executive engages and manages client relationships…",
-    "requirements": [
-      "Specific responsibilities include (but are not limited to): Directly engage and build relationships across all seniority levels within the…",
-      "No pre-determined limits on vacation time, plus 10 company holidays 401(k) and Roth 401(k) plans with an employer match (subject to annual…",
-      "Actual compensation is based on several factors that are unique to each candidate, including but not limited to skill set, depth of…",
-      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
-    ],
-    "apply_url": "https://glginsights.com/careers/jobs/8042597003?gh_jid=8042597003",
-    "posted_at": "2026-12-09T21:51:27Z"
-  },
-  {
-    "id": "gh-gersonlehrmangroup-7761122003",
-    "title": "Senior Account Manager - Global Corporate",
-    "company": "GLG",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "The Account Manager on the Tech team is a key client-facing role on GLG’s Corporate Sales team that plays a vital part in GLG's relationships with leading Enterprise Tech companies. This role will specifically contribute to the management of GLG’s largest Corporate client relationships with the…",
-    "requirements": [
-      "An ideal candidate will have the following: 5 years of work experience in an Account Management/Sales role in relevant industries Proven…",
-      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…",
-      "The Account Manager engages and manages client relationships, helping them fully realize the value of GLG’s platform."
-    ],
-    "apply_url": "https://glginsights.com/careers/jobs/7761122003?gh_jid=7761122003",
-    "posted_at": "2026-12-09T21:51:27Z"
-  },
-  {
-    "id": "gh-gersonlehrmangroup-7978289003",
-    "title": "Software Engineer",
-    "company": "GLG",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "GLG is the world’s leading B2B platform connecting professionals with expertise. We connect thousands of clients to the largest global network of subject-matter experts across every sector.",
-    "requirements": [
-      "We are looking for a passionate Full Stack Software Engineer with 2-3 years' experience to join our growing team and contribute to our…",
-      "An ideal candidate will have the following: · 2-3 years of experience as a Full Stack Software Engineer or in a similar role.",
-      "· Proficiency in JavaScript/TypeScript and experience with Node.js.",
-      "· Hands-on experience with React for front-end development.",
-      "· Experience using Claude, Copilot, Opencode and other AI Toolsets."
-    ],
-    "apply_url": "https://glginsights.com/careers/jobs/7978289003?gh_jid=7978289003",
-    "posted_at": "2026-12-09T21:51:27Z"
-  },
-  {
-    "id": "gh-gersonlehrmangroup-8042065003",
-    "title": "Associate, Service (Healthcare Degree) - February 2027 Start",
-    "company": "GLG",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Associate, Service (Healthcare Degree) - February 2027 Start position at GLG in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://glginsights.com/careers/jobs/8042065003?gh_jid=8042065003",
-    "posted_at": "2026-12-09T21:51:27Z"
-  },
-  {
-    "id": "gh-spacex-8946385002",
-    "title": "Support Agent, X Money",
-    "company": "SpaceX",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "You’ll tackle issues related to accounts, transactions, cards, payments, disputes, and app functionality, while identifying opportunities…",
-      "RESPONSIBILITIES: Serve as the first point of contact, embodying X Payments’s commitment to trust and excellence in every customer…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946385002?gh_jid=8946385002",
-    "posted_at": "2026-12-09T21:49:20Z"
-  },
-  {
-    "id": "gh-setpoint-4228547007",
-    "title": "Capital Solutions Manager",
-    "company": "Setpoint",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Behind many of life’s most important transactions like buying a house, applying for a mortgage, getting a small business loan, or refinancing a credit card, is a network of credit relationships. Setpoint provides critical infrastructure for relationships between the world’s largest banks, credit…",
-    "requirements": [
-      "An intuitive all-round athlete: You are comfortable converting complex ideas into solutions, and are excited about client experience…",
-      "You should have 1–2 years of relevant capital markets experience, ideally involving the generation or review of borrowing base certificates…",
-      "4–8 years overall of FP&A, asset-backed lending, or debt capital markets experience.",
-      "Ability to deal with ambiguity and meet deadlines in high-pressure situations.",
-      "Strong analytical and problem-solving skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/setpoint/jobs/4228547007",
-    "posted_at": "2026-12-09T21:45:08Z"
-  },
-  {
-    "id": "gh-braze-8470889",
-    "title": "Sales Operations Program Lead",
-    "company": "Braze",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
-    "requirements": [
-      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
-      "field friction), proactively surface risks, and drive alignment and formal sign-off across Sales leadership and technical owners Author…",
-      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…",
-      "Braze is also proudly certified as a Great Place to Work® in the U.S., the UK, Australia, and Singapore.",
-      "We're committed to offering all candidates a fair, accessible, and inclusive experience – regardless of age, color, disability, gender…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8470889",
-    "posted_at": "2026-12-09T21:40:15Z"
-  },
-  {
-    "id": "gh-olympusproperty-8227062003",
-    "title": "Lead Maintenance Technician - Central Austin, Texas",
-    "company": "Olympus Property",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "* National Apartment Association's Top Employer of 2023 - 2024 - 2025 * The Olympus Property Difference Compassion plays a part in everything we do, in every interaction, at every level. Kind acts for our residents.",
-    "requirements": [
-      "Your Purpose & General Responsibilities: Embody the Olympus Property Core Values: Customer Care Teamwork Trust Family Fun Managing the…",
-      "Over the years, Olympus has cultivated an employee culture that promotes collaboration where ideas are openly shared and employees are…",
-      "Initial pay range (based on location, experience, etc.): $32 - $33/per hour Eligible team members receive monthly and quarterly bonuses!"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/olympusproperty/jobs/8227062003",
-    "posted_at": "2026-12-09T21:21:07Z"
-  },
-  {
-    "id": "ashby-fluidstack-b7cff930-6593-4ada-bb7e-cb1d64512dba",
-    "title": "Microgrid Architect Lead, Power Generation",
-    "company": "Fluidstack",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT FLUIDSTACK We exist to make humanity more free. For most of human history, you farmed or you starved.",
-    "requirements": [
-      "Own things end to end, take on scope without being asked, no permission required to operate outside your core role.",
-      "- Get power online in months, not years.",
-      "Interconnection queues are measured in years and we do not have them."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/fluidstack/b7cff930-6593-4ada-bb7e-cb1d64512dba",
-    "posted_at": "2026-12-09T21:20:50Z"
-  },
-  {
-    "id": "gh-tripactions-8470636",
-    "title": "Revenue Operations Analyst",
-    "company": "Navan",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Role Navan is seeking a Revenue Operations Analyst to turn travel and expense data into business cases for prospects and customers. This role supports Sales, Account Management, and Business Partners globally and combines rigorous Excel analysis, AI tooling, and deck creation and…",
-    "requirements": [
-      "What We’re Looking For: Required: Extensive hands-on Excel use in prior roles, including advanced formulas, pivot tables, data…",
-      "Required: Ability to present findings and recommendations directly to prospects, explain the analysis clearly, and respond confidently to…",
-      "Required: Ability to create clear, customer- and executive-ready presentations in Google Slides and use data to tell a compelling story.",
-      "Preferred: Hands-on experience building, testing, and improving AI workflows, skills, or agents in prior roles using OpenAI or Anthropic…",
-      "Experience in revenue operations, business analytics, consulting, finance, economics, or a related field."
-    ],
-    "apply_url": "https://navan.com/careers/openings?gh_jid=8470636",
-    "posted_at": "2026-12-09T20:56:21Z"
-  },
-  {
-    "id": "gh-orchard-8979553002",
-    "title": "Brightwater Title - Escrow Officer w/ Book",
-    "company": "Orchard",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Brightwater Title Brightwater Title is a Texas title and escrow company built on a simple belief: every client deserves the same exceptional service, whatever the size of the deal. In Texas, escrow fees are within a few dollars of each other and the title premium is the same wherever you…",
-    "requirements": [
-      "Brightwater is led by title and escrow professionals with years of industry experience, and our escrow officers pair that experience with…",
-      "About the Role Brightwater Title is looking for a dynamic Escrow Officer who has a current book of business, to manage the closing process…",
-      "The ideal candidate is a seasoned real estate professional with expert knowledge of residential closings.",
-      "Compensation: $60K–$90K base | $108K–$138K OTE (base + commission) What You’ll Do Here: Grow your book by attending sales meetings and real…",
-      "Expected to bring in a minimum of 12 closings a month from their book of business Exceptional verbal and written customer service skills…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/8979553002",
-    "posted_at": "2026-12-09T20:44:34Z"
-  },
-  {
-    "id": "gh-vestwell-8203901003",
-    "title": "Senior Associate, Product Manager (RevTech)",
-    "company": "Vestwell",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Vestwell is a financial technology company powering the modern savings economy. Founded in 2016, the New York City-based fintech platform removes traditional barriers to saving, making it accessible, efficient, and approachable for everyone.",
-    "requirements": [
-      "We’re looking for someone who loves to solve problems and is looking to level-up their Product Management skills.",
-      "To accomplish this, the candidate must have a strong drive to execute and deliver and the ability to communicate with internal and external…",
-      "Day-to-Day You May Also Be Expected To: Help define the scope of projects using input from Product leaders, business stakeholders, subject…",
-      "Requirements The Necessities Professional experience as a business or data analyst or product manager Strong Salesforce platform fluency…",
-      "Strong ability to troubleshoot issues and identify root causes rather than treating symptom level issues."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8203901003",
-    "posted_at": "2026-12-09T20:34:50Z"
-  },
-  {
-    "id": "gh-takecommandhealth-5311952007",
-    "title": "Senior Product Manager II",
-    "company": "Take Command Health",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Take Command Take Command is a start-up on a mission to improve the healthcare system, starting with health insurance. Pragmatically speaking, we help employers reimburse employees for individual insurance instead of offering a traditional one-size-fits-all group plan.",
-    "requirements": [
-      "Let’s be honest—health insurance is usually a confusing, frustrating, and even emotional experience for people.",
-      "We want to fix that with a new model, great technology, and a superior user experience.",
-      "What We're Looking For 6+ years of product management experience, including leading complex, multi-team initiatives in an Agile environment…",
-      "actual impact Deep experience interviewing users and synthesizing qualitative and quantitative signals into actionable problem definitions…",
-      "401(k): 90-day eligibility for 4% match that vests over 4 years with a one year cliff!"
-    ],
-    "apply_url": "https://www.takecommandhealth.com/careers/apply?gh_jid=5311952007",
-    "posted_at": "2026-12-09T20:32:43Z"
-  },
-  {
-    "id": "gh-vestwell-8028005003",
-    "title": "Senior Associate, Relationship Management (Auto-IRA)",
-    "company": "Vestwell",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Vestwell is a financial technology company powering the modern savings economy. Founded in 2016, the New York City-based fintech platform removes traditional barriers to saving, making it accessible, efficient, and approachable for everyone.",
-    "requirements": [
-      "The ideal candidate will be someone who is client-focused, has great communication, organization and problem solving skills and a proven…",
-      "This role requires sound judgment, problem-solving skills, and the ability to manage escalated client issues while ensuring alignment with…",
-      "Requirements The Necessities: Team mentality and the ability to multitask while attending to a high volume of incoming inquiries 1-3 years…",
-      "Strong time management skills to ensure the timeliness of all proactive and reactive communications Strong commitment to superior customer…",
-      "From there, the process varies by role but typically includes a skills or experience-based assessment, such as a coding interview…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8028005003",
-    "posted_at": "2026-12-09T20:23:45Z"
-  },
-  {
-    "id": "gh-tactilemedical-4506645009",
-    "title": "Patient Education Consultant",
-    "company": "Tactile Medical",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "At Tactile Medical, we specialize in developing at-home therapy devices to treat lymphedema, chronic venous insufficiency and respiratory illnesses. The Patient Education Consultant is responsible for conducting demonstrations and trainings with current and potential Tactile Medical patients on our…",
-    "requirements": [
-      "Responsibilities Educate the patient and/or caregiver in all aspects of device use, including donning and doffing of garments, use of…",
-      "Below is the starting salary or hourly range for this position, although offers may differ based on the candidate's location, job-specific…",
-      "This position will build strong rapport with the patient through introduction to our product, discussion of financial options and closing…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4506645009",
-    "posted_at": "2026-12-09T20:22:56Z"
-  },
-  {
-    "id": "lever-goodleap-379ec284-9e5d-44e3-8de7-439f4ab0152a",
-    "title": "Senior Software Engineer, Documents",
-    "company": "Goodleap",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "About GoodLeap: GoodLeap is a technology company delivering best-in-class financing and software products for sustainable solutions, from solar panels and batteries to energy-efficient HVAC, heat pumps, roofing, windows, and more. Over 1.75 million homeowners have benefited from our simple, fast…",
-    "requirements": [
-      "This role demands exceptional attention to detail and the ability to analyze legal documents, business requirements, the lifecycle of a…",
-      "Thousands of professionals deploying home efficiency and solar solutions rely on GoodLeap’s proprietary, AI-powered applications and…",
-      "Our platform has led to more than $69 billion in financing for sustainable solutions since 2018."
-    ],
-    "apply_url": "https://jobs.lever.co/goodleap/379ec284-9e5d-44e3-8de7-439f4ab0152a",
-    "posted_at": "2026-12-09T20:00:44Z"
-  },
-  {
-    "id": "ashby-cognition-30a67c92-b908-4e07-b0aa-4b046d66113c",
-    "title": "Solutions Engineer Lead - US",
-    "company": "Cognition",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer.",
-    "requirements": [
-      "Our team is extremely talent-dense.",
-      "Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI…",
-      "Building Devin is just the first step—our hardest challenges still lie ahead."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/cognition/30a67c92-b908-4e07-b0aa-4b046d66113c",
-    "posted_at": "2026-12-09T19:49:33Z"
-  },
-  {
-    "id": "ashby-cognition-b4896944-4a0b-42d2-828f-8ac365745a8f",
-    "title": "Solutions Engineer",
-    "company": "Cognition",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer.",
-    "requirements": [
-      "IN THIS ROLE, YOU WILL - Win the technical decision on new business in the United States: discovery, demo, security and architecture…",
-      "Our team is extremely talent-dense.",
-      "Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/cognition/b4896944-4a0b-42d2-828f-8ac365745a8f",
-    "posted_at": "2026-12-09T19:49:07Z"
-  },
-  {
-    "id": "gh-spacex-8955968002",
-    "title": "Program Manager, Prohibited & Regulated Content",
-    "company": "SpaceX",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Drive priorities, measures, and system health for regulated and prohibited content, and continuously improve execution…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955968002?gh_jid=8955968002",
-    "posted_at": "2026-12-09T19:48:38Z"
-  },
-  {
-    "id": "gh-vestwell-8215501003",
-    "title": "Senior Solution Design Manager",
-    "company": "Vestwell",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Solution Design Manager position at Vestwell in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8215501003",
-    "posted_at": "2026-12-09T19:36:52Z"
-  },
-  {
-    "id": "gh-braze-8209238",
-    "title": "Lead Product Manager, Banners & Content Cards",
-    "company": "Braze",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
-    "requirements": [
-      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
-      "These are the channels that reach users inside the app experience rather than outside it.",
-      "They're persistent, native, and always available, with no opt-in required and no deliverability tax.",
-      "Shared editors, shared design patterns, shared APIs WHO YOU ARE 8+ years of Product Management experience, including owning a product line…",
-      "These are content creation products, so the quality of the authoring experience is the product Data-driven by instinct."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8209238",
-    "posted_at": "2026-12-09T19:31:33Z"
-  },
-  {
-    "id": "gh-kyocare-3388834",
-    "title": "Board Certified Behavior Analyst (BCBA)",
-    "company": "Kyo",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Kyo is a leading provider of Applied Behavior Analysis (ABA) therapy, dedicated to empowering children with autism and their families to achieve meaningful outcomes. Since 2005, we have partnered with thousands of families across 11 states, delivering effective, convenient, and child-centric ABA…",
-    "requirements": [
-      "Professional Development: Company-supported access to required CEUs through internal resources and ongoing training.",
-      "Clinical Autonomy: Flexibility within evidence-based practices, including the ability to select appropriate assessments and treatment…",
-      "JOB REQUIREMENTS: Education and Skills: Master’s degree in Psychology, Special Education, or a related field.",
-      "Active BCBA certification.",
-      "Availability: Ability to provide client support within our service hours of 8:00am–7:00pm, Monday–Friday, with schedules determined based…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/kyocare/jobs/3388834",
-    "posted_at": "2026-12-09T19:25:55Z"
-  },
-  {
-    "id": "gh-boxinc-8397844",
-    "title": "Mid-Market Account Executive",
-    "company": "Box",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Mid-Market Account Executive position at Box in Austin, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8397844",
-    "posted_at": "2026-12-09T19:18:46Z"
-  },
-  {
-    "id": "gh-communitymanager-5287629007",
-    "title": "Maintenance Supervisor",
-    "company": "Avanath",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Overview Avanath is proud to be named one of the top property management companies to provide affordable housing for the workforce. Cultivating the American Dream is the purpose that binds the Avanath team.",
-    "requirements": [
-      "Whether it is helping residents call one of our communities’ home, providing excellence in customer service, or championing our workforce…",
-      "The incumbent in this role must possess a high degree of professionalism and positive engagement for our residents and the workforce.",
-      "An Aptitude for Connecting - Must possess a strong sense for creating a sense of community, as well as the drive to go the extra mile to…",
-      "Qualifications At least 3 years of multifamily property maintenance experience.",
-      "One year of supervisory experience required."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/communitymanager/jobs/5287629007",
-    "posted_at": "2026-12-09T19:16:28Z"
-  },
-  {
-    "id": "gh-braze-8407570",
-    "title": "Senior Customer Success Manager, Enterprise",
-    "company": "Braze",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
-    "requirements": [
-      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
-      "You are an excellent communicator with exemplary written and verbal communication skills coupled with unparalleled follow-up skills.",
-      "You see opportunity and growth in learning more about what you do and how it impacts others You have a proven track record of successfully…",
-      "Your exact offer may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and…",
-      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8407570",
-    "posted_at": "2026-12-09T19:16:16Z"
-  },
-  {
-    "id": "lever-esper-2eb57068-0ce4-43a4-affa-5283f2612cde",
-    "title": "Implementation Account Manager",
-    "company": "Esper",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Esper Esper was founded in 2018 with a mission to empower dynamic and responsive policymaking in government. We align existing data, stakeholders, and public policy goals to streamline the policymaking process at all levels of government.",
-    "requirements": [
-      "We imagine a world where policymaking is driven by data and insights from all stakeholders, transforming traditional bureaucracy into a…",
-      "As a fast-growing GovTech company, Esper is at the intersection of two powerful forces: the modernization of government operations and the…",
-      "Our customer base is expanding rapidly, and we are building the team that will define how public policy is shaped for decades to come."
-    ],
-    "apply_url": "https://jobs.lever.co/esper/2eb57068-0ce4-43a4-affa-5283f2612cde",
-    "posted_at": "2026-12-09T19:08:32Z"
-  },
-  {
-    "id": "lever-esper-94279441-40c7-401f-8f20-a77f0f1ee497",
-    "title": "Staff Software Engineer",
-    "company": "Esper",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "Esper is looking for an experienced Staff Software Engineer to join our team and take technical ownership of significant areas of our platform. This is a senior individual contributor role without direct reports.",
-    "requirements": [
-      "What You’ll Do As a senior member of the engineering team, you'll make a direct impact through: Designing, building, and operating core…",
-      "Because Esper's customers include state, local, and federal government agencies, the reliability, security, and compliance posture of our…"
-    ],
-    "apply_url": "https://jobs.lever.co/esper/94279441-40c7-401f-8f20-a77f0f1ee497",
-    "posted_at": "2026-12-09T18:57:17Z"
-  },
-  {
-    "id": "gh-newrelic-5316503008",
-    "title": "Senior Technical Program Manager - Security & Identity",
-    "company": "New Relic",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "This role requires 8+ years of experience working on a software development team as a TPgM or engineering manager Bachelor’s degree in…",
-      "Can drive programs with a significant amount of ambiguity and facilitate definition and clarity Excellent written and verbal communication…",
-      "Pay within this range varies by work location and may also depend on job-related factors such as an applicant’s skills, qualifications, and…",
-      "Our hiring process In compliance with applicable law, all persons hired will be required to verify identity and eligibility to work and to…",
-      "Note: Our stewardship of the data of thousands of customers means that a criminal background check is required to join New Relic."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5316503008",
-    "posted_at": "2026-12-09T18:30:57Z"
-  },
-  {
-    "id": "gh-asm-4964392101",
-    "title": "Senior Field Service Engineers | Master the Challenge",
-    "company": "ASM",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Step into a career with ASM, where cutting edge technology meets collaborative culture. ​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-    "requirements": [
-      "​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-      "You've spent years developing your technical expertise, solving complex equipment challenges, and becoming someone others rely on when…",
-      "Now imagine putting that experience to work with some of the most advanced semiconductor technology in the world.",
-      "If you're ready for a new challenge and want to put your experience to work somewhere exciting, we'd love to hear from you.",
-      "Mentor and share technical knowledge with developing Field Service Engineers and Technicians."
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=4964392101",
-    "posted_at": "2026-12-09T18:27:50Z"
-  },
-  {
-    "id": "gh-fivetran-7503045003",
-    "title": "Strategic Account Manager (Austin)",
-    "company": "Fivetran",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-    "requirements": [
-      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-      "This is a full-time position, and candidates must be located in Austin and able to work in the office two days a week (Tuesday and…",
-      "Work cross-functionally with Customer Success Managers, Sales Engineers, Marketing, Product and other teams to drive a positive customer…",
-      "Experience presenting to customers onsite and developing relationships in person Tools you'll use: Salesforce, Catalyst, Slack, Looker…",
-      "Experience managing a book of business in the range of 30 accounts Experience managing higher revenue customer accounts as well as high…"
-    ],
-    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7503045003",
-    "posted_at": "2026-12-09T18:26:40Z"
-  },
-  {
-    "id": "gh-asm-4964390101",
-    "title": "Field Service Technicians | Get Hands-On with the Future of Technology",
-    "company": "ASM",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Step into a career with ASM, where cutting edge technology meets collaborative culture. ​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-    "requirements": [
-      "​ For over 55 years ASM has been ahead of what’s next, at the forefront of innovation and what’s technologically possible.",
-      "Are you looking for an opportunity to turn your technical skills into a rewarding, long-term career?",
-      "Whether your experience comes from industrial maintenance, electronics, automotive technology, aviation, military service, manufacturing…",
-      "You'll have the opportunity to work directly with advanced semiconductor manufacturing equipment, develop specialized technical skills, and…",
-      "Develop hands-on expertise with advanced semiconductor technology through technical training and real-world experience."
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=4964390101",
-    "posted_at": "2026-12-09T18:25:27Z"
   }
 ]

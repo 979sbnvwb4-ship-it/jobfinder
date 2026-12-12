@@ -1,5 +1,341 @@
 [
   {
+    "id": "gh-asteralabs-4762908005",
+    "title": "Tech Lead, Product Engineering",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "The ideal candidate possesses breadth of industry experience in high-speed product development in the field of product and/or test…",
+      "Basic qualifications: Minimum of 5 years of experience in the field of post silicon product development dealing with high-speed XCVR…",
+      "Excellent team player with great communication skills Professional attitude with the ability to prioritize a dynamic list of multiple tasks…",
+      "Hands on experience in product/package qualification Detailed mindset monitoring device ATE test yields, ATE test time, device quality and…",
+      "Firmware development in C/C++, scripting in Python, or other equivalent programming experience Salary range is $160,000 to $200,000…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4762908005",
+    "posted_at": "2026-12-12T01:04:19Z"
+  },
+  {
+    "id": "gh-muonspace-5150891007",
+    "title": "Senior Flight Dynamics Software Engineer, Mission Planning Platform",
+    "company": "Muon Space",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About the role Muon seeks a Senior Flight Dynamics Software Engineer to join our Mission Planning Platform team and help lead the buildout of our flight dynamics capability. Partnering with our flight dynamics lead, you will own major workstreams end-to-end — from architecture through production…",
+    "requirements": [
+      "Citizenship required B.S.",
+      "5+ years of experience in flight dynamics software development and operations.",
+      "Direct, hands-on experience planning, executing, and reconstructing propulsive maneuvers for operational LEO spacecraft.",
+      "Strong proficiency in C++ and Python, with a track record of production-level contributions in both.",
+      "Demonstrated ability to lead technical work across functional boundaries and communicate clearly with non-FD stakeholders (GNC, Systems…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/muonspace/jobs/5150891007",
+    "posted_at": "2026-12-11T23:53:40Z"
+  },
+  {
+    "id": "gh-muonspace-5224201007",
+    "title": "Director, Manufacturing Architecture",
+    "company": "Muon Space",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About the role Muon seeks a highly experienced Director of Manufacturing Architecture to own and evolve the systems, tools, and processes that our entire spacecraft production engine runs on - PLM, MES, scheduling, and the connective tissue between them. As we scale, we're investing in a…",
+    "requirements": [
+      "Citizenship required B.S.",
+      "preferred), or equivalent technical experience - a genuine technical background is required.",
+      "8+ years of relevant experience in manufacturing/production, production engineering, and/or technical program management, with significant…",
+      "Deep, hands-on experience across multiple production modes - high-rate/serial production, NPI, and prototype/development builds - and an…",
+      "Proven ability to design systems and processes that are simple, intuitive, and easy for teams to learn and trust."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/muonspace/jobs/5224201007",
+    "posted_at": "2026-12-11T23:52:25Z"
+  },
+  {
+    "id": "gh-muonspace-5132032007",
+    "title": "Staff Software Engineer, Information Systems",
+    "company": "Muon Space",
+    "city": "San Jose, CA",
+    "job_type": "Internship",
+    "summary": "About the role Muon seeks a Staff Software Engineer to join our Information Systems team. The ideal candidate is a self-motivated and versatile software engineer with a strong desire to develop mission-critical internal software and platforms with the primary goal to reduce manual and repetitive…",
+    "requirements": [
+      "Citizenship required B.S., M.S., or Ph.D.",
+      "in computer science or related field, or equivalent experience.",
+      "10+ years full-stack (frontend and backend) software engineering experience.",
+      "Deep experience selecting and deploying database technology based on specific performance and feature needs (SQL/NoSQL, PostgreSQL…",
+      "Excellent communication and presentation skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/muonspace/jobs/5132032007",
+    "posted_at": "2026-12-11T23:51:59Z"
+  },
+  {
+    "id": "gh-muonspace-5266258007",
+    "title": "Software Engineering Manager, Information Systems",
+    "company": "Muon Space",
+    "city": "San Jose, CA",
+    "job_type": "Internship",
+    "summary": "About the role Muon seeks a Software Engineering Manager to join our Information Systems team and lead its software engineering group. The ideal candidate is a hands-on people leader who has built and run a high-performing full-stack team that delivers mission-critical internal software and…",
+    "requirements": [
+      "Citizenship required B.S., M.S., or Ph.D.",
+      "in computer science or related field, or equivalent experience 8+ years experience on high-performing software teams, including significant…",
+      "Final compensation will be determined based on skills, qualifications, experience, and geographic location as assessed during the interview…",
+      "Government export regulations applicable to that information, applicant must either be (A) a U.S.",
+      "§ 1158, (B) eligible to access the export controlled information without a required export authorization, or (C) eligible and reasonably…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/muonspace/jobs/5266258007",
+    "posted_at": "2026-12-11T23:50:41Z"
+  },
+  {
+    "id": "gh-muonspace-5293973007",
+    "title": "Software Engineering Intern-Information Systems (Summer 2027)",
+    "company": "Muon Space",
+    "city": "San Jose, CA",
+    "job_type": "Internship",
+    "summary": "About the role Muon is seeking a Software Engineering Intern to join our Information Systems team and help build the internal software that keeps a fast-growing space company running. Information Systems builds and operates the tools that planning, hiring, finance, and engineering teams rely on…",
+    "requirements": [
+      "Citizenship required Currently pursuing a Bachelor's or Master's degree in computer science, software engineering, information systems, or…",
+      "Government export regulations applicable to that information, applicant must either be (A) a U.S.",
+      "§ 1158, (B) eligible to access the export controlled information without a required export authorization, or (C) eligible and reasonably…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
+    "posted_at": "2026-12-11T23:50:15Z"
+  },
+  {
+    "id": "gh-asteralabs-4762903005",
+    "title": "Tech Lead, ATE Test Engineer",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
+    "requirements": [
+      "We are looking for Tech Lead, ATE Test Engineers with proven experience in developing and supporting complex mixed-signal silicon SoC…",
+      "The candidate should have working knowledge of communication/interface protocols such as PCI-Express (Gen-4/5/6), Ethernet, Infiniband…",
+      "At minimum, a Bachelor’s in EE is required, and a Master’s is preferred.",
+      "≥5-year experience releasing complex SoC/silicon products to high volume manufacturing.",
+      "Working knowledge of high-speed protocols like PCIe, Ethernet, Infiniband, DDR, NVMe, USB, etc."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4762903005",
+    "posted_at": "2026-12-11T22:24:53Z"
+  },
+  {
+    "id": "lever-circadiahealth-1594176e-3f9d-4ad2-844d-076198d9d303",
+    "title": "Nurse Practitioner",
+    "company": "Circadiahealth",
+    "city": "San Jose, CA",
+    "job_type": "Full-time",
+    "summary": "About Circadia Health Circadia Health is a growth-stage healthcare AI company on a mission to prevent avoidable hospitalizations and transform senior-care operations. Our Circadia Intelligence Platform combines: Contactless sensing that monitors respiration and motion with medical-grade accuracy…",
+    "requirements": [
+      "We are backed by leading healthcare and AI investors and headquartered in El Segundo, CA."
+    ],
+    "apply_url": "https://jobs.lever.co/circadiahealth/1594176e-3f9d-4ad2-844d-076198d9d303",
+    "posted_at": "2026-12-11T22:20:02Z"
+  },
+  {
+    "id": "lever-bpmcpa-36c847d2-fd65-48d3-9e8b-17a251b617a9",
+    "title": "Tax Intern (Winter 2027) - Full Time",
+    "company": "Bpmcpa",
+    "city": "San Jose, CA",
+    "job_type": "Internship",
+    "summary": "BPM – where caring and community is in our company DNA; we are always striving to be our best selves; and we’re compelled to ask the questions that lead to innovation. At BPM, we empower individuals to grow, excel, and make a positive impact in work, life, and communities.",
+    "requirements": [
+      "Follow your interests, lean into your strengths, ask questions, and grow your knowledge of Tax, all with the unwavering support of a…",
+      "Our entrepreneurial spirit fuels innovation, while our inclusive culture fosters belonging and value for all.",
+      "As a Tax Intern, you will play a vital role as a valued member of a team of dedicated Tax experts."
+    ],
+    "apply_url": "https://jobs.lever.co/bpmcpa/36c847d2-fd65-48d3-9e8b-17a251b617a9",
+    "posted_at": "2026-12-11T21:45:55Z"
+  },
+  {
+    "id": "ashby-lambda-d4080733-ec89-4059-9f9f-9855dcd4d0cc",
+    "title": "Director, Customer Marketing",
+    "company": "Lambda",
+    "city": "San Jose, CA",
+    "job_type": "Full-time",
+    "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers.",
+    "requirements": [
+      "Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence.",
+      "If you'd like to build the world's best AI cloud, join us.",
+      "*Note: This position requires presence in our San Francisco, San Jose, or Bellevue office location 3-4 days per week; Lambda’s designated…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Lambda/d4080733-ec89-4059-9f9f-9855dcd4d0cc",
+    "posted_at": "2026-12-11T21:26:06Z"
+  },
+  {
+    "id": "lever-bpmcpa-3dbc6eca-234c-44c6-8dfb-6930e35869b8",
+    "title": "Tax Intern (Winter 2027)- Part Time",
+    "company": "Bpmcpa",
+    "city": "San Jose, CA",
+    "job_type": "Internship",
+    "summary": "BPM – where caring and community is in our company DNA; we are always striving to be our best selves; and we’re compelled to ask the questions that lead to innovation. At BPM, we empower individuals to grow, excel, and make a positive impact in work, life, and communities.",
+    "requirements": [
+      "Follow your interests, lean into your strengths, ask questions, and grow your knowledge of Tax, all with the unwavering support of a…",
+      "Our entrepreneurial spirit fuels innovation, while our inclusive culture fosters belonging and value for all.",
+      "As a Tax Intern, you will play a vital role as a valued member of a team of dedicated Tax experts."
+    ],
+    "apply_url": "https://jobs.lever.co/bpmcpa/3dbc6eca-234c-44c6-8dfb-6930e35869b8",
+    "posted_at": "2026-12-11T21:17:31Z"
+  },
+  {
+    "id": "gh-samsungsemiconductor-8229040003",
+    "title": "Product Marketing Analyst",
+    "company": "Samsung Semiconductor",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications across all open jobs within a 6-month period. Advancing the World’s Technology Together Our technology solutions power the tools you use every day--including…",
+    "requirements": [
+      "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications…",
+      "Location: Daily onsite presence at our San Jose, CA in alignment with our Flexible Work policy Reports to: Senior Professional, Product…",
+      "Strong verbal and written communication skills are must, including excellent presentation and public speaking capability Strong analytical…",
+      "Pay within this range varies by work location and may also depend on job-related knowledge, skills, and experience.",
+      "However, to ensure a fair and authentic assessment, we ask that candidates rely on their own knowledge and skills throughout the process."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8229040003",
+    "posted_at": "2026-12-11T21:17:16Z"
+  },
+  {
+    "id": "gh-archer56-8214216003",
+    "title": "Staff Electrical Engineer, MCU & Sensors",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "What You Need Electrical Engineering Degree or equivalent experience.",
+      "5+ years of relevant electrical system and circuit board design experience.",
+      "Experience designing controllers and sensors for power converters or inverters with EMC considerations Strong ability to work cross…",
+      "Experience designing PCBAs to avoid electromagnetic interference, minimizing stray inductance and capacitance, separating power/signal…",
+      "Experience designing PCBAs for high-speed communications Experience with component selection, including simulation, tolerance, variance…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8214216003",
+    "posted_at": "2026-12-11T20:33:40Z"
+  },
+  {
+    "id": "gh-hippo70-8382050002",
+    "title": "Program Business Director",
+    "company": "Hippo Insurance",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Title : Program Business Director Location : Morristown, NJ / Dallas, TX / Austin, TX / San Jose, CA Reports To : Chief Program & Underwriting Officer, Spinnaker About Hippo: Hippo was built on a promise: make homeownership effortless. Nearly a decade later, that mission still drives us.",
+    "requirements": [
+      "underwriting guidelines, forms development, claims operations) Key Program Audit responsibilities include: Conduct underwriting audits and…",
+      "Exact compensation may vary based on several job-related factors that are unique to each candidate, including but not limited to: skill…",
+      "We use technology and data to help our customers stay ahead of problems and protect what matters most."
+    ],
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8382050002?gh_jid=8382050002",
+    "posted_at": "2026-12-11T20:02:26Z"
+  },
+  {
+    "id": "gh-figureai-4735863006",
+    "title": "Commercial Deployment Associate",
+    "company": "Figure",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Figure is an AI robotics company developing autonomous general-purpose humanoid robots. The goal of the company is to ship humanoid robots with human level intelligence.",
+    "requirements": [
+      "This role requires excellent leadership, problem solving and communication skills in addition to being adaptable and flexible.",
+      "Responsibilities: Support the deployment of humanoid robots at customer sites, from site readiness through daily operations Run and monitor…",
+      "Internships, co-ops, and military experience count Excellent written and verbal communication skills Highly organized and detail-oriented…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4735863006",
+    "posted_at": "2026-12-11T19:52:51Z"
+  },
+  {
+    "id": "gh-samsungsemiconductor-8232904003",
+    "title": "Staff Engineer, ASIC Design Verification",
+    "company": "Samsung Semiconductor",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications across all open jobs within a 6-month period. Advancing the World’s Technology Together Our technology solutions power the tools you use every day--including…",
+    "requirements": [
+      "Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications…",
+      "Provide support in post silicon bring up and debug What You Bring BE (MS preferred) in Computer/Electrical Engineering or Computer Science…",
+      "Experience in UVM Strong language skills including C++, SystemVerilog Experience in logic and SoC verification from planning to closure…",
+      "PREFERRED SKILLS Experience in DDR and Custom HBM and related IP level and/or SOC level verification Experience and/or knowledge of the…",
+      "Pay within this range varies by work location and may also depend on job-related knowledge, skills, and experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8232904003",
+    "posted_at": "2026-12-11T19:47:07Z"
+  },
+  {
+    "id": "gh-welbehealth-8983675002",
+    "title": "Participant Experience Liaison",
+    "company": "WelbeHealth",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "At WelbeHealth, we serve our communities’ most vulnerable seniors through shared intention, pioneering spirit, and the courage to love. These core values and our participant-focus lead the way no matter what.",
+    "requirements": [
+      "The Participant Experience Liaison is accountable for driving excellent participant experience by connecting our participants to the PACE…",
+      "This role is different because the Participant Experience Liaison at WelbeHealth: Acts as an advocate for all potential participants…",
+      "On the day-to-day, you will: Act as a liaison between and maintain open communication with interdisciplinary team (IDT) members, other care…",
+      "Actual compensation will be determined based on experience and relevant qualifications.",
+      "In this spirit, please note that we have a vaccination policy for all our employees and proof of vaccination, or a vaccine declination form…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/welbehealth/jobs/8983675002",
+    "posted_at": "2026-12-11T18:52:15Z"
+  },
+  {
+    "id": "gh-veeamsoftware-5007259101",
+    "title": "Staff Engineer, Graph & Graph APIs",
+    "company": "Veeam Software",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for…",
+    "requirements": [
+      "What You’ll Bring Experience in software engineering, data engineering, or systems architecture, including 2+ years in a senior or…",
+      "When determining compensation, Veeam takes into consideration factors such as experience, education, skills, and geographic zone.",
+      "By submitting your application, you confirm that the information provided, including any supporting documents, is complete and accurate to…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5007259101",
+    "posted_at": "2026-12-11T17:59:41Z"
+  },
+  {
+    "id": "gh-muonspace-5152220007",
+    "title": "GNC Engineer",
+    "company": "Muon Space",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "About the Role Muon seeks a talented Spacecraft Attitude Control System (ACS) AKA Guidance, Navigation, and Control (GNC) engineer specializing in attitude control design to join our team. The ideal candidate can go both deep and broad across the control system analysis and design process.",
+    "requirements": [
+      "Responsibilities Design and implement attitude control architectures and algorithms in an embedded C++ environment Define requirements for…",
+      "Final compensation will be based on skills, qualifications, experience, and geographic location as assessed during the interview process.",
+      "Government export regulations applicable to that information, applicant must either be (A) a U.S.",
+      "§ 1158, (B) eligible to access the export controlled information without a required export authorization, or (C) eligible and reasonably…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/muonspace/jobs/5152220007",
+    "posted_at": "2026-12-11T17:44:07Z"
+  },
+  {
+    "id": "gh-try-picnic-7757670002",
+    "title": "Delivery Driver",
+    "company": "Picnic Delivery",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Join Picnic as a Delivery Driver! At Picnic, we’re reinventing the way employees experience lunch at work.",
+    "requirements": [
+      "At Picnic, we’re reinventing the way employees experience lunch at work.",
+      "Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.",
+      "Qualifications: Ability to lift up to 30 pounds and navigate stairs.",
+      "Have a reliable source of transportation iPhone or Android Smartphone License & Insurance: Valid driver’s license, clean driving record…",
+      "Proficiency in English needed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/7757670002",
+    "posted_at": "2026-12-11T17:04:00Z"
+  },
+  {
+    "id": "gh-veeamsoftware-4888358101",
+    "title": "Senior Software Engineer, Performance Engineering",
+    "company": "Veeam Software",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for…",
+    "requirements": [
+      "What You’ll Do Design and run performance and scalability tests for connectors and ingestion pipelines (throughput, latency, concurrency…",
+      "When determining compensation, Veeam takes into consideration factors such as experience, education, skills, and geographic zone.",
+      "By submitting your application, you confirm that the information provided, including any supporting documents, is complete and accurate to…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4888358101",
+    "posted_at": "2026-12-11T15:52:38Z"
+  },
+  {
     "id": "gh-doordashusa-8475888",
     "title": "Strategic Account Development Executive, SMB Ads Sales",
     "company": "DoorDash USA",
@@ -2676,279 +3012,6 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759280005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4679751005",
-    "title": "Principal Physical Design Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Physical Design Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4679751005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4691422005",
-    "title": "Principal Physical Design Engineer, STA",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Physical Design Engineer, STA position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4691422005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4736479005",
-    "title": "Principal Post-Silicon Validation Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Post-Silicon Validation Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4736479005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4697866005",
-    "title": "Principal Product Application Engineer - PCIe",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Product Application Engineer - PCIe position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4697866005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4740715005",
-    "title": "Principal Product Applications Engineer – Scorpio",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Product Applications Engineer – Scorpio position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4740715005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4680695005",
-    "title": "Principal Product Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Product Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4680695005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4728996005",
-    "title": "Principal Product Manager, Fiber Connectivity",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Product Manager, Fiber Connectivity position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4728996005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4717583005",
-    "title": "Principal Product Technical Leader — AEC/SCM",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Product Technical Leader — AEC/SCM position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4717583005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4756277005",
-    "title": "Principal Program Manager, Information Systems",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Program Manager, Information Systems position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4756277005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4744569005",
-    "title": "Principal / Senior Principal Electrical Design Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal / Senior Principal Electrical Design Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4744569005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4733814005",
-    "title": "Principal SerDes Bring-up Validation Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal SerDes Bring-up Validation Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4733814005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4738838005",
-    "title": "Principal Verification Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Verification Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4738838005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4739285005",
-    "title": "Principal Verification Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Verification Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4739285005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4597484005",
-    "title": "Product Applications Engineer (NCG 2026)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Product Applications Engineer (NCG 2026) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4597484005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4759188005",
-    "title": "Product Management and Product Marketing, AVP (Associate Vice President)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Product Management and Product Marketing, AVP (Associate Vice President) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759188005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4677688005",
-    "title": "Product Technical Chip Lead, Senior Director",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Product Technical Chip Lead, Senior Director position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4677688005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4758350005",
-    "title": "Senior Business Systems Analyst, Supply Chain",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Business Systems Analyst, Supply Chain position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4758350005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4738469005",
-    "title": "Senior Design Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Design Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4738469005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4737858005",
-    "title": "Senior Design Verification Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Design Verification Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4737858005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4738049005",
-    "title": "Senior Design Verification Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Design Verification Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4738049005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4754841005",
-    "title": "Senior Design Verification Engineer (AI Fabric)",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Senior Design Verification Engineer (AI Fabric) position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4754841005",
     "posted_at": "2026-12-08T03:08:50Z"
   }
 ]
