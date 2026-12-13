@@ -1,5 +1,37 @@
 [
   {
+    "id": "lever-lucasmuseum-cfc3da06-5a2d-466b-b2c8-df6edabfefa4",
+    "title": "Recruiter",
+    "company": "Lucasmuseum",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE LUCAS MUSEUM OF NARRATIVE ART The Lucas Museum of Narrative Art is dedicated to illustrated storytelling. Founded by George Lucas and Mellody Hobson, the museum’s collection features works by artists including Norman Rockwell, Kadir Nelson, Jessie Willcox Smith, N.",
+    "requirements": [
+      "Wyeth, Beatrix Potter, Judith F.",
+      "Baca, Frida Kahlo, and Maxfield Parrish; as well as comic art legends such as Winsor McCay, Jack Kirby, Frank Frazetta, Alison Bechdel…",
+      "Crumb; and photographers Gordon Parks, Henri Cartier-Bresson, and Dorothea Lange."
+    ],
+    "apply_url": "https://jobs.lever.co/lucasmuseum/cfc3da06-5a2d-466b-b2c8-df6edabfefa4",
+    "posted_at": "2026-12-12T23:05:08Z"
+  },
+  {
+    "id": "gh-jennikayne-6291007004",
+    "title": "Amazon Manager",
+    "company": "Jenni Kayne",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Oak Essentials was founded by tastemaker Jenni Kayne, renowned for her namesake lifestyle brand. After years of perfecting her own routine, Jenni set out to rethink how we care for skin as it changes, treating aging as something to support rather than a problem to solve.",
+    "requirements": [
+      "After years of perfecting her own routine, Jenni set out to rethink how we care for skin as it changes, treating aging as something to…",
+      "Each formula pairs visible results with a sensorial, spa-inspired experience, turning daily routines into moments of self-care.",
+      "Amazon is one of our fastest-growing channels and this role will be central to scaling it profitably over the next several years.",
+      "Role and Responsibilities: As the Amazon Manager, your primary responsibilities include the following: Amazon Channel Ownership Own the…",
+      "The base salary is determined by experience, education, skills, and location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/jennikayne/jobs/6291007004",
+    "posted_at": "2026-12-12T21:49:34Z"
+  },
+  {
     "id": "gh-2k-8225694003",
     "title": "Senior Technical Designer",
     "company": "2K",
@@ -502,6 +534,56 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/silvus/jobs/5429328008",
     "posted_at": "2026-12-11T23:08:27Z"
+  },
+  {
+    "id": "gh-heygen-5255664007",
+    "title": "Applied AI Engineer, Video Agent",
+    "company": "HeyGen",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About HeyGen At HeyGen, our mission is to make visual storytelling accessible to all. Over the last decade, visual content has become the preferred method of information creation, consumption, and retention.",
+    "requirements": [
+      "But the ability to create such content, in particular videos, continues to be costly and challenging to scale.",
+      "You will work directly with those models and with the researchers who build them, which is an experience few applied AI roles offer.",
+      "Other weeks it means building an eval, running an A/B test, or shipping a new editing experience in React.",
+      "You have 2 or more years of professional experience.",
+      "A degree in computer science or a related field is welcome but not required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/heygen/jobs/5255664007",
+    "posted_at": "2026-12-11T22:59:23Z"
+  },
+  {
+    "id": "gh-heygen-4172075007",
+    "title": "Fullstack Software Engineer",
+    "company": "HeyGen",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About HeyGen At HeyGen, our mission is to make visual storytelling accessible to all. Over the last decade, visual content has become the preferred method of information creation, consumption, and retention.",
+    "requirements": [
+      "But the ability to create such content, in particular videos, continues to be costly and challenging to scale.",
+      "Collaboration: Work closely with UX/UI designers, product managers, and other engineering teams to deliver a holistic product experience to…",
+      "Qualifications Bachelor's degree in Computer Science, Engineering, or a related field.",
+      "3+ years of experience in Full Stack Software Development."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/heygen/jobs/4172075007",
+    "posted_at": "2026-12-11T22:58:38Z"
+  },
+  {
+    "id": "gh-heygen-4352234007",
+    "title": "Backend Engineer - Infrastructure",
+    "company": "HeyGen",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About HeyGen At HeyGen, our mission is to make visual storytelling accessible to all. Over the last decade, visual content has become the preferred method of information creation, consumption, and retention.",
+    "requirements": [
+      "But the ability to create such content, in particular videos, continues to be costly and challenging to scale.",
+      "Qualifications Bachelor's degree in Computer Science, Engineering, or a related field.",
+      "2+ years of experience working on scalable and performant systems.",
+      "Proficiency in python or c++.",
+      "Experience with relational and NoSQL databases, such as PostgreSQL, MySQL, MongoDB."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/heygen/jobs/4352234007",
+    "posted_at": "2026-12-11T22:57:54Z"
   },
   {
     "id": "gh-newrelic-5499399008",
@@ -1393,6 +1475,22 @@
     ],
     "apply_url": "https://www.taboola.com/careers/job/8418087?gh_jid=8418087",
     "posted_at": "2026-12-11T17:30:05Z"
+  },
+  {
+    "id": "gh-coreweave-4688540006",
+    "title": "Account Executive - Greenfield",
+    "company": "CoreWeave",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Own all net-new logo acquisition in a defined Enterprise territory Sell the full CoreWeave platform as a unified solution: GPU cloud…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4688540006&board=coreweave&gh_jid=4688540006",
+    "posted_at": "2026-12-11T17:26:47Z"
   },
   {
     "id": "gh-reformation-8476411",
@@ -2839,100 +2937,5 @@
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946421002?gh_jid=8946421002",
     "posted_at": "2026-12-10T19:50:37Z"
-  },
-  {
-    "id": "gh-spacex-8966440002",
-    "title": "Commercial Counsel, Enterprise",
-    "company": "SpaceX",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Draft, review and negotiate enterprise customer agreements, order forms, data processing agreements, NDAs and vendor…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966440002?gh_jid=8966440002",
-    "posted_at": "2026-12-10T19:50:37Z"
-  },
-  {
-    "id": "gh-spacex-8957253002",
-    "title": "Sr. Commercial Counsel, Enterprise",
-    "company": "SpaceX",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Expertly draft, review, and negotiate complex technology agreements Collaborate closely with technical, product, sales…",
-      "and license to practice law in California or New York, or eligible to register as in-house counsel PREFERRED SKILLS AND EXPERIENCE…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957253002?gh_jid=8957253002",
-    "posted_at": "2026-12-10T19:50:37Z"
-  },
-  {
-    "id": "gh-block-5293278008",
-    "title": "Enterprise Account Executive, Remote US",
-    "company": "Block",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Since we opened our doors in 2009, the world of commerce has evolved immensely, and so has Square. After enabling anyone to take payments and never miss a sale, we saw sellers stymied by disparate, outmoded products and tools that wouldn’t work together.",
-    "requirements": [
-      "Translate deeply technical concepts into language that resonates with executive decision-makers and know when to bring in the right expert…",
-      "The successful candidate's starting pay will be determined based on job-related skills, experience, qualifications, work location, and…",
-      "We believe in being fair, and are committed to an inclusive interview experience, including providing reasonable accommodations to disabled…"
-    ],
-    "apply_url": "http://block.xyz/careers/jobs/5293278008?gh_jid=5293278008",
-    "posted_at": "2026-12-10T19:48:04Z"
-  },
-  {
-    "id": "ashby-graymatter-robotics-3a6a2fed-b942-489e-b3da-c3b7be102565",
-    "title": "Robotics Solutions Engineer",
-    "company": "Graymatter Robotics",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "Summary GrayMatter Robotics is a well-capitalized Physical AI company headquartered in Los Angeles, building Factory SuperIntelligence (FSI) through systems that learn, adapt, and develop genuine process intelligence across every part they touch. Our robots take on the tedious, hazardous, and…",
-    "requirements": [
-      "Robotics has a demo problem.",
-      "Our systems are in active production today, adapting autonomously to real geometries, real materials, and real process variation without…",
-      "We deliver our system through a Robots-as-a-Service (RaaS) model that converts capital expenditure into an operating subscription, making…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/graymatter-robotics/3a6a2fed-b942-489e-b3da-c3b7be102565",
-    "posted_at": "2026-12-10T19:34:26Z"
-  },
-  {
-    "id": "gh-la28careers-7749165003",
-    "title": "Senior Manager, Venue Security",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance. LA28 is the independent, non-profit, privately funded organizing committee for the Los Angeles 2028 Olympic and Paralympic Games.",
-    "requirements": [
-      "We are on a singular mission to create an Olympic and Paralympic Games that celebrate all that this city and country have to offer…",
-      "for the first time in 32 years and Los Angeles’ third time hosting an Olympic Games and first time welcoming the Paralympic Games.",
-      "This role requires a strategic thinker with strong leadership skills who can work collaboratively with multiple functional areas…",
-      "The ideal candidate is a proactive, organized, and detail-oriented individual with strong communication skills.",
-      "Serve as the main point of contact/liaison for the Safety & Security Department with key functional areas, Venue contacts…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/7749165003",
-    "posted_at": "2026-12-10T19:32:59Z"
-  },
-  {
-    "id": "gh-tsg-4453722009",
-    "title": "Business Development Manager",
-    "company": "Titan Security Group",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Titan Security is built on serving our clients and building careers – just like yours. We are trusted by some of the most well-known companies and properties in the country while remaining dedicated to building personalized security solutions that solve the needs of every customer we support.",
-    "requirements": [
-      "If you are looking for a meaningful career, a culture of excellence, and the ability to make a difference, we want to talk to you!",
-      "Key Responsibilities New Business Development (Hunter Focus) Prospect, qualify, and close net-new business for integrated security…",
-      "Named as a nationally recognized Top Workplace in 2024 and 2025 by USA Today, Titan's customized approach to security services will provide…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tsg/jobs/4453722009",
-    "posted_at": "2026-12-10T19:27:39Z"
   }
 ]

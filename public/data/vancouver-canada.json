@@ -161,6 +161,72 @@
     "posted_at": "2026-12-11T18:49:05Z"
   },
   {
+    "id": "gh-later-8751067002",
+    "title": "Senior Identity Engineer",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "What you'll be doing: Strategy Assess and continuously improve Later’s security posture across applications, infrastructure, and…",
+      "We deeply understand our business: If we don’t have the knowledge, we figure it out.",
+      "Skills, experience and other factors help determine the final salary we offer which may vary from the original range posted."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8751067002",
+    "posted_at": "2026-12-11T18:49:05Z"
+  },
+  {
+    "id": "gh-later-8552308002",
+    "title": "Senior MLOps Engineer",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "This is a strong fit for a senior engineer with a solid DevOps and cloud foundation and real experience putting ML systems into production…",
+      "What you bring 7+ years of DevOps, cloud, or software engineering experience in production environments, including technical leadership…",
+      "People management is not required.",
+      "Hands-on AWS experience and a track record of using Terraform for scalable, auditable infrastructure as code.",
+      "Experience deploying, serving, and scaling ML models in production, including CI/CD for ML."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8552308002",
+    "posted_at": "2026-12-11T18:49:05Z"
+  },
+  {
+    "id": "gh-later-8940295002",
+    "title": "Senior Product Analyst",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "As we invest in a unified data foundation and instrument more of the customer and creator experience, this role makes sure product and…",
+      "Measurement coming from Product & Technology is widely understood and read with a high degree of confidence.",
+      "What You Bring 6+ years of experience in product analytics or a closely related analytical role, with scope that extends beyond a single…",
+      "Advanced SQL skillset and familiarity with Python/R for analysis, and hands-on experience implementing and administering a product…",
+      "Experience specifying event instrumentation and data models with Engineering and Data teams, and working with cloud data warehouse and ETL…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8940295002",
+    "posted_at": "2026-12-11T18:49:05Z"
+  },
+  {
+    "id": "gh-later-8912014002",
+    "title": "Senior Software Engineer (Security Team)",
+    "company": "Later",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
+    "requirements": [
+      "5-7+ years of professional software engineering experience, with a strong security focus.",
+      "Proven ability to build and operate production-quality software, automation, and internal tooling, in any modern language.",
+      "TypeScript or C# experience is a plus, but we care more about strong engineering fundamentals than a specific stack.",
+      "Hands-on experience finding and fixing vulnerabilities in real codebases, including secure software development, threat modeling, and…",
+      "Strong understanding of application security, API security, and cloud and infrastructure security, with experience building secure CI/CD…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8912014002",
+    "posted_at": "2026-12-11T18:49:05Z"
+  },
+  {
     "id": "gh-brex-8983403002",
     "title": "Commissions Analyst",
     "company": "Brex",
@@ -2972,74 +3038,6 @@
       "Skills, experience and other factors help determine the final salary we offer which may vary from the original range posted."
     ],
     "apply_url": "https://job-boards.greenhouse.io/later/jobs/8917544002",
-    "posted_at": "2026-12-02T14:39:49Z"
-  },
-  {
-    "id": "gh-later-8861465002",
-    "title": "Senior Coordinator, Talent Partnerships",
-    "company": "Later",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "What you bring: 2-3 years of experience in influencer marketing, creator partnerships, or talent management, with a proven track record of…",
-      "Experience casting talent for brands that sit highly regulated industries.",
-      "Strong strategic and analytical skills with experience managing scalable systems that improve efficiency and outcomes.",
-      "Experience implementing AI and workflow to increase operational efficiencies.",
-      "Exceptional negotiation and relationship management skills, with the ability to cultivate trust and secure competitive agreements."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8861465002",
-    "posted_at": "2026-12-02T14:39:49Z"
-  },
-  {
-    "id": "gh-later-8863354002",
-    "title": "Senior Data Platform Engineer",
-    "company": "Later",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "What you'll bring Experience 6+ years in data engineering, backend engineering, or platform engineering, with a track record of owning…",
-      "Strong backend programming skills (Python or similar), solid SQL, and experience with dbt or a similar transformation framework.",
-      "Hands-on cloud experience, ideally GCP and BigQuery, and comfort working across more than one cloud.",
-      "Experience with infrastructure as code, CI/CD, and workflow orchestration.",
-      "Experience with batch and streaming architectures, and a working understanding of security, access control, and data governance."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8863354002",
-    "posted_at": "2026-12-02T14:39:49Z"
-  },
-  {
-    "id": "gh-later-8954058002",
-    "title": "Senior Director, Media Measurement & Effectiveness",
-    "company": "Later",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "If your experience aligns with this opportunity, we encourage you to apply.",
-      "Progressive experience leading media effectiveness, advertising research, or marketing science programs, with ownership of strategy, study…",
-      "Direct experience with retail sales measurement, sales lift, and incrementality testing, including selecting appropriate test and control…",
-      "Experience with visitation studies and creative effectiveness research is also valuable.",
-      "Experience evaluating and managing third-party measurement providers, including methodology assessment, commercial negotiations, and study…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8954058002",
-    "posted_at": "2026-12-02T14:39:49Z"
-  },
-  {
-    "id": "gh-later-8811513002",
-    "title": "Senior Engineer (Platform)",
-    "company": "Later",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "Team / Collaboration Grow as a technical mentor to multiply team impact by elevating skills and practices of peers and junior engineers.",
-      "7–10 years of progressive software engineering experience (leadership required) In-depth knowledge of modern software development practices…",
-      "Proficiency or ability to ramp up quickly with typed, functional programming in C# or TypeScript.",
-      "Experience with SQL and NoSQL databases, with PostgreSQL expertise preferred.",
-      "Experience in system architecture, designing secure, scalable, and maintainable platforms."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8811513002",
     "posted_at": "2026-12-02T14:39:49Z"
   }
 ]

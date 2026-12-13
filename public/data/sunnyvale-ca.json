@@ -1320,6 +1320,23 @@
     "posted_at": "2026-12-11T22:10:53Z"
   },
   {
+    "id": "gh-coreweave-4712580006",
+    "title": "Sr Technical Due Diligence Design Engineer",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "This position demands strong engineering judgment, the ability to interpret information across multiple disciplines, and the confidence to…",
+      "Frequent travel to prospective data center locations is required.",
+      "Support site evaluation and feasibility efforts by identifying technical risks, constraints, opportunities, and required upgrades.",
+      "Collaborate with internal SMEs and the broader design team as required—resolving early-stage questions independently where possible and…",
+      "Review site infrastructure capabilities, including power availability, redundancy options, upstream utility constraints, delivery…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4712580006&board=coreweave&gh_jid=4712580006",
+    "posted_at": "2026-12-11T20:54:53Z"
+  },
+  {
     "id": "gh-coreweave-4735688006",
     "title": "Technical Project Manager, Machine Infra",
     "company": "CoreWeave",
@@ -3299,23 +3316,6 @@
       "Build pipeline services, test experience platforms, progressive rollout systems, artifact registries, ephemeral development environments…"
     ],
     "apply_url": "https://coreweave.com/careers/job?4678602006&board=coreweave&gh_jid=4678602006",
-    "posted_at": "2026-12-10T06:54:51Z"
-  },
-  {
-    "id": "gh-coreweave-4697100006",
-    "title": "Senior Software Engineer - GPU Kernel Authoring & Optimization",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are: 5+ years of experience building high-performance computing, GPU/accelerator software, or performance-critical systems.",
-      "Hands-on CUDA experience is required—you have written and optimized custom kernels and are fluent with the CUDA programming and memory…",
-      "HIP / ROCm and AMD GPU experience.",
-      "Experience with alternative accelerators such as Google TPUs and Meta's MTIA.",
-      "Experience with Kubernetes at production scale."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4697100006&board=coreweave&gh_jid=4697100006",
     "posted_at": "2026-12-10T06:54:51Z"
   }
 ]

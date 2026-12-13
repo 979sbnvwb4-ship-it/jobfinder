@@ -1,5 +1,56 @@
 [
   {
+    "id": "gh-archer56-8233614003",
+    "title": "Staff Manufacturing Engineer - Electric Motor",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "What You Need: Education & Experience: B.S.",
+      "in Mechanical, Electrical, Mechatronics, or Robotics Engineering (or equivalent) with 8+ years of engineering experience, including 5+…",
+      "Equipment & Automation Mastery: Hands-on experience specifying and integrating PLCs, 6-axis robotics (Fanuc, KUKA, ABB), machine vision…",
+      "Digital Thread Competency: Proficiency with 3D CAD (Siemens NX preferred), PLM (Teamcenter), MES, and ERP systems to manage factory designs…",
+      "Leadership & Ownership: High technical credibility with the ability to influence through data and engineering rigor."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8233614003",
+    "posted_at": "2026-12-12T23:58:30Z"
+  },
+  {
+    "id": "gh-archer56-7832149003",
+    "title": "Manager, Manufacturing Design Engineering - Electric Motor",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "What You Need: Education & Experience: B.S.",
+      "in Mechanical, Electrical, Mechatronics, or Robotics Engineering (or equivalent) with 2+ years of technical management and 5+ years in…",
+      "Technical Domain Expertise: Deep core expertise in at least one key drive unit subsystem—Stator, Rotor, Inverter, Gearbox, or…",
+      "Equipment & Automation Mastery: Hands-on experience developing specifications for PLCs, industrial robotics (Fanuc, Kuka, ABB), vision…",
+      "Financial & Project Acumen: Proven experience in capex budgeting, vendor RFQ management, line balancing, layout design (AutoCAD/NX), and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/7832149003",
+    "posted_at": "2026-12-12T23:58:06Z"
+  },
+  {
+    "id": "gh-archer56-7666316003",
+    "title": "Sr Staff Site Reliability Engineer",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Headquartered in Silicon Valley, California, Archer is a leader in the next-gen aerospace sector building an end-to-end advanced air mobility platform that delivers air taxis, unmanned aircraft systems (“UAS”), aviation-related physical artificial intelligence (“AI”) solutions, and other…",
+    "requirements": [
+      "What You Need: Scope & Tenure: 10+ years of hands-on experience in SRE, Production Engineering, or high-scale DevOps environments operating…",
+      "CI/CD & Stateful Data Pipelines: Strong command of modern CI/CD platforms (GitHub Actions, GitLab CI) and proven experience scaling…",
+      "Documentation & Executive Communication: Ability to distill complex system health data into clear, actionable reports for business…",
+      "Bonus Qualifications: AI & High-Performance Compute (HPC) Infrastructure: Experience building or scaling GPU clusters, distributed…",
+      "Multi-Cloud & Kubernetes Versatility: Experience across additional Kubernetes distributions (such as GKE, AKS, or bare-metal clusters) or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/7666316003",
+    "posted_at": "2026-12-12T20:13:23Z"
+  },
+  {
     "id": "gh-archer56-8216757003",
     "title": "Staff Electrical Modeling & Integration Engineer",
     "company": "Archer",
@@ -2989,45 +3040,6 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4731026005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4727465005",
-    "title": "Principal Electrical Engineer – Smart Cable Modules",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Electrical Engineer – Smart Cable Modules position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4727465005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4730620005",
-    "title": "Principal Emulation Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Emulation Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4730620005",
-    "posted_at": "2026-12-08T03:08:50Z"
-  },
-  {
-    "id": "gh-asteralabs-4736478005",
-    "title": "Principal Engineer - Validation Engineering",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Principal Engineer - Validation Engineering position at Astera Labs in San Jose, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4736478005",
     "posted_at": "2026-12-08T03:08:50Z"
   }
 ]
