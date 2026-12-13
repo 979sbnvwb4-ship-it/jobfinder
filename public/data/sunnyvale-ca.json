@@ -1533,6 +1533,23 @@
     "posted_at": "2026-12-11T15:41:47Z"
   },
   {
+    "id": "gh-doordashusa-8433209",
+    "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
+    "company": "DoorDash USA",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "About the Team DoorDash’s mission is to grow and empower local economies. By building intelligent, last-mile delivery technology for local cities, DoorDash connects people with the local businesses they care about — helping grow businesses and the communities that support those businesses.",
+    "requirements": [
+      "They have experience building consensus with large cross-functional teams, mentoring others, and tracking and communicating campaign…",
+      "We’re excited about you because you have… Bachelor’s degree or higher; MBA a plus [7]+ years as a Marketer spanning integrated marketing or…",
+      "Excellent verbal / written communication and presentation skills and are able to organize critical info both to senior leaders, external…",
+      "A love for collaborating and working on a team with extensive cross-functional experience partnering with groups across (both internal and…",
+      "Must be competent in interacting with AI tools (e.g., Claude, ChatGPT, etc.) and the ability to learn new tools quickly."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8433209",
+    "posted_at": "2026-12-11T14:16:53Z"
+  },
+  {
     "id": "gh-doordashusa-8312492",
     "title": "Engineering Manager, Discovery Intelligence",
     "company": "DoorDash USA",
@@ -3299,23 +3316,6 @@
       "You have experience with designing and operating these systems at scale."
     ],
     "apply_url": "https://coreweave.com/careers/job?4671479006&board=coreweave&gh_jid=4671479006",
-    "posted_at": "2026-12-10T06:54:51Z"
-  },
-  {
-    "id": "gh-coreweave-4678602006",
-    "title": "Senior Software Engineer, Developer Experience",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "The Developer Experience (DevEx) team owns the platform, services, and systems that enable every engineer at CoreWeave to build and ship…",
-      "Our scope spans the full developer lifecycle: onboarding, developer environments, CLIs, SDKs, CI (continuous integration) and build…",
-      "The work you do will directly shape developer velocity, system reliability, and the agentic developer experience across a rapidly scaling…",
-      "Drive architectural decisions across SDKs, CLIs, inner development loop, CI pipeline infrastructure, test experience, artifact management…",
-      "Build pipeline services, test experience platforms, progressive rollout systems, artifact registries, ephemeral development environments…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4678602006&board=coreweave&gh_jid=4678602006",
     "posted_at": "2026-12-10T06:54:51Z"
   }
 ]
