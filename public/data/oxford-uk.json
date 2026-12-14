@@ -98,6 +98,23 @@
     "posted_at": "2026-12-07T09:31:18Z"
   },
   {
+    "id": "gh-helsing-4923775101",
+    "title": "Prototyping Engineer",
+    "company": "Helsing",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Who we are Helsing is a defence AI company. Our mission is to protect our democracies.",
+    "requirements": [
+      "We are looking for mission-driven people to join our European teams – and apply their skills to solve the most complex and impactful…",
+      "Are proficient in 3D CAD (SolidWorks/PDM or Siemens NX/Teamcenter) and have applied structural validation techniques, including FEA, to…",
+      "Are skilled in workshop fabrication, with hands-on experience working with composites, metals, 3D printers, precision hand tools, and…",
+      "Have practical experience integrating and troubleshooting flight control platforms, payload electronics, and power distribution systems on…",
+      "We encourage you to apply even if you don't meet all the listed qualifications; ability and impact cannot be summarised in a few bullet…"
+    ],
+    "apply_url": "https://helsing.ai/jobs/4923775101?gh_jid=4923775101",
+    "posted_at": "2026-12-07T09:30:39Z"
+  },
+  {
     "id": "gh-ionq-6253307004",
     "title": "Senior Quantum Field Engineer",
     "company": "IonQ",
@@ -562,22 +579,5 @@
     ],
     "apply_url": "https://ionq.com/job?gh_jid=6186363004",
     "posted_at": "2026-11-30T14:00:45Z"
-  },
-  {
-    "id": "gh-helsing-4923775101",
-    "title": "Prototyping Engineer",
-    "company": "Helsing",
-    "city": "Oxford, UK",
-    "job_type": "Other",
-    "summary": "Who we are Helsing is a defence AI company. Our mission is to protect our democracies.",
-    "requirements": [
-      "We are looking for mission-driven people to join our European teams – and apply their skills to solve the most complex and impactful…",
-      "Are proficient in 3D CAD (SolidWorks/PDM or Siemens NX/Teamcenter) and have applied structural validation techniques, including FEA, to…",
-      "Are skilled in workshop fabrication, with hands-on experience working with composites, metals, 3D printers, precision hand tools, and…",
-      "Have practical experience integrating and troubleshooting flight control platforms, payload electronics, and power distribution systems on…",
-      "We encourage you to apply even if you don't meet all the listed qualifications; ability and impact cannot be summarised in a few bullet…"
-    ],
-    "apply_url": "https://helsing.ai/jobs/4923775101?gh_jid=4923775101",
-    "posted_at": "2026-11-30T09:14:59Z"
   }
 ]
