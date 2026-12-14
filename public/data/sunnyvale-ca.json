@@ -1,5 +1,22 @@
 [
   {
+    "id": "gh-delartech-4707983005",
+    "title": "Technical Program Manager - SIPI",
+    "company": "Delart",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "About the job Delart is home to a team of world-class engineers and project leaders dedicated to developing the next generation of advanced networking technologies, consumer devices, and innovative technology solutions. Trusted by some of the world’s leading technology companies, we deliver highly…",
+    "requirements": [
+      "Minimum Qualifications Bachelor’s degree in electrical engineering, physics, or related technical field.",
+      "5+ years of technical program management experience within consumer electronics or related high-volume hardware industries.",
+      "Prior experience leading complex cross-functional programs or projects through early design and into mass production.",
+      "Demonstrated ability to develop project schedules, manage competing priorities, and communicate clearly with technical and non-technical…",
+      "Experience managing external labs and third-party certification processes for market approval."
+    ],
+    "apply_url": "https://boards.greenhouse.io/delartech/jobs/4707983005?gh_jid=4707983005",
+    "posted_at": "2026-12-13T20:34:21Z"
+  },
+  {
     "id": "lever-grailbio-771a985e-7ec1-4bec-9e0c-a4ced3b15f5b",
     "title": "Senior Executive Assistant to CFO and CLO #5057",
     "company": "Grailbio",
@@ -3299,23 +3316,6 @@
       "Nice to have Experience with time-series databases, LSM-based storage engines, or custom telemetry pipelines."
     ],
     "apply_url": "https://coreweave.com/careers/job?4702966006&board=coreweave&gh_jid=4702966006",
-    "posted_at": "2026-12-10T06:54:51Z"
-  },
-  {
-    "id": "gh-coreweave-4671479006",
-    "title": "Senior Software Engineer - Data Infrastructure Services",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "This individual will work with a team of mixed skill engineers and have the opportunity to work on the full gamut of rewarding challenges…",
-      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
-      "You have 5+ years of experience in a software or infrastructure engineering industry.",
-      "You have experience operating services in production and at scale and are versed in reliability engineering concepts such as the different…",
-      "You have experience with designing and operating these systems at scale."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4671479006&board=coreweave&gh_jid=4671479006",
     "posted_at": "2026-12-10T06:54:51Z"
   }
 ]

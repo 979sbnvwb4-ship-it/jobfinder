@@ -1,5 +1,52 @@
 [
   {
+    "id": "gh-digitalocean98-8083896",
+    "title": "VP, Product Marketing",
+    "company": "DigitalOcean",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
+    "requirements": [
+      "What You'll Add to DigitalOcean: 12+ years in product marketing, much of it at developer-platform, cloud-infrastructure or…",
+      "Experience as a peer to product and engineering leaders.",
+      "Experience equipping sales teams to win large, technical deals.",
+      "Experience leading a product marketing team and hiring strong people into it.",
+      "Strongly preferred: experience with product-led, self-serve growth, where most customers sign up and buy without talking to sales."
+    ],
+    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8083896",
+    "posted_at": "2026-12-14T01:16:12Z"
+  },
+  {
+    "id": "gh-coupang-8364554",
+    "title": "Director, Back-end Engineering",
+    "company": "Coupang",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle.",
+    "requirements": [
+      "Manage a team size of 10-15 Basic Qualifications 15+ years’ experience in data warehouse engineering and business intelligence 5+ years…",
+      "Excellent communication skills, and the ability to work effectively with others Excellent people skills to partner with various key…",
+      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
+    ],
+    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8364554",
+    "posted_at": "2026-12-13T18:38:55Z"
+  },
+  {
+    "id": "gh-coupanginternal-8364555",
+    "title": "Director, Back-end Engineering",
+    "company": "Coupang Internal",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "Please complete the attached Internal Transfer Request Form and submit. Please make sure to apply with your Coupang e-mail address",
+    "requirements": [
+      "Basic Qualifications 15+ years’ experience in data warehouse engineering and business intelligence 5+ years leading, managing and hiring a…",
+      "Excellent communication skills, and the ability to work effectively with others Excellent people skills to partner with various key…",
+      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
+    ],
+    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8364555?gh_jid=8364555",
+    "posted_at": "2026-12-13T18:38:39Z"
+  },
+  {
     "id": "gh-brex-8984569002",
     "title": "Head of Small Business & Startup Sales",
     "company": "Brex",
@@ -3080,52 +3127,5 @@
     ],
     "apply_url": "https://www.carvana.com/careers/apply?gh_jid=8403569",
     "posted_at": "2026-12-11T21:29:33Z"
-  },
-  {
-    "id": "gh-digitalocean98-8351049",
-    "title": "Associate Cloud Support Engineer",
-    "company": "DigitalOcean",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
-    "requirements": [
-      "What You’ll Add to DigitalOcean 0–2 years of experience in technical support, DevOps, systems administration, cloud engineering, or a…",
-      "Working knowledge of Kubernetes fundamentals (pods, deployments, services, kubectl).",
-      "Clear written and verbal communication, with the ability to explain technical topics simply.",
-      "Ability to work both independently and collaboratively in a remote environment.",
-      "Bonus Points For Hands-on experience with a cloud provider (DigitalOcean, AWS, GCP, Azure) through projects, labs, or certifications."
-    ],
-    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049",
-    "posted_at": "2026-12-11T21:26:13Z"
-  },
-  {
-    "id": "ashby-canals-05f2cd0f-377f-41eb-85bc-4a18d486f16c",
-    "title": "Account Executive",
-    "company": "Canals",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
-    "requirements": [
-      "WHAT YOU'LL BRING - Typically, 5-7+ years experience closing millions in sales across one or more fast-growing B2B SaaS startups - Proven…",
-      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
-      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/canals/05f2cd0f-377f-41eb-85bc-4a18d486f16c",
-    "posted_at": "2026-12-11T21:11:02Z"
-  },
-  {
-    "id": "ashby-canals-41f839c3-d392-4db7-b03e-f457b95da6ca",
-    "title": "Account Executive",
-    "company": "Canals",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "ABOUT CANALS Canals builds software for wholesale distributors, helping them operate more efficiently through automation and AI. Our customers are the companies responsible for moving the materials that power the real economy; electrical supplies, plumbing products, roofing materials, HVAC…",
-    "requirements": [
-      "WHAT YOU'LL BRING - Typically, 5-7+ years experience closing millions in sales across one or more fast-growing B2B SaaS startups - Proven…",
-      "Every day, thousands of people rely on Canals to help process orders, manage purchasing, handle accounts payable, and streamline critical…",
-      "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/canals/41f839c3-d392-4db7-b03e-f457b95da6ca",
-    "posted_at": "2026-12-11T21:10:20Z"
   }
 ]

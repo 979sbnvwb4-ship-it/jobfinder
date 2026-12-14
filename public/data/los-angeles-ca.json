@@ -1,5 +1,52 @@
 [
   {
+    "id": "gh-crunchyroll-8473217",
+    "title": "Director, Process Transformation",
+    "company": "Crunchyroll, LLC",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About Crunchyroll Founded by fans, Crunchyroll delivers the art and culture of anime to a passionate community. We super-serve over 100 million anime and manga fans across 200+ countries and territories, and help them connect with the stories and characters they crave.",
+    "requirements": [
+      "Whether that experience is online or in-person, streaming video, theatrical, games, merchandise, events and more, it’s powered by the anime…",
+      "12+ years of professional experience in business transformation, process excellence, operating model design, strategy and operations, or…",
+      "5+ years leading teams or programs, including managing managers or experienced professionals.",
+      "Experience in establishing and overseeing a knowledge management function to establish practical standards to ensure operating knowledge is…",
+      "Executive presence, communication, and stakeholder-management skills, with the ability to influence senior leaders and resolve issues where…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/crunchyroll/jobs/8473217?gh_jid=8473217",
+    "posted_at": "2026-12-13T22:25:32Z"
+  },
+  {
+    "id": "ashby-apex-technology-inc-a295d001-5161-4cff-98af-869b9c7fdc07",
+    "title": "Compensation Manager",
+    "company": "Apex Technology Inc",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "Spacecraft represent the most pressing unmet need across the entire aerospace industry. As more launch vehicles come online and the cost to orbit decreases, more companies launching payloads to space continue to emerge.",
+    "requirements": [
+      "For the first time in history, this influx of payload companies combined with reduced launch costs has resulted in a massive increase in…",
+      "These buses hold the payloads of our customers and are flown on launch vehicles.",
+      "Apex manufactures these satellite buses at scale using a combination of software, vertical integration, and hardware that is designed for…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/a295d001-5161-4cff-98af-869b9c7fdc07",
+    "posted_at": "2026-12-13T20:59:30Z"
+  },
+  {
+    "id": "ashby-apex-technology-inc-51c45191-dbdf-4387-8b24-02e084f9031c",
+    "title": "Senior Infrastructure Engineer",
+    "company": "Apex Technology Inc",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "Spacecraft represent the most pressing unmet need across the entire aerospace industry. As more launch vehicles come online and the cost to orbit decreases, more companies launching payloads to space continue to emerge.",
+    "requirements": [
+      "- Administer and troubleshoot on-premises server infrastructure where required, supporting hybrid environments alongside cloud-first…",
+      "For the first time in history, this influx of payload companies combined with reduced launch costs has resulted in a massive increase in…",
+      "These buses hold the payloads of our customers and are flown on launch vehicles."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c",
+    "posted_at": "2026-12-13T19:12:33Z"
+  },
+  {
     "id": "gh-spacex-8966440002",
     "title": "Commercial Counsel, Enterprise",
     "company": "SpaceX",
@@ -30,6 +77,55 @@
       "§ 1158, or be eligible to obtain the required authorizations from the U.S."
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957253002?gh_jid=8957253002",
+    "posted_at": "2026-12-12T23:48:43Z"
+  },
+  {
+    "id": "gh-spacex-8974902002",
+    "title": "AI Deployment Manager, Scale",
+    "company": "SpaceX",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Help found and run the Scale ADM motion across a wide enterprise portfolio Use agentic workflows to triage health…",
+      "Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8974902002?gh_jid=8974902002",
+    "posted_at": "2026-12-12T23:48:43Z"
+  },
+  {
+    "id": "gh-spacex-8954862002",
+    "title": "Client Account Manager",
+    "company": "SpaceX",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Collaborate with Fortune 500 advertisers to understand their objectives, recommend best practices, and develop effective…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8954862002?gh_jid=8954862002",
+    "posted_at": "2026-12-12T23:48:43Z"
+  },
+  {
+    "id": "gh-spacex-8946421002",
+    "title": "Client Partner",
+    "company": "SpaceX",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "RESPONSIBILITIES: Establish and nurture collaborative business relationships with Fortune 500 companies, as well as their marketing…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946421002?gh_jid=8946421002",
     "posted_at": "2026-12-12T23:48:43Z"
   },
   {
@@ -2852,96 +2948,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473322",
     "posted_at": "2026-12-10T21:04:04Z"
-  },
-  {
-    "id": "gh-doordashusa-8384214",
-    "title": "Manager, Sales Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About the Team Our sales and success teams are the heart and soul of DoorDash, helping us partner with top merchants (think restaurants, grocers, convenience stores, retailers) across the country to grow their revenue and help them operate even better. As DoorDash grows both in scale and scope of…",
-    "requirements": [
-      "As DoorDash grows both in scale and scope of offering, the strength of our sales engine and organizational structure must grow with it.",
-      "We’re excited about you because… You have 6+ years of experience in sales strategy and operations, revenue operations, consulting, business…",
-      "LLMs, AI-assisted coding and automation) and have used them to automate workflows, speed up analysis, or improve data quality, with the…",
-      "We expect this position to be filled by 01/13/27 Compensation The successful candidate’s starting pay will fall within the pay range listed…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384214",
-    "posted_at": "2026-12-10T20:52:02Z"
-  },
-  {
-    "id": "lever-destinationknot-fc86c3bb-7ce1-4d46-b6da-bd2f71e1fd9d",
-    "title": "Group Reservations Specialist – Remote - Entry Level",
-    "company": "Destinationknot",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Group Reservations Specialist – Remote Location: Remote (United States) About Us: We are a coordination-focused services company that supports clients with group-based scheduling, reservations, and experience planning. We specialize in organizing logistics for group events, celebrations, and shared…",
-    "requirements": [
-      "Group Reservations Specialist – Remote Location: Remote (United States) About Us: We are a coordination-focused services company that…",
-      "Key Responsibilities: Assist with group reservation requests and scheduling coordination Communicate with clients regarding group details…",
-      "Work Environment & Schedule: Fully remote position Flexible scheduling may be available Training and ongoing guidance provided Why Join…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/fc86c3bb-7ce1-4d46-b6da-bd2f71e1fd9d",
-    "posted_at": "2026-12-10T20:42:21Z"
-  },
-  {
-    "id": "gh-spothopper-4378619009",
-    "title": "Field Sales Representative",
-    "company": "SpotHopper",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Field Sales Representative position at SpotHopper in Los Angeles, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/spothopper/jobs/4378619009",
-    "posted_at": "2026-12-10T20:40:19Z"
-  },
-  {
-    "id": "lever-destinationknot-9b8006de-ab0a-4ded-a989-bdeec6c25dd2",
-    "title": "Online | Hotel Reservationist | Entry Level",
-    "company": "Destinationknot",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Job Title: Hotel Reservationist | Work From Home About Us: We specialize in designing stress-free, personalized travel experiences for our clients. Whether it's a luxury escape, group trip, or weekend getaway, we help travelers find the perfect hotel or resort to match their needs—offering full…",
-    "requirements": [
-      "In this work-from-home role, you’ll assist clients in researching, selecting, and reserving hotel accommodations, ensuring accuracy…",
-      "Key Responsibilities: Assist clients with hotel and resort bookings through approved online platforms Provide lodging recommendations based…",
-      "Position Overview: We are seeking a dependable and service-oriented Hotel Reservationist to join our remote team."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/9b8006de-ab0a-4ded-a989-bdeec6c25dd2",
-    "posted_at": "2026-12-10T20:28:26Z"
-  },
-  {
-    "id": "gh-ribolifamilywines-5250533007",
-    "title": "Social Media Coordinator",
-    "company": "Riboli Family Wines",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "At Riboli Family Wines, we've spent over a century perfecting our craft—and we're just getting started. As a four-generation, family-owned winery and one of America's fastest-growing wine producers, we create brands that people genuinely love, including Stella Rosa, Spritz Del Conte, San Simeon…",
-    "requirements": [
-      "Minimum Qualifications- College degree in marketing, advertising and/or 2+ years of relevant experience Minimum of 2-3 years in social…",
-      "Proficient in grammar, copywriting, and asset selection.",
-      "Experience with video editing software/apps Experience with content management systems like Airtable, Sprout, and/or Asana.",
-      "Proficiency in creating various forms of digital content, particularly for social media platforms like Instagram, Facebook, TikTok…",
-      "Strong interpersonal skills – this position requires you to develop and nurture relationships with winery staff, management and outside…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ribolifamilywines/jobs/5250533007",
-    "posted_at": "2026-12-10T20:27:58Z"
-  },
-  {
-    "id": "lever-destinationknot-774d0366-628b-4859-b663-68750044d1f0",
-    "title": "Work From Home | Customer Service | Vacation Coordinator",
-    "company": "Destinationknot",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Job Title: Work From Home | Customer Service | Vacation Planner Job Type: Flexible Schedule | Remote Work About Us: We are a professional travel planning company specializing in personalized vacations, cruises, resorts, and group travel experiences. We pride ourselves on delivering exceptional…",
-    "requirements": [
-      "Key Responsibilities: Provide exceptional customer service to clients via phone, email, and online communication Assist clients with…",
-      "Position Overview: We are looking for a detail-oriented and customer-focused Vacation Planner to join our team.",
-      "In this fully remote role, you will assist clients with their travel plans, provide outstanding customer service, and coordinate all…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/774d0366-628b-4859-b663-68750044d1f0",
-    "posted_at": "2026-12-10T20:24:14Z"
   }
 ]

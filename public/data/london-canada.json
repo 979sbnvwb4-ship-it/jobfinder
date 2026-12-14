@@ -1,5 +1,18 @@
 [
   {
+    "id": "ashby-perplexity-63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+    "title": "Member of Technical Staff (Application Security Engineer)",
+    "company": "Perplexity",
+    "city": "London, Canada",
+    "job_type": "Internship",
+    "summary": "Perplexity is seeking a highly skilled, experienced and hands-on Application Security Engineer to join our dynamic security team, revolutionizing the way people search and interact with the internet. You’ll build the systems, tools, and processes that make security seamless for developers and…",
+    "requirements": [
+      "RESPONSIBILITIES - Design and implement scalable, developer-friendly security solutions that integrate directly into engineering workflows…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+    "posted_at": "2026-12-13T19:43:19Z"
+  },
+  {
     "id": "lever-cloudinary-0cbde979-c519-4f64-839a-05281efdd5fc",
     "title": "Partnerships Operations",
     "company": "Cloudinary",
@@ -3129,23 +3142,6 @@
       "Excellent communication skills and a natural ability to build trust, ask the right questions and uncover where you can drive impact."
     ],
     "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5008573101",
-    "posted_at": "2026-12-10T10:48:04Z"
-  },
-  {
-    "id": "gh-riskledger-4948864101",
-    "title": "Engineering Manager, Platform (Enablement)",
-    "company": "Risk Ledger",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "About us Risk Ledger is developing a network of connected organisations, all working together to defend against cybersecurity attacks in the supply chain. Organisations rely on us to establish trust, through sharing their security maturity and visualising the risks posed by their supply chain…",
-    "requirements": [
-      "What you’ll bring Essential Hands-on experience in platform engineering, DevOps or SRE, including running production systems at scale.",
-      "Strong production experience with AWS and Kubernetes/Docker.",
-      "Infrastructure-as-code experience (for example Terraform or CloudFormation) and modern CI/CD practice.",
-      "Experience owning reliability: incident management, SLOs, observability, performance and capacity planning.",
-      "Desirable Experience treating a platform as an internal product, with measurable developer-experience outcomes."
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/4948864101",
     "posted_at": "2026-12-10T10:48:04Z"
   }
 ]
