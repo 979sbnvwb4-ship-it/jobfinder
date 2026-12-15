@@ -1,5 +1,31 @@
 [
   {
+    "id": "gh-samsara-8478589",
+    "title": "Staff Applied Scientist, Safety AI",
+    "company": "Samsara",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Staff Applied Scientist, Safety AI position at Samsara in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589",
+    "posted_at": "2026-12-14T21:58:31Z"
+  },
+  {
+    "id": "gh-kapitus-4523143009",
+    "title": "Tech Lead/Software Engineer III - APA",
+    "company": "Kapitus",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Tech Lead/Software Engineer III - APA position at Kapitus in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kapitus/jobs/4523143009",
+    "posted_at": "2026-12-14T21:02:42Z"
+  },
+  {
     "id": "ashby-coreplan-0ad906b1-abdc-4956-8749-afca99681625",
     "title": "Senior Account Executive",
     "company": "Coreplan",
@@ -81,6 +107,19 @@
     "posted_at": "2026-12-11T10:31:03Z"
   },
   {
+    "id": "gh-fivetran-7818374003",
+    "title": "Senior Software Engineer, Metadata",
+    "company": "Fivetran",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Metadata position at Fivetran in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818374003",
+    "posted_at": "2026-12-11T09:00:59Z"
+  },
+  {
     "id": "gh-mattermost-5495459008",
     "title": "Product Marketing Director",
     "company": "Mattermost",
@@ -130,6 +169,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5500336008",
     "posted_at": "2026-12-10T17:25:24Z"
+  },
+  {
+    "id": "gh-fivetran-7998054003",
+    "title": "Enterprise Account Executive",
+    "company": "Fivetran",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Enterprise Account Executive position at Fivetran in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7998054003",
+    "posted_at": "2026-12-10T17:15:31Z"
   },
   {
     "id": "gh-roboyo-5012791101",
@@ -840,39 +892,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/motus/jobs/8399004",
     "posted_at": "2026-12-01T14:48:45Z"
-  },
-  {
-    "id": "gh-fivetran-7818374003",
-    "title": "Senior Software Engineer, Metadata",
-    "company": "Fivetran",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-    "requirements": [
-      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-      "Technologies You’ll Use Python, Rust, GraphQL, Postgres, Snowflake, Kafka, Kubernetes, Docker, AWS, GCP, Datadog What You’ll Do Design and…",
-      "Claude, ChatGPT) to research, author, review, and synthesize SDLC artifacts Bonus Skills​ Experience in data processing (ETL, ELT) and/or…",
-      "Within the range, individual compensation is determined by additional factors, including job-related skills, experience, relevant education…",
-      "We will work with you to provide reasonable accommodations to facilitate your participation and ensure a fair and accessible interview…"
-    ],
-    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818374003",
-    "posted_at": "2026-12-01T08:01:24Z"
-  },
-  {
-    "id": "gh-fivetran-7998054003",
-    "title": "Enterprise Account Executive",
-    "company": "Fivetran",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-    "requirements": [
-      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-      "This is a full-time, remote position and must be based out of IL, WI, OH, MI in the United States.",
-      "Lead in-depth discovery and demonstrate a deep interest in our Enterprise customers’ data challenges, identify required capabilities and…",
-      "Skills We're Looking For 8+ years of large enterprise software sales experience and well-developed pattern recognition for navigating…"
-    ],
-    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7998054003",
-    "posted_at": "2026-12-01T06:30:41Z"
   }
 ]
