@@ -5,7 +5,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Los Angeles, CA",
@@ -13,7 +13,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Chicago, IL",
@@ -21,7 +21,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Houston, TX",
@@ -29,7 +29,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "San Francisco, CA",
@@ -37,7 +37,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Seattle, WA",
@@ -45,7 +45,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Austin, TX",
@@ -53,7 +53,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Boston, MA",
@@ -61,7 +61,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Costa Mesa, CA",
@@ -69,7 +69,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Washington, DC",
@@ -77,7 +77,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Hawthorne, CA",
@@ -85,7 +85,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Dallas, TX",
@@ -93,15 +93,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
-  },
-  {
-    "name": "Bastrop, TX",
-    "slug": "bastrop-tx",
-    "country": "United States",
-    "country_code": "US",
-    "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Atlanta, GA",
@@ -109,7 +101,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Denver, CO",
@@ -117,15 +109,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
-  },
-  {
-    "name": "Starbase, TX",
-    "slug": "starbase-tx",
-    "country": "United States",
-    "country_code": "US",
-    "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Long Beach, CA",
@@ -133,7 +117,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Sunnyvale, CA",
@@ -141,7 +125,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "San Jose, CA",
@@ -149,7 +133,7 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Palo Alto, CA",
@@ -157,7 +141,23 @@
     "country": "United States",
     "country_code": "US",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
+  },
+  {
+    "name": "Mountain View, CA",
+    "slug": "mountain-view-ca",
+    "country": "United States",
+    "country_code": "US",
+    "count": 60,
+    "updated_at": "2026-12-15T01:31:06Z"
+  },
+  {
+    "name": "Phoenix, AZ",
+    "slug": "phoenix-az",
+    "country": "United States",
+    "country_code": "US",
+    "count": 60,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "London, UK",
@@ -165,23 +165,23 @@
     "country": "United Kingdom",
     "country_code": "GB",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Manchester, UK",
     "slug": "manchester-uk",
     "country": "United Kingdom",
     "country_code": "GB",
-    "count": 177,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 173,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Birmingham, UK",
     "slug": "birmingham-uk",
     "country": "United Kingdom",
     "country_code": "GB",
-    "count": 63,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 46,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Edinburgh, UK",
@@ -196,8 +196,8 @@
     "slug": "bristol-uk",
     "country": "United Kingdom",
     "country_code": "GB",
-    "count": 83,
-    "updated_at": "2026-12-12T01:26:50Z"
+    "count": 82,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Cambridge, UK",
@@ -212,8 +212,8 @@
     "slug": "oxford-uk",
     "country": "United Kingdom",
     "country_code": "GB",
-    "count": 35,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 31,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Leeds, UK",
@@ -228,16 +228,16 @@
     "slug": "derby-uk",
     "country": "United Kingdom",
     "country_code": "GB",
-    "count": 14,
-    "updated_at": "2026-12-08T01:06:43Z"
+    "count": 15,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Reading, UK",
     "slug": "reading-uk",
     "country": "United Kingdom",
     "country_code": "GB",
-    "count": 15,
-    "updated_at": "2026-12-12T01:26:50Z"
+    "count": 17,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Glasgow, UK",
@@ -253,7 +253,7 @@
     "country": "United Kingdom",
     "country_code": "GB",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Macclesfield, UK",
@@ -280,12 +280,20 @@
     "updated_at": "2026-12-12T01:26:50Z"
   },
   {
+    "name": "Llanbedr, UK",
+    "slug": "llanbedr-uk",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "count": 10,
+    "updated_at": "2026-12-15T01:31:06Z"
+  },
+  {
     "name": "Toronto, Canada",
     "slug": "toronto-canada",
     "country": "Canada",
     "country_code": "CA",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Vancouver, Canada",
@@ -293,7 +301,7 @@
     "country": "Canada",
     "country_code": "CA",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Montreal, Canada",
@@ -301,55 +309,55 @@
     "country": "Canada",
     "country_code": "CA",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Calgary, Canada",
     "slug": "calgary-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 105,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 96,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Montréal, Canada",
     "slug": "montr-al-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 80,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 78,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Mississauga, Canada",
     "slug": "mississauga-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 43,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 46,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Ottawa, Canada",
     "slug": "ottawa-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 39,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 32,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Surrey, Canada",
     "slug": "surrey-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 34,
-    "updated_at": "2026-12-12T13:11:29Z"
+    "count": 35,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Ontario, Canada",
     "slug": "ontario-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 58,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 54,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Edmonton, Canada",
@@ -357,31 +365,31 @@
     "country": "Canada",
     "country_code": "CA",
     "count": 39,
-    "updated_at": "2026-12-12T01:26:50Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Oakville, Canada",
     "slug": "oakville-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 17,
-    "updated_at": "2026-12-10T01:32:40Z"
+    "count": 19,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Halifax, Canada",
     "slug": "halifax-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 6,
-    "updated_at": "2026-12-12T01:26:50Z"
+    "count": 7,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Québec, Canada",
     "slug": "qu-bec-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 9,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 8,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Waterloo, Canada",
@@ -389,7 +397,7 @@
     "country": "Canada",
     "country_code": "CA",
     "count": 28,
-    "updated_at": "2026-12-12T01:26:50Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "London, Canada",
@@ -397,15 +405,15 @@
     "country": "Canada",
     "country_code": "CA",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Etobicoke, Canada",
     "slug": "etobicoke-canada",
     "country": "Canada",
     "country_code": "CA",
-    "count": 9,
-    "updated_at": "2026-12-12T01:26:50Z"
+    "count": 10,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Sydney, Australia",
@@ -413,7 +421,7 @@
     "country": "Australia",
     "country_code": "AU",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Melbourne, Australia",
@@ -421,7 +429,7 @@
     "country": "Australia",
     "country_code": "AU",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Brisbane, Australia",
@@ -429,7 +437,7 @@
     "country": "Australia",
     "country_code": "AU",
     "count": 35,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Perth, Australia",
@@ -437,7 +445,7 @@
     "country": "Australia",
     "country_code": "AU",
     "count": 41,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Canberra, Australia",
@@ -445,23 +453,23 @@
     "country": "Australia",
     "country_code": "AU",
     "count": 16,
-    "updated_at": "2026-12-14T01:30:57Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Dubai, UAE",
     "slug": "dubai-uae",
     "country": "United Arab Emirates",
     "country_code": "AE",
-    "count": 115,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 110,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Abu Dhabi, UAE",
     "slug": "abu-dhabi-uae",
     "country": "United Arab Emirates",
     "country_code": "AE",
-    "count": 33,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "count": 30,
+    "updated_at": "2026-12-15T01:31:06Z"
   },
   {
     "name": "Sharjah, UAE",
@@ -477,6 +485,6 @@
     "country": "Singapore",
     "country_code": "SG",
     "count": 200,
-    "updated_at": "2026-12-14T13:51:37Z"
+    "updated_at": "2026-12-15T01:31:06Z"
   }
 ]

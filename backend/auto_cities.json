@@ -4,14 +4,14 @@
   "Washington, DC",
   "Hawthorne, CA",
   "Dallas, TX",
-  "Bastrop, TX",
   "Atlanta, GA",
   "Denver, CO",
-  "Starbase, TX",
   "Long Beach, CA",
   "Sunnyvale, CA",
   "San Jose, CA",
-  "Palo Alto, CA"
+  "Palo Alto, CA",
+  "Mountain View, CA",
+  "Phoenix, AZ"
  ],
  "GB": [
   "Bristol, UK",
@@ -24,7 +24,8 @@
   "York, UK",
   "Macclesfield, UK",
   "Brighton, UK",
-  "Daresbury, UK"
+  "Daresbury, UK",
+  "Llanbedr, UK"
  ],
  "CA": [
   "Montréal, Canada",
