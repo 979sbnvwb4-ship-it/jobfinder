@@ -1,5 +1,271 @@
 [
   {
+    "id": "ashby-xero-bd8165bf-7d39-4879-95df-0ae1b4155f2e",
+    "title": "Senior Engineer - Machine Learning",
+    "company": "Xero",
+    "city": "Melbourne, Australia",
+    "job_type": "Full-time",
+    "summary": "The role You will design, build and own the production systems behind Xero’s AI features: the services, pipelines and infrastructure that power LLM-driven and agentic experiences for millions of small businesses every day. This is a software engineering role.",
+    "requirements": [
+      "We’re looking for strong production engineers, ideally with experience building LLM or agentic systems, and ML depth can be learned on the…",
+      "You’ll build and operate systems rather than train or tune models, and your architecture decisions will directly shape scale, cost…",
+      "You don’t need a machine learning background."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/bd8165bf-7d39-4879-95df-0ae1b4155f2e",
+    "posted_at": "2026-12-15T23:34:05Z"
+  },
+  {
+    "id": "ashby-xero-9f3311a1-85b3-4877-a720-f9c6db3af6a1",
+    "title": "Senior Software Engineer - ML & AI (AI Products)",
+    "company": "Xero",
+    "city": "Melbourne, Australia",
+    "job_type": "Full-time",
+    "summary": "The role You will design, build and own the production systems behind Xero’s AI features: the services, pipelines and infrastructure that power LLM-driven and agentic experiences for millions of small businesses every day. This is a software engineering role.",
+    "requirements": [
+      "We’re looking for strong production engineers, ideally with experience building LLM or agentic systems, and ML depth can be learned on the…",
+      "You’ll build and operate systems rather than train or tune models, and your architecture decisions will directly shape scale, cost…",
+      "You don’t need a machine learning background."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/9f3311a1-85b3-4877-a720-f9c6db3af6a1",
+    "posted_at": "2026-12-15T23:33:15Z"
+  },
+  {
+    "id": "ashby-xero-98f2414b-92cd-4dd6-812d-6097e89b3c58",
+    "title": "Senior Engineer - ML & AI Systems",
+    "company": "Xero",
+    "city": "Melbourne, Australia",
+    "job_type": "Full-time",
+    "summary": "The role You will design, build and own the production systems behind Xero’s AI features: the services, pipelines and infrastructure that power LLM-driven and agentic experiences for millions of small businesses every day. This is a software engineering role.",
+    "requirements": [
+      "We’re looking for strong production engineers, ideally with experience building LLM or agentic systems, and ML depth can be learned on the…",
+      "You’ll build and operate systems rather than train or tune models, and your architecture decisions will directly shape scale, cost…",
+      "You don’t need a machine learning background."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/98f2414b-92cd-4dd6-812d-6097e89b3c58",
+    "posted_at": "2026-12-15T23:32:40Z"
+  },
+  {
+    "id": "gh-block-5183293008",
+    "title": "Channel Sales Support Agent",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Channel Sales Support Agent position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5183293008?gh_jid=5183293008",
+    "posted_at": "2026-12-15T22:46:43Z"
+  },
+  {
+    "id": "gh-stripe-8330795",
+    "title": "Account Executive, Platforms Large Users (Grower)",
+    "company": "Stripe",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Account Executive, Platforms Large Users (Grower) position at Stripe in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8330795",
+    "posted_at": "2026-12-15T22:30:29Z"
+  },
+  {
+    "id": "gh-stripe-8330791",
+    "title": "Commercial Account Executive - Grower",
+    "company": "Stripe",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Commercial Account Executive - Grower position at Stripe in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8330791",
+    "posted_at": "2026-12-15T22:30:29Z"
+  },
+  {
+    "id": "gh-stripe-8336023",
+    "title": "Enterprise Account Executive - Grower",
+    "company": "Stripe",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Enterprise Account Executive - Grower position at Stripe in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8336023",
+    "posted_at": "2026-12-15T22:30:29Z"
+  },
+  {
+    "id": "gh-stripe-8330801",
+    "title": "Enterprise Account Executive, Hunter",
+    "company": "Stripe",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Enterprise Account Executive, Hunter position at Stripe in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8330801",
+    "posted_at": "2026-12-15T22:30:29Z"
+  },
+  {
+    "id": "gh-stripe-8238733",
+    "title": "Staff Engineer, Compute Foundation",
+    "company": "Stripe",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Staff Engineer, Compute Foundation position at Stripe in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8238733",
+    "posted_at": "2026-12-15T22:30:24Z"
+  },
+  {
+    "id": "gh-stripe-8174141",
+    "title": "Account Executive Product - Global Selling",
+    "company": "Stripe",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Account Executive Product - Global Selling position at Stripe in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8174141",
+    "posted_at": "2026-12-15T22:30:20Z"
+  },
+  {
+    "id": "gh-block-5495676008",
+    "title": "ANZ Dispute Resolution Specialist",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "ANZ Dispute Resolution Specialist position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5495676008?gh_jid=5495676008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5481027008",
+    "title": "Business Development Representative",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Business Development Representative position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5481027008?gh_jid=5481027008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5495670008",
+    "title": "Chief Risk Officer, APAC",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Chief Risk Officer, APAC position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5495670008?gh_jid=5495670008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5469755008",
+    "title": "Head of Enterprise Accounts, Australia",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Head of Enterprise Accounts, Australia position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5469755008?gh_jid=5469755008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5374508008",
+    "title": "Manager, Field Sales - Melbourne",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Manager, Field Sales - Melbourne position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5374508008?gh_jid=5374508008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5477107008",
+    "title": "Senior Analyst, Pricing and Monetization",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Senior Analyst, Pricing and Monetization position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5477107008?gh_jid=5477107008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5369947008",
+    "title": "Software Engineer, Financial Platform - Issuing",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Software Engineer, Financial Platform - Issuing position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5369947008?gh_jid=5369947008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5414628008",
+    "title": "Staff Software Engineer, Financial Platform - Issuing",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Staff Software Engineer, Financial Platform - Issuing position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5414628008?gh_jid=5414628008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-connecteam-6161213004",
+    "title": "Expansion SDR (XDR)",
+    "company": "Connecteam",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Expansion SDR (XDR) position at Connecteam in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://connecteam.com/careers/6161213004?gh_jid=6161213004",
+    "posted_at": "2026-12-15T14:41:21Z"
+  },
+  {
+    "id": "gh-connecteam-6270083004",
+    "title": "Sales Development Representative",
+    "company": "Connecteam",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Sales Development Representative position at Connecteam in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://connecteam.com/careers/6270083004?gh_jid=6270083004",
+    "posted_at": "2026-12-15T14:41:21Z"
+  },
+  {
     "id": "gh-feverup-4578325101",
     "title": "Onsite Operations Specialist",
     "company": "FeverUp",
@@ -81,6 +347,32 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5469383008",
     "posted_at": "2026-12-15T04:44:11Z"
+  },
+  {
+    "id": "gh-ogilvyaus-4764645005",
+    "title": "Creative Team",
+    "company": "Ogilvy Australia",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Creative Team position at Ogilvy Australia in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ogilvyaus/jobs/4764645005",
+    "posted_at": "2026-12-15T02:53:15Z"
+  },
+  {
+    "id": "gh-ogilvy-4758874005",
+    "title": "Creative Team",
+    "company": "Ogilvy",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Creative Team position at Ogilvy in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.ogilvy.com/careers/4758874005?gh_jid=4758874005",
+    "posted_at": "2026-12-15T02:52:31Z"
   },
   {
     "id": "gh-block-5465180008",
@@ -315,6 +607,32 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8096986",
+    "posted_at": "2026-12-14T19:02:47Z"
+  },
+  {
+    "id": "gh-doordashaustralia-8432514",
+    "title": "Legal Director, ANZ",
+    "company": "DoorDash ANZ",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Legal Director, ANZ position at DoorDash ANZ in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8432514",
+    "posted_at": "2026-12-14T19:02:47Z"
+  },
+  {
+    "id": "gh-doordashaustralia-8437146",
+    "title": "Senior Manager, Customer Experience & Integrity",
+    "company": "DoorDash ANZ",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Senior Manager, Customer Experience & Integrity position at DoorDash ANZ in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8437146",
     "posted_at": "2026-12-14T19:02:47Z"
   },
   {
@@ -581,6 +899,123 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/appian/jobs/8370932",
     "posted_at": "2026-12-12T05:02:33Z"
+  },
+  {
+    "id": "gh-andurilindustries-4972426007",
+    "title": "Robotics Engineer",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Robotics Engineer position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4972426007?gh_jid=4972426007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-5290388007",
+    "title": "Senior Electrical Engineer",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Senior Electrical Engineer position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5290388007?gh_jid=5290388007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-5165579007",
+    "title": "Senior Program Manager",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Senior Program Manager position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5165579007?gh_jid=5165579007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-4972427007",
+    "title": "Senior Robotics Engineer",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Senior Robotics Engineer position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4972427007?gh_jid=4972427007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-4948336007",
+    "title": "Senior Software Engineer",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4948336007?gh_jid=4948336007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-5092677007",
+    "title": "Senior Software Engineer (Flight Software)",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer (Flight Software) position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5092677007?gh_jid=5092677007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-4948330007",
+    "title": "Software Engineer",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Software Engineer position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4948330007?gh_jid=4948330007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-4972429007",
+    "title": "Staff Robotics Engineer",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Staff Robotics Engineer position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4972429007?gh_jid=4972429007",
+    "posted_at": "2026-12-11T22:32:28Z"
+  },
+  {
+    "id": "gh-andurilindustries-4950075007",
+    "title": "Staff Software Engineer",
+    "company": "Anduril Industries",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Staff Software Engineer position at Anduril Industries in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4950075007?gh_jid=4950075007",
+    "posted_at": "2026-12-11T22:32:28Z"
   },
   {
     "id": "gh-datadog-8398016",
@@ -1728,6 +2163,32 @@
     "posted_at": "2026-12-09T00:15:10Z"
   },
   {
+    "id": "gh-ogilvyaus-4748714005",
+    "title": "Braze Solution Architect",
+    "company": "Ogilvy Australia",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Braze Solution Architect position at Ogilvy Australia in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ogilvyaus/jobs/4748714005",
+    "posted_at": "2026-12-08T23:26:34Z"
+  },
+  {
+    "id": "gh-ogilvy-4748713005",
+    "title": "Braze Solution Architect",
+    "company": "Ogilvy",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Braze Solution Architect position at Ogilvy in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.ogilvy.com/careers/4748713005?gh_jid=4748713005",
+    "posted_at": "2026-12-08T23:26:34Z"
+  },
+  {
     "id": "lever-splend-9f67a184-d857-4fe2-ae15-73240c8114f8",
     "title": "Hub Sales Consultant (In person)",
     "company": "Splend",
@@ -2512,543 +2973,5 @@
     ],
     "apply_url": "https://jobs.lever.co/mable/cc88736c-c1a8-49a0-92d3-c1931eef23ea",
     "posted_at": "2026-12-07T02:36:47Z"
-  },
-  {
-    "id": "gh-purestorage-8440359",
-    "title": "Account Executive, Portworx",
-    "company": "Everpure",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI…",
-    "requirements": [
-      "WHAT YOU'LL DO Develop an exhaustive understanding of what drives a customer’s business and what motivates their decision making, doing…",
-      "A strong technical understanding of the Enterprise software, Container, cloud native, and storage domains Ability to present Portworx’s…",
-      "We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8440359",
-    "posted_at": "2026-12-07T02:09:07Z"
-  },
-  {
-    "id": "lever-recordpoint-3f37b841-7e5f-4497-956a-21df74f584d0",
-    "title": "Account Executive",
-    "company": "Recordpoint",
-    "city": "Melbourne, Australia",
-    "job_type": "Full-time",
-    "summary": "RecordPoint is a data and information lifecycle management SaaS product designed to give highly-regulated organizations a competitive edge through safer, more secure, and better-managed data. We're a disruptor in our industry, set apart from competitors by our cutting-edge technology and…",
-    "requirements": [
-      "Our global customer list includes top-tier brands and government agencies like the City of New York, Westpac, National Australia Bank…",
-      "But there's more to us than the what we do — like the who behind it all.",
-      "Team RecordPoint is made up of 120+ tech-driven professionals at the top of their respective fields."
-    ],
-    "apply_url": "https://jobs.lever.co/recordpoint/3f37b841-7e5f-4497-956a-21df74f584d0",
-    "posted_at": "2026-12-07T02:05:51Z"
-  },
-  {
-    "id": "ashby-xero-0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
-    "title": "Principal Engineer - Data & AI Platforms",
-    "company": "Xero",
-    "city": "Melbourne, Australia",
-    "job_type": "Full-time",
-    "summary": "THE ROLE & IMPACT Every company is working out how to make its data usable by AI agents. Here, you'll get to do it hands-on, at scale, on the platform that sits underneath AI and analytics for the whole of Xero.",
-    "requirements": [
-      "It's a highly collaborative group that loves learning together, sharing knowledge through AMAs, fireside chats, retros and shareback…",
-      "As Principal Engineer for our Data & AI Platform, you'll set the technical direction over a two to three year horizon and shape it by…",
-      "There's very little legacy to unwind and a business keen to move fast, so you'll be shaping something close to a clean slate."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
-    "posted_at": "2026-12-07T01:29:14Z"
-  },
-  {
-    "id": "ashby-xero-a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
-    "title": "Principal ML and AI Engineer - AI Products",
-    "company": "Xero",
-    "city": "Melbourne, Australia",
-    "job_type": "Full-time",
-    "summary": "THE ROLE & IMPACT As a Principal Machine Learning Engineer in Xero's AI team, you will shape how we build and run machine learning, generative AI and agentic systems that bring smart, personalised experiences to millions of small businesses around the world. Day to day, you will stay hands on with…",
-    "requirements": [
-      "- A good spread of skills across areas such as data and solutions architecture, CI/CD, distributed and streaming systems, deep learning and…",
-      "This role comes with real visibility.",
-      "AI is a priority for Xero and a headline at Xerocon, and you will work alongside scientists on roadmaps and experiments."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
-    "posted_at": "2026-12-07T00:41:16Z"
-  },
-  {
-    "id": "gh-easygo-5297319007",
-    "title": "IT Systems Engineering Manager",
-    "company": "Easygo",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Are you ready to get the Easygo Edge? We’re looking for an IT Systems Engineering Manager to lead our systems engineering function for IT at Easygo - a crew surpassing 1,500 globally, powering Stake and KICK, two of the world’s largest online entertainment and livestreaming platforms.",
-    "requirements": [
-      "The impact you’ll make: Lead and develop a team of systems engineers and administrators, from hiring and 1:1s to goals and career growth…",
-      "You’ll own the platforms your team runs and the engineering roadmap that moves them forward, with real exposure to AI, cloud and automation…",
-      "What you’ll build with us: This is a hands-on leadership role."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/easygo/jobs/5297319007",
-    "posted_at": "2026-12-07T00:21:57Z"
-  },
-  {
-    "id": "gh-monks-6221017004",
-    "title": "AI & Analytics Engineer",
-    "company": "Monks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
-    "requirements": [
-      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
-      "You have hands-on BigQuery experience including partitioning, clustering and cost control.",
-      "You have working knowledge of GA4: the event model, the BigQuery export schema and how it differs from the GA4 interface.",
-      "Experience with Google Tag Manager (client side or server side), Google Marketing Platform data (CM360, DV360, SA360), Vertex AI, Gemini…",
-      "Exposure to privacy and consent topics such as Consent Mode, first-party data and the Australian Privacy Act is welcome, as are Google…"
-    ],
-    "apply_url": "https://www.monks.com/careers/6221017004/job?gh_jid=6221017004",
-    "posted_at": "2026-12-04T18:46:46Z"
-  },
-  {
-    "id": "gh-bigid-8972663002",
-    "title": "Senior Manager, Channels",
-    "company": "BigID",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Who we are: BigID is an innovative tech startup that focuses on solutions for data security, compliance, privacy, and AI data management. We're leading the market in all things data: helping our customers reduce risk, drive business innovation, achieve compliance, build customer trust, make better…",
-    "requirements": [
-      "BigID has been recognized for: BigID named one of Forbes America's Best Startup Employers 2026 - ranked #15 overall and #1 in Security…",
-      "You have the ability to establish broad senior-level relationships and a proven track record of delivering results and getting things done.",
-      "You are smart, have high EQ and strong business acumen, as well as the ability to effectively communicate and build relationships with VAR…",
-      "What you'll do: Deliver partner-sourced pipeline and ACV growth from VARs, GSIs and MSPs across APJ, with a plan tied to the region's…",
-      "Job Candidate Privacy Notice Must be able to exercise independent judgment with little or no oversight."
-    ],
-    "apply_url": "https://bigid.com/company/careers/job-details/8972663002?gh_jid=8972663002",
-    "posted_at": "2026-12-04T18:28:49Z"
-  },
-  {
-    "id": "gh-cision-4932960101",
-    "title": "Brandwatch - Sales Development Representative, Melbourne",
-    "company": "Cision",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Brandwatch | Cision Group | Melbourne | Hybrid Build your career in technology sales. Work with some of the world's biggest brands.",
-    "requirements": [
-      "You'll join a vibrant, diverse and ambitious team and gain first-hand experience selling innovative technology, while learning how to…",
-      "What You Will Bring Previous experience in SaaS sales or business development is preferred, although experience in a frontline sales role…",
-      "Previous experience engaging with the Australian or New Zealand market is highly regarded.",
-      "Excellent written and verbal communication skills.",
-      "Accordingly, if reasonable accommodation is required to fully participate in the job application or interview process, to perform the…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/cision/jobs/4932960101",
-    "posted_at": "2026-12-04T15:31:40Z"
-  },
-  {
-    "id": "gh-brandwatch-4983342101",
-    "title": "Sales Development Representative, Melbourne",
-    "company": "Brandwatch",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Brandwatch | Cision Group | Melbourne | Hybrid Build your career in technology sales. Work with some of the world's biggest brands.",
-    "requirements": [
-      "You'll join a vibrant, diverse and ambitious team and gain first-hand experience selling innovative technology, while learning how to…",
-      "What You Will Bring Previous experience in SaaS sales or business development is preferred, although experience in a frontline sales role…",
-      "Previous experience engaging with the Australian or New Zealand market is highly regarded.",
-      "Excellent written and verbal communication skills.",
-      "Accordingly, if reasonable accommodation is required to fully participate in the job application or interview process, to perform the…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/brandwatch/jobs/4983342101",
-    "posted_at": "2026-12-04T15:31:40Z"
-  },
-  {
-    "id": "gh-databricks-8735820002",
-    "title": "Delivery Solutions Architect",
-    "company": "Databricks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "CSQ427R261 At Databricks, we are on a mission to empower our customers to solve the world's toughest data problems by utilizing the the Databricks Data Intelligence Platform. As a Delivery Solutions Architect (DSA), you will play an important role during this journey.",
-    "requirements": [
-      "This requires you to use your skills and technical credibility to engage and communicate at all levels with an organisation.",
-      "cloud cost control, tuning & optimization) Executive and operational governance Provide internal and external updates - KPI reporting on…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735820002",
-    "posted_at": "2026-12-04T09:21:30Z"
-  },
-  {
-    "id": "gh-databricks-8476496002",
-    "title": "Delivery Solutions Architect",
-    "company": "Databricks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "CSQ327R30 At Databricks, we are on a mission to empower our customers to solve the world's toughest data problems by utilizing the the Databricks Data Intelligence Platform. As a Delivery Solutions Architect (DSA), you will play an important role during this journey.",
-    "requirements": [
-      "This requires you to use your skills and technical credibility to engage and communicate at all levels with an organisation.",
-      "cloud cost control, tuning & optimization) Executive and operational governance Provide internal and external updates - KPI reporting on…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476496002",
-    "posted_at": "2026-12-04T09:21:30Z"
-  },
-  {
-    "id": "gh-databricks-8959562002",
-    "title": "Sr. Solutions Architect",
-    "company": "Databricks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "FEQ427R444 Location: Melbourne As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements.",
-    "requirements": [
-      "Own senior-level technical relationships — serving as a trusted advisor on enterprise data and AI strategy Lead the most complex…",
-      "You will complete a live coding assessment and a platform build during the interview Deep expertise in enterprise data architecture…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959562002",
-    "posted_at": "2026-12-04T09:21:30Z"
-  },
-  {
-    "id": "gh-databricks-8926307002",
-    "title": "Sr. Solutions Architect (Energy)",
-    "company": "Databricks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "FEQ427R444 Location: Sydney or Melbourne As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements.",
-    "requirements": [
-      "Own senior-level technical relationships — serving as a trusted advisor on enterprise data and AI strategy Lead the most complex…",
-      "You will complete a live coding assessment and a platform build during the interview Deep expertise in enterprise data architecture…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926307002",
-    "posted_at": "2026-12-04T09:21:30Z"
-  },
-  {
-    "id": "gh-databricks-8625656002",
-    "title": "Sr. Specialist Solutions Architect",
-    "company": "Databricks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "FEQ427R339 Location: Melbourne or Sydney As a Specialist Solutions Architect (SSA), you will be the trusted technical ML & AI expert to both Databricks customers and the Field Engineering organization. You will work with Solution Architects to guide customers in architecting production-grade ML &…",
-    "requirements": [
-      "You will continue to strengthen your technical skills through applying cutting-edge technologies in GenAI, MLOps, and ML more broadly…",
-      "Serve as a trusted practitioner for enterprise GenAI solutions, including RAG architectures, agentic systems (tool-calling agents…",
-      "AI Engineer: Experience with the latest techniques in LLMs & agentic systems, including vector databases, fine-tuning LLMs, AI guardrail…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8625656002",
-    "posted_at": "2026-12-04T09:21:30Z"
-  },
-  {
-    "id": "gh-databricks-8929492002",
-    "title": "Strategic Account Executive",
-    "company": "Databricks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "SLSQ328R137 Databricks is looking for an Enterprise Account Executive to join us in Melbourne, Australia. This role is designed as a Core role.",
-    "requirements": [
-      "Creative Coachability Open to Change and uncertainty Experience: Proven track record in sales, ideally with Digital Native/Retail accounts.",
-      "Demonstrable experience in selling innovation, ideally in Data Platforms, AI/ML, Big Data, or Cloud technology in a consumption-first world.",
-      "Skills: Strong prospecting, lead generation, and customer engagement skills.",
-      "Ability to drive consumption and secure first-time commits.",
-      "Collaboration: Ability to work effectively with cross-functional teams, including GDRs and Customer Success teams."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929492002",
-    "posted_at": "2026-12-04T09:21:30Z"
-  },
-  {
-    "id": "gh-databricks-7606848002",
-    "title": "Solutions Architect",
-    "company": "Databricks",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Solutions Architect position at Databricks in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7606848002",
-    "posted_at": "2026-12-04T09:21:30Z"
-  },
-  {
-    "id": "gh-newrelic-5448487008",
-    "title": "Senior Solution Consultant",
-    "company": "New Relic",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "As the domain expert on New Relic you will help drive the ‘Technical Win’ in accounts by removing all technical objections in the sales…",
-      "What you'll do: You will be the Technical lead for New Relic prospects (new logos) and customers and own the technical strategic direction…",
-      "The Solutions Consultant must possess a winning combination of business and technical skills, the ability to present and demonstrate our…",
-      "Skills: Pre-sales experience and/or in similar customer-facing technical roles (8+ years desirable) Experience and understanding of…",
-      "Our hiring process In compliance with applicable law, all persons hired will be required to verify identity and eligibility to work and to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5448487008",
-    "posted_at": "2026-12-04T08:00:03Z"
-  },
-  {
-    "id": "gh-newrelic-5500083008",
-    "title": "Technical Success Manager II",
-    "company": "New Relic",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "Their actions will improve customer experience with the New Relic platform, increasing adoption and consumption.",
-      "Facilitating Ongoing User Training: Keep users informed about new features and enhancements and provide refresher training to ensure…",
-      "What you bring Technical Expertise: Technical expertise in Kubernetes, knowledge of Cloud (AWS, Azure, or Google Cloud Platform Certified)…",
-      "Additionally, a solid understanding or hands-on experience with a programming language such as Java, PHP, .NET, Ruby, Node.js, Python, or…",
-      "Experience in a Customer-facing Technical Role (Pre-Sales/Post-Sales): Proven success in roles like Principal Technical Support, Solutions…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5500083008",
-    "posted_at": "2026-12-04T06:50:04Z"
-  },
-  {
-    "id": "gh-wundermanthompson-8970155002",
-    "title": "Senior Account Director",
-    "company": "VML",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Who We Are VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands that drive growth. Guided by a Human First philosophy, VML is known for its innovative work for brands and consistently ranks among the world’s leading creative…",
-    "requirements": [
-      "Who We Are VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands…",
-      "Key Responsibilities Lead and grow key client accounts, building trusted relationships with senior stakeholders Act as a strategic advisor…",
-      "VML’s global network spans 55+ markets with principal offices in Buenos Aires, Kansas City, London, New York, São Paulo, Shanghai and…"
-    ],
-    "apply_url": "https://www.vml.com/careers/job/8970155002?gh_jid=8970155002",
-    "posted_at": "2026-12-04T06:23:30Z"
-  },
-  {
-    "id": "gh-sumologic-8392471",
-    "title": "Account Executive",
-    "company": "Sumo Logic",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "As an Account Executive, you will be working on reinforcing our leadership in the mid-market space. You should demonstrate skills associated with working in a high-performance sales culture, especially demonstrating pipeline management, lead generation, contact network development and delivering…",
-    "requirements": [
-      "You should demonstrate skills associated with working in a high-performance sales culture, especially demonstrating pipeline management…",
-      "The Account Executive team's charter is to provide the best sales experience possible to Sumo Logic’s mid-market segment customers.",
-      "What You’ll Be Working On Target, manage and sell to a defined geographic territory Own the full sales cycle, from prospecting to close, in…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sumologic/jobs/8392471",
-    "posted_at": "2026-12-04T06:15:14Z"
-  },
-  {
-    "id": "gh-zscaler-5301465007",
-    "title": "Commercial Account Executive",
-    "company": "Zscaler",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Commercial Account Executive position at Zscaler in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5301465007",
-    "posted_at": "2026-12-04T06:03:45Z"
-  },
-  {
-    "id": "ashby-halter-47f4c7a6-ed6b-46ff-b183-416c23cd62ae",
-    "title": "Enterprise Onboarding Specialist - APAC",
-    "company": "Halter",
-    "city": "Melbourne, Australia",
-    "job_type": "Full-time",
-    "summary": "ABOUT HALTER At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices.",
-    "requirements": [
-      "Imagine watching 500 cattle stand up and walk calmly towards their next break?",
-      "No quad bikes, no dogs, no fences.",
-      "Just a group of cattle walking at their own pace."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/halter/47f4c7a6-ed6b-46ff-b183-416c23cd62ae",
-    "posted_at": "2026-12-04T04:21:18Z"
-  },
-  {
-    "id": "lever-myob-2-6a96363b-ac93-4851-8ff6-7c16bae7efdf",
-    "title": "Principal Product Manager",
-    "company": "Myob 2",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re a leading business management solution with a core purpose: helping more businesses in Australia and New Zealand start, survive and succeed. At MYOB, we believe what’s good for one business is good for all business—and for all of us.",
-    "requirements": [
-      "It means using your skills to help businesses thrive, shaping the future of work, and growing alongside the people and communities we…",
-      "- Experience bringing new products to market, with a clear view of how they meet real customer needs.",
-      "Whether you support them, work for them, or dream of building your own, when businesses run smoothly, everybody feels it."
-    ],
-    "apply_url": "https://jobs.lever.co/myob-2/6a96363b-ac93-4851-8ff6-7c16bae7efdf",
-    "posted_at": "2026-12-04T04:06:54Z"
-  },
-  {
-    "id": "gh-avepoint-8445026",
-    "title": "Copy of Partner Marketing Manager",
-    "company": "AvePoint",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Partner Marketing Manager, ANZ About the role: Are you a strategic, hands-on marketer who enjoys building programs with partners and bringing campaigns to life? As the Partner Marketing Manager for ANZ, you will own the strategy and execution of marketing programs for a named group of strategic…",
-    "requirements": [
-      "Other qualities you will need to be a fit for this role include: Experience developing and executing partner, channel, demand generation…",
-      "Reporting to the Director, Global Channel Marketing, you will help prioritize investments, develop joint go-to-market plans, and deliver…",
-      "What will you be doing?"
-    ],
-    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8445026",
-    "posted_at": "2026-12-04T03:54:10Z"
-  },
-  {
-    "id": "lever-myob-2-9644bb03-dd2d-4654-af4e-0a274cd5855d",
-    "title": "Principal Architect, Data & AI",
-    "company": "Myob 2",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "We’re a leading business management solution with a core purpose: helping more businesses in Australia and New Zealand start, survive and succeed. At MYOB, we believe what’s good for one business is good for all business—and for all of us.",
-    "requirements": [
-      "It means using your skills to help businesses thrive, shaping the future of work, and growing alongside the people and communities we…",
-      "Typically, you’ll have a number of years in technology, including at least five setting architecture direction.",
-      "- Experience building strong data foundations, such as shared domain models, data products w"
-    ],
-    "apply_url": "https://jobs.lever.co/myob-2/9644bb03-dd2d-4654-af4e-0a274cd5855d",
-    "posted_at": "2026-12-04T03:24:25Z"
-  },
-  {
-    "id": "gh-focusfinancialpartners-6266550004",
-    "title": "Senior Tax Accountant",
-    "company": "Focus Financial Partners",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Senior Tax Accountant position at Focus Financial Partners in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/focusfinancialpartners/jobs/6266550004",
-    "posted_at": "2026-12-04T02:07:31Z"
-  },
-  {
-    "id": "gh-focuspartnersaustralia-6266549004",
-    "title": "Senior Tax Accountant",
-    "company": "Focus Partners Australia & Escala Partners",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Senior Tax Accountant position at Focus Partners Australia & Escala Partners in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/focuspartnersaustralia/jobs/6266549004",
-    "posted_at": "2026-12-04T02:07:29Z"
-  },
-  {
-    "id": "gh-block-5239046008",
-    "title": "Strategic Account Manager, Mid Market",
-    "company": "Block",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Strategic Account Manager, Mid Market position at Block in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "http://block.xyz/careers/jobs/5239046008?gh_jid=5239046008",
-    "posted_at": "2026-12-04T00:01:51Z"
-  },
-  {
-    "id": "gh-alayacare-8971804002",
-    "title": "AI Enablement Specialist (Data and Analalytics)",
-    "company": "AlayaCare",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "AI Enablement Specialist (Data and Analalytics) position at AlayaCare in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://alayacare.com/open-positions?gh_jid=8971804002",
-    "posted_at": "2026-12-03T23:25:28Z"
-  },
-  {
-    "id": "ashby-xero-bcc899bf-ca93-46b2-9490-9c8b61cfbe33",
-    "title": "Talent Experience Specialist - 6 month FTC",
-    "company": "Xero",
-    "city": "Melbourne, Australia",
-    "job_type": "Full-time",
-    "summary": "The role / impact This is a high-impact opportunity to move beyond traditional recruitment, taking full ownership of the end-to-end hiring lifecycle to attract and secure top-tier GTM and corporate talent in a competitive market. By partnering deeply with engineering leaders, you will turn market…",
-    "requirements": [
-      "The team / how they connect You will join a Talent Experience (TX) team that focuses on making hiring human, data-driven, and genuinely…",
-      "Apply even if your experience isn't a perfect match!",
-      "At Xero, we hire based on your skills, passion, and the unique persp"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/bcc899bf-ca93-46b2-9490-9c8b61cfbe33",
-    "posted_at": "2026-12-03T22:42:06Z"
-  },
-  {
-    "id": "gh-gumgum-8222469003",
-    "title": "Account Director (Sales)",
-    "company": "GumGum",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Account Director (Sales) position at GumGum in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/gumgum/jobs/8222469003",
-    "posted_at": "2026-12-03T22:17:50Z"
-  },
-  {
-    "id": "gh-block-5491913008",
-    "title": "Square Content Marketing Manager",
-    "company": "Block",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Square Content Marketing Manager position at Block in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "http://block.xyz/careers/jobs/5491913008?gh_jid=5491913008",
-    "posted_at": "2026-12-03T22:17:19Z"
-  },
-  {
-    "id": "gh-andurilindustries-5291683007",
-    "title": "Electrical Engineer",
-    "company": "Anduril Industries",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "These projects require an Electrical Engineer with deep wiring harness and production engineering experience to deliver and support…",
-      "The Electrical Engineer strives to leverage their experience with wiring harnesses and production support to rapidly build, test, deliver…",
-      "Stay up-to-date with the latest advancements in electrical engineering and proactively apply new knowledge to improve our products.",
-      "REQUIRED QUALIFICATIONS Bachelor's or Master's degree in Electrical Engineering or a related field."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5291683007?gh_jid=5291683007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5282396007",
-    "title": "Engineering Lead, Vehicle Software",
-    "company": "Anduril Industries",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU’LL DO Lead the team’s technical direction and delivery against customer milestones, and act as a technical point of contact for…",
-      "8+ years of production-grade C++ and/or Rust experience in a Linux development environment Experience leading a team of software engineers…",
-      "Distributed communication networks and message standards Knowledge of military systems and operational tactics The salary range for this…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5282396007?gh_jid=5282396007",
-    "posted_at": "2026-12-03T18:44:45Z"
-  },
-  {
-    "id": "gh-andurilindustries-5295391007",
-    "title": "Mission Software Engineer - Vehicle Software",
-    "company": "Anduril Industries",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU’LL DO Drive solutions that balance end-user needs with the requirements of government customers, industry partners and Anduril…",
-      "Experience building software solutions involving significant amounts of data processing and analysis Ability to quickly understand and…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5295391007?gh_jid=5295391007",
-    "posted_at": "2026-12-03T18:44:45Z"
   }
 ]

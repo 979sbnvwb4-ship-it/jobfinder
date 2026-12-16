@@ -1,5 +1,667 @@
 [
   {
+    "id": "gh-databricks-8886517002",
+    "title": "Sr. Solutions Architect - Travel and Hospitality",
+    "company": "Databricks",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Sr. Solutions Architect - Travel and Hospitality position at Databricks in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002",
+    "posted_at": "2026-12-16T01:01:42Z"
+  },
+  {
+    "id": "gh-andurilindustries-5318920007",
+    "title": "Manufacturing Engineer, Barracuda Energetics Integration",
+    "company": "Anduril Industries",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Manufacturing Engineer, Barracuda Energetics Integration position at Anduril Industries in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318920007?gh_jid=5318920007",
+    "posted_at": "2026-12-16T00:43:46Z"
+  },
+  {
+    "id": "gh-databricks-8819053002",
+    "title": "Senior Solutions Architect",
+    "company": "Databricks",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Senior Solutions Architect position at Databricks in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002",
+    "posted_at": "2026-12-16T00:37:16Z"
+  },
+  {
+    "id": "gh-databricks-8637768002",
+    "title": "Solutions Architect - Financial Services (Banking and Payments)",
+    "company": "Databricks",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Solutions Architect - Financial Services (Banking and Payments) position at Databricks in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8637768002",
+    "posted_at": "2026-12-16T00:23:20Z"
+  },
+  {
+    "id": "gh-qualtrics-8460525",
+    "title": "Program Manager, Qualtrics Partner Network (QPN)",
+    "company": "Qualtrics",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Program Manager, Qualtrics Partner Network (QPN) position at Qualtrics in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8460525?gh_jid=8460525",
+    "posted_at": "2026-12-16T00:21:58Z"
+  },
+  {
+    "id": "gh-databricks-8979817002",
+    "title": "Sr. Forward Deployed Engineer (Financial Services)",
+    "company": "Databricks",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Sr. Forward Deployed Engineer (Financial Services) position at Databricks in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979817002",
+    "posted_at": "2026-12-16T00:09:19Z"
+  },
+  {
+    "id": "gh-databricks-8592928002",
+    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+    "company": "Databricks",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Sr. Forward Deployed Engineer (FDE) - Financial Services position at Databricks in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
+    "posted_at": "2026-12-16T00:07:56Z"
+  },
+  {
+    "id": "gh-tripactions-8448589",
+    "title": "Senior Indirect Tax Analyst",
+    "company": "Navan",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Senior Indirect Tax Analyst position at Navan in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://navan.com/careers/openings?gh_jid=8448589",
+    "posted_at": "2026-12-15T23:03:03Z"
+  },
+  {
+    "id": "gh-qualtrics-8268446",
+    "title": "Principal Analyst, Revenue Operations Strategy",
+    "company": "Qualtrics",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Principal Analyst, Revenue Operations Strategy position at Qualtrics in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8268446?gh_jid=8268446",
+    "posted_at": "2026-12-15T22:58:34Z"
+  },
+  {
+    "id": "gh-avepoint-8489595",
+    "title": "Director, Analyst Relations",
+    "company": "AvePoint",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Director, Analyst Relations position at AvePoint in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8489595",
+    "posted_at": "2026-12-15T22:32:21Z"
+  },
+  {
+    "id": "gh-altruist-6130107004",
+    "title": "Advisor Onboarding Specialist",
+    "company": "Altruist",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Advisor Onboarding Specialist position at Altruist in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://altruist.com/join-altruist/6130107004?gh_jid=6130107004",
+    "posted_at": "2026-12-15T22:27:54Z"
+  },
+  {
+    "id": "gh-avepoint-8489425",
+    "title": "VP, Pricing & Packaging",
+    "company": "AvePoint",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "VP, Pricing & Packaging position at AvePoint in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8489425",
+    "posted_at": "2026-12-15T22:12:34Z"
+  },
+  {
+    "id": "gh-oldcastlebuildingenvelope-4555383009",
+    "title": "Warehouse Order Puller (CRL)",
+    "company": "Oldcastle BuildingEnvelope",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Warehouse Order Puller (CRL) position at Oldcastle BuildingEnvelope in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4555383009",
+    "posted_at": "2026-12-15T22:09:13Z"
+  },
+  {
+    "id": "gh-withcoverage-4529824009",
+    "title": "Risk Team Lead / Director - Real Estate",
+    "company": "WithCoverage",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Risk Team Lead / Director - Real Estate position at WithCoverage in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/withcoverage/jobs/4529824009",
+    "posted_at": "2026-12-15T21:33:48Z"
+  },
+  {
+    "id": "gh-withcoverage-4529825009",
+    "title": "Risk Team Lead / Director",
+    "company": "WithCoverage",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Risk Team Lead / Director position at WithCoverage in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/withcoverage/jobs/4529825009",
+    "posted_at": "2026-12-15T21:33:47Z"
+  },
+  {
+    "id": "gh-flexport-8488969",
+    "title": "Global Operations Specialist",
+    "company": "Flexport",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Global Operations Specialist position at Flexport in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8488969",
+    "posted_at": "2026-12-15T21:14:33Z"
+  },
+  {
+    "id": "ashby-base-power-049804e8-f9b9-440a-b911-e466e6fa2ace",
+    "title": "Retail Energy Associate (Dallas)",
+    "company": "Base Power",
+    "city": "Dallas, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "- Ability to spend several hours on the sales floor.",
+      "Applicants must be at least 18 and able to pass a background check.",
+      "Preferred Skills - Experience in retail sales, in-store promotions or energy sales."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/049804e8-f9b9-440a-b911-e466e6fa2ace",
+    "posted_at": "2026-12-15T21:09:26Z"
+  },
+  {
+    "id": "ashby-riveron-d42f7fc7-64f0-4354-ba85-4af0bd8d36e2",
+    "title": "OneStream Architect",
+    "company": "Riveron",
+    "city": "Dallas, TX",
+    "job_type": "Full-time",
+    "summary": "Riveron's OneStream team is looking for a Solution Architect to join our growing Technology and Innovation practice. This role is designed for an experienced OneStream and Corporate Performance Management (CPM) professional with deep technical and functional expertise, strong client delivery…",
+    "requirements": [
+      "This role is designed for an experienced OneStream and Corporate Performance Management (CPM) professional with deep technical and…",
+      "Who You Are - Bachelor's degree, preferably in Accounting, Finance, or MIS - 8+ years of CPM implementation and optimization experience…",
+      "In this client-facing role, you will partner with key client stakeholders, including CFOs and Controllers, and lead the technical delivery…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/riveron/d42f7fc7-64f0-4354-ba85-4af0bd8d36e2",
+    "posted_at": "2026-12-15T21:07:31Z"
+  },
+  {
+    "id": "gh-torcrobotics-8985461002",
+    "title": "ML Engineer, II - Tracking",
+    "company": "Torc Robotics",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "ML Engineer, II - Tracking position at Torc Robotics in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8985461002",
+    "posted_at": "2026-12-15T21:06:36Z"
+  },
+  {
+    "id": "gh-toast-8469372",
+    "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)",
+    "company": "Toast",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin) position at Toast in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8469372",
+    "posted_at": "2026-12-15T21:03:41Z"
+  },
+  {
+    "id": "gh-toast-8486779",
+    "title": "Customer Growth Sales Account Executive - Dallas, TX",
+    "company": "Toast",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Customer Growth Sales Account Executive - Dallas, TX position at Toast in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8486779",
+    "posted_at": "2026-12-15T21:03:41Z"
+  },
+  {
+    "id": "gh-toast-7851539",
+    "title": "Territory Account Executive , Retail - North Dallas, TX",
+    "company": "Toast",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Territory Account Executive , Retail - North Dallas, TX position at Toast in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.toasttab.com/jobs?gh_jid=7851539",
+    "posted_at": "2026-12-15T21:03:41Z"
+  },
+  {
+    "id": "gh-wilsonelserattorneys-5218986008",
+    "title": "National Litigation & Claims Management Attorney",
+    "company": "Wilson Elser - Attorneys",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "National Litigation & Claims Management Attorney position at Wilson Elser - Attorneys in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wilsonelserattorneys/jobs/5218986008",
+    "posted_at": "2026-12-15T20:58:03Z"
+  },
+  {
+    "id": "gh-hippo70-8987296002",
+    "title": "Associate Program Manager",
+    "company": "Hippo Insurance",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Associate Program Manager position at Hippo Insurance in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8987296002?gh_jid=8987296002",
+    "posted_at": "2026-12-15T20:12:13Z"
+  },
+  {
+    "id": "gh-seisandbox-4087855005",
+    "title": "Strategy and Operations Consultant",
+    "company": "SEI",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Strategy and Operations Consultant position at SEI in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/seisandbox/jobs/4087855005",
+    "posted_at": "2026-12-15T18:41:04Z"
+  },
+  {
+    "id": "gh-seisandbox-4087853005",
+    "title": "Concept to Delivery Consultant",
+    "company": "SEI",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Concept to Delivery Consultant position at SEI in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/seisandbox/jobs/4087853005",
+    "posted_at": "2026-12-15T18:39:25Z"
+  },
+  {
+    "id": "gh-bgeinc-5356354008",
+    "title": "Digital Delivery Manager – Bentley Technologies",
+    "company": "BGE, Inc",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Digital Delivery Manager – Bentley Technologies position at BGE, Inc in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/bgeinc/jobs/5356354008",
+    "posted_at": "2026-12-15T18:34:23Z"
+  },
+  {
+    "id": "gh-texaschillersystemsasp-5404943008",
+    "title": "HVAC Account Executive",
+    "company": "Texas Chiller Systems",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "HVAC Account Executive position at Texas Chiller Systems in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/texaschillersystemsasp/jobs/5404943008",
+    "posted_at": "2026-12-15T18:12:03Z"
+  },
+  {
+    "id": "gh-carvana-8488019",
+    "title": "Multi-Site Safety Specialist",
+    "company": "Carvana",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Multi-Site Safety Specialist position at Carvana in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.carvana.com/careers/apply?gh_jid=8488019",
+    "posted_at": "2026-12-15T17:54:31Z"
+  },
+  {
+    "id": "gh-eositsolutions-8960617002",
+    "title": "Network Services Automation Architect",
+    "company": "EOS",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Network Services Automation Architect position at EOS in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://eosits.com/company/careers/?gh_jid=8960617002",
+    "posted_at": "2026-12-15T17:52:01Z"
+  },
+  {
+    "id": "gh-eositsolutions-8935214002",
+    "title": "Senior Architect",
+    "company": "EOS",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Senior Architect position at EOS in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://eosits.com/company/careers/?gh_jid=8935214002",
+    "posted_at": "2026-12-15T17:51:04Z"
+  },
+  {
+    "id": "gh-eositsolutions-8935218002",
+    "title": "Principal Architect - Perimeter/DMZ",
+    "company": "EOS",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Principal Architect - Perimeter/DMZ position at EOS in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://eosits.com/company/careers/?gh_jid=8935218002",
+    "posted_at": "2026-12-15T17:50:33Z"
+  },
+  {
+    "id": "gh-abclegalservices-7784174003",
+    "title": "Legal Process Server - Downtown Dallas",
+    "company": "ABC Legal Services",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Legal Process Server - Downtown Dallas position at ABC Legal Services in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.abclegal.com/job-openings/job?id=7784174003&gh_jid=7784174003",
+    "posted_at": "2026-12-15T17:19:51Z"
+  },
+  {
+    "id": "ashby-bestow-df5ebc0c-435d-430b-b0e3-23f36cb0389d",
+    "title": "Business Operations and AI Intern",
+    "company": "Bestow",
+    "city": "Dallas, TX",
+    "job_type": "Internship",
+    "summary": "ABOUT BESTOW Life insurance is one of the world's most important products. It's also one of the hardest to build, distribute, and modernize.",
+    "requirements": [
+      "Our platform unifies the fragmented, legacy value chain, enabling carriers to launch products in weeks instead of years.",
+      "WHAT YOU'LL DO - Build the AI context layer: Help construct and maintain the knowledge base that powers Bestow's internal AI tools…",
+      "- Build executive-ready materials: Produce pitch decks and financial models that go in front of department heads and the leadership team…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d",
+    "posted_at": "2026-12-15T17:03:11Z"
+  },
+  {
+    "id": "gh-pearceservices-5496455008",
+    "title": "EV Charging Field Service Technician",
+    "company": "Pearce Services",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "EV Charging Field Service Technician position at Pearce Services in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pearceservices/jobs/5496455008",
+    "posted_at": "2026-12-15T16:47:31Z"
+  },
+  {
+    "id": "gh-brph-4552847009",
+    "title": "Project Manager",
+    "company": "BRPH",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Project Manager position at BRPH in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/brph/jobs/4552847009",
+    "posted_at": "2026-12-15T16:35:49Z"
+  },
+  {
+    "id": "ashby-union-tech-17c69ec3-b610-473c-a924-377baa0985a5",
+    "title": "NDT Level II Magnetic Particle Tester",
+    "company": "Union Tech",
+    "city": "Dallas, TX",
+    "job_type": "Full-time",
+    "summary": "Union Technologies is reindustrializing America’s defense manufacturing base with a first-of-its-kind Factories-as-a-Stockpile™ model, integrating advanced robotics, manufacturing, and software into sovereign factory systems at scale. Headquartered in Dallas, Texas, UNION is dedicated to restoring…",
+    "requirements": [
+      "This role requires certification-level expertise, the ability to interpret results, and ensuring compliance with applicable codes and…",
+      "A successful Level II Magnetic Particle Tester will demonstrate strong technical proficiency, attention to detail, and a commitment to…",
+      "RESPONSIBILITIES • Perform magnetic particle inspections on raw materials, forgings, and machined components in accordance with applicable…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/union-tech/17c69ec3-b610-473c-a924-377baa0985a5",
+    "posted_at": "2026-12-15T16:31:49Z"
+  },
+  {
+    "id": "gh-brph-4369112009",
+    "title": "Senior Mechanical Engineer",
+    "company": "BRPH",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Senior Mechanical Engineer position at BRPH in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/brph/jobs/4369112009",
+    "posted_at": "2026-12-15T15:55:51Z"
+  },
+  {
+    "id": "gh-keeleyconstruction-4764773005",
+    "title": "Senior Project Engineer",
+    "company": "Keeley Construction",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Senior Project Engineer position at Keeley Construction in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/keeleyconstruction/jobs/4764773005",
+    "posted_at": "2026-12-15T15:50:26Z"
+  },
+  {
+    "id": "gh-olsson-5510721008",
+    "title": "Talent Development Senior Specialist",
+    "company": "Olsson",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Talent Development Senior Specialist position at Olsson in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/olsson/jobs/5510721008",
+    "posted_at": "2026-12-15T15:43:21Z"
+  },
+  {
+    "id": "ashby-union-tech-ec43d9b1-75ef-49f6-ac65-7619ada2b826",
+    "title": "NDT Level II Ultrasonic Tester",
+    "company": "Union Tech",
+    "city": "Dallas, TX",
+    "job_type": "Full-time",
+    "summary": "Union Technologies is reindustrializing America’s defense manufacturing base with a first-of-its-kind Factories-as-a-Stockpile™ model, integrating advanced robotics, manufacturing, and software into sovereign factory systems at scale. Headquartered in Dallas, Texas, UNION is dedicated to restoring…",
+    "requirements": [
+      "This role requires certification-level expertise, the ability to interpret results, and ensuring compliance with applicable codes and…",
+      "A successful Level II Ultrasonic Tester will demonstrate strong technical proficiency, attention to detail, and a commitment to quality and…",
+      "RESPONSIBILITIES • Perform ultrasonic inspections on raw materials, forgings, and machined components in accordance with applicable…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/union-tech/ec43d9b1-75ef-49f6-ac65-7619ada2b826",
+    "posted_at": "2026-12-15T15:41:53Z"
+  },
+  {
+    "id": "gh-loenbro-4553659009",
+    "title": "Director, Human Resources Business Partner (Technical Services)",
+    "company": "Loenbro",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Director, Human Resources Business Partner (Technical Services) position at Loenbro in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/loenbro/jobs/4553659009",
+    "posted_at": "2026-12-15T15:39:45Z"
+  },
+  {
+    "id": "gh-carvana-8403553",
+    "title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
+    "company": "Carvana",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Entry-Level Automotive Detailer / Lot Attendant Post Production position at Carvana in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.carvana.com/careers/apply?gh_jid=8403553",
+    "posted_at": "2026-12-15T15:36:07Z"
+  },
+  {
+    "id": "gh-pmg-8815455002",
+    "title": "SEM Senior Manager",
+    "company": "PMG",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "SEM Senior Manager position at PMG in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pmg/jobs/8815455002",
+    "posted_at": "2026-12-15T15:30:26Z"
+  },
+  {
+    "id": "ashby-directive-e5b75977-367c-42bf-9a16-36daf3b89b4c",
+    "title": "General Counsel (Remote US)",
+    "company": "Directive",
+    "city": "Dallas, TX",
+    "job_type": "Full-time",
+    "summary": "GENERAL COUNSEL (REMOTE US) Department: Legal | Reports to: CEO | Location: Remote, United States | Employment type: Full time ABOUT DIRECTIVE Directive Consulting is the leading B2B marketing agency for companies that are done optimizing for metrics that don't move the business. With over a decade…",
+    "requirements": [
+      "We're looking for an attorney who has spent years at a law firm representing marketing, advertising, and media agencies, and who is ready…",
+      "At Directive, we're always looking to connect with talented people who care about work that actually counts.",
+      "We now serve clients and employ team members across the United States, Canada, Mexico, and the UK, and we're building the legal foundation…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/directive/e5b75977-367c-42bf-9a16-36daf3b89b4c",
+    "posted_at": "2026-12-15T15:26:41Z"
+  },
+  {
+    "id": "gh-reachdesk-5056393101",
+    "title": "Warehouse Associate",
+    "company": "Reachdesk Ltd",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Warehouse Associate position at Reachdesk Ltd in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/reachdesk/jobs/5056393101",
+    "posted_at": "2026-12-15T15:25:40Z"
+  },
+  {
+    "id": "gh-qualtrics-8485766",
+    "title": "Senior Solution Engineer",
+    "company": "Qualtrics",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Senior Solution Engineer position at Qualtrics in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8485766?gh_jid=8485766",
+    "posted_at": "2026-12-15T15:23:41Z"
+  },
+  {
+    "id": "gh-pmg-7531910002",
+    "title": "Client Strategy Senior Lead - Media",
+    "company": "PMG",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Client Strategy Senior Lead - Media position at PMG in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pmg/jobs/7531910002",
+    "posted_at": "2026-12-15T15:11:07Z"
+  },
+  {
+    "id": "gh-dlrgroup-5441863008",
+    "title": "Mechanical Engineering Intern | Summer 2027",
+    "company": "DLR Group",
+    "city": "Dallas, TX",
+    "job_type": "Internship",
+    "summary": "Mechanical Engineering Intern | Summer 2027 position at DLR Group in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441863008",
+    "posted_at": "2026-12-15T15:05:54Z"
+  },
+  {
+    "id": "gh-pmg-8924443002",
+    "title": "Client Strategy Director",
+    "company": "PMG",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Client Strategy Director position at PMG in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pmg/jobs/8924443002",
+    "posted_at": "2026-12-15T15:01:07Z"
+  },
+  {
     "id": "gh-doordashusa-8487052",
     "title": "Copy of Senior Customer Success Manager",
     "company": "DoorDash USA",
@@ -164,6 +826,71 @@
     "posted_at": "2026-12-14T22:21:45Z"
   },
   {
+    "id": "gh-vitalcaringgroup-4463705009",
+    "title": "Administrative Specialist",
+    "company": "VitalCaring Group",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Administrative Specialist position at VitalCaring Group in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4463705009",
+    "posted_at": "2026-12-14T22:20:44Z"
+  },
+  {
+    "id": "gh-vitalcaringgroup-4525160009",
+    "title": "Home Health LVN Licensed Vocational Nurse",
+    "company": "VitalCaring Group",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Home Health LVN Licensed Vocational Nurse position at VitalCaring Group in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4525160009",
+    "posted_at": "2026-12-14T22:20:44Z"
+  },
+  {
+    "id": "gh-vitalcaringgroup-4463985009",
+    "title": "Physical Therapist PT",
+    "company": "VitalCaring Group",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Physical Therapist PT position at VitalCaring Group in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4463985009",
+    "posted_at": "2026-12-14T22:20:44Z"
+  },
+  {
+    "id": "gh-vitalcaringgroup-4369745009",
+    "title": "Registered Nurse, RN - Home Health - PRN",
+    "company": "VitalCaring Group",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Registered Nurse, RN - Home Health - PRN position at VitalCaring Group in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4369745009",
+    "posted_at": "2026-12-14T22:20:44Z"
+  },
+  {
+    "id": "gh-vitalcaringgroup-4363471009",
+    "title": "Sales Care Transition Navigator - (Home Health)",
+    "company": "VitalCaring Group",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Sales Care Transition Navigator - (Home Health) position at VitalCaring Group in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4363471009",
+    "posted_at": "2026-12-14T22:20:44Z"
+  },
+  {
     "id": "gh-northmarq-5383498008",
     "title": "2027 Early Career Professionals - Talent Pipeline",
     "company": "Northmarq",
@@ -227,6 +954,19 @@
     ],
     "apply_url": "https://oscarhealth.com/careers/jobs?gh_jid=8486388",
     "posted_at": "2026-12-14T21:47:42Z"
+  },
+  {
+    "id": "gh-accelerationpartners-8473427",
+    "title": "Associate Account Manager, Influencer Marketing",
+    "company": "Acceleration Partners",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Associate Account Manager, Influencer Marketing position at Acceleration Partners in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accelerationpartners/jobs/8473427",
+    "posted_at": "2026-12-14T21:42:31Z"
   },
   {
     "id": "gh-northmarq-5140954008",
@@ -1374,6 +2114,19 @@
     "posted_at": "2026-12-14T16:27:50Z"
   },
   {
+    "id": "gh-takecommandhealth-5182343007",
+    "title": "Staff Software Engineer – Payments & Ledger",
+    "company": "Take Command Health",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Staff Software Engineer – Payments & Ledger position at Take Command Health in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.takecommandhealth.com/careers/apply?gh_jid=5182343007",
+    "posted_at": "2026-12-14T16:13:50Z"
+  },
+  {
     "id": "gh-syskahennessy-7743136",
     "title": "Associate Practice Area Director - Healthcare",
     "company": "Syska Hennessy Group",
@@ -1437,6 +2190,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/crisprecruit/jobs/5291891007",
     "posted_at": "2026-12-14T15:28:42Z"
+  },
+  {
+    "id": "gh-figure-8687828002",
+    "title": "Workforce Management Forecasting Analyst",
+    "company": "Figure Lending",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Workforce Management Forecasting Analyst position at Figure Lending in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/figure/jobs/8687828002",
+    "posted_at": "2026-12-14T15:15:32Z"
   },
   {
     "id": "gh-axogen-8976101002",
@@ -1819,6 +2585,32 @@
     "posted_at": "2026-12-12T01:50:46Z"
   },
   {
+    "id": "gh-axon-6592810003",
+    "title": "Deployment Engineer II, Fusus",
+    "company": "Axon",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Deployment Engineer II, Fusus position at Axon in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6592810003",
+    "posted_at": "2026-12-12T01:49:36Z"
+  },
+  {
+    "id": "gh-axon-7677988003",
+    "title": "Senior Sales Engineer, Enterprise",
+    "company": "Axon",
+    "city": "Dallas, TX",
+    "job_type": "Other",
+    "summary": "Senior Sales Engineer, Enterprise position at Axon in Dallas, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7677988003",
+    "posted_at": "2026-12-12T01:49:36Z"
+  },
+  {
     "id": "gh-thegialliancemanagementllccompany-5484121008",
     "title": "APP - Advanced Practice Provider, PA, Dallas, TX",
     "company": "The Specialty Alliance",
@@ -1916,945 +2708,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5447739008",
     "posted_at": "2026-12-11T22:46:44Z"
-  },
-  {
-    "id": "gh-andurilindustries-5308954007",
-    "title": "Autonomous Test Engineer - Advanced Effects",
-    "company": "Anduril Industries",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Act as lead or supporting test engineer for missile or weapon systems to include development, certification and integration test of…",
-      "REQUIRED QUALIFICATIONS A bachelor's degree in engineering or a related technical discipline from an accredited institution.",
-      "May substitute equivalent engineering experience in lieu of education.",
-      "3+ years of experience as test conductor/director for developmental aircraft, weapons, or missile systems."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308954007?gh_jid=5308954007",
-    "posted_at": "2026-12-11T22:32:28Z"
-  },
-  {
-    "id": "gh-andurilindustries-5308961007",
-    "title": "Senior Flight Test Engineer - Advanced Effects (Missiles)",
-    "company": "Anduril Industries",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Act as lead or supporting test engineer for missile or weapon systems to include development, certification and integration test of…",
-      "REQUIRED QUALIFICATIONS A bachelor's degree in engineering or a related technical discipline from an accredited institution.",
-      "May substitute equivalent engineering experience in lieu of education.",
-      "8+ years of experience as test conductor/director for developmental aircraft, weapons, or missile systems."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308961007?gh_jid=5308961007",
-    "posted_at": "2026-12-11T22:32:28Z"
-  },
-  {
-    "id": "gh-metroveincenters-4549242009",
-    "title": "Traveling Nurse Practitioner or Physicians Assistant",
-    "company": "Metro Vein Centers",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Traveling Nurse Practitioner or Physicians Assistant position at Metro Vein Centers in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/metroveincenters/jobs/4549242009",
-    "posted_at": "2026-12-11T22:28:14Z"
-  },
-  {
-    "id": "gh-newrelic-5507253008",
-    "title": "Lead Business Systems Analyst - Workday Adaptive Planning",
-    "company": "New Relic",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "Collaboration: Ability to communicate complex technical details clearly to non-technical stakeholders.",
-      "What We're Looking For: Experience: 4+ years in Finance Systems/Analysis, including 3+ years administering Workday Adaptive Planning.",
-      "Technical Skills: Expertise in Adaptive Planning model management, formulas, OfficeConnect, Web Reporting, and Dashboards.",
-      "Nice to Have Skills: Certifications: Workday Adaptive Planning certifications.",
-      "Education: Bachelor's degree in Finance, Accounting, CS, IT, or equivalent experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5507253008",
-    "posted_at": "2026-12-11T22:17:17Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4426010009",
-    "title": "Engineering Manager, Client Platform (iOS, Android, and Web) REMOTE",
-    "company": "Fanatics Collectibles",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Qualifications Required 8+ years of professional software engineering experience 2+ years of experience managing and developing engineers…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4426010009",
-    "posted_at": "2026-12-11T22:10:53Z"
-  },
-  {
-    "id": "gh-doordashusa-8465402",
-    "title": "Sales Engineer, SMB Ads Sales",
-    "company": "DoorDash USA",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About the Team The SMB Ads Sales team is part of DoorDash's Account Development organization. We help small and mid-sized restaurants use DoorDash advertising, including Sponsored Listings and Promotions, to reach new customers and grow their business profitably.",
-    "requirements": [
-      "You have 2-3 years of experience with SQL, web development languages (HTML, CSS, JavaScript), and APIs You have worked closely with sales…",
-      "We are a new, specialized team focused entirely on advertising, and we work closely with Account Management, Business Development, and…",
-      "About the Role As a Sales Engineer on the SMB Ads Sales team, you will be the technical and analytical partner for a team of advertising…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465402",
-    "posted_at": "2026-12-11T22:06:14Z"
-  },
-  {
-    "id": "gh-newrelic-5436245008",
-    "title": "GTM AI Engineer (Automation & AI)",
-    "company": "New Relic",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "This role requires 2+ years of experience in GTM systems, revenue operations, or sales architecture at a fast-moving company Built or…",
-      "Pay within this range varies by work location and may also depend on job-related factors such as an applicant’s skills, qualifications, and…",
-      "Our hiring process In compliance with applicable law, all persons hired will be required to verify identity and eligibility to work and to…",
-      "Note: Our stewardship of the data of thousands of customers means that a criminal background check is required to join New Relic."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5436245008",
-    "posted_at": "2026-12-11T22:00:39Z"
-  },
-  {
-    "id": "gh-takecommandhealth-5311952007",
-    "title": "Senior Product Manager II",
-    "company": "Take Command Health",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Senior Product Manager II position at Take Command Health in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.takecommandhealth.com/careers/apply?gh_jid=5311952007",
-    "posted_at": "2026-12-11T21:47:25Z"
-  },
-  {
-    "id": "gh-wing-8809461002",
-    "title": "Flight Staff Manager",
-    "company": "Wing",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About Wing: Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution.",
-    "requirements": [
-      "If you bring at least one year of successful leadership experience with small teams, a year or more as a PIC in Part 135 commercial drone…",
-      "Any applicant applying to a FAA/DOT regulated role who has previously tested positive on any required drug or alcohol test at a former…",
-      "Champion the skill development and career progression of your team through continuous coaching, performance evaluations, and targeted…",
-      "Orchestrate comprehensive onboarding and training programs for new hires, accelerating their path to proficiency while ensuring strict…",
-      "What You'll Need: Current FAA Part 107 Remote Pilot certificate."
-    ],
-    "apply_url": "https://wing.com/careers/8809461002?gh_jid=8809461002",
-    "posted_at": "2026-12-11T21:45:49Z"
-  },
-  {
-    "id": "gh-lpc-5324997007",
-    "title": "Project Manager (Tenant Improvements)",
-    "company": "Lincoln Property Company",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "The Project Manager independently manages moderate to large-scale capital improvement projects, serving as the primary point of contact for owners and clients. This role owns project budgets, schedules, and vendor performance for assigned projects within the market, ensuring projects are delivered…",
-    "requirements": [
-      "Qualifications 5+ years of experience managing commercial construction and/or tenant improvement projects.",
-      "Proven vendor and contractor management and negotiation skills.",
-      "Excellent client-facing communication and relationship management skills.",
-      "Proficiency in project management software (e.g., Procore, MS Project) and Microsoft Office.",
-      "Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lpc/jobs/5324997007",
-    "posted_at": "2026-12-11T21:42:22Z"
-  },
-  {
-    "id": "gh-carvana-8334802",
-    "title": "Entry-Level Automotive Detailer / Lot Attendant - 2nd Shift",
-    "company": "Carvana",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "We’re hiring for entry-level auto roles at Carvana - the fastest-growing used automotive retailer in U.S. history and one of the four fastest companies to make the Fortune 500.",
-    "requirements": [
-      "If you’re joining us in an entry-level position, we offer training programs to make sure your skills and pay progress along with the…",
-      "ASE and tool reimbursement programs Tuition reimbursement and student loan repayment Schedule: We do everything we can to deliver an…",
-      "We also have a variety of other automotive roles available in one of our 18 locations across the country – take a look at our Careers site…",
-      "Some positions may be subject to an Motor Vehicle Records (MVR) check An ability to work in a fast-paced, ever-changing production…",
-      "Must be at least 18 years of age and possess a valid driver’s license."
-    ],
-    "apply_url": "https://www.carvana.com/careers/apply?gh_jid=8334802",
-    "posted_at": "2026-12-11T21:32:25Z"
-  },
-  {
-    "id": "gh-luminaryhospice-5465332008",
-    "title": "Hospice Care Consultant",
-    "company": "Luminary Hospice",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Reports To: Executive Director About Luminary Hospice: At Luminary Hospice, we are a mission-driven organization that empowers our team members to shape our culture in order to allow them to provide the highest quality support to patients and families throughout their entire end-of-life journey…",
-    "requirements": [
-      "A bachelor's degree in Marketing, Business Administration, or related field preferred.",
-      "At least two (2) years experience in health care marketing, preferably in hospice care preferred.",
-      "Proficient in MS Office applications and ability to learn department and job-specific software systems.",
-      "Demonstrate organizational skills.",
-      "Demonstrate effective verbal and written communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/luminaryhospice/jobs/5465332008",
-    "posted_at": "2026-12-11T21:06:28Z"
-  },
-  {
-    "id": "gh-qualtrics-8156696",
-    "title": "Senior Account Executive New Logo - Dallas",
-    "company": "Qualtrics",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients…",
-    "requirements": [
-      "But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally.",
-      "Senior Account Executive - Corporate - New Logo Why We Have This Role We are looking for someone to join our AE team with 5+ years of…",
-      "Our Account Executive team is a group of highly driven individuals dedicated to closing experience gaps.",
-      "Our SaaS platform is used to help some of the largest organizations in the world drive action with pre-built experience management (XM)…",
-      "Ability to acquire clients."
-    ],
-    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8156696?gh_jid=8156696",
-    "posted_at": "2026-12-11T21:05:03Z"
-  },
-  {
-    "id": "gh-accordion-8444001",
-    "title": "Vice President",
-    "company": "Accordion",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Vice President position at Accordion in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8444001",
-    "posted_at": "2026-12-11T21:00:04Z"
-  },
-  {
-    "id": "gh-accordion-8446790",
-    "title": "Director",
-    "company": "Accordion",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
-    "requirements": [
-      "You will provide extensive financial and operational support on client engagements across a variety of industries and markets; utilize…",
-      "Develop and furnish appraisal of business options, in-court and out-of-court restructuring alternatives and contingency plans as needed…",
-      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
-      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8446790",
-    "posted_at": "2026-12-11T20:56:24Z"
-  },
-  {
-    "id": "gh-accordion-8412578",
-    "title": "Associate",
-    "company": "Accordion",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
-    "requirements": [
-      "You will provide extensive financial and operational support on client engagements across a variety of industries and markets; utilize…",
-      "What You’ll Do: Perform analysis of current and historical business performance and capital structure Develop 13-week cash flow forecasts…",
-      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
-      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8412578",
-    "posted_at": "2026-12-11T20:52:54Z"
-  },
-  {
-    "id": "gh-astspacemobile-4746138005",
-    "title": "Agentic PMO Product Owner",
-    "company": "AST SpaceMobile",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "AST SpaceMobile and our global partners are building the first and only space-based cellular broadband network to be accessible by standard smartphones. Called SpaceMobile, this ultra-powerful network is being designed to provide connectivity at 4G/5G speeds everywhere on the planet – on land, at…",
-    "requirements": [
-      "The ideal candidate combines strong product ownership experience with expertise in automation, AI-enabled technologies, workflow…",
-      "Key Responsibilities Own the product backlog, roadmap, release plans, and business value objectives for AI-enabled products, automation…",
-      "Position Overview We are seeking an Agentic PMO Product Owner to join our Program Management Office (PMO) and lead the delivery of…"
-    ],
-    "apply_url": "https://ast-science.com/company/careers/?gh_jid=4746138005",
-    "posted_at": "2026-12-11T20:42:49Z"
-  },
-  {
-    "id": "gh-coreweave-4735857006",
-    "title": "Senior People Business Partner",
-    "company": "CoreWeave",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "You think about the upstream and downstream implications of every recommendation, build trusted relationships through coaching and…",
-      "What You'll Bring: 8+ years of progressive and relevant HR Business Partner experience, especially helpful if you’ve had significant time…",
-      "We believe in investing in our people and value candidates who can bring their own diverse experiences to our teams, even if you aren't a…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4735857006&board=coreweave&gh_jid=4735857006",
-    "posted_at": "2026-12-11T20:19:08Z"
-  },
-  {
-    "id": "gh-hippo70-8382050002",
-    "title": "Program Business Director",
-    "company": "Hippo Insurance",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Title : Program Business Director Location : Morristown, NJ / Dallas, TX / Austin, TX / San Jose, CA Reports To : Chief Program & Underwriting Officer, Spinnaker About Hippo: Hippo was built on a promise: make homeownership effortless. Nearly a decade later, that mission still drives us.",
-    "requirements": [
-      "underwriting guidelines, forms development, claims operations) Key Program Audit responsibilities include: Conduct underwriting audits and…",
-      "Exact compensation may vary based on several job-related factors that are unique to each candidate, including but not limited to: skill…",
-      "We use technology and data to help our customers stay ahead of problems and protect what matters most."
-    ],
-    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8382050002?gh_jid=8382050002",
-    "posted_at": "2026-12-11T20:02:26Z"
-  },
-  {
-    "id": "gh-hippo70-8961489002",
-    "title": "Insurance Product Manager, Homeowners",
-    "company": "Hippo Insurance",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Role: Homeowner Product Manager, Insurance Product Management Department: Insurance Product Management Reports To: Sr. Manager, Insurance Product Management (Insurance) About Hippo: Hippo was built on a promise: make homeownership effortless.",
-    "requirements": [
-      "As a Countrywide Homeowner PM, you’ll work cross-functionally with Sales, Marketing, Underwriting, Actuarial, and our external partners to…",
-      "Must Haves Bachelor’s degree in insurance, business, economics, actuarial science, or a related analytical field.",
-      "5+ years of personal lines insurance experience, with exposure to the Homeowners line.",
-      "Demonstrated experience in support roles for state or line of business teams Proven track record in corporate functions such as Product…",
-      "Demonstrated ability to contribute through reporting, analytics, research, and bringing it all together in the form of a comprehensive…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/8961489002?gh_jid=8961489002",
-    "posted_at": "2026-12-11T20:01:38Z"
-  },
-  {
-    "id": "gh-doordashusa-8464216",
-    "title": "Senior Manager, Account Management",
-    "company": "DoorDash USA",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About the Team The Account Management team drives growth, retention, and long-term success for DoorDash’s most strategic restaurant partners. We sit at the intersection of merchant experience, revenue growth, and operational excellence, partnering closely with Sales, Product, and Strategy.",
-    "requirements": [
-      "We sit at the intersection of merchant experience, revenue growth, and operational excellence, partnering closely with Sales, Product, and…",
-      "Given the regional scope and importance of proximity to our teams and partners in these areas, candidates must be comfortable with travel…",
-      "Candidates must be comfortable with travel and on-the-ground presence in region to effectively lead teams, manage escalations, and build…",
-      "We’re excited about you because… You have 8+ years of experience in account management, sales, consulting, or a related field, including 3+…",
-      "Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8464216",
-    "posted_at": "2026-12-11T19:06:21Z"
-  },
-  {
-    "id": "gh-luminaryhospice-5497439008",
-    "title": "Area Director of Business Development",
-    "company": "Luminary Hospice",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Job Title/Position: Area Director of Business Development Location: Dallas/Fort Worth Reports To: Chief Growth Officer About Luminary Hospice: At Luminary Hospice, we are a mission-driven organization that empowers our team members to shape our culture in order to allow them to provide the highest…",
-    "requirements": [
-      "Collaborate with clinical leaders to ensure messaging aligns with quality of care and patient/family experience goals.",
-      "Bachelor’s degree in Marketing , Business Administration, Healthcare Administration, or related field (preferred).",
-      "Minimum five (5) years of experience in healthcare sales or business development, with at least two (2) years in hospice, home health, or…",
-      "Strong analytical skills and the ability to interpret data to drive strategy.",
-      "Exceptional relationship-building skills with the ability to influence without direct authority."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/luminaryhospice/jobs/5497439008",
-    "posted_at": "2026-12-11T18:59:26Z"
-  },
-  {
-    "id": "lever-destinationknot-0be6c110-296d-49ce-9e7d-132fa9fa8158",
-    "title": "Remote Customer Service Representative – Travel",
-    "company": "Destinationknot",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Job Title: Remote Customer Service Representative – Travel 📍 Location: Remote About Us We specialize in crafting personalized travel experiences that create lasting memories. As we continue to grow, we are seeking motivated professionals to join our team and help connect clients with our services.",
-    "requirements": [
-      "This role is ideal for individuals with strong communication skills who enjoy engaging with people and assisting them in their travel…",
-      "Qualifications ✔️ Strong communication and interpersonal skills ✔️ Experience in customer service, sales, or appointment setting is a plus…",
-      "Job Overview We are looking for a Work From Home Travel Advisor to support our travel advisory team by scheduling client consultations."
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/0be6c110-296d-49ce-9e7d-132fa9fa8158",
-    "posted_at": "2026-12-11T18:53:35Z"
-  },
-  {
-    "id": "lever-destinationknot-588c2aff-0ce2-4516-9456-409cea85a761",
-    "title": "Online Hotel Reservationist |Training Provided",
-    "company": "Destinationknot",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Job Title: Hotel Reservationist Location: Remote Are you passionate about travel and eager to build a rewarding career from anywhere? Join our team as an Hotel Reservationist and help clients create unforgettable travel experiences while enjoying flexible hours, unlimited earning potential, and…",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/588c2aff-0ce2-4516-9456-409cea85a761",
-    "posted_at": "2026-12-11T18:46:03Z"
-  },
-  {
-    "id": "gh-thegialliancemanagementllccompany-5213088008",
-    "title": "CRNA, Dallas, TX",
-    "company": "The Specialty Alliance",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "CRNA Opportunity The Specialty Alliance Ambulatory Surgery Center Large Advanced Private Practice group looking for a dedicated CRNA to join our anesthesia team, providing superior care, working collaboratively with CRNA's, Physicians, and ASC staff. Position Highlights Highly competitive…",
-    "requirements": [
-      "Position Highlights Highly competitive compensation and sign bonus No call - No nights - No weekends - No holidays Flexible scheduling…",
-      "Uniting and empowering the nation’s leading physician-led gastroenterology and urology practices through an exclusive alliance built for…",
-      "Every decision we make is anchored in strengthening patient care."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/5213088008",
-    "posted_at": "2026-12-11T18:44:02Z"
-  },
-  {
-    "id": "gh-thegialliancemanagementllccompany-5213673008",
-    "title": "CRNA (FLOAT), Dallas, TX",
-    "company": "The Specialty Alliance",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "CRNA Opportunity - FLOAT The Specialty Alliance Ambulatory Surgery Center Large Advanced Private Practice group looking for a dedicated CRNA to join our anesthesia team, providing superior care, working collaboratively with CRNA's, Physicians, and ASC staff. Position Highlights Highly competitive…",
-    "requirements": [
-      "Position Highlights Highly competitive compensation and sign bonus No call - No nights - No weekends - No holidays Flexible scheduling…",
-      "Uniting and empowering the nation’s leading physician-led gastroenterology and urology practices through an exclusive alliance built for…",
-      "Every decision we make is anchored in strengthening patient care."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/5213673008",
-    "posted_at": "2026-12-11T18:44:02Z"
-  },
-  {
-    "id": "gh-fairsteadescllc-5508975008",
-    "title": "Assistant Community Manager - Affordable Housing",
-    "company": "Fairstead ESC LLC",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Fairstead is a purpose-driven real estate firm dedicated to building affordable communities across the country. Headquartered in New York, with offices in Colorado, Florida, and Washington DC, Fairstead owns and manages a portfolio of more than 30,000 apartments, including pipeline, across 28…",
-    "requirements": [
-      "Perform or assist with any operations as required to maintain workflow and to meet schedules.",
-      "QUALIFICATIONS: To perform the job successfully, the following skills and/or experience are required to qualify for the position.",
-      "Two (2) years of experience in affordable housing leasing or property management.",
-      "Knowledge and experience in the local residential market.",
-      "Experience with EIV, Yardi and Realpage."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fairsteadescllc/jobs/5508975008",
-    "posted_at": "2026-12-11T18:41:43Z"
-  },
-  {
-    "id": "lever-destinationknot-7a0b6155-679d-481e-b1e8-7479e345b06a",
-    "title": "Flexible Schedule Booking Agent",
-    "company": "Destinationknot",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Flexible Schedule Booking Agent | Fully Remote Location: Remote (U.S.) About Us: We are a premier travel agency partnered with an award-winning host agency with over 70 years of experience. We specialize in crafting unforgettable getaways, offering cruises, hotels, vacation homes, all-inclusive…",
-    "requirements": [
-      "Flexible Schedule Booking Agent | Fully Remote Location: Remote (U.S.) About Us: We are a premier travel agency partnered with an…",
-      "Job Description: We are seeking a detail-oriented and customer-focused Flexible Schedule Booking Agent to join our team.",
-      "In this role, you will assist clients in planning and securing their ideal vacations, providing expert guidance and exceptional service…"
-    ],
-    "apply_url": "https://jobs.lever.co/destinationknot/7a0b6155-679d-481e-b1e8-7479e345b06a",
-    "posted_at": "2026-12-11T18:40:28Z"
-  },
-  {
-    "id": "ashby-upchurch-f9e87145-6546-42fc-8ca1-b5de1a34adec",
-    "title": "BAS Operations Project Manager",
-    "company": "Upchurch",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "COMPANY OVERVIEW Upchurch is a rapidly growing, full-service building engineering company providing mechanical, plumbing, HVAC, and electrical services across the southeastern United States. Founded in 1970 and headquartered in Horn Lake, MS, Upchurch has grown through both organic expansion and…",
-    "requirements": [
-      "Our Building Automation team, brings more than 40 years of nationwide experience serving commercial facilities and is a Honeywell Elite…",
-      "We offer end-to-end solutions—from design and installation to ongoing maintenance and emergency support—helping clients maximize building…",
-      "ABOUT THE TEAM: Upchurch Services is a leading provider of building automation, HVAC, mechanical, and energy management solutions."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/upchurch/f9e87145-6546-42fc-8ca1-b5de1a34adec",
-    "posted_at": "2026-12-11T17:56:01Z"
-  },
-  {
-    "id": "ashby-directive-6bca8f65-f5f9-4de1-b50a-a0b22e828d29",
-    "title": "Account Director, Client Strategy (Remote US) - Future Opening",
-    "company": "Directive",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT DIRECTIVE Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes.",
-    "requirements": [
-      "This role sits at the intersection of strategy, growth, and execution, serving as the primary point of accountability for retention…",
-      "We run through 3 divisions: Performance, Communications, and Commerce, all wired to share intelligence and answer to revenue.",
-      "That system spans everything from Paid Media and Content Marketing, to PR and Paid Social, to Marketplace and Lifecycle Marketing."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/directive/6bca8f65-f5f9-4de1-b50a-a0b22e828d29",
-    "posted_at": "2026-12-11T17:34:12Z"
-  },
-  {
-    "id": "gh-accordion-8435380",
-    "title": "Technology Service Desk Analyst (Contract-to-Hire)",
-    "company": "Accordion",
-    "city": "Dallas, TX",
-    "job_type": "Contract",
-    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
-    "requirements": [
-      "What You’ll Do Monitor the incoming service desk queue and review new tickets promptly Categorize and route tickets using established…",
-      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
-      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8435380",
-    "posted_at": "2026-12-11T17:33:13Z"
-  },
-  {
-    "id": "gh-accordion-8477076",
-    "title": "Associate",
-    "company": "Accordion",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
-    "requirements": [
-      "By combining extensive operational FP&A experience, data and technology skills, and a proprietary engagement model, we develop and…",
-      "Get ready to: Design a singular finance function that can serve all three businesses; including headcount, budget, and specific roles and…",
-      "PowerBI) to manage, simplify, analyze, and present large and complex datasets Transactional finance experience, as well as an understanding…",
-      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…",
-      "We are committed to building a team that represents a variety of backgrounds, perspectives, and skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8477076",
-    "posted_at": "2026-12-11T17:31:13Z"
-  },
-  {
-    "id": "gh-accordion-8458261",
-    "title": "Transactions, Associate",
-    "company": "Accordion",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
-    "requirements": [
-      "We provide private equity buyers and sellers with a broad continuum of knowledge and tools for diligence, merger planning and post-merger…",
-      "The team combines Integration Management Office (IMO) / Separation Management Office (SMO) expertise with deep Finance & Accounting, Data &…",
-      "What You’ll Do: Support client teams and larger, more complex projects in planning and executing operational diligence, merger integration…",
-      "VP Finance, Controller or CFO) helpful but not required You Are: Excited to be part of a growing team, with a focus on driving future…",
-      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8458261",
-    "posted_at": "2026-12-11T17:29:46Z"
-  },
-  {
-    "id": "gh-accordion-8458353",
-    "title": "Transactions, Vice President",
-    "company": "Accordion",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Company Overview We are the better way to work in finance. As private equity’s value creation partner, we sit at the heart of PE—where sponsors and CFOs meet.",
-    "requirements": [
-      "We provide private equity buyers and sellers with a broad continuum of knowledge and tools for diligence, merger planning and post-merger…",
-      "The team combines Integration Management Office (IMO) / Separation Management Office (SMO) expertise with deep Finance & Accounting, Data &…",
-      "This position is not eligible for immigration sponsorship What You’ll Do: Lead client teams and support larger, more complex projects in…",
-      "VP Finance, Controller or CFO) helpful but not required You Are: Excited to be part of a growing team, with a focus on driving future…",
-      "Actual compensation packages are determined by evaluating a wide array of factors unique to each candidate, including but not limited to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8458353",
-    "posted_at": "2026-12-11T17:29:26Z"
-  },
-  {
-    "id": "gh-horacemannagents-6290293004",
-    "title": "Insurance Producer - Dallas, TX",
-    "company": "Horace Mann - Agent Opportunities",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Insurance Producer - Dallas, TX position at Horace Mann - Agent Opportunities in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/horacemannagents/jobs/6290293004",
-    "posted_at": "2026-12-11T17:26:04Z"
-  },
-  {
-    "id": "gh-loenbro-4548290009",
-    "title": "Chief Scaffolding, Insulation, & Paint Estimator",
-    "company": "Loenbro",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "SIP Estimator (Scaffolding, Insulation & Painting) Company: Loenbro, LLC Business Unit/Department: Pre-construction Location: TX About Loenbro Loenbro is a trusted, long-term construction lifecycle partner to thousands of customers across the U.S. Our market spans all industries and our service…",
-    "requirements": [
-      "The ideal candidate brings extensive industrial construction estimating experience across scaffolding, insulation, and painting & coatings…",
-      "Develop training programs and promote knowledge sharing across estimating teams.",
-      "Minimum Qualifications Required: 10+ years of industrial construction estimating experience, with significant experience in scaffolding…",
-      "5+ years of leadership experience managing, mentoring, or overseeing estimating teams.",
-      "Extensive experience estimating large-scale industrial construction projects, including complex, multi-discipline scopes."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/loenbro/jobs/4548290009",
-    "posted_at": "2026-12-11T17:19:34Z"
-  },
-  {
-    "id": "gh-accreditedlabs-4473528009",
-    "title": "Calibration Lab Manager (Aldinger)",
-    "company": "Accredited Labs",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Aldinger, an Accredited Labs company, is looking for a metrologist who is ready to lead. If you’ve built your career in measurement science and have led technicians, supervised a lab, or run a quality system, this role puts both skills to work.",
-    "requirements": [
-      "If you’ve built your career in measurement science and have led technicians, supervised a lab, or run a quality system, this role puts both…",
-      "3+ years of supervisory or management experience in the calibration industry (lead, supervisor, assistant manager, or lab manager).",
-      "Working knowledge of ISO/IEC 17025, ANSI/NCSL Z540-1, ISO 9000, and ISO 16949, and experience supporting accreditation assessments.",
-      "Proven ability to lead a team, develop technicians, and manage competing priorities.",
-      "Intermediate skills reading and managing internal income statements."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accreditedlabs/jobs/4473528009",
-    "posted_at": "2026-12-11T17:18:10Z"
-  },
-  {
-    "id": "gh-css-8932667002",
-    "title": "Maintenance Technician I",
-    "company": "CloudKitchens",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Pay: Ranging from $18.25 - $23.00/hr + Overtime + Full Benefits Who we are CloudKitchens helps restaurateurs around the world succeed in online food delivery - our goal is to make food more affordable, higher quality, and convenient for everyone. We take underutilized properties and transform them…",
-    "requirements": [
-      "Work on modern, standardized commercial kitchen facilities Consistent environments → faster repairs, less guesswork Mix of hands-on repairs…",
-      "In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500B- $1T by 2030.",
-      "Compensation & Benefits $18.25 - 23.00/hour + overtime 401(k) Medical, dental, vision insurance Paid time off Life insurance Mileage and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/css/jobs/8932667002",
-    "posted_at": "2026-12-11T17:04:01Z"
-  },
-  {
-    "id": "gh-try-picnic-8504920002",
-    "title": "Delivery Driver - Dallas",
-    "company": "Picnic Delivery",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Join Picnic as a Delivery Driver! Ready to thrive in our dynamic environment?",
-    "requirements": [
-      "Qualifications: Ability to lift up to 30 pounds and navigate stairs.",
-      "Have a reliable 4 wheel vehicle iPhone or Android Smartphone License & Insurance: Valid driver’s license, clean driving record, and…",
-      "Proficiency in English needed.",
-      "Previous experience in food service or delivery app drivers are usually a good fit.",
-      "Apply Now Job Type: Part-Time Pay: $30 Per Batch delivery Locations : Dallas Experience : None required Shift Availability : We operate 5…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8504920002",
-    "posted_at": "2026-12-11T17:04:00Z"
-  },
-  {
-    "id": "lever-appzen-67e4b322-6544-460a-bcb1-dcda3080033c",
-    "title": "Enterprise Account Executive - US",
-    "company": "Appzen",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better understand enterprise spend at scale to make smarter business decisions.",
-    "requirements": [
-      "Success requires deep account planning, executive-level engagement, and the ability to navigate long, multi-stakeholder sales cycles—while…",
-      "It seamlessly integrates with existing accounts payable, expense, and card workflows to read, understand, and make real-time decisions…",
-      "Global enterprises, including one-third of the Fortune 500, use AppZen’s invoice, expense, and card transaction solutions to replace manual…"
-    ],
-    "apply_url": "https://jobs.lever.co/appzen/67e4b322-6544-460a-bcb1-dcda3080033c",
-    "posted_at": "2026-12-11T17:01:03Z"
-  },
-  {
-    "id": "lever-workwave-647c78be-6b78-464c-b27a-788b17695b84",
-    "title": "Account Manager - SMB Sales",
-    "company": "Workwave",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "At WorkWave, we build innovative software and fintech solutions for the people who keep our world safe, clean, and beautiful, from pest control to lawn care, commercial cleaning to security services. With over 8,000 customers around the globe, our platform helps these hardworking service…",
-    "requirements": [
-      "And we back that up with decades of experience, a passionate team, and an unwavering commitment to helping our customers thrive.",
-      "WorkWave is looking for a driven Account Manager who possesses strong consultative and presentation skills.",
-      "Our vision is simple but powerful: empower the world’s mobile service workers to build a brighter future."
-    ],
-    "apply_url": "https://jobs.lever.co/workwave/647c78be-6b78-464c-b27a-788b17695b84",
-    "posted_at": "2026-12-11T16:34:55Z"
-  },
-  {
-    "id": "gh-loenbro-4508511009",
-    "title": "Assistant Electrical Project Manager - Mission Critical",
-    "company": "Loenbro",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About Loenbro Loenbro is a trusted, long-term construction lifecycle partner to thousands of customers across the U.S. Our market spans all industries, and our service offerings include Critical Electrical, Mechanical & Structural, Soft Crafts, Inspection, Underground Maintenance and Installation…",
-    "requirements": [
-      "You'll work on 50+ MW builds (multiple builds could be constructed) with projects ranging from 3+ months up to 2 years per project.",
-      "You’ll work closely with Project Managers, gaining valuable experience and contributing to the project’s overall success.",
-      "Skills Proficiency with project management software.",
-      "Knowledge of Computer-Aided Design (CAD)/Building Information Modeling (BIM) software.",
-      "Knowledge of electrical systems and industry standards is advantageous."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/loenbro/jobs/4508511009",
-    "posted_at": "2026-12-11T16:21:53Z"
-  },
-  {
-    "id": "gh-loenbro-4480584009",
-    "title": "Senior IT Payroll Analyst",
-    "company": "Loenbro",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "Job Title: Senior Payroll Analyst Company: Loenbro, LLC Business Unit/Department: Information Technology (IT) Location: Remote Reports to: IT HRIS Senior Manager Employment Type: Full-Time FLSA Classification: Exempt About Loenbro Loenbro is a trusted, long-term construction lifecycle partner to…",
-    "requirements": [
-      "The ideal candidate combines payroll expertise with analytical skills, project management experience, and a continuous improvement mindset…",
-      "Qualifications Required Education & Experience Bachelor's degree in Accounting, Finance, Human Resources, Business Administration…",
-      "3-7 years of payroll experience with increasing responsibility.",
-      "Experience supporting payroll system implementations, upgrades, or conversions.",
-      "Experience conducting payroll testing and payroll validation activities."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/loenbro/jobs/4480584009",
-    "posted_at": "2026-12-11T16:05:45Z"
-  },
-  {
-    "id": "gh-neo4j-4735780006",
-    "title": "Corporate Account Executive",
-    "company": "Neo4j",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and…",
-    "requirements": [
-      "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent…",
-      "It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and…",
-      "We deliver quicker results, contextual knowledge, and solutions that impact customers and employees across the business.",
-      "As business, society and knowledge become increasingly connected, our technology promotes innovation by helping organizations to find and…",
-      "This new hire must be based in the Central Time zone."
-    ],
-    "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4735780006?gh_jid=4735780006",
-    "posted_at": "2026-12-11T15:56:02Z"
-  },
-  {
-    "id": "gh-veterinaryemergencygroupst-6275921004",
-    "title": "Hospital Manager - Dallas, TX",
-    "company": "Veterinary Emergency Group (VEG)",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "ABOUT VEG In 2014, VEG was born with a mission to help people and their pets when they need it most. This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-    "requirements": [
-      "This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-      "Since then, we’ve expanded rapidly, with hospitals nationwide open 24/7, 365 days a year, and created a better emergency experience—not…",
-      "This means transforming how ER works, from our open-concept hospitals, where you can handle emergency cases of every kind (even exotics!)…",
-      "This also means saying yes to creating the greatest experience possible for our VEGgies.",
-      "VEG is a 2025 and 2026 certified Great Place to Work®."
-    ],
-    "apply_url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6275921004?gh_jid=6275921004",
-    "posted_at": "2026-12-11T15:47:03Z"
-  },
-  {
-    "id": "gh-fartherfinance-4739527005",
-    "title": "Senior Agentic Engineer",
-    "company": "Farther",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Senior Agentic Engineer position at Farther in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fartherfinance/jobs/4739527005",
-    "posted_at": "2026-12-11T15:43:14Z"
-  },
-  {
-    "id": "gh-adamsclinical-4547260009",
-    "title": "Clinical Research Coordinator",
-    "company": "Adams Clinical",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Join Us in Shaping the Future of Clinical Research Adams Clinical is a leading clinical trial site network committed to accelerating the development of life-changing medicines. Our mission is simple: deliver uncompromising data quality, safety, and diverse enrollment to advance healthcare.",
-    "requirements": [
-      "The scope of each CRC’s study portfolio and responsibilities, from supporting lower-complexity or extension trials through independently…",
-      "Key Responsibilities: Coordinate assigned clinical trials, including scheduling, visit execution, and day-to-day study operations, taking…",
-      "At least 1 year of clinical research coordinator experience required; additional experience will inform the scope of the role.",
-      "Prior experience working on industry-sponsored clinical trials required.",
-      "Experience performing clinical procedures, including phlebotomy, vital signs, and ECGs, or willingness to be trained and perform procedures…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4547260009",
-    "posted_at": "2026-12-11T14:56:08Z"
-  },
-  {
-    "id": "gh-charlesriverassociates-7983867",
-    "title": "Product Manager/Agile Master, AI and Digital Products",
-    "company": "Charles River Associates",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
-    "requirements": [
-      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
-      "Key responsibilities include: Product Discovery and Requirements Work with domain experts across CRA’s practice areas to identify…",
-      "Desired Qualifications Bachelor's degree in Software Engineering, Engineering, Product Management or related discipline, advanced degree…",
-      "Demonstrated experience translating ambiguous business needs into structured requirements, user stories, acceptance criteria, roadmaps…",
-      "Hands-on experience running agile ceremonies and managing cross-functional product backlogs in Jira, Azure DevOps, or comparable tools."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/7983867",
-    "posted_at": "2026-12-11T14:02:16Z"
-  },
-  {
-    "id": "gh-centerforemploymentopportunities-8981445002",
-    "title": "Social Enterprise Manager",
-    "company": "Center for Employment Opportunities",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Social Enterprise Manager In-Person Dallas, TX This is an in-person role with the expectation that staff report to a CEO site, as the majority of participant interactions are conducted in person. Anticipated deadline to submit application: December 31.",
-    "requirements": [
-      "For context, each of our participants works as part of a transitional work crew to gain experience and income while concurrently working…",
-      "As part of our mission, we strongly encourage individuals who have lived experience of incarceration or involvement in the justice system…",
-      "Who You Are You have experience leading and supporting diverse, high-performing teams to effectively serve customers and achieve program…",
-      "Consistent with CEO's compensation philosophy, we place candidates within a given salary range based on comparable tenure in title…",
-      "The midpoint of the range generally reflects the market rate for a fully proficient employee in this role, with placement toward the top of…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/centerforemploymentopportunities/jobs/8981445002?gh_jid=8981445002",
-    "posted_at": "2026-12-11T12:55:12Z"
-  },
-  {
-    "id": "gh-officespacesoftware-5467650008",
-    "title": "Enterprise Account Executive (Remote)",
-    "company": "OfficeSpace Software",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About OfficeSpace: OfficeSpace Software provides the leading AI operating system for the built world, that helps teams plan, connect, and perform in the workplace. As a performance-based, PE-backed company, we hire based on merit and a willingness to do what it takes to succeed long-term.",
-    "requirements": [
-      "What You Bring: Bachelor’s degree in Business, Marketing, or a related field.",
-      "Proven Enterprise B2B SaaS sales experience closing new business with senior buyers.",
-      "Strong discovery, storytelling, presentation, and negotiation skills.",
-      "Experience selling into Facilities, Workplace, HR, IT, Finance, or Real Estate functions.",
-      "Ability to audit and improve AI-generated outreach, deal insights, and forecasts."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/officespacesoftware/jobs/5467650008",
-    "posted_at": "2026-12-11T12:02:18Z"
-  },
-  {
-    "id": "ashby-nabihealth-109b4da2-252d-4d90-b918-94c910389191",
-    "title": "Territory Manager - Dallas, TX",
-    "company": "Nabihealth",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "Location: Dallas, TX. Hours: Full-time Compensation: $65,000–$85,000 base salary, plus $15,000–$50,000 in target annual commission, with uncapped earning potential.",
-    "requirements": [
-      "WHAT YOU’LL DO - Spend five days per week in the field visiting healthcare practices within an approximately one-hour driving radius…",
-      "ABOUT NABI At Nabi, we provide weight-inclusive nutrition care for people navigating food and body challenges.",
-      "Our experienced clinical team and dedicated operations team work together to make effective, high-quality nutrition care accessible to all."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/nabihealth/109b4da2-252d-4d90-b918-94c910389191",
-    "posted_at": "2026-12-11T06:34:29Z"
-  },
-  {
-    "id": "gh-doordashusa-8475888",
-    "title": "Strategic Account Development Executive, SMB Ads Sales",
-    "company": "DoorDash USA",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About the Team The SMB Strategic Ads Sales team helps small and mid-sized restaurants grow with DoorDash advertising. We are part of DoorDash's Account Development organization and a new, specialized team focused entirely on advertising, including Sponsored Listings and Promotions.",
-    "requirements": [
-      "You have 5+ years of experience in quota-carrying sales, account management with an expansion target, or business development, ideally with…",
-      "You have demonstrated AI fluency and experience leveraging tools such as Claude, ChatGPT, and Glean to automate prospecting and outreach…",
-      "Applications for this position are accepted on an ongoing basis Compensation Actual compensation within the pay range listed below will be…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8475888",
-    "posted_at": "2026-12-11T06:31:32Z"
-  },
-  {
-    "id": "gh-doordashusa-8468082",
-    "title": "Strategic Account Development Executive - Marketplace",
-    "company": "DoorDash USA",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "About the Team On the Marketplace Account Development team, we focus on growing existing DoorDash merchant partnerships by identifying opportunities to increase revenue, drive product adoption, and improve performance on our platform. We take a consultative, data-driven approach to understanding…",
-    "requirements": [
-      "We're excited about you because… You have 5+ years of sales experience , including 3+ years of experience growing and expanding an existing…",
-      "You have direct experience selling digital advertising and promotional solutions , such as paid media, sponsored placements…",
-      "You have experience managing a full-cycle B2B sales process, including discovery, solution selling, objection handling, and closing.",
-      "You have experience building and expanding relationships with existing customers, including business owners, senior executives, and other…",
-      "You have strong analytical skills, including proficiency in Excel or similar reporting tools, and experience using data to identify…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8468082",
-    "posted_at": "2026-12-11T06:31:29Z"
-  },
-  {
-    "id": "ashby-nabihealth-c17ed5d7-9d81-44fb-b033-a12e0bdf4800",
-    "title": "Clinical Partnerships Manager - Dallas, TX",
-    "company": "Nabihealth",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "Dietitians and therapists welcome. Bring your clinical experience into a career building provider relationships and helping more people access high quality care.",
-    "requirements": [
-      "Bring your clinical experience into a career building provider relationships and helping more people access high quality care.",
-      "WHAT YOU’LL DO - Spend five days per week in the field visiting healthcare practices within an approximately one-hour driving radius…",
-      "Location: Dallas, TX."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/nabihealth/c17ed5d7-9d81-44fb-b033-a12e0bdf4800",
-    "posted_at": "2026-12-11T06:19:52Z"
-  },
-  {
-    "id": "gh-dlrgroup-5446174008",
-    "title": "Project Manager",
-    "company": "DLR Group",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Project Manager position at DLR Group in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5446174008",
-    "posted_at": "2026-12-11T01:09:21Z"
-  },
-  {
-    "id": "gh-figureai-4735612006",
-    "title": "Site Manager, Commercial Operations (Dallas)",
-    "company": "Figure",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Site Manager, Commercial Operations (Dallas) position at Figure in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4735612006",
-    "posted_at": "2026-12-11T00:42:35Z"
-  },
-  {
-    "id": "ashby-scribdinc-277cbb34-de20-447d-97e6-dbab1b046265",
-    "title": "Senior Security Engineer - Corporate Security",
-    "company": "Scribdinc",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "is on a mission to advance human understanding. Our four products — Scribd®, Slideshare®, Everand™, and Fable — help billions of people across the globe move beyond access and into insight, application, and expertise.",
-    "requirements": [
-      "Occasional in-person attendance is required for all Scribd, Inc.",
-      "CULTURE AT SCRIBD, INC.",
-      "We support a culture where our employees can be real and be bold; where we debate and commit as we embrace plot twists; and where every…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/ScribdInc/277cbb34-de20-447d-97e6-dbab1b046265",
-    "posted_at": "2026-12-11T00:24:12Z"
-  },
-  {
-    "id": "ashby-zip-32a9122b-7e07-4a2c-ace7-0875fbd1f74b",
-    "title": "Strategic Account Executive - Central",
-    "company": "Zip",
-    "city": "Dallas, TX",
-    "job_type": "Full-time",
-    "summary": "ABOUT ZIP Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before.",
-    "requirements": [
-      "QUALIFICATIONS - 8+ years of SaaS sales experience, with a strong track record of closing complex enterprise deals.",
-      "- Experience selling to procurement, finance, legal, IT, operations, supply chain, or manufacturing teams.",
-      "The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/zip/32a9122b-7e07-4a2c-ace7-0875fbd1f74b",
-    "posted_at": "2026-12-10T23:53:14Z"
-  },
-  {
-    "id": "gh-stackav-5256768007",
-    "title": "CDL | Hourly Pay with OT | FREE Benefits (Operations Specialist)",
-    "company": "Stack AV",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "CDL | Hourly Pay with OT | FREE Benefits (Operations Specialist) position at Stack AV in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/stackav/jobs/5256768007",
-    "posted_at": "2026-12-10T23:52:19Z"
-  },
-  {
-    "id": "gh-coreweave-4734795006",
-    "title": "Cloud Infrastructure Engineer",
-    "company": "CoreWeave",
-    "city": "Dallas, TX",
-    "job_type": "Other",
-    "summary": "Cloud Infrastructure Engineer position at CoreWeave in Dallas, TX. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006",
-    "posted_at": "2026-12-10T23:06:10Z"
   }
 ]

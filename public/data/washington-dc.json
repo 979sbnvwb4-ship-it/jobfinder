@@ -1,5 +1,857 @@
 [
   {
+    "id": "gh-databricks-8922118002",
+    "title": "Sr. Counsel, Product",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GAQ128R84 Databricks is seeking a Senior Product Counsel to help the Databricks legal team provide cutting-edge, practical legal advice to Databricks’ engineering and product management teams as we navigate rapidly evolving global laws and regulations in big data, including data privacy, data…",
+    "requirements": [
+      "The impact you will have: Demonstrate expertise in product counseling, data protection laws, marketing, and technology transactions, as…",
+      "What we look for: 8+ years of relevant legal experience at a top law firm and/or in-house (a combination of both is a plus), with a minimum…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922118002",
+    "posted_at": "2026-12-16T01:11:46Z"
+  },
+  {
+    "id": "gh-databricks-8823788002",
+    "title": "Sr. Forward Deployed Engineer - Public Sector",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "CSQ327R87 Please note: this role requires the eligibility to obtain an active Public Trust, Secret or Top Secret clearance. This role is part of the Professional Services team and requires 25% travel to customer sites as needed.",
+    "requirements": [
+      "What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in…",
+      "Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
+    "posted_at": "2026-12-16T00:49:31Z"
+  },
+  {
+    "id": "gh-databricks-8780675002",
+    "title": "Solutions Architect - Consumer Packaged Goods (CPG)",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Solutions Architect (L5) The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with…",
+    "requirements": [
+      "The Impact You Will Have Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
+      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8780675002",
+    "posted_at": "2026-12-16T00:34:01Z"
+  },
+  {
+    "id": "gh-databricks-8756154002",
+    "title": "Accounting Manager, Accounts Receivable",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GAQ327R240 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. We're building a finance function that stays ahead of the curve — maximizing self-serve AI capabilities while driving an AI-first automation roadmap to operate at…",
+    "requirements": [
+      "What we look for: Experience: 6+ years of progressive AR and GL accounting experience in a mid-to-large organization, with demonstrated…",
+      "Bachelor's Degree in Accounting or Finance.",
+      "GAAP judgment and ability to independently research, document, and defend accounting conclusions relating to receivables, revenue…",
+      "Autonomy & Review Readiness: Proven ability to operate independently with high autonomy, producing clean, reviewer-ready workpapers within…",
+      "Systems & ERP: Hands-on ERP experience (SAP, NetSuite, or similar) with the ability to query, reconcile, and validate data across subledger…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8756154002",
+    "posted_at": "2026-12-16T00:32:49Z"
+  },
+  {
+    "id": "gh-databricks-8735549002",
+    "title": "Delivery Solutions Architect - Financial Services",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "CSQ427R299 At Databricks, we are on a mission to empower our customers to solve the world's toughest data problems by utilizing the the Databricks Data Intelligence Platform. As a Delivery Solutions Architect (DSA), you will play an important role during this journey.",
+    "requirements": [
+      "This requires you to use your skills and technical credibility to engage and communicate at all levels with an organisation.",
+      "cloud cost control, tuning & optimization) Executive and operational governance Provide internal and external updates - KPI reporting on…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735549002",
+    "posted_at": "2026-12-16T00:30:34Z"
+  },
+  {
+    "id": "gh-databricks-8732052002",
+    "title": "Sr. Manager, Field Engineering",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "FEQ427R411 Req ID Mission Reporting to a Director, Field Engineering, the Sr. Manager, Field Engineering will help lead a team of Solutions Architects (SAs) for the Startups segment of Databricks’ Field Engineering team.",
+    "requirements": [
+      "The Impact You Will Have You will hire, train, and grow a team of Solutions Architects for a company in high-growth mode Make your…",
+      "data warehousing, big data, machine learning, or more recently with generative AI) Trusted advisor to technical executives that guide…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job d uties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8732052002",
+    "posted_at": "2026-12-16T00:29:38Z"
+  },
+  {
+    "id": "gh-databricks-8657488002",
+    "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "CSQ327R224 *Please note: this role requires the elligibility to obtain an active Public Trust, Secret or Top Secret clearance. This role is part of the Professional Services team and requires 25% travel to customer sites as needed.",
+    "requirements": [
+      "What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in…",
+      "Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657488002",
+    "posted_at": "2026-12-16T00:25:25Z"
+  },
+  {
+    "id": "gh-databricks-8645429002",
+    "title": "Sr. Counsel, Privacy Compliance",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GAQ327R249 About the Team Databricks is at the forefront of data and AI innovation, and our Legal team plays a vital role in supporting this mission. We are dedicated to navigating complex legal landscapes and ensuring compliance within the rapidly evolving technology sector.",
+    "requirements": [
+      "You will be agile and highly organized, with the skills, drive, and flexibility to build and scale a program at a leading technology…",
+      "A successful candidate will be an AI proficient builder, resourceful self-starter, comfortable working in a fast-paced and dynamic…",
+      "What we look for 7+ years of relevant legal experience at a top law firm and/or in-house (a combination of both is a plus), with 5+ years…",
+      "Working knowledge of the operational building blocks of a privacy program — DPIAs/PIAs, ROPA and data mapping, data subject rights…",
+      "Capacity to be a generalist and learn new areas of law and legal skills quickly as the business evolves Deep understanding of cloud and…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8645429002",
+    "posted_at": "2026-12-16T00:23:49Z"
+  },
+  {
+    "id": "gh-databricks-8570009002",
+    "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GAQ327R248 About the Role Databricks is looking for an experienced commercial attorney to join our Commercial Legal team, with a primary focus on supporting our Healthcare and Life Sciences (HLS) sales teams. Our HLS customers - health systems, pharmaceutical and biotechnology companies, medical…",
+    "requirements": [
+      "The role requires strong commercial judgment, the ability to build trust with sales teams and customers alike, and a practical approach to…",
+      "Our team is actively building and using AI-powered tools for contract review, research, drafting, and knowledge management, and you'll be…",
+      "The impact you will have: Lead complex commercial transactions from first engagement through signature, including drafting and negotiating…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002",
+    "posted_at": "2026-12-16T00:17:58Z"
+  },
+  {
+    "id": "gh-databricks-8567961002",
+    "title": "Sr. Solutions Architect - Financial Services (Hunter)",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "FEQ427R216 The Role As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements.",
+    "requirements": [
+      "Own senior-level technical relationships — serving as a trusted advisor on enterprise data and AI strategy Lead the most complex…",
+      "You will complete a live coding assessment and a platform build during the interview Deep expertise in enterprise data architecture…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567961002",
+    "posted_at": "2026-12-16T00:14:47Z"
+  },
+  {
+    "id": "gh-databricks-8549248002",
+    "title": "Delivery Solutions Architect - Startups & Emerging Enterprise",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "At Databricks, we are on a mission to empower our customers to solve the world's toughest data problems by utilizing the Databricks Data Intelligence Platform. As a Delivery Solutions Architect (DSA), you will play an important role during this journey.",
+    "requirements": [
+      "This requires you to use your skills and technical credibility to engage and communicate at all levels within an organization.",
+      "cloud cost control, tuning & optimization) Executive and operational governance Provide internal and external updates to your Technical GM…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002",
+    "posted_at": "2026-12-16T00:13:40Z"
+  },
+  {
+    "id": "gh-databricks-8493148002",
+    "title": "Staff Technical Program Manager - Cleared/Security",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "RDQ227R1178 As a Staff Technical Program Manager within the Security Assurance Team, you will help lead high-visibility security compliance implementation initiatives. Reporting directly to the Senior Director, you will serve as a strategic catalyst for these programs, ensuring seamless execution…",
+    "requirements": [
+      "This role requires an active Top Secret Clearance, the ability to access and work within a SCIF environment, and residence within the…",
+      "The impact you will have: Drive Project Outcomes: Adopt an ownership mindset to manage the end-to-end delivery of work required for new…",
+      "Build Strategic Partnerships: Forge deep, collaborative relationships with Security Assurance Team subject matter experts and technical…",
+      "SCIF & Pentagon Operational Availability: Must reside in or be willing to relocate to the Washington, D.C.",
+      "Ability and willingness to work on-site out of a local D.C.-area SCIF up to 5 days a week during initial platform buildouts, accreditation…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493148002",
+    "posted_at": "2026-12-16T00:11:05Z"
+  },
+  {
+    "id": "gh-databricks-8459031002",
+    "title": "Sr. Counsel, Competition",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GAQ227R179 Location: We're looking to hire for this role locally to our offices based in Washington D.C., Bellevue, or Seattle. This will be a hybrid role with in-office expectations.",
+    "requirements": [
+      "You will be agile, highly organized, and have the skills, drive, and flexibility to support and accelerate a leading technology company…",
+      "What you’ll do: Support global regulatory engagements with competition authorities and lead response to RFIs and other inquiries from…",
+      "from a top-tier law school Member of a state bar in good standing Experience handling antitrust/competition regulatory inquiries or…",
+      "government at the FTC or DOJ Familiarity with corporate social responsibility (CSR) requirements, including California and EU…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8459031002",
+    "posted_at": "2026-12-16T00:09:26Z"
+  },
+  {
+    "id": "gh-databricks-8199399002",
+    "title": "Global RFx & Questionnaires Program Manager",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GAQ426R79 About the Team The mission of Databricks Legal is to apply legal resources and expertise to help Databricks achieve its growth and strategic objectives, while thoughtfully protecting Databricks with a reasonable balance of risk versus opportunity. What we look for Reporting into Legal…",
+    "requirements": [
+      "Beyond day-to-day execution, you will help scale our response operations through commercial GenAI and automation tools, maintain our…",
+      "Demonstrate excellent project management skills, and an ability to coordinate efforts across multiple stakeholders, teams, and regions.",
+      "Experience with leading AI initiatives within a Legal team and across non-legal functions.",
+      "Relevant experience Bachelor’s degree or equivalent, with 3+ years of experience in proposal management, RFx coordination, or managing due…",
+      "Experience supporting global or international RFx programs (knowledge of international public sector requirements is a strong plus)."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8199399002",
+    "posted_at": "2026-12-15T23:59:17Z"
+  },
+  {
+    "id": "gh-axon-7766519003",
+    "title": "Senior Software Engineer II",
+    "company": "Axon",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer II position at Axon in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7766519003",
+    "posted_at": "2026-12-15T23:46:35Z"
+  },
+  {
+    "id": "gh-andurilindustries-5266562007",
+    "title": "Military Analyst",
+    "company": "Anduril Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Military Analyst position at Anduril Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5266562007?gh_jid=5266562007",
+    "posted_at": "2026-12-15T22:14:37Z"
+  },
+  {
+    "id": "gh-spacex-8987212002",
+    "title": "Sr. Counsel, Environmental",
+    "company": "SpaceX",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sr. Counsel, Environmental position at SpaceX in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8987212002?gh_jid=8987212002",
+    "posted_at": "2026-12-15T22:10:10Z"
+  },
+  {
+    "id": "gh-andurilindustries-5327653007",
+    "title": "Technology Release & Foreign Disclosure Program Manager",
+    "company": "Anduril Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Technology Release & Foreign Disclosure Program Manager position at Anduril Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327653007?gh_jid=5327653007",
+    "posted_at": "2026-12-15T22:10:10Z"
+  },
+  {
+    "id": "gh-andurilindustries-5327330007",
+    "title": "Capability Analyst",
+    "company": "Anduril Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Capability Analyst position at Anduril Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327330007?gh_jid=5327330007",
+    "posted_at": "2026-12-15T21:28:29Z"
+  },
+  {
+    "id": "gh-scaleai-4761519005",
+    "title": "Account Executive, Federal Civilian",
+    "company": "Scale AI",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Account Executive, Federal Civilian position at Scale AI in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4761519005",
+    "posted_at": "2026-12-15T21:27:48Z"
+  },
+  {
+    "id": "gh-9thwayinsignia-5508995008",
+    "title": "Senior IT Support Specialist",
+    "company": "9th Way Insignia",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior IT Support Specialist position at 9th Way Insignia in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/9thwayinsignia/jobs/5508995008",
+    "posted_at": "2026-12-15T21:08:14Z"
+  },
+  {
+    "id": "ashby-riveron-d42f7fc7-64f0-4354-ba85-4af0bd8d36e2",
+    "title": "OneStream Architect",
+    "company": "Riveron",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "Riveron's OneStream team is looking for a Solution Architect to join our growing Technology and Innovation practice. This role is designed for an experienced OneStream and Corporate Performance Management (CPM) professional with deep technical and functional expertise, strong client delivery…",
+    "requirements": [
+      "This role is designed for an experienced OneStream and Corporate Performance Management (CPM) professional with deep technical and…",
+      "Who You Are - Bachelor's degree, preferably in Accounting, Finance, or MIS - 8+ years of CPM implementation and optimization experience…",
+      "In this client-facing role, you will partner with key client stakeholders, including CFOs and Controllers, and lead the technical delivery…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/riveron/d42f7fc7-64f0-4354-ba85-4af0bd8d36e2",
+    "posted_at": "2026-12-15T21:07:31Z"
+  },
+  {
+    "id": "gh-spsnorthamerica-5511519008",
+    "title": "Client Service Associate",
+    "company": "SPS North America",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Client Service Associate position at SPS North America in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/spsnorthamerica/jobs/5511519008",
+    "posted_at": "2026-12-15T21:02:22Z"
+  },
+  {
+    "id": "gh-okta-7617976",
+    "title": "Senior Database Reliability Engineer (DBRE)",
+    "company": "Okta",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Database Reliability Engineer (DBRE) position at Okta in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976",
+    "posted_at": "2026-12-15T20:54:18Z"
+  },
+  {
+    "id": "gh-okta-7660357",
+    "title": "Vice President of Enterprise Sales, East",
+    "company": "Okta",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Vice President of Enterprise Sales, East position at Okta in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7660357",
+    "posted_at": "2026-12-15T20:53:00Z"
+  },
+  {
+    "id": "lever-totalsystech-40b8cdb8-253c-4d8c-a0f4-24d4a3dabb0d",
+    "title": "Project Manager II",
+    "company": "Totalsystech",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "TSTC is an award-winning, Woman Owned, HUBZone certified Small Business providing services to federal intelligence, law enforcement, civilian and defense agencies. Built upon our Total Service - Total Commitment® cornerstone, TSTC takes pride in our commitment to delivering excellence.",
+    "requirements": [
+      "TSTC is an award-winning, Woman Owned, HUBZone certified Small Business providing services to federal intelligence, law enforcement…",
+      "The ideal candidate is an Instructor and assessor holding an active qualification issued by the National Maritime Center; familiarity with…",
+      "Total Service - Total Commitment® is our commitment to our employees, to our teams, and to our clients."
+    ],
+    "apply_url": "https://jobs.lever.co/totalsystech/40b8cdb8-253c-4d8c-a0f4-24d4a3dabb0d",
+    "posted_at": "2026-12-15T20:34:28Z"
+  },
+  {
+    "id": "ashby-method-8367376d-fec2-4007-90d7-bcd2fd12e411",
+    "title": "Senior Data Scientist",
+    "company": "Method",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "MEET METHOD Method is redefining financial connectivity. More than 100 fintechs and institutions, including SoFi, Bilt, and Figure, build on Method to create products where consumers and businesses both come out ahead.",
+    "requirements": [
+      "Our APIs surface all of a user’s liabilities with just a name, phone number, and consent, then link directly to those accounts across more…",
+      "We’ve processed over $10B in payments through our own rails, helping borrowers save millions in interest and fees and access better offers.",
+      "More than 60 million Americans have used Method and one in three U.S."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/method/8367376d-fec2-4007-90d7-bcd2fd12e411",
+    "posted_at": "2026-12-15T20:17:34Z"
+  },
+  {
+    "id": "gh-netskope-8435129",
+    "title": "Director, Regional Sales - Healthcare West",
+    "company": "Netskope",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Director, Regional Sales - Healthcare West position at Netskope in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8435129",
+    "posted_at": "2026-12-15T20:05:16Z"
+  },
+  {
+    "id": "gh-netskope-8372597",
+    "title": "Sales Development Representative - Public Sector",
+    "company": "Netskope",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sales Development Representative - Public Sector position at Netskope in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8372597",
+    "posted_at": "2026-12-15T20:05:16Z"
+  },
+  {
+    "id": "gh-netskope-8110432",
+    "title": "Territory Sales Manager (Mid-Market)",
+    "company": "Netskope",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Territory Sales Manager (Mid-Market) position at Netskope in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8110432",
+    "posted_at": "2026-12-15T20:05:16Z"
+  },
+  {
+    "id": "lever-ppfa-245ec9d1-97aa-4356-bbef-346406ea3a34",
+    "title": "Administrative and Operations Senior Specialist",
+    "company": "Ppfa",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "Planned Parenthood is the nation’s leading provider and advocate of high-quality, affordable sexual and reproductive health care for all people, as well as the nation’s largest provider of sex education. Planned Parenthood organizations serve all people with care and compassion, with respect, and…",
+    "requirements": [
+      "Planned Parenthood Federation of America (PPFA) and Planned Parenthood Action Fund seek a critical systems creator with deep project…",
+      "The ideal candidate will be an organized, proactive communicator and self-starter, with the ability to engage with multiple levels of the…",
+      "Through health centers, programs in schools and communities, and online resources, Planned Parenthood is a trusted source of reliable…"
+    ],
+    "apply_url": "https://jobs.lever.co/ppfa/245ec9d1-97aa-4356-bbef-346406ea3a34",
+    "posted_at": "2026-12-15T19:59:31Z"
+  },
+  {
+    "id": "gh-anthropic-5511630008",
+    "title": "Policy Development, Safety Practices & Standards",
+    "company": "Anthropic",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Policy Development, Safety Practices & Standards position at Anthropic in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5511630008",
+    "posted_at": "2026-12-15T19:50:43Z"
+  },
+  {
+    "id": "gh-helsing-5059527101",
+    "title": "SIL & HWIL Design & Test Engineer",
+    "company": "Helsing",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "SIL & HWIL Design & Test Engineer position at Helsing in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://helsing.ai/jobs/5059527101?gh_jid=5059527101",
+    "posted_at": "2026-12-15T19:38:20Z"
+  },
+  {
+    "id": "gh-scaleai-4752554005",
+    "title": "AI Policy Lead",
+    "company": "Scale AI",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "AI Policy Lead position at Scale AI in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4752554005",
+    "posted_at": "2026-12-15T19:15:54Z"
+  },
+  {
+    "id": "ashby-ditto-cc821eb7-4c6d-473b-8e25-4d9f4e380ce3",
+    "title": "Principal Software Engineer, Edge AI and SDK",
+    "company": "Ditto",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "About Ditto: Ditto is redefining how data moves at the edge. Our mission is to make it seamless for developers to build resilient, real-time applications, regardless of network conditions.",
+    "requirements": [
+      "In this role, you’ll help shape the foundation behind that experience and unleash new AI capabilities at the edge.",
+      "Whether you're in a stadium, airplane, or remote military base, Ditto's peer-to-peer sync engine ensures devices stay connected and data…",
+      "With more than $145 million in funding and trusted by organizations like Chick-fil-A, Delta Airlines, and the U.S."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/ditto/cc821eb7-4c6d-473b-8e25-4d9f4e380ce3",
+    "posted_at": "2026-12-15T19:07:16Z"
+  },
+  {
+    "id": "gh-accenturefederalservices-4736150006",
+    "title": "Content Operations Developer",
+    "company": "Accenture Federal Services",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Content Operations Developer position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4736150006?gh_jid=4736150006",
+    "posted_at": "2026-12-15T18:37:52Z"
+  },
+  {
+    "id": "gh-andurilindustries-4992117007",
+    "title": "Senior Technical Recruiter",
+    "company": "Anduril Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Technical Recruiter position at Anduril Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4992117007?gh_jid=4992117007",
+    "posted_at": "2026-12-15T18:33:11Z"
+  },
+  {
+    "id": "gh-fwdus-8471355",
+    "title": "Manager, Special Projects",
+    "company": "FWD.us",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Manager, Special Projects position at FWD.us in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.fwd.us/careers/?gh_jid=8471355",
+    "posted_at": "2026-12-15T18:28:18Z"
+  },
+  {
+    "id": "gh-okta-8486261",
+    "title": "Senior Site Reliability Engineer (Auth0)",
+    "company": "Okta",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Site Reliability Engineer (Auth0) position at Okta in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
+    "posted_at": "2026-12-15T18:16:02Z"
+  },
+  {
+    "id": "gh-divergent-5489194008",
+    "title": "Director, Government Affairs",
+    "company": "Divergent",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Director, Government Affairs position at Divergent in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/divergent/jobs/5489194008",
+    "posted_at": "2026-12-15T18:02:19Z"
+  },
+  {
+    "id": "gh-divergent-5490072008",
+    "title": "Proposal & Capture Analyst",
+    "company": "Divergent",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Proposal & Capture Analyst position at Divergent in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/divergent/jobs/5490072008",
+    "posted_at": "2026-12-15T18:02:19Z"
+  },
+  {
+    "id": "gh-onemedical-8325043",
+    "title": "Primary Care Nurse Practitioner or Physician Assistant - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Primary Care Nurse Practitioner or Physician Assistant - 4 days in clinic, 1 day remote position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8325043?gh_jid=8325043",
+    "posted_at": "2026-12-15T17:51:07Z"
+  },
+  {
+    "id": "gh-onemedical-8325042",
+    "title": "Primary Care Nurse Practitioner or Physician Assistant - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Primary Care Nurse Practitioner or Physician Assistant - 4 days in clinic, 1 day remote position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8325042?gh_jid=8325042",
+    "posted_at": "2026-12-15T17:51:04Z"
+  },
+  {
+    "id": "gh-onemedical-8319918",
+    "title": "Primary Care Nurse Practitioner or Physician Assistant - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Primary Care Nurse Practitioner or Physician Assistant - 4 days in clinic, 1 day remote position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8319918?gh_jid=8319918",
+    "posted_at": "2026-12-15T17:51:02Z"
+  },
+  {
+    "id": "gh-onemedical-8353922",
+    "title": "Per Diem Primary Care Nurse Practitioner (Casual Employee)",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Per Diem Primary Care Nurse Practitioner (Casual Employee) position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8353922?gh_jid=8353922",
+    "posted_at": "2026-12-15T17:49:12Z"
+  },
+  {
+    "id": "gh-onemedical-8325060",
+    "title": "Primary Care Physician - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Primary Care Physician - 4 days in clinic, 1 day remote position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8325060?gh_jid=8325060",
+    "posted_at": "2026-12-15T17:45:10Z"
+  },
+  {
+    "id": "gh-onemedical-8325061",
+    "title": "Primary Care Physician - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Primary Care Physician - 4 days in clinic, 1 day remote position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8325061?gh_jid=8325061",
+    "posted_at": "2026-12-15T17:45:06Z"
+  },
+  {
+    "id": "gh-onemedical-8325062",
+    "title": "Primary Care Physician - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Primary Care Physician - 4 days in clinic, 1 day remote position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8325062?gh_jid=8325062",
+    "posted_at": "2026-12-15T17:44:49Z"
+  },
+  {
+    "id": "gh-onemedical-8353869",
+    "title": "Primary Care Physician - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Primary Care Physician - 4 days in clinic, 1 day remote position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8353869?gh_jid=8353869",
+    "posted_at": "2026-12-15T17:44:46Z"
+  },
+  {
+    "id": "gh-onemedical-8353883",
+    "title": "Per Diem Primary Care Physician (Casual Employee)",
+    "company": "One Medical",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Per Diem Primary Care Physician (Casual Employee) position at One Medical in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8353883?gh_jid=8353883",
+    "posted_at": "2026-12-15T17:41:04Z"
+  },
+  {
+    "id": "gh-spacex-8986160002",
+    "title": "Principal Security Software Engineer (Starshield)",
+    "company": "SpaceX",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Principal Security Software Engineer (Starshield) position at SpaceX in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986160002?gh_jid=8986160002",
+    "posted_at": "2026-12-15T17:31:13Z"
+  },
+  {
+    "id": "gh-andurilindustries-5293893007",
+    "title": "Asset Improvement Manager, East",
+    "company": "Anduril Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Asset Improvement Manager, East position at Anduril Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5293893007?gh_jid=5293893007",
+    "posted_at": "2026-12-15T17:21:31Z"
+  },
+  {
+    "id": "gh-accenturefederalservices-4735452006",
+    "title": "Office Operations Support Analyst",
+    "company": "Accenture Federal Services",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Office Operations Support Analyst position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4735452006?gh_jid=4735452006",
+    "posted_at": "2026-12-15T17:15:13Z"
+  },
+  {
+    "id": "ashby-rothys-c3b3e267-0689-40bd-8f9e-5cd7be092202",
+    "title": "Full-Time Keyholder - Georgetown",
+    "company": "Rothys",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "KEYHOLDER - FULL-TIME Washington, DC - Georgetown At Rothy’s, we believe there’s a better way to do business—one that puts the planet and its people first. That’s why we’ve transformed millions of plastic bottles into stylish, sustainable shoes and bags, creating wardrobe staples that look just as…",
+    "requirements": [
+      "ABOUT THE TEAM: Shopping at Rothy’s IRL is not your ordinary retail experience—so naturally, our Stores team is extraordinary, too.",
+      "Experts in the fit, wear and sizing of our shoes, these team members provide deep knowledge of every Rothy’s style and out-of-this-world…",
+      "WHAT YOU’LL DO: Customer Experience (80%) - Lead and model Rothy’s Experience through exceptional service and selling on the sales floor by…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Rothys/c3b3e267-0689-40bd-8f9e-5cd7be092202",
+    "posted_at": "2026-12-15T17:07:32Z"
+  },
+  {
+    "id": "gh-block-5498000008",
+    "title": "Director, Government Affairs",
+    "company": "Block",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Director, Government Affairs position at Block in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5498000008?gh_jid=5498000008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-chaosindustries-5265804007",
+    "title": "Executive Assistant",
+    "company": "CHAOS Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Executive Assistant position at CHAOS Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/chaosindustries/jobs/5265804007",
+    "posted_at": "2026-12-15T16:37:46Z"
+  },
+  {
+    "id": "gh-datavant2-5478893008",
+    "title": "Health Information Specialist I - Ogden, UT (8837)",
+    "company": "Datavant",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Health Information Specialist I - Ogden, UT (8837) position at Datavant in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5478893008",
+    "posted_at": "2026-12-15T16:22:51Z"
+  },
+  {
+    "id": "lever-agile-defense-b016a942-24d2-4dab-b3b6-d71faa368150",
+    "title": "Maven Smart System (MSS) Developers (Various Locations)",
+    "company": "Agile Defense",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers.",
+    "requirements": [
+      "Roles under this requisition may require higher-level clearances, including TS/SCI, which candidates must be able to obtain and maintain…",
+      "Our teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage…",
+      "Now, as part of Maximus, we’re combining specialized technology expertise with greater scale and broader capabilities to move innovation…"
+    ],
+    "apply_url": "https://jobs.lever.co/agile-defense/b016a942-24d2-4dab-b3b6-d71faa368150",
+    "posted_at": "2026-12-15T16:12:52Z"
+  },
+  {
+    "id": "lever-agile-defense-3afa7fe3-4fde-4e8b-b9c3-81b7c0565669",
+    "title": "Data Engineer (Various Locations)",
+    "company": "Agile Defense",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers.",
+    "requirements": [
+      "Roles under this requisition may require higher-level clearances, including TS/SCI, which candidates must be able to obtain and maintain…",
+      "Our teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage…",
+      "Now, as part of Maximus, we’re combining specialized technology expertise with greater scale and broader capabilities to move innovation…"
+    ],
+    "apply_url": "https://jobs.lever.co/agile-defense/3afa7fe3-4fde-4e8b-b9c3-81b7c0565669",
+    "posted_at": "2026-12-15T16:09:42Z"
+  },
+  {
+    "id": "gh-solmentalhealth-4715095005",
+    "title": "Lead Psychiatrist",
+    "company": "SOL Mental Health",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Lead Psychiatrist position at SOL Mental Health in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/solmentalhealth/jobs/4715095005",
+    "posted_at": "2026-12-15T16:05:18Z"
+  },
+  {
     "id": "ashby-n8n-58ff2bb3-d077-4d99-9ce3-d60739f09e6a",
     "title": "Deployment Strategist | Remote | US East Coast",
     "company": "N8N",
@@ -1901,1004 +2753,6 @@
       "§ 1158, or be eligible to obtain the required authorizations from the U.S."
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8973122002",
-    "title": "COMSEC Analyst",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Independently manage COMSEC accounts, key issuance, and destruction procedures Perform and oversee self-inspections…",
-      "2, NSA/CSS Manual 3-16, and related COMSEC policies and procedures 1+ year of experience with systems including International Association…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "Should you be unable to obtain it, SpaceX reserves the right to modify or terminate your employment to align with operational needs…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8973122002?gh_jid=8973122002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8955809002",
-    "title": "Corporate Counsel",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "from an accredited law school 6+ years in corporate or M&A at a top-tier law firm or in-house company PREFERRED SKILLS AND EXPERIENCE…",
-      "State Must be able to work extended hours and weekends as needed This role is full time, five days a week, on-site and based in either Palo…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955809002?gh_jid=8955809002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8955973002",
-    "title": "Corporate Paralegal",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "We're seeking someone with outstanding organizational and interpersonal skills, sound judgment, and the ability to thrive in a fast-paced…",
-      "RESPONSIBILITIES: Assist with forming and maintaining entities, particularly international subsidiary and regulatory filings Draft board…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955973002?gh_jid=8955973002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8707392002",
-    "title": "Government Affairs Director, X",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Own the support of the X Government Affairs team by serving as a front-line advocate for X on key policy areas, including…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8707392002?gh_jid=8707392002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8956271002",
-    "title": "Government Affairs Manager (Federal)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Support SpaceX Government Affairs by serving as a front-line advocate for SpaceX on key policy areas, including…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8956271002?gh_jid=8956271002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8940623002",
-    "title": "Government Affairs Manager (Super Intelligence)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Lead engagement with state and local leaders across the US to support core SpaceX and SpaceXSI priorities Develop…",
-      "Proven ability to develop and maintain strong relationships across a variety of stakeholder groups and issue areas Excellent communication…",
-      "Remote work or hybrid work will not be considered COMPENSATION AND BENEFITS: Pay Range: Level 3: $115,000.00 - $165,000.00 Your actual…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8940623002?gh_jid=8940623002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8647718002",
-    "title": "Government Program Development Manager (Federal Civil Agencies)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "This role is ideal for someone who understands the Federal Civilian opportunity landscape, has extensive experience working across federal…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree 5+ years of experience in business development, account management, sales, or US Government…",
-      "Demonstrated analytical and problem-solving skills in a team environment Clear and effective written and verbal communication and strong…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "Should you be unable to obtain it, SpaceX reserves the right to modify or terminate your employment to align with operational needs…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8647718002?gh_jid=8647718002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8876676002",
-    "title": "Industrial Security Analyst (MDSO)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "A successful candidate will be a self-starter and problem-solver and will possess the ability to convey security requirements to a diverse…",
-      "Enforce DD254 provisions and own the issuance of subcontractor DD254s Coordinate SCI indoctrinations/debriefings Partner with Mission…",
-      "If so, you will be subject to pre-employment drug and random drug, and alcohol testing PREFERRED SKILLS AND EXPERIENCE: Bachelor’s or…",
-      "Government CI scope polygraph Ability to travel in support of mission requirements Willingness to work extended hours or weekends as needed…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8876676002?gh_jid=8876676002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8856707002",
-    "title": "Intelligence Analyst",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "INTELLIGENCE ANALYST SpaceX is seeking a dynamic and driven individual with a demonstrated ability to work independently and as a member of…",
-      "BASIC QUALIFICATIONS: Bachelor's degree and 2+ years of professional experience in intelligence analysis, enhanced due diligence (EDD)…",
-      "PREFERRED SKILLS AND EXPERIENCE: 2+ years of all-source intelligence experience in the military, intelligence community, federal law…",
-      "Experience supporting trade compliance and/or supply chain teams and implementing TPRM and Denied Party Screening programs.",
-      "Experience with open-source intelligence gathering tools/techniques for application/web-based social media platforms including web…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8856707002?gh_jid=8856707002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8949424002",
-    "title": "Mission Integration Engineer, SI (Starshield) - Secret Clearance",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Work onsite with government program managers, test directors, and operators, often for weeks at a time; capture…",
-      "government or military customers in program management, test and evaluation, military operations, or a customer-facing technical role…",
-      "Experience handling controlled unclassified information and export-controlled technical data, and working on military installations Active…",
-      "Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8949424002?gh_jid=8949424002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8808182002",
-    "title": "Network Engineer, AI Infrastructure (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Contribute to various tools for rapid deployments (ZTP/custom provisioning tools) Improve network performance and reliability based upon…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "Must be willing to travel domestically and globally in the future when needed Must be available for on-call rotations Must be willing to…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8808182002?gh_jid=8808182002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8802897002",
-    "title": "New Graduate Engineer, Security Software (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Ideally, you have notable skills in one or more of the following: Software engineering Applied cryptography Network security Operating…",
-      "RESPONSIBILITIES: Design and build security infrastructure for Starshield, including cryptographic services and other security-critical…",
-      "Python, C++, Golang) Experience designing and implementing security solutions for operating systems, distributed systems, or other…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "COMPENSATION AND BENEFITS: Pay Range: Level 1: $130,000.00 - $160,000.00 Level 2: $150,000.00 - $195,000.00 Your actual level and base…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8901184002",
-    "title": "Operations Engineer (Starshield Products)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Partner with agency stakeholders to understand requirements, prototype solutions, and iterate rapidly based on real-world feedback Address…",
-      "Excellent communication skills; you can explain complex technical concepts to non-technical partners clearly and concisely.",
-      "Experience with cloud platforms (AWS, GCP, Azure), containerization (Docker/Kubernetes), API orchestration.",
-      "ADDITIONAL REQUIREMENTS: Must be willing to work extended hours and weekends as needed 20% travel may be required to government sites This…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8901184002?gh_jid=8901184002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8945917002",
-    "title": "Principal Adversarial Emulation Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "PRINCIPAL ADVERSIAL EMULATION ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 7+ years of…",
-      "Experience leading a team of direct reports."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945917002?gh_jid=8945917002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8821448002",
-    "title": "Principal Cybersecurity Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "PRINCIPAL CYBERSECURITY ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy the…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 7+ years of…",
-      "Experience leading a team of direct reports."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8821448002?gh_jid=8821448002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8945921002",
-    "title": "Principal Incident Response Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "PRINCIPAL INCIDENT RESOPNSE ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 7+ years of…",
-      "Experience leading a team of direct reports."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945921002?gh_jid=8945921002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8945761002",
-    "title": "Principal Offensive Security Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "PRINCIPAL OFFENSIVE SECURITY ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 7+ years of…",
-      "Experience leading a team of direct reports."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945761002?gh_jid=8945761002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8947654002",
-    "title": "Principal Superintelligence (SI) Engineer, Special Programs",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Design, build, and optimize integrations between SI frontier models (e.g., Grok family) and government systems…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "COMPENSATION AND BENEFITS: Pay range: Principal SI Engineer: $220,000.00 - $350,000.00/per year Your actual level and base salary will be…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8947654002?gh_jid=8947654002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8738708002",
-    "title": "Product Security Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Ideally, you have notable skills in one or more of the following: Software engineering Applied cryptography Network security Operating…",
-      "RESPONSIBILITIES: Design and build security infrastructure for Starshield, including cryptographic services and other security-critical…",
-      "Python, C++, Golang) Experience designing and implementing security solutions for operating systems, distributed systems, or other…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "COMPENSATION AND BENEFITS: Pay Range: Level 1: $130,000.00 - $160,000.00 Level 2: $150,000.00 - $195,000.00 Your actual level and base…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8738708002?gh_jid=8738708002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8691059002",
-    "title": "RF Systems Analysis Engineer, Regulatory (Starlink)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RF SYSTEMS ANALYSIS ENGINEER, REGULATORY (STARLINK) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
-      "Based on simulation results, analyze network and user experience impacts and make recommendations on satellite policy and coordination…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8691059002?gh_jid=8691059002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8970906002",
-    "title": "Sales Manager (CPG)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970906002?gh_jid=8970906002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8816970002",
-    "title": "Sales Manager (Global Starlink Enterprise Sales)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Internal Responsibilities: Exceed sales Develop territory strategy Manage activity Maintain CRM Weekly reports Quarterly…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8816970002?gh_jid=8816970002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8970871002",
-    "title": "Sales Manager (HCLS)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970871002?gh_jid=8970871002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8970934002",
-    "title": "Sales Manager (Land Mobility)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970934002?gh_jid=8970934002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8970889002",
-    "title": "Sales Manager (Manufacturing)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970889002?gh_jid=8970889002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8970855002",
-    "title": "Sales Manager (Retail)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970855002?gh_jid=8970855002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8970822002",
-    "title": "Sales Manager (SLED)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Exceed quarterly and annual revenue targets by building and executing a territory strategy focused on high-value…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970822002?gh_jid=8970822002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8691084002",
-    "title": "Satellite Policy Associate (Starlink Regulatory Affairs)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "licenses, regulatory compliance, and customer support for all SpaceX spacecraft, earth stations, and services for the Starlink program…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8691084002?gh_jid=8691084002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8691128002",
-    "title": "Satellite Policy Manager (Starlink Mobile)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Success will require a high aptitude for technical fluency, creativity, and excellent strategic communication skills.",
-      "RESPONSIBILITIES: Lead regulatory strategy and policy development end to end, towards successful outcomes on accelerated timelines Advocate…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8691128002?gh_jid=8691128002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8957063002",
-    "title": "Security Engineer, GRC Federal Frameworks",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "The ideal candidate will apply these frameworks end-to-end through the full authorization and certification lifecycle, with a strong…",
-      "5 / CR2026), NIST 800-53, NIST 800-171/CMMC, Risk Management Framework) Oversee audits, certifications, third-party assessments, and…",
-      "and/or NIST 800-171/CMMC 5+ years of security compliance or technology audit-related experience Active Top Secret (TS) clearance Hands-on…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957063002?gh_jid=8957063002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8955951002",
-    "title": "Security Engineer, GRC Fintech & Financial Services",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "The ideal candidate brings hands-on fintech compliance experience (PCI DSS, NYDFS, FFIEC), fluency in data privacy frameworks (GDPR, CCPA)…",
-      "RESPONSIBILITIES: Own and evolve financial services and payments compliance posture across PCI DSS, NYDFS (including 23 NYCRR 500), FFIEC…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955951002?gh_jid=8955951002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8955942002",
-    "title": "Security Engineer, GRC Frameworks & AI Governance",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "The ideal candidate combines deep fluency across modern security and AI frameworks with GRC engineering skills: you translate control…",
-      "RESPONSIBILITIES: Execute security compliance implementation and audits across core frameworks including SOC 2, NIST CSF, NIST SP 800-53…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955942002?gh_jid=8955942002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8955945002",
-    "title": "Security Engineer, GRC Sales",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Support the sales organization as a cybersecurity/GRC presales partner: attend customer and prospect meetings, present…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955945002?gh_jid=8955945002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8957284002",
-    "title": "Security Engineer, Kubernetes",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Secure the platform end to end: nodes, clusters, pods, roles, tokens, secrets, service-to-service communication, and the…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8795665002",
-    "title": "Security Software Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Ideally, you have notable skills in one or more of the following: Software engineering Applied cryptography Network security Operating…",
-      "RESPONSIBILITIES: Design and build security infrastructure for Starshield, including cryptographic services and other security-critical…",
-      "Python, C++, Golang) Experience designing and implementing security solutions for operating systems, distributed systems, or other…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "COMPENSATION AND BENEFITS: Pay Range: Level 1: $130,000.00 - $160,000.00 Level 2: $150,000.00 - $195,000.00 Your actual level and base…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8795665002?gh_jid=8795665002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8965953002",
-    "title": "Senior Field Engineer, Public Sector",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Own the technical win across the most strategic public sector accounts, partnering with Account Executives to lead…",
-      "government security clearance Experience working with public sector compliance frameworks such as FedRAMP, CJIS or FERPA Hands-on software…",
-      "Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8965953002?gh_jid=8965953002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8807783002",
-    "title": "Site Reliability Engineer, AI Infrastructure (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "SITE RELIABILITY ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy the…",
-      "RESPONSIBILITIES: Manage GPU/CPU infrastructure deployments to Top Secret datacenters Manage and provide support for GPU as a service for…",
-      "OCI containers, Kubernetes) Experience scripting in Bash, Python, or other similar languages Development experience in Python, C++, or Go…",
-      "in both formal and informal situations Active Top Secret, Top Secret SCI, or DOE Level Q clearance ADDITIONAL REQUIREMENTS: Must be willing…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8807783002?gh_jid=8807783002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8861901002",
-    "title": "Software Engineer, AI Infrastructure (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "SOFTWARE ENGINEER, AI INFRASTRUCTURE (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
-      "RESPONSIBILITIES: Manage GPU/CPU infrastructure deployments to Top Secret datacenters Manage and provide support for GPU as a service for…",
-      "OCI containers, Kubernetes) Experience scripting in Bash, Python, or other similar languages Development experience in Python, C++, or Go…",
-      "in both formal and informal situations Active Top Secret, Top Secret SCI, or DOE Level Q clearance ADDITIONAL REQUIREMENTS: Must be willing…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8918317002",
-    "title": "Software Engineer, Telemetry - Top Secret Clearance (Starlink)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "SOFTWARE ENGINEER, TELEMETRY - TOP SECRET CLEARANCE (STARLINK) At SpaceX we’re leveraging our experience in building rockets and spacecraft…",
-      "As a software engineer on the Starlink program, you will be solving challenges that improve our ability to fully utilize the hardware we…",
-      "Our goal is to provide customers with the best possible satellite internet experience, often providing under-served communities with…",
-      "Aerospace experience is not required for success here - rather, we look for smart, motivated, and collaborative software engineers who love…",
-      "RESPONSIBILITIES: Design, build, and operate a highly reliable, distributed telemetry platform capable of ingesting, processing, storing…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8918317002?gh_jid=8918317002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8945753002",
-    "title": "Sr. Adversarial Emulation Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "ADVERSARIAL EMULATION ENGINEER (STARSHIELD) At SpaceX, we’re leveraging our experience in building rockets and spacecraft to deploy the…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 5+ years of…",
-      "Experience in implementing systems for adversary detection and incident response."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945753002?gh_jid=8945753002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8880656002",
-    "title": "Sr. AI Security Software Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Prior security engineering experience is preferred but not required.",
-      "A great candidate has experience and/or deep enthusiasm for AI, agent engineering, robust software system design, and network and systems…",
-      "RESPONSIBILITIES: Design and build security-critical agents for Starshield that automate network and systems defense Leverage AI to…",
-      "Python, C++, Golang) PREFERRED SKILLS AND EXPERIENCE: Experience designing and building production software across the stack, including…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8880656002?gh_jid=8880656002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8973131002",
-    "title": "Sr. COMSEC Analyst",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Independently manage COMSEC accounts, key issuance, and destruction procedures Perform and oversee self-inspections…",
-      "2, NSA/CSS Manual 3-16, and related COMSEC policies and procedures 1+ year of experience with systems including International Association…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "Should you be unable to obtain it, SpaceX reserves the right to modify or terminate your employment to align with operational needs…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8973131002?gh_jid=8973131002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8865114002",
-    "title": "Sr. Cybersecurity Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "CYBERSECURITY ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy the Starshield…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 5+ years of…",
-      "Experience in implementing systems for adversary detection and incident response."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8865114002?gh_jid=8865114002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8962977002",
-    "title": "Sr. Field Marketing Manager, Federal",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Own the Federal GTM: Build and execute a data-driven marketing plan across federal civilian, DoD, the intelligence…",
-      "BASIC QUALIFICATIONS: Bachelor's degree 8+ years of federal marketing experience (field, industry, partner, or revenue marketing) selling…",
-      "PREFERRED SKILLS AND EXPERIENCE: The Federal Vertical Owner: You assemble Sales, PMM, Enterprise Field, FE/Solutions, CS/ADM, and partners…",
-      "Partner & Channel Fluency: Hands-on experience marketing with and through cloud, technology and distribution partners and systems…",
-      "Compliance-Native Event Craft: Experience producing high-end executive experiences — flagship federal industry events and sponsorships, and…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962977002?gh_jid=8962977002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8956339002",
-    "title": "Sr. Government Affairs Manager",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Support SpaceX Government Affairs by serving as a front-line advocate for SpaceX on key policy areas, including…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8956339002?gh_jid=8956339002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8820963002",
-    "title": "Sr. Government Affairs Manager (National Security)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Support Government Affairs by serving as a front-line advocate for SpaceX on key policy areas, including national…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8820963002?gh_jid=8820963002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8935882002",
-    "title": "Sr. Government Affairs Manager (National Security/ Appropriations)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Support SpaceX Government Affairs by serving as a front-line advocate for SpaceX on key policy areas, including national…",
-      "If so, you will be subject to pre-employment drug and random drug and alcohol testing ADDITIONAL REQUIREMENTS: Must be willing to travel…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8935882002?gh_jid=8935882002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8956946002",
-    "title": "Sr. IAM Engineer",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "This high-visibility role requires the ability to thrive in a fast-paced and ambiguous environment.",
-      "RESPONSIBILITIES: Design and implement enterprise-grade IAM solutions across on-prem, cloud, and SaaS environments Architect and deliver…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8956946002?gh_jid=8956946002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8945756002",
-    "title": "Sr. Incident Response Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "INCIDENT RESPONSE ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy the…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 5+ years of…",
-      "Experience in implementing systems for adversary detection and incident response."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945756002?gh_jid=8945756002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8871809002",
-    "title": "Sr. Industrial Security Analyst (MDSO)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "A successful candidate will be a self-starter and problem-solver and will possess the ability to convey security requirements to a diverse…",
-      "Enforce DD254 provisions and own the issuance of subcontractor DD254s Coordinate SCI indoctrinations/debriefings Partner with Mission…",
-      "If so, you will be subject to pre-employment drug and random drug, and alcohol testing PREFERRED SKILLS AND EXPERIENCE: Bachelor’s or…",
-      "Government CI scope polygraph Ability to travel in support of mission requirements Willingness to work extended hours or weekends as needed…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8871809002?gh_jid=8871809002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8784808002",
-    "title": "Sr. Manager, Starlink Enterprise Accounts (Civilian Government Programs)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "A key challenge will be driving a culture that both maximizes customer happiness, citizen onboarding and minimizes the input required by…",
-      "RESPONSIBILITIES: Build, deliver, and rapidly implement strategy and growth plans for delivering Starlink to Civilian government programs…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8784808002?gh_jid=8784808002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8784830002",
-    "title": "Sr. Manager, Starlink Enterprise Accounts (State & Local Programs)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "A key challenge will be driving a culture that both maximizes customer happiness, citizen onboarding and minimizes the input required by…",
-      "RESPONSIBILITIES: Build, deliver, and rapidly implement strategy and growth plans for delivering Starlink to via government subsidized…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8784830002?gh_jid=8784830002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8808192002",
-    "title": "Sr. Network Engineer, AI Infrastructure (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Contribute to various tools for rapid deployments (ZTP/custom provisioning tools) Improve network performance and reliability based upon…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role.",
-      "Must be willing to travel domestically and globally in the future when needed Must be available for on-call rotations Must be willing to…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8808192002?gh_jid=8808192002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8957298002",
-    "title": "Sr. Network Security Engineer",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "You will thrive in a fast-paced, challenging environment, demonstrating adaptability, excellent multitasking skills, and the drive to…",
-      "RESPONSIBILITIES: Serve as a subject matter expert in network security, particularly firewalls, VPNs, IDS/IPS, routing protocols (e.g…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957298002?gh_jid=8957298002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8945762002",
-    "title": "Sr. Offensive Security Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "OFFENSIVE SECURITY ENGINEER (STARSHIELD) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy the…",
-      "This job will be hands-on and require breadth of experience in both software and security.",
-      "This team will collaborate closely with the team building the internal systems we use to detect security events, and help drive improvement…",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, computer engineering, computer security, or a similar field, and 5+ years of…",
-      "Experience in implementing systems for adversary detection and incident response."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945762002?gh_jid=8945762002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8687990002",
-    "title": "Sr. RF Systems Analysis Engineer, Regulatory (Starlink)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RF SYSTEMS ANALYSIS ENGINEER, REGULATORY (STARLINK) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
-      "Based on simulation results, analyze network and user experience impacts and make recommendations on satellite policy and coordination…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8687990002?gh_jid=8687990002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8950662002",
-    "title": "Contracts Director",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Contract",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Advise internal clients, including mission and account management, on all aspects of public procurements Negotiate…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8950662002?gh_jid=8950662002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8950661002",
-    "title": "Contracts Manager",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Contract",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Advise internal clients, including mission and account management, on all aspects of public procurements Negotiate…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8950661002?gh_jid=8950661002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8981923002",
-    "title": "Operations Engineer II, Applied AI (Starlink Regulatory)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "This role requires strong technical depth, strong interpersonal skills, and a desire to embed deeply with the Starlink Regulatory team so…",
-      "RESPONSIBILITIES: Embed with the Starlink Regulatory team to understand their work, turn their needs and ideas into well-defined use cases…",
-      "Remote and/or hybrid work will not be considered COMPENSATION AND BENEFITS: Pay Range: Level 1: $110,000.00 - $130,000.00 Level 2…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8981923002?gh_jid=8981923002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8969650002",
-    "title": "Regional Director, AI Deployment, Public Sector",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "You'll own the post-sale experience for the Public Sector segment, working closely with Public Sector Sales, Field Engineering, and our…",
-      "RESPONSIBILITIES: Hire, lead, and develop a team of AI Deployment Managers focused on Public Sector customers, including onboarding…",
-      "Secret security clearance PREFERRED SKILLS AND EXPERIENCE: Experience managing ADM, TAM, or CSM teams that support federal civilian, DoD…",
-      "Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8969650002?gh_jid=8969650002",
     "posted_at": "2026-12-12T23:48:43Z"
   }
 ]

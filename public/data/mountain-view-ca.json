@@ -1,5 +1,792 @@
 [
   {
+    "id": "gh-databricks-8922118002",
+    "title": "Sr. Counsel, Product",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ128R84 Databricks is seeking a Senior Product Counsel to help the Databricks legal team provide cutting-edge, practical legal advice to Databricks’ engineering and product management teams as we navigate rapidly evolving global laws and regulations in big data, including data privacy, data…",
+    "requirements": [
+      "The impact you will have: Demonstrate expertise in product counseling, data protection laws, marketing, and technology transactions, as…",
+      "What we look for: 8+ years of relevant legal experience at a top law firm and/or in-house (a combination of both is a plus), with a minimum…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922118002",
+    "posted_at": "2026-12-16T01:11:46Z"
+  },
+  {
+    "id": "gh-databricks-8922115002",
+    "title": "Lead Counsel, Strategic Alliances",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ128R4 Location : We're hiring for this role locally to our offices based in Seattle or Bellevue, San Francisco, or Mountain View. This will be a hybrid role with in-office expectations.",
+    "requirements": [
+      "A successful candidate will have deep proven experience navigating and negotiating complex, highly operational agreements with technology…",
+      "You must be an agile, resourceful self-starter, comfortable working in a fast-paced and dynamic environment, and excellent at building…",
+      "The impact you will have: Lead and manage all legal aspects of selected Strategic Alliance technology transactions, including term sheet…",
+      "from a top-tier law school, and are a Member of a state bar in good standing You understand AI/foundation model platform technology and…",
+      "You have a programmatic mindset, experience managing multi-faceted projects, and an understanding of how to develop and simplify processes."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922115002",
+    "posted_at": "2026-12-16T01:11:24Z"
+  },
+  {
+    "id": "gh-databricks-8862144002",
+    "title": "Sr. Engineering Manager - AI/BI",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R365 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "The Impact You Will Have Lead multiple engineering teams building and operating the AI/BI Dashboard product and service platform at scale…",
+      "or higher in Computer Science, Engineering, or a related field, or equivalent practical experience Adaptability and resilience in a…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8862144002",
+    "posted_at": "2026-12-16T00:57:19Z"
+  },
+  {
+    "id": "gh-databricks-8854693002",
+    "title": "Staff Product Designer, Agentic Coding",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R613 About Databricks Databricks is the Data and AI company. More than 10,000 organizations worldwide rely on the Databricks Data Intelligence Platform to unify and democratize data, analytics, and AI.",
+    "requirements": [
+      "What you'll do Own the desktop and mobile experience for live agent sessions end to end - from strategy and interaction models to visual…",
+      "Nice to have Experience designing coding tools, IDEs, agent frameworks, or developer platforms.",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8854693002",
+    "posted_at": "2026-12-16T00:54:25Z"
+  },
+  {
+    "id": "gh-databricks-8829047002",
+    "title": "Sr. Automation Engineer - IT Asset Management",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Automation Engineer - IT Asset Management Req ID: GAQ427R222 About the Role As a Senior Automation Engineer on the IT Asset Management team at Databricks, you will be the technical engine behind transforming how we manage ~$XXM/yr in asset spend across SaaS licenses and hardware. Your primary…",
+    "requirements": [
+      "Your initial focus will be on IT asset management workflows: automating new hire laptop provisioning, SaaS license lifecycle management…",
+      "This role requires a strong automation-first mindset, the ability to learn new domains quickly, and comfort building with AI/LLM tools.",
+      "SaaS license lifecycle: Automate license consumption monitoring, inactivity-based seat clawbacks, renewal alerting, and cost optimization…",
+      "What We Are Looking For Core Qualifications 5+ years of experience in IT systems engineering, automation engineering, or a related…",
+      "Ability to operate with minimal guidance, take ownership of ambiguous problems, and deliver consistently high-quality work in a fast-paced…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829047002",
+    "posted_at": "2026-12-16T00:53:03Z"
+  },
+  {
+    "id": "gh-databricks-8829039002",
+    "title": "Software Engineer, Infrastructure",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ327R264 At Databricks Information Technology, we are a product-led organization transforming the way we work, from how easy it is to use our IT services to the applications we develop to help us scale seamlessly amid incredible growth. As a Software Engineer, Infrastructure , you will be a core…",
+    "requirements": [
+      "This role requires a strong software engineering mindset, deep technical breadth across SRE and infrastructure worlds, and the ability to…",
+      "Document & Knowledge Share: Participate in peer code reviews, maintain operational playbooks/failure triage guides, and help onboard team…",
+      "What We Look For Software Engineering Expertise: 3+ years of hands-on software engineering experience, with strong proficiency in Python…",
+      "Infrastructure as Code (IaC): Solid working knowledge of Terraform (modules, state management) or Pulumi (preferred).",
+      "Cloud & Containerization: Hands-on experience building and supporting production workloads in AWS (or Azure/GCP), along with Kubernetes and…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002",
+    "posted_at": "2026-12-16T00:52:22Z"
+  },
+  {
+    "id": "gh-databricks-8823193002",
+    "title": "Product Finance Director, R&D Capital Allocation & Engineering Operations",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ427R231) About the role As Databricks scales at unprecedented velocity, how we invest our R&D capital—both human and compute—is critical to our scale. We are looking for a Product Finance leader to own R&D capital allocation and engineering operations.",
+    "requirements": [
+      "What we look for Required 10+ years of experience in Strategic/Product Finance or R&D FP&A.",
+      "Deep experience managing large-scale R&D OpEx, headcount capacity modeling, and multi-site workforce planning within a high-growth…",
+      "Systems-level thinker with a demonstrated ability to re-engineer financial processes from scratch—spanning headcount tracking, procurement…",
+      "Experience building, leading, and developing high-output finance teams in fast-moving environments.",
+      "Preferred Direct experience analyzing cloud dev/test infrastructure and AI tooling/token costs."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823193002",
+    "posted_at": "2026-12-16T00:43:12Z"
+  },
+  {
+    "id": "gh-databricks-8823191002",
+    "title": "Product Finance Senior Manager, Cloud Platform Costs & Operations",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ427R230) About the role As customers build their mission-critical data and AI workloads on Databricks, our shared cloud platform infrastructure is scaling at unprecedented speed. We are looking for a Product Finance Senior Manager to own the economics and financial operations of our multi-cloud…",
+    "requirements": [
+      "What we look for Required 8+ years of experience in Strategic/Product Finance, Cloud FP&A, or FinOps, complemented by foundational training…",
+      "Systems-level thinker with a demonstrated ability to build scalable financial processes, driver-based models, and auditable allocation…",
+      "Experience attributing shared platform or foundational infrastructure costs across a multi-product SaaS or PaaS portfolio.",
+      "Hands-on proficiency with SQL, Python, or notebook environments (especially Databricks) to self-serve insights from massive cloud billing…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823191002",
+    "posted_at": "2026-12-16T00:43:09Z"
+  },
+  {
+    "id": "gh-databricks-8823189002",
+    "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ427R229) About the role AI is the defining platform shift of our generation, and Databricks is right at the center of it. We are looking for a Product Finance leader to scale the fastest growing part of our business with both speed and financial rigor.",
+    "requirements": [
+      "You will be the primary finance partner to our AI Engineering and Product leaders, with a mandate that spans the full arc of the AI…",
+      "Build, mentor, and scale a high-performing team of product finance analysts capable of operating at the intersection of deep technical…",
+      "Demonstrated ability to build scalable financial systems from scratch and distill massive, complex telemetry data into models and…",
+      "Experience building, leading, and developing high-output finance teams in fast-moving environments.",
+      "Preferred Direct experience operating in the AI and GPU economy, including familiarity with training/inference workloads, hyperscaler…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002",
+    "posted_at": "2026-12-16T00:43:03Z"
+  },
+  {
+    "id": "gh-databricks-8802708002",
+    "title": "Lead Counsel, Channel & Partners",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "GAQ128R2 Location: We're looking to hire for this role locally to our offices based in Seattle, Bellevue, San Francisco, Mountain View, or New York. This will be a hybrid role with in-office expectations.",
+    "requirements": [
+      "Databricks seeks an experienced attorney with significant experience in international partner and channel programs to join our go-to-market…",
+      "The ideal candidate is a proactive legal professional with substantial in-house experience in partner program development.",
+      "You have over 10 years of relevant legal experience, with a focus on partner and channel programs supporting complex technology…",
+      "You have meaningful experience negotiating commercial agreements and related knowledge of legal issues related to compliance, data privacy…",
+      "What we look for: Juris Doctor (J.D.) degree from an accredited law school and admission to practice law in at least one U.S."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802708002",
+    "posted_at": "2026-12-16T00:36:40Z"
+  },
+  {
+    "id": "gh-databricks-8762400002",
+    "title": "Strategy & Execution Manager - Deal Desk Transformation",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "SLSQ327R892 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. At Databricks, we are passionate about helping data teams solve the world's most challenging problems — from making the next mode of transportation a reality to…",
+    "requirements": [
+      "Your ability to manage resistance to change, lead cross-functional conversations, and influence stakeholders sets you apart.",
+      "What we look for: 6+ years of experience in a business analyst, operations strategy, tech quote-to-cash, or corporate strategy role (with a…",
+      "Experience in the enterprise software, SaaS, and B2B industry preferred.",
+      "Ability to effectively deliver enablement materials to both internal stakeholders and field organizations.",
+      "Advanced research and analysis skills that you can flex to define, prioritize, and break down complex problems."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762400002",
+    "posted_at": "2026-12-16T00:32:45Z"
+  },
+  {
+    "id": "gh-databricks-8692516002",
+    "title": "Staff Software Engineer – Genie One Mobile & Desktop",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R463 At Databricks, we are passionate about enabling data teams to solve the world’s toughest problems—from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world’s best data and AI infrastructure…",
+    "requirements": [
+      "Our team brings that experience to users wherever they are—across the web, mobile, and desktop applications—so a field employee, executive…",
+      "As a Staff Software Engineer on the Genie One Mobile & Desktop team, you will define and deliver the technical foundations for this…",
+      "What we look for 8+ years of software engineering experience and a track record of shipping and operating customer-facing products at scale.",
+      "A hybrid product background spanning web UI, mobile, desktop, or shared frontend platforms—with the ability to drive across all of them.",
+      "Strong experience with JavaScript or TypeScript and modern web frameworks such as React, plus hands-on experience with mobile or desktop…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002",
+    "posted_at": "2026-12-16T00:28:14Z"
+  },
+  {
+    "id": "gh-databricks-8688861002",
+    "title": "Accounting Data & Technology Manager",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ327R291 Accounting Data & Technology Manager About the Role We are building a finance function that stays ahead of the curve — leveraging AI, automation, and modern tooling to operate at the pace Databricks demands. We are seeking an Accounting Data & Technology Manager to join our Global…",
+    "requirements": [
+      "What We're Looking For Required Qualifications 8+ years of progressive experience in accounting systems, ERP administration, or finance…",
+      "Experience participating in or leading at least one full-cycle SAP S/4HANA implementation — ideally on the business/functional side rather…",
+      "Experience with SAP master data governance, chart of accounts design, and configuration documentation.",
+      "SOX experience — understanding how system controls, access management, and segregation of duties operate within SAP.",
+      "Ability to translate between accounting business requirements and SAP technical configuration — comfortable working with both accountants…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002",
+    "posted_at": "2026-12-16T00:28:06Z"
+  },
+  {
+    "id": "gh-databricks-8679974002",
+    "title": "Staff Product Manager, SAP",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ126R40 We're looking for a Product Manager to lead the strategy, implementation, and evolution of our SAP platform. In this role, you'll define the product vision for SAP as the foundation of Finance operations while building the intelligent automation layer that transforms manual…",
+    "requirements": [
+      "Working closely with Finance and Engineering, you'll shape the future of finance operations by combining the strength of SAP with agentic…",
+      "Your mission is to combine the strength of SAP with the power of the Databricks AI to create a modern, highly automated finance experience…",
+      "What we look for: 7+ years of product management or product ownership experience , with a proven track record leading enterprise ERP…",
+      "Specialist Domain Expertise: Deep functional background in SAP and the business processes it runs, with concrete experience in one or more…",
+      "Agentic Automation & Advanced AI: Hands-on experience or a strong technical understanding of agentic automation , LLM orchestration…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679974002",
+    "posted_at": "2026-12-16T00:26:46Z"
+  },
+  {
+    "id": "gh-kodiak-4555602009",
+    "title": "Director of Equity Administration",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "Perform and document SOX controls, provide audit evidence and resolve questions from internal and external auditors What you’ll bring: 7+…",
+      "Experience preparing Form 4 filings and managing Section 16 deadlines independently.",
+      "Strong knowledge of equity-related payroll, tax withholding and reporting requirements.",
+      "Experience supporting financial close, SEC disclosures, SOX controls and audits, plus a working knowledge of ASC 718.",
+      "Proficiency with an equity administration platform and strong Excel and reconciliation skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4555602009",
+    "posted_at": "2026-12-16T00:26:41Z"
+  },
+  {
+    "id": "gh-databricks-8679972002",
+    "title": "SAP Technical Lead",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "GAQ126R43 About Databricks At Databricks, our mission is to help data teams solve the world's toughest problems—and that begins with empowering our own employees with exceptional internal products. The Databricks IT organization is a product-led engineering team building intelligent, AI-powered…",
+    "requirements": [
+      "As the SAP Technical Lead, you will own how those processes are engineered—from the clean-core S/4HANA core and its extensions, to the…",
+      "Drive Enterprise AI Integration: Drive a strong integration with ongoing Enterprise AI transformation within Databricks by bringing AI…",
+      "What You Bring 10+ years in SAP technical roles , with 3+ years as a technical lead or architect, and a proven track record delivering at…",
+      "SAP BTP & Modern Development: Advanced experience across SAP BTP, ABAP Cloud and the ABAP RESTful Application Programming Model (RAP), CDS…",
+      "AI & Agentic Systems: Hands-on experience or strong technical command of agentic automation, LLM orchestration, retrieval-augmented…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679972002",
+    "posted_at": "2026-12-16T00:26:38Z"
+  },
+  {
+    "id": "gh-databricks-8570009002",
+    "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ327R248 About the Role Databricks is looking for an experienced commercial attorney to join our Commercial Legal team, with a primary focus on supporting our Healthcare and Life Sciences (HLS) sales teams. Our HLS customers - health systems, pharmaceutical and biotechnology companies, medical…",
+    "requirements": [
+      "The role requires strong commercial judgment, the ability to build trust with sales teams and customers alike, and a practical approach to…",
+      "Our team is actively building and using AI-powered tools for contract review, research, drafting, and knowledge management, and you'll be…",
+      "The impact you will have: Lead complex commercial transactions from first engagement through signature, including drafting and negotiating…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002",
+    "posted_at": "2026-12-16T00:17:58Z"
+  },
+  {
+    "id": "gh-databricks-8560772002",
+    "title": "Staff Product Manager, Agentic AI Applications",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "Location: San Francisco or Mountain View, California GAQ327R225 Databricks is building an Agentic Enterprise applications Platform a scalable, governed AI application platform built on Databricks that enables any internal team (GTM, Finance, HR, Legal, Product) to build production grade agentic…",
+    "requirements": [
+      "You will work across agent runtime, MCP connectors, intelligence layer, evaluation framework, developer experience, and governance to…",
+      "Define the three layer data architecture: knowledge graph (curated domain knowledge), context graph (live entity state from systems of…",
+      "Design the developer experience.",
+      "SDK, CLI, sandbox environments, agent templates, and documentation — the paved road must be faster than building bespoke.",
+      "What we look for: 8+ years of product management experience, with at least 3 years on internal platform, infrastructure, or…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002",
+    "posted_at": "2026-12-16T00:14:15Z"
+  },
+  {
+    "id": "gh-databricks-8510921002",
+    "title": "Sr. Engineering Manager - Agentic Service Platform",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R330 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "What we look for: 8+ years of engineering experience building and operating large-scale distributed systems, service frameworks, or…",
+      "Demonstrated success in attracting, hiring, and retaining top-tier talent and experience coaching and mentoring line managers or…",
+      "Proven ability to handle complex performance management and promotion cases.",
+      "Existing experience building and running cloud platforms, or demonstrated ability to quickly learn new concepts in the SaaS space.",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8510921002",
+    "posted_at": "2026-12-16T00:11:56Z"
+  },
+  {
+    "id": "gh-databricks-8472398002",
+    "title": "Engineering Manager - Databricks SQL Control Plane",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ326R233 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "Creating a culture of excellence on the team while leading with empathy What we look for: 5+ years experience working in, database systems…",
+      "Comfort working cross functionality with product management and partners to build products that drive user growth Preferred Experience…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8472398002",
+    "posted_at": "2026-12-16T00:09:51Z"
+  },
+  {
+    "id": "gh-databricks-8422798002",
+    "title": "Senior Manager, Global Premier Support",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "CSQ227R21 As a leader within the Premier Support team at Databricks, you’ll be responsible for leading and managing a team of Designated Support Engineers which deliver white-glove support experiences for Databricks’ enterprise customers. You will be hiring, mentoring, and developing a team of…",
+    "requirements": [
+      "You will be hiring, mentoring, and developing a team of strong customer technical advocates while closely partnering with go-to-market…",
+      "The impact you will have: Hire, onboard, and develop a top-tier team of Designated Support Engineers (DSE) Identify and operationalize…",
+      "Contribute to program enhancements and offerings tailored to evolving customer needs Coordinate execution and collaborate across customers…",
+      "Open to occasional travel to team locations Experience working cross-functionally with other teams such as Sales, Field Engineering…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8422798002",
+    "posted_at": "2026-12-16T00:06:39Z"
+  },
+  {
+    "id": "gh-databricks-8407875002",
+    "title": "Staff Production Engineer - Realtime Products",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "CSQ127R154 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "The Impact You Will Have Design and build observability and early-detection systems for stateful, distributed realtime products at scale…",
+      "in Computer Science, Engineering, or a related field, or equivalent practical experience Pay Range Transparency Databricks is committed to…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407875002",
+    "posted_at": "2026-12-16T00:05:29Z"
+  },
+  {
+    "id": "gh-databricks-8635216002",
+    "title": "Senior Software Engineer, AI Native Web Platform",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "P-1580 About Us: The Web Engineering team at Databricks builds and owns the public-facing web experiences that represent Databricks to the world, across databricks.com, the blog, landing pages, hubs, microsites, and event properties. We are rebuilding the platform from the ground up, AI native from…",
+    "requirements": [
+      "The impact you’ll have : Build and scale platform infrastructure including CI/CD pipelines, deployment automation, secrets management, and…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
+      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635216002",
+    "posted_at": "2026-12-16T00:05:19Z"
+  },
+  {
+    "id": "gh-databricks-8203285002",
+    "title": "Sr Product Manager, Employee Experience",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr Product Manager, Employee Experience Location: San Francisco, CA or Mountain View, CA GAQ426R322 About Databricks At Databricks, our mission is to help data teams solve the world’s toughest problems and that starts with empowering our own employees. The Databricks IT organization is a…",
+    "requirements": [
+      "Sr Product Manager, Employee Experience Location: San Francisco, CA or Mountain View, CA GAQ426R322 About Databricks At Databricks, our…",
+      "We’re reimagining how employees and managers interact with internal tools; designing a unified, AI-driven experience that integrates data…",
+      "This role is a \"zero to one\" initiative focused on building next-generation agentic workflows on top of Databricks to fundamentally enhance…",
+      "This team is responsible for defining and delivering product vision to simplify and unify the employee experience, designing an integrated…",
+      "What You’ll Do Own the Zero-to-One Vision: Define and evolve the long-term strategy for the unified employee and manager experience…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8203285002",
+    "posted_at": "2026-12-15T23:59:28Z"
+  },
+  {
+    "id": "ashby-normalcomputing-468572cb-828e-4350-84b0-f49eae30c0ec",
+    "title": "Hardware Engineer, Analog Design",
+    "company": "Normalcomputing",
+    "city": "Mountain View, CA",
+    "job_type": "Full-time",
+    "summary": "NORMAL COMPUTING | BUILD WITH US Normal Computing is building a new paradigm of AI hardware to power human progress. We build inference servers and rack-scale systems designed to increase efficiency and interactivity.",
+    "requirements": [
+      "We use AI to accelerate silicon co-design and product development.",
+      "Our primary offices are in New York City, London, and Mountain View.",
+      "THE ROLE Hybrid: 3 days a week in the office, in Mountain View, New York or London."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/NormalComputing/468572cb-828e-4350-84b0-f49eae30c0ec",
+    "posted_at": "2026-12-15T23:57:24Z"
+  },
+  {
+    "id": "ashby-normalcomputing-9a8d2cf9-8b1a-468e-89d1-8aaa0319f5ae",
+    "title": "Memory Architect",
+    "company": "Normalcomputing",
+    "city": "Mountain View, CA",
+    "job_type": "Full-time",
+    "summary": "NORMAL COMPUTING | BUILD WITH US Normal Computing is building a new paradigm of AI hardware to power human progress. We build inference servers and rack-scale systems designed to increase efficiency and interactivity.",
+    "requirements": [
+      "This role requires a seasoned engineer with prior experience in memory technology but who understands that radical performance improvements…",
+      "We use AI to accelerate silicon co-design and product development.",
+      "Our primary offices are in New York City, London, and Mountain View."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/NormalComputing/9a8d2cf9-8b1a-468e-89d1-8aaa0319f5ae",
+    "posted_at": "2026-12-15T23:53:55Z"
+  },
+  {
+    "id": "ashby-normalcomputing-4ab438bd-0929-4c05-956a-0b5143fea7ab",
+    "title": "Custom Memory Design Engineer",
+    "company": "Normalcomputing",
+    "city": "Mountain View, CA",
+    "job_type": "Full-time",
+    "summary": "NORMAL COMPUTING | BUILD WITH US Normal Computing is building a new paradigm of AI hardware to power human progress. We build inference servers and rack-scale systems designed to increase efficiency and interactivity.",
+    "requirements": [
+      "We use AI to accelerate silicon co-design and product development.",
+      "Our primary offices are in New York City, London, and Mountain View.",
+      "THE ROLE As a Custom Memory Design Engineer, you will build the custom memories that power our unconventional computing architecture."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/NormalComputing/4ab438bd-0929-4c05-956a-0b5143fea7ab",
+    "posted_at": "2026-12-15T23:51:15Z"
+  },
+  {
+    "id": "gh-databricks-7987657002",
+    "title": "Senior Engineering Manager for Self-Serve (Learning)",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R621 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "The Self-Serve team owns Databricks' product-led growth motion — the experience that takes someone from discovering Databricks to…",
+      "This is a genuine 0→1 product with real systems depth — on-demand provisioning, identity, sandboxing, and an interactive learning engine…",
+      "What We Look For 10+ years of software engineering experience.",
+      "4+ years managing engineering teams, including experience leading managers.",
+      "Staff+ engineer-caliber technical background with full-stack experience, including back-end systems, and comfort leading a mix of front-end…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7987657002",
+    "posted_at": "2026-12-15T23:49:26Z"
+  },
+  {
+    "id": "gh-databricks-7959180002",
+    "title": "Sr. Manager, Engineering - Search",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ426R193 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "These capabilities power everything from Retrieval Augmented Generation (RAG), AI assistants, and recommendation systems to enterprise…",
+      "What we look for: 5+ years of experience in search, database systems, or AI/ML infrastructure.",
+      "Strong leadership experience — building, growing, and managing high-performing engineering teams.",
+      "Experience defining and meeting SLOs for distributed, production-grade systems.",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7959180002",
+    "posted_at": "2026-12-15T23:48:43Z"
+  },
+  {
+    "id": "gh-databricks-8575248002",
+    "title": "Sr. Staff Software Engineer — Observability, Insights & Governance",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ126R35 At Databricks, observability and governance are what turn a massive, multi-tenant data and AI platform into one customers can trust at scale. We are looking for a senior technical leader to drive strategy and execution across three closely related teams at the heart of that mission: Query…",
+    "requirements": [
+      "What We Look For 12+ years building and operating large-scale distributed systems, observability or governance platforms, databases, or…",
+      "Experience with one or more of: observability and telemetry pipelines, query engines and query analytics, distributed tracing and metrics…",
+      "Strong cross-functional communication skills — able to align engineering, product, and infrastructure partners across multiple teams on…",
+      "BS in Computer Science or equivalent practical experience (MS/PhD a plus).",
+      "Bonus: experience building agentic experiences using LLMs"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
+    "posted_at": "2026-12-15T23:43:48Z"
+  },
+  {
+    "id": "gh-databricks-7641390002",
+    "title": "Senior Manager, Infrastructure Data Science",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ225R487 Job Description Databricks is looking for a Senior Manager, Infrastructure Data Science to shape the future of Databricks infrastructure through data science. You will tackle some of the most complex challenges related to capacity planning, performance optimization, reliability…",
+    "requirements": [
+      "You will tackle some of the most complex challenges related to capacity planning, performance optimization, reliability engineering…",
+      "Establish data frameworks that empower support teams to troubleshoot and resolve product issues faster, decreasing response times and…",
+      "What we look for: 10+ years of infrastructure data science, machine learning, advanced analytics experience in high velocity, high-growth…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002",
+    "posted_at": "2026-12-15T23:39:41Z"
+  },
+  {
+    "id": "gh-mgproperties-5328019007",
+    "title": "Leasing Consultant - Novo Apartments",
+    "company": "MG Properties",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "With over 30 years of experience in the acquisition, development, rehabilitation, and management of apartment communities across the Western United States, we are a trusted partner in the real estate investment and property management industry. At MG Properties, we focus on enriching lives –…",
+    "requirements": [
+      "With over 30 years of experience in the acquisition, development, rehabilitation, and management of apartment communities across the…",
+      "If you have dynamic sales and customer service skills, then we have an excellent opportunity for YOU!",
+      "This position is responsible for providing exceptional customer service to residents and potential residents, while utilizing professional…",
+      "Qualifications 1 year of property management experience preferred!",
+      "Excellent sales and customer service skills are essential!"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mgproperties/jobs/5328019007",
+    "posted_at": "2026-12-15T23:38:32Z"
+  },
+  {
+    "id": "gh-databricks-8635182002",
+    "title": "Sr. Staff Software Engineer, Agentic Applications",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "P-1578 About Us: The role sits in the Enterprise Platform Group at Databricks. Engineers there build AI agents, software that uses a language model to plan and take actions for a person, for the marketing and go-to-market teams that bring buyers to Databricks.",
+    "requirements": [
+      "You will build the knowledge graph and agent capabilities that check claims against approved sources and find content to update when a…",
+      "You will build applications that connect leads, campaigns and activities across marketing and sales tools, with agents and people updating…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002",
+    "posted_at": "2026-12-15T22:40:54Z"
+  },
+  {
+    "id": "gh-thinkacademyus-8221589003",
+    "title": "Learning Center Manager- South Bay",
+    "company": "Think Academy US",
+    "city": "Mountain View, CA",
+    "job_type": "Full-time",
+    "summary": "Learning Center Manager – South Bay Location: Almaden, Evergreen, Mountain View, CA | Onsite Employment Type: Full-Time | Approximately 35–40 hours/week Compensation: $30/hour + Enrollment Commission + Performance Bonus Make an Impact. Think Zone Learning Center, part of TAL Education Group, is an…",
+    "requirements": [
+      "This is an excellent opportunity for someone who enjoys working with students and families while developing their leadership and business…",
+      "No previous management or sales experience is required.",
+      "What We're Looking For Bachelor's degree (required).",
+      "Strong written and verbal English communication skills.",
+      "Knowledge of foundational K–8 mathematics."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thinkacademyus/jobs/8221589003",
+    "posted_at": "2026-12-15T22:23:54Z"
+  },
+  {
+    "id": "gh-earnin-8430726",
+    "title": "Chief Compliance Officer",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "banking, regulatory, and third party due diligence reviews) and all internal and external audits and certification programs, and oversee…",
+      "Our team is diverse not only in background and experience but also in perspective."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8430726",
+    "posted_at": "2026-12-15T22:16:29Z"
+  },
+  {
+    "id": "gh-earnin-8337123",
+    "title": "Engineering Manager",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "WHAT WE'RE LOOKING FOR Bachelor's, Master's, or PhD in Computer Science or a related technical discipline, or equivalent practical…",
+      "7+ years of software engineering experience, including 2+ years directly managing a team of 5+ engineers, with experience hiring and…",
+      "Significant experience with backend services and distributed systems, including operating customer-facing services at high request volume…",
+      "Experience delivering integrations with external partners, third-party APIs, or SDKs."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8337123",
+    "posted_at": "2026-12-15T22:16:28Z"
+  },
+  {
+    "id": "gh-earnin-8348241",
+    "title": "Senior Staff Software Engineer",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "Build the agents, skills, and documentation that make our architecture legible to both engineers and AI coding agents, and set the…",
+      "WHAT WE’RE LOOKING FOR Bachelor’s, Master’s, or PhD in computer science, computer engineering, or a related technical discipline, or…",
+      "10+ years of full-stack software (backend lean) development, with a track record of designing and evolving large distributed systems.",
+      "Demonstrated experience defining domain boundaries and service contracts across multiple teams, with practical knowledge of domain-driven…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8348241",
+    "posted_at": "2026-12-15T22:16:28Z"
+  },
+  {
+    "id": "gh-earnin-8316061",
+    "title": "Assistant Treasurer",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "Treasury experience within a FinTech or other financial institution is highly valued.",
+      "WHAT YOU'LL DO Debt Operations and Capital Structure Review and approve advances, paydowns, and borrowing base calculations across our…",
+      "Our team is diverse not only in background and experience but also in perspective."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8316061",
+    "posted_at": "2026-12-15T22:16:27Z"
+  },
+  {
+    "id": "gh-earnin-8261642",
+    "title": "Senior Product Manager (Risk)",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "WHAT WE'RE LOOKING FOR 4+ years of relevant industry experience with at least 2+ years in Product Management.",
+      "Fluent with AI tools in your own workflow, using them to accelerate research synthesis, spec writing, prototyping, and data analysis, and…",
+      "Strong analytical skills to leverage data to inform product decisions and drive metric improvement.",
+      "Exceptional communication skills to engage with executive leadership and key stakeholders."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8261642",
+    "posted_at": "2026-12-15T22:16:26Z"
+  },
+  {
+    "id": "gh-earnin-7587509",
+    "title": "Senior Marketing Strategist, Product",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "This position requires a strategic thinker who can integrate creativity with data, demonstrate problem-solving skills, and approach…",
+      "You will need strong written, visual, and verbal communication skills to distill complex concepts and data into easily understood insights.",
+      "WHAT WE'RE LOOKING FOR 7+ years of experience in Marketing Strategy and/or Product Marketing, preferably with a B2C company, with a track…",
+      "Proven experience acting as a strategic marketing leader, driving GTM strategies and product adoption."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/7587509",
+    "posted_at": "2026-12-15T22:16:24Z"
+  },
+  {
+    "id": "gh-try-picnic-8971640002",
+    "title": "Backend Engineer",
+    "company": "Picnic Delivery",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Who we are At Picnic, we’re reinventing the way employees experience lunch at work. By partnering with top local restaurants and batching hundreds of orders, we make it easy for companies to offer high-quality, individually packed meals, without fees or tips.",
+    "requirements": [
+      "Who we are At Picnic, we’re reinventing the way employees experience lunch at work.",
+      "Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.",
+      "What we’re looking for We value diversity of experience and are looking for individuals passionate about solving complex problems.",
+      "Basic Qualifications : Proficiency in backend programming languages like Java and Go Familiarity with relational and/or NoSQL databases…",
+      "Work with purpose: Join a mission-driven team focused on making the workplace experience better for thousands of people."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8971640002",
+    "posted_at": "2026-12-15T21:23:00Z"
+  },
+  {
+    "id": "gh-waymo-8353664",
+    "title": "Senior Diagnostics and Field Engineer",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "10+ years experience working adjacent to or developing diagnostics in automotive, aerospace, or consumer electronics.",
+      "Hands-on experience working directly with deployed systems (HW and SW), ideally in a fast-paced automotive or tech environment.",
+      "Wide breadth of knowledge in the EE/CE/CS/Mech realm, and can spin up on a new topic very quickly.",
+      "Demonstrated experience driving diagnostics development for a module, system, or program."
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8353664",
+    "posted_at": "2026-12-15T20:59:48Z"
+  },
+  {
+    "id": "gh-newsbreak-4736022006",
+    "title": "Staff AI Agent Product Manager",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.Powered by our…",
+    "requirements": [
+      "Requirements Bachelor’s degree or above in Computer Science, Artificial Intelligence, Information Systems, or a related field.",
+      "8+ years of product management experience, including at least 3 years of hands-on experience building AI-powered products or AI agent…",
+      "Solid understanding of AI Agent architectures and the ability to design task decomposition, execution workflows, tool integration, and…",
+      "Strong product sense and the ability to identify opportunities for AI automation within complex business processes.",
+      "Strong analytical skills and the ability to use data and user feedback to drive product decisions."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4736022006",
+    "posted_at": "2026-12-15T19:27:26Z"
+  },
+  {
+    "id": "gh-hackerrank-8474075",
+    "title": "Corporate Counsel",
+    "company": "HackerRank Careers",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next.",
+    "requirements": [
+      "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not…",
+      "We give companies better ways to identify and invest in next-generation skills.",
+      "A qualified candidate will have knowledge of the enterprise software industry and related global data privacy issues, along with experience…",
+      "Who you are 5+ years of experience, with at least some in-house experience.",
+      "Previous in-house experience in tech/SaaS on the vendor/seller side, working with Sales teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8474075",
+    "posted_at": "2026-12-15T18:26:45Z"
+  },
+  {
+    "id": "gh-unconventionalinc-4288987009",
+    "title": "Technical Recruiter",
+    "company": "Unconventional, Inc.",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Technical Recruiter Location: Mt. View, CA / Hybrid / Remote About Unconventional AI Unconventional AI is rethinking the very foundations of computing to optimize energy efficiency for the AI era.",
+    "requirements": [
+      "Elevate the Candidate Experience: Ensure every interaction reflects Unconventional AI's bold mission and values, providing a high-touch…",
+      "You might be a good fit if you have: 5+ years of technical recruiting experience , ideally within a high-growth startup, frontier AI lab…",
+      "Strategic advisory skills.",
+      "Exceptional communication skills.",
+      "Bonus points if you have: Experience hiring talent at the intersection of hardware and software (e.g., AI accelerators, neuromorphic…"
+    ],
+    "apply_url": "https://unconv.ai/careers/?gh_jid=4288987009",
+    "posted_at": "2026-12-15T17:17:45Z"
+  },
+  {
+    "id": "lever-aeva-45c79afb-2945-4b8a-b93d-a5ba662c3f97",
+    "title": "Senior Integration & Process Engineer",
+    "company": "Aeva",
+    "city": "Mountain View, CA",
+    "job_type": "Full-time",
+    "summary": "Aeva is building the next generation of products for sensing, perception for autonomous vehicles and AI data centers. With its unique ability to measure instantaneous velocity for each pixel, long-range performance at high resolutions, while being free from LiDAR or sunlight interference, Aeva’s 4D…",
+    "requirements": [
+      "With its unique ability to measure instantaneous velocity for each pixel, long-range performance at high resolutions, while being free from…",
+      "We are looking for an expert in Laser to SiP Process and Integration to join our core engineering team!"
+    ],
+    "apply_url": "https://jobs.lever.co/aeva/45c79afb-2945-4b8a-b93d-a5ba662c3f97",
+    "posted_at": "2026-12-15T17:03:54Z"
+  },
+  {
+    "id": "gh-hackerrank-8157066",
+    "title": "Senior IT Systems Administrator",
+    "company": "HackerRank Careers",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next.",
+    "requirements": [
+      "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not…",
+      "We give companies better ways to identify and invest in next-generation skills.",
+      "Manage hardware and service-provider relationships, monitoring delivery quality and escalating issues when required.",
+      "Who You Are Five or more years of relevant experience in corporate IT support, systems administration or IT operations.",
+      "Hands-on experience administering macOS endpoints in a corporate environment, with strong experience in Jamf or a comparable MDM platform."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8157066",
+    "posted_at": "2026-12-15T16:09:35Z"
+  },
+  {
     "id": "gh-andurilindustries-5327003007",
     "title": "Senior System Safety Engineer",
     "company": "Anduril Industries",
@@ -219,6 +1006,23 @@
     ],
     "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679970002",
     "posted_at": "2026-12-15T01:01:24Z"
+  },
+  {
+    "id": "gh-lightmatter-5487059008",
+    "title": "Head of Sales Operations",
+    "company": "Lightmatter",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Lightmatter is leading the revolution in AI data center infrastructure, enabling the next giant leaps in human progress. The company invented the world’s first 3D-stacked photonics engine, Passage™, capable of connecting thousands to millions of processors at the speed of light in extreme-scale…",
+    "requirements": [
+      "Qualifications 8+ years in a sales operations or revenue operations team within the semiconductor, optical networking, datacenter, or…",
+      "Experience supporting a sales organization with $200M+ in annual revenue and long-cycle, design-win-driven enterprise or hyperscaler sales…",
+      "Deep hands-on expertise with CRM administration and architecture (Salesforce or equivalent), plus experience selecting and implementing…",
+      "Experience designing sales compensation plans, territories, and quotas in partnership with Finance.",
+      "Experience running a deal desk for complex agreements, including volume commitments, multi-year pricing, and non-standard terms."
+    ],
+    "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5487059008?gh_jid=5487059008",
+    "posted_at": "2026-12-15T00:24:34Z"
   },
   {
     "id": "gh-earnin-4905240",
@@ -1237,6 +2041,21 @@
     "posted_at": "2026-12-13T12:54:38Z"
   },
   {
+    "id": "gh-lightmatter-5506046008",
+    "title": "Staff Photonics Test Engineer",
+    "company": "Lightmatter",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Lightmatter is leading the revolution in AI data center infrastructure, enabling the next giant leaps in human progress. The company invented the world’s first 3D-stacked photonics engine, Passage™, capable of connecting thousands to millions of processors at the speed of light in extreme-scale…",
+    "requirements": [
+      "Requirements Master’s in Photonics, Physics, Electrical Engineering, or a related field 6+ years of experience as a photonics test engineer…",
+      "The base salary range for this role determined based on location, experience, educational background, and market data.",
+      "Lightmatter recruits, employs, trains, compensates, and promotes regardless of race, religion, color, national origin, sex, disability…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5506046008?gh_jid=5506046008",
+    "posted_at": "2026-12-12T22:38:26Z"
+  },
+  {
     "id": "gh-gleanwork-4757440005",
     "title": "Strategic Solutions Engineer, West",
     "company": "Glean",
@@ -1564,5 +2383,188 @@
     ],
     "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8415403",
     "posted_at": "2026-12-11T21:51:03Z"
+  },
+  {
+    "id": "ashby-openai-5b9d3824-12a3-4574-9d85-932b690ad43f",
+    "title": "Software Engineer, Workplace Systems",
+    "company": "Openai",
+    "city": "Mountain View, CA",
+    "job_type": "Full-time",
+    "summary": "About the Role We’re hiring a founding, full-stack Software Engineer for Workplace Systems within Real Estate and Workplace (REW) Data & Technology. REW supports OpenAI’s global workforce and manages the spaces, services, and investments that enable the company to operate and grow, spanning…",
+    "requirements": [
+      "You’ll build internal applications for OpenAI employees and for the teams that run workplace operations and make real estate investment…",
+      "Using OpenAI’s internal technology, you’ll develop workforce applications, decision-support tools, and operations automation that connect…",
+      "This is a hands-on founding role with autonomy to shape the roadmap and technical direction while building across the front end, backend…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
+    "posted_at": "2026-12-11T20:03:19Z"
+  },
+  {
+    "id": "gh-waymo-8380173",
+    "title": "Senior Signal Integrity and Power Integrity Engineer",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "You will: Lead SI and PI design across assigned hardware projects, including lidar, camera, compute modules, and custom silicons Deliver…",
+      "Be able to perform power-noise-aware SI analysis Familiar with lab equipment such as VNA and TDR, demonstrated experience with…",
+      "Excellent communication skills with experience to collaborate with internal and external teams Depending on the project, be able to work…",
+      "in Electrical Engineering or relevant field with 3+ years relevant working experience Familiar with substrate and PCB design rules…"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8380173",
+    "posted_at": "2026-12-11T18:51:18Z"
+  },
+  {
+    "id": "gh-otter-8486303002",
+    "title": "Staff Software Engineer - Menu Platform",
+    "company": "Otter",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "It streamlines operations, enhances the customer experience, and provides a single source of truth for menus across online delivery…",
+      "Improve platform reliability , performance, and developer experience.",
+      "What we’re looking for Education: Bachelor’s degree in Computer Science or equivalent experience is required.",
+      "Experience: 4+ years of professional software engineering experience.",
+      "Technical Mastery: Strong background in building scalable and reliable distributed systems Experience building large-scale, high-traffic…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8486303002",
+    "posted_at": "2026-12-11T17:04:00Z"
+  },
+  {
+    "id": "gh-waymo-8379913",
+    "title": "Process Excellence & Governance Manager",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "You have: BA/BS Degree: BA/BS degree in Business Administration, Organization Development, Operations Management, Lean Development or a…",
+      "Governance & Process Experience: 7-10 years of professional experience in process exellence, design, operational governance, business…",
+      "Change Management Expertise: Proven experience leading change management efforts, including developing communications plans, training…",
+      "Leadership & Resource Orchestration: Experience in a formal management or team leadership capacity, with a demonstrated ability to mentor…"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8379913",
+    "posted_at": "2026-12-11T15:16:00Z"
+  },
+  {
+    "id": "gh-waymo-8458009",
+    "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set.",
+      "You have: Experience with deep learning concepts and reinforcement learning.",
+      "Proficient in Python and deep learning frameworks such as PyTorch, JAX, or TensorFlow."
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+    "posted_at": "2026-12-11T15:12:22Z"
+  },
+  {
+    "id": "gh-waymo-8464008",
+    "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set.",
+      "You have: Currently pursuing a Bachelor's or Master's degree in Software engineering or similar degrees.",
+      "Software engineering experience.",
+      "Proficient in C++ and Python."
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+    "posted_at": "2026-12-11T15:11:26Z"
+  },
+  {
+    "id": "gh-neteasegames-5230790007",
+    "title": "Overseas Content Marketing Specialist",
+    "company": "NetEase Games",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "About Company: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation.",
+    "requirements": [
+      "Demonstrate strong organizational skills and the ability to plan and execute both online and offline community activities.",
+      "Qualifications Proficiency in English and Mandarin is required as this role involves regular collaboration with regional teams and Mandarin…",
+      "Proficiency in an additional language such as Spanish or Portuguese is a plus.",
+      "Passionate about gaming; experience playing open-world games on PC or console is preferred.",
+      "Strong execution, communication, and coordination skills, with a good sense of quality and aesthetics when reviewing and refining creative…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/neteasegames/jobs/5230790007",
+    "posted_at": "2026-12-11T05:19:59Z"
+  },
+  {
+    "id": "gh-neteasegames-5241774007",
+    "title": "Senior/Lead Gameplay Animator - 3C & FPS",
+    "company": "NetEase Games",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About the Role We are looking for a Senior or Lead Gameplay Animator with strong AAA FPS experience to help shape responsive, compelling character movement and moment-to-moment gameplay. With a focus on Character, Controls, and Camera (3C) , you will combine animation craft with practical…",
+    "requirements": [
+      "About the Role We are looking for a Senior or Lead Gameplay Animator with strong AAA FPS experience to help shape responsive, compelling…",
+      "With a focus on Character, Controls, and Camera (3C) , you will combine animation craft with practical implementation skills to develop…",
+      "Working closely with gameplay designers, programmers, and technical animators, you will help ensure that character animation, player input…",
+      "What You’ll Bring Proven experience creating and implementing gameplay animation for AAA first-person shooters, with clear ownership of…",
+      "Practical experience taking animation assets into a game engine and iterating on their behavior in playable builds."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/neteasegames/jobs/5241774007",
+    "posted_at": "2026-12-11T05:19:59Z"
+  },
+  {
+    "id": "gh-waymo-8448681",
+    "title": "FP&A Manager - Corporate Functions",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "You have: • BA/BS or equivalent degree in Business, Finance, Economics, Statistics, or a related field.",
+      "• 12+ years of progressive experience in Finance FP&A, management consulting, or corporate strategy.",
+      "• Expert-level proficiency in financial modeling with the ability to distill complex data into a clear story for decision-making.",
+      "• Exceptional communication skills with the ability to influence and form strong relationships at the executive level."
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8448681",
+    "posted_at": "2026-12-11T00:51:59Z"
+  },
+  {
+    "id": "gh-kodiak-4424222009",
+    "title": "Staff Vehicle Manufacturing Engineer",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "In this role, you will: Lead electromechanical manufacturing for ruggedized compute rack assemblies, automotive harnessing, and…",
+      "Actual starting pay will be based on job-related factors including: work location, experience, relevant training, education, skill level…",
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4424222009",
+    "posted_at": "2026-12-10T22:29:13Z"
+  },
+  {
+    "id": "gh-kodiak-4531654009",
+    "title": "Electrical Engineering Technician",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "What you’ll bring: 5+ years of experience working in an R&D or development lab environment in close collaboration with engineering staff.",
+      "Experience with prototype builds, testing and operating test equipment Experience reading and building harnesses from harness drawings…",
+      "Experience with oscilloscopes would be nice to have.",
+      "Good interpersonal skills with ability to work effectively with other individuals in a team or project setting You are self-motivated and…",
+      "Ability to consistently make timely decisions even in the face of complexity; balancing systematic analysis with decisiveness What we…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4531654009",
+    "posted_at": "2026-12-10T22:28:40Z"
   }
 ]

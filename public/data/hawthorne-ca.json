@@ -1,5 +1,369 @@
 [
   {
+    "id": "gh-spacex-8975213002",
+    "title": "Sr. IT Site Reliability Engineer",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Sr. IT Site Reliability Engineer position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8975213002?gh_jid=8975213002",
+    "posted_at": "2026-12-15T23:29:09Z"
+  },
+  {
+    "id": "gh-spacex-8987671002",
+    "title": "Human Resources Business Partner (Supply Chain)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Human Resources Business Partner (Supply Chain) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8987671002?gh_jid=8987671002",
+    "posted_at": "2026-12-15T23:00:04Z"
+  },
+  {
+    "id": "gh-spacex-8977460002",
+    "title": "Sr. Counsel, Environmental",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Sr. Counsel, Environmental position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8977460002?gh_jid=8977460002",
+    "posted_at": "2026-12-15T22:10:08Z"
+  },
+  {
+    "id": "gh-spacex-8639275002",
+    "title": "Build Reliability Engineer (Starship Valves & Components)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Build Reliability Engineer (Starship Valves & Components) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8639275002?gh_jid=8639275002",
+    "posted_at": "2026-12-15T20:53:02Z"
+  },
+  {
+    "id": "gh-spacex-8987492002",
+    "title": "Build Reliability Engineer (Starship Structures)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Build Reliability Engineer (Starship Structures) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8987492002?gh_jid=8987492002",
+    "posted_at": "2026-12-15T20:52:43Z"
+  },
+  {
+    "id": "gh-salientmotion-5480918008",
+    "title": "Electrical Engineering Technician",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Electrical Engineering Technician position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5480918008",
+    "posted_at": "2026-12-15T20:29:52Z"
+  },
+  {
+    "id": "gh-salientmotion-5472077008",
+    "title": "Mechanical Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Mechanical Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5472077008",
+    "posted_at": "2026-12-15T20:29:52Z"
+  },
+  {
+    "id": "gh-salientmotion-5485527008",
+    "title": "Senior Mechanical Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Senior Mechanical Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5485527008",
+    "posted_at": "2026-12-15T20:29:52Z"
+  },
+  {
+    "id": "gh-salientmotion-5420415008",
+    "title": "Electrical Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Electrical Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5420415008",
+    "posted_at": "2026-12-15T20:29:51Z"
+  },
+  {
+    "id": "gh-salientmotion-5449549008",
+    "title": "Engineering Co-op",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Engineering Co-op position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5449549008",
+    "posted_at": "2026-12-15T20:29:51Z"
+  },
+  {
+    "id": "gh-salientmotion-5411483008",
+    "title": "People Operations Generalist",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "People Operations Generalist position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5411483008",
+    "posted_at": "2026-12-15T20:29:51Z"
+  },
+  {
+    "id": "gh-salientmotion-5449874008",
+    "title": "Senior Power Electronics Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Senior Power Electronics Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5449874008",
+    "posted_at": "2026-12-15T20:29:51Z"
+  },
+  {
+    "id": "gh-salientmotion-5459241008",
+    "title": "Software Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5459241008",
+    "posted_at": "2026-12-15T20:29:51Z"
+  },
+  {
+    "id": "gh-salientmotion-5302153008",
+    "title": "Firmware Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Firmware Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5302153008",
+    "posted_at": "2026-12-15T20:29:50Z"
+  },
+  {
+    "id": "gh-salientmotion-5276035008",
+    "title": "Principal Mechanical Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Principal Mechanical Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5276035008",
+    "posted_at": "2026-12-15T20:29:50Z"
+  },
+  {
+    "id": "gh-salientmotion-5197527008",
+    "title": "Senior CAD Designer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Senior CAD Designer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5197527008",
+    "posted_at": "2026-12-15T20:29:50Z"
+  },
+  {
+    "id": "gh-salientmotion-5281444008",
+    "title": "Wire Harness Design Engineer",
+    "company": "Salient Motion",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Wire Harness Design Engineer position at Salient Motion in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/salientmotion/jobs/5281444008",
+    "posted_at": "2026-12-15T20:29:50Z"
+  },
+  {
+    "id": "gh-spacex-8987452002",
+    "title": "Recruiter, Go-To-Market (SpaceXSI)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Recruiter, Go-To-Market (SpaceXSI) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8987452002?gh_jid=8987452002",
+    "posted_at": "2026-12-15T20:25:59Z"
+  },
+  {
+    "id": "gh-spacex-8987366002",
+    "title": "Electromagnetic Effects Test Engineer (Space Environments)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Electromagnetic Effects Test Engineer (Space Environments) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8987366002?gh_jid=8987366002",
+    "posted_at": "2026-12-15T20:03:22Z"
+  },
+  {
+    "id": "gh-spacex-8987261002",
+    "title": "Full Stack Software Engineer (CI/CD)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Full Stack Software Engineer (CI/CD) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8987261002?gh_jid=8987261002",
+    "posted_at": "2026-12-15T19:56:19Z"
+  },
+  {
+    "id": "gh-spacex-8987265002",
+    "title": "Sr. Counsel, Construction, Real Estate and EPC",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Sr. Counsel, Construction, Real Estate and EPC position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8987265002?gh_jid=8987265002",
+    "posted_at": "2026-12-15T19:33:00Z"
+  },
+  {
+    "id": "gh-spacex-8986165002",
+    "title": "Principal Security Software Engineer (Starshield)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Principal Security Software Engineer (Starshield) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986165002?gh_jid=8986165002",
+    "posted_at": "2026-12-15T17:31:16Z"
+  },
+  {
+    "id": "gh-spacex-8986225002",
+    "title": "Sr. Supplier Development Engineer (PCB/PCBA)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Sr. Supplier Development Engineer (PCB/PCBA) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986225002?gh_jid=8986225002",
+    "posted_at": "2026-12-15T16:35:57Z"
+  },
+  {
+    "id": "gh-spacex-8986227002",
+    "title": "Sr. PCB Manufacturing Engineer",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Sr. PCB Manufacturing Engineer position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986227002?gh_jid=8986227002",
+    "posted_at": "2026-12-15T16:35:55Z"
+  },
+  {
+    "id": "gh-spacex-8986245002",
+    "title": "Propulsion Engineer (Raptor Flight)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Propulsion Engineer (Raptor Flight) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986245002?gh_jid=8986245002",
+    "posted_at": "2026-12-15T04:36:25Z"
+  },
+  {
+    "id": "gh-spacex-8939530002",
+    "title": "Supervisor, Machining (Starship Components)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Supervisor, Machining (Starship Components) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8939530002?gh_jid=8939530002",
+    "posted_at": "2026-12-15T02:32:50Z"
+  },
+  {
+    "id": "gh-spacex-8986187002",
+    "title": "Data Center Technician (TS/SCI)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Data Center Technician (TS/SCI) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002",
+    "posted_at": "2026-12-15T01:10:06Z"
+  },
+  {
+    "id": "gh-spacex-8986091002",
+    "title": "Propulsion Technician (Raptor Printer Automation & Controls) - Level 4/5",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Propulsion Technician (Raptor Printer Automation & Controls) - Level 4/5 position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986091002?gh_jid=8986091002",
+    "posted_at": "2026-12-15T00:11:46Z"
+  },
+  {
     "id": "gh-vast-4736291006",
     "title": "Advanced Manufacturing Technician III",
     "company": "Vast",
@@ -13,6 +377,58 @@
     "posted_at": "2026-12-14T23:19:55Z"
   },
   {
+    "id": "gh-spacex-8949355002",
+    "title": "Materials Technician, Glue Factory (Starship)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Materials Technician, Glue Factory (Starship) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8949355002?gh_jid=8949355002",
+    "posted_at": "2026-12-14T22:28:16Z"
+  },
+  {
+    "id": "gh-spacex-8985991002",
+    "title": "Quality Inspector (Starship) - 2nd Shift",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Quality Inspector (Starship) - 2nd Shift position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8985991002?gh_jid=8985991002",
+    "posted_at": "2026-12-14T22:16:38Z"
+  },
+  {
+    "id": "gh-spacex-8985180002",
+    "title": "Starlink Customer Success Specialist (LATAM Fixed-Site/Strategic Connectivity)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Starlink Customer Success Specialist (LATAM Fixed-Site/Strategic Connectivity) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8985180002?gh_jid=8985180002",
+    "posted_at": "2026-12-14T22:16:00Z"
+  },
+  {
+    "id": "gh-spacex-8985188002",
+    "title": "Starlink Customer Success Specialist (Fixed-Site/Strategic Connectivity)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Starlink Customer Success Specialist (Fixed-Site/Strategic Connectivity) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8985188002?gh_jid=8985188002",
+    "posted_at": "2026-12-14T22:15:46Z"
+  },
+  {
     "id": "gh-archer56-8219837003",
     "title": "Line Service Technician",
     "company": "Archer",
@@ -24,6 +440,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8219837003",
     "posted_at": "2026-12-14T22:00:10Z"
+  },
+  {
+    "id": "gh-spacex-8982307002",
+    "title": "Avionics Engineer (Manufacturing & Test)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Avionics Engineer (Manufacturing & Test) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8982307002?gh_jid=8982307002",
+    "posted_at": "2026-12-14T21:31:38Z"
   },
   {
     "id": "gh-familyofkidz-4587526007",
@@ -50,6 +479,71 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/oportun/jobs/4761070005",
     "posted_at": "2026-12-14T20:34:49Z"
+  },
+  {
+    "id": "gh-spacex-8978995002",
+    "title": "Propulsion Technician (Falcon Valves)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Propulsion Technician (Falcon Valves) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8978995002?gh_jid=8978995002",
+    "posted_at": "2026-12-14T20:22:00Z"
+  },
+  {
+    "id": "gh-spacex-8616920002",
+    "title": "Sr. Welding Engineer, Materials (Starship)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Sr. Welding Engineer, Materials (Starship) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8616920002?gh_jid=8616920002",
+    "posted_at": "2026-12-14T19:13:20Z"
+  },
+  {
+    "id": "gh-spacex-8617003002",
+    "title": "Welding Engineer, Materials (Starship)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Welding Engineer, Materials (Starship) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8617003002?gh_jid=8617003002",
+    "posted_at": "2026-12-14T19:07:17Z"
+  },
+  {
+    "id": "gh-spacex-8947942002",
+    "title": "Porter",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Porter position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8947942002?gh_jid=8947942002",
+    "posted_at": "2026-12-14T18:39:57Z"
+  },
+  {
+    "id": "gh-spacex-8984296002",
+    "title": "Tooling Machinist (Starship)",
+    "company": "SpaceX",
+    "city": "Hawthorne, CA",
+    "job_type": "Other",
+    "summary": "Tooling Machinist (Starship) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8984296002?gh_jid=8984296002",
+    "posted_at": "2026-12-14T17:16:23Z"
   },
   {
     "id": "gh-hrpliving-4434853009",
@@ -2562,520 +3056,6 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8680153002?gh_jid=8680153002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8721103002",
-    "title": "Design Criteria Engineer (Falcon & Dragon)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Design Criteria Engineer (Falcon & Dragon) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8721103002?gh_jid=8721103002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8933949002",
-    "title": "Design Criteria Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Design Criteria Engineer (Starshield) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8933949002?gh_jid=8933949002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8842018002",
-    "title": "Design Reliability Engineer (Crew Starship)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Design Reliability Engineer (Crew Starship) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8842018002?gh_jid=8842018002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8682164002",
-    "title": "Design Reliability Engineer (Falcon & Dragon)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Design Reliability Engineer (Falcon & Dragon) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8682164002?gh_jid=8682164002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8647452002",
-    "title": "Development Test Engineer, Battery (Starship Electronics)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Development Test Engineer, Battery (Starship Electronics) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8647452002?gh_jid=8647452002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8856522002",
-    "title": "Development Test Technician (Starship Mechanisms) - Level 4/5",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Development Test Technician (Starship Mechanisms) - Level 4/5 position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8856522002?gh_jid=8856522002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8944900002",
-    "title": "Digital Paid Media Lead",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Digital Paid Media Lead position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8944900002?gh_jid=8944900002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8741932002",
-    "title": "Dimensional Inspector (CMM Programmer)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Dimensional Inspector (CMM Programmer) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8741932002?gh_jid=8741932002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8815844002",
-    "title": "Dimensional Inspector - Supply Chain",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Dimensional Inspector - Supply Chain position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8815844002?gh_jid=8815844002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8806124002",
-    "title": "Dynamics Engineer (Falcon & Dragon)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Dynamics Engineer (Falcon & Dragon) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8806124002?gh_jid=8806124002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8629130002",
-    "title": "Electrical Design Engineer (Falcon & Dragon Avionics)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Design Engineer (Falcon & Dragon Avionics) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8629130002?gh_jid=8629130002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8839360002",
-    "title": "Electrical Design Engineer – Raptor 3D Printers",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Design Engineer – Raptor 3D Printers position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8839360002?gh_jid=8839360002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8957885002",
-    "title": "Electrical Design Engineer (Starfall Avionics)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Design Engineer (Starfall Avionics) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957885002?gh_jid=8957885002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8676042002",
-    "title": "Electrical Design Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Design Engineer (Starshield) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8676042002?gh_jid=8676042002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8727981002",
-    "title": "Electrical Designer (Construction)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Designer (Construction) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8727981002?gh_jid=8727981002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8825367002",
-    "title": "Electrical Engineer, Battery (Falcon & Dragon)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer, Battery (Falcon & Dragon) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8825367002?gh_jid=8825367002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8686707002",
-    "title": "Electrical Engineer (Facilities)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer (Facilities) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8686707002?gh_jid=8686707002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8903622002",
-    "title": "Electrical Engineer, Hardware Reliability (Build Reliability)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer, Hardware Reliability (Build Reliability) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8903622002?gh_jid=8903622002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8945259002",
-    "title": "Electrical Engineer, Hardware Reliability (Starshield)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer, Hardware Reliability (Starshield) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945259002?gh_jid=8945259002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8726512002",
-    "title": "Electrical Engineer, Radiation Effects",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer, Radiation Effects position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8726512002?gh_jid=8726512002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8727526002",
-    "title": "Electrical Engineer, Sensors (Starship Avionics)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer, Sensors (Starship Avionics) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8727526002?gh_jid=8727526002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8593382002",
-    "title": "Electrical Engineer (Starship Avionics)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer (Starship Avionics) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8593382002?gh_jid=8593382002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8957866002",
-    "title": "Electrical Systems Engineer (Falcon & Dragon)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Systems Engineer (Falcon & Dragon) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957866002?gh_jid=8957866002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8957867002",
-    "title": "Electrical Systems Engineer (Special Programs)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electrical Systems Engineer (Special Programs) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957867002?gh_jid=8957867002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8828206002",
-    "title": "Electric Propulsion Engineer, Avionics (Starshield)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electric Propulsion Engineer, Avionics (Starshield) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8828206002?gh_jid=8828206002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8650130002",
-    "title": "Electric Propulsion Engineer, Mechanical (Starshield)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electric Propulsion Engineer, Mechanical (Starshield) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8650130002?gh_jid=8650130002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8586528002",
-    "title": "Electromagnetic Effects Test Engineer",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electromagnetic Effects Test Engineer position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8586528002?gh_jid=8586528002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8721179002",
-    "title": "Electromagnetic Effects Test Engineer (Automotive/Satellite EMC)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8721179002?gh_jid=8721179002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8806154002",
-    "title": "Electro-Mechanical Build & Test Technician (Starship Avionics)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electro-Mechanical Build & Test Technician (Starship Avionics) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8806154002?gh_jid=8806154002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8922912002",
-    "title": "Electromechanical Technician (Starshield) - 2nd Shift",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electromechanical Technician (Starshield) - 2nd Shift position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8922912002?gh_jid=8922912002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8569969002",
-    "title": "Electromechanical Technician (Starshield) - Level 4/5",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electromechanical Technician (Starshield) - Level 4/5 position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8569969002?gh_jid=8569969002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8802771002",
-    "title": "Electron Beam Welder (Raptor Combustion Devices) - 2nd Shift",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electron Beam Welder (Raptor Combustion Devices) - 2nd Shift position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8802771002?gh_jid=8802771002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8784105002",
-    "title": "Electronics Test Technician (Electromagnetic Effects)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "Electronics Test Technician (Electromagnetic Effects) position at SpaceX in Hawthorne, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8784105002?gh_jid=8784105002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8816517002",
-    "title": "Additive Manufacturing Engineer (Raptor)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Drive and identify projects to make the printer platforms more robust and repeatable based on machine issues, failed…",
-      "Knowledge of various additive and subtractive manufacturing and joining techniques for metals Solid understanding of optics and lasers…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8816517002?gh_jid=8816517002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8942659002",
-    "title": "Additive Technician (Raptor)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Includes but not limited to: powder removal, support removal, borescope and other inspections Always ensure procedures are followed to…",
-      "BASIC QUALIFICATIONS: High school degree or equivalency certificate 1+ years of experience with hardware assembly, maintenance, and/or…",
-      "You may also be eligible for long-term incentives, in the form of company stock, stock options, or long-term cash awards, as well as…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8942659002?gh_jid=8942659002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8939698002",
-    "title": "Aerospace Software Engineer (Starfall)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "You will have a direct impact on our ability to launch SpaceX systems frequently, safely, and reliably.",
-      "Aerospace experience is not required to be successful here - we want our engineers to bring fresh ideas from all areas.",
-      "RESPONSIBILITIES: Design and deliver high-quality software and firmware for common processors and micro-controllers Support launch…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8939698002?gh_jid=8939698002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8880556002",
-    "title": "AI Security Software Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Prior security engineering experience is preferred but not required.",
-      "A great candidate has experience and/or deep enthusiasm for AI, agent engineering, robust software system design, and network and systems…",
-      "RESPONSIBILITIES: Design and build security-critical agents for Starshield that automate network and systems defense Leverage AI to…",
-      "Python, C++, Golang) PREFERRED SKILLS AND EXPERIENCE: Experience designing and building production software across the stack, including…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8880556002?gh_jid=8880556002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8910071002",
-    "title": "AI Software Engineer (Vehicle Engineering)",
-    "company": "SpaceX",
-    "city": "Hawthorne, CA",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "We are looking for software engineers who combine strong programming skills with practical machine learning knowledge and a willingness to…",
-      "We value strong fundamentals, careful experimentation, demonstrated contributions, and the ability to grow across the work described.",
-      "Prior aerospace experience is not required.",
-      "BASIC QUALIFICATIONS: Bachelor’s degree in computer science, data science, engineering, math, or physics; OR 4+ years of professional…",
-      "+1 years of experience with ML framework such as PyTorch, or practical experience developing agents and model-based applications."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8910071002?gh_jid=8910071002",
     "posted_at": "2026-12-12T23:48:43Z"
   }
 ]
