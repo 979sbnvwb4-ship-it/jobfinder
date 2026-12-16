@@ -1,5 +1,126 @@
 [
   {
+    "id": "gh-helsing-5078192101",
+    "title": "GNC Flight Controls Engineer",
+    "company": "Helsing",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GNC Flight Controls Engineer position at Helsing in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://helsing.ai/jobs/5078192101?gh_jid=5078192101",
+    "posted_at": "2026-12-16T11:27:04Z"
+  },
+  {
+    "id": "gh-helsing-5078211101",
+    "title": "Firmware Engineer",
+    "company": "Helsing",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Firmware Engineer position at Helsing in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://helsing.ai/jobs/5078211101?gh_jid=5078211101",
+    "posted_at": "2026-12-16T11:19:17Z"
+  },
+  {
+    "id": "ashby-openai-435a8ae6-a435-488f-9a48-c160a00a3b2d",
+    "title": "Child Safety Manager",
+    "company": "Openai",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "About the Team OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We believe that achieving our goal requires real world deployment and iteratively updating based on what we learn.",
+    "requirements": [
+      "The Intelligence and Investigations team supports this by identifying and investigating misuses of our products – especially high harm and…",
+      "This enables our partner teams to develop data-backed product policies and build scaled safety mitigations.",
+      "Precisely understanding abuse allows us to safely enable users to build useful things with our products."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/openai/435a8ae6-a435-488f-9a48-c160a00a3b2d",
+    "posted_at": "2026-12-16T08:33:39Z"
+  },
+  {
+    "id": "gh-vardaspace-8203751003",
+    "title": "Government Affairs Associate",
+    "company": "Varda Space Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Government Affairs Associate position at Varda Space Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8203751003",
+    "posted_at": "2026-12-16T05:00:59Z"
+  },
+  {
+    "id": "gh-vardaspace-8031825003",
+    "title": "Director of Business Development & Capture - Advanced Concepts",
+    "company": "Varda Space Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Director of Business Development & Capture - Advanced Concepts position at Varda Space Industries in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8031825003",
+    "posted_at": "2026-12-16T05:00:55Z"
+  },
+  {
+    "id": "lever-alimentiv-2-808cea47-1639-40bd-a5d9-bb93566231d4",
+    "title": "Clinical Operations Process Manager",
+    "company": "Alimentiv 2",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD…",
+    "requirements": [
+      "GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic…",
+      "We operate as a private, profit-with-purpose company, channeling our commercial success back into scientific research, technology, and our…",
+      "With approximately 700 people across multiple countries and three service lines, we are growing deliberately, and the capability of our…"
+    ],
+    "apply_url": "https://jobs.lever.co/alimentiv-2/808cea47-1639-40bd-a5d9-bb93566231d4",
+    "posted_at": "2026-12-16T02:27:02Z"
+  },
+  {
+    "id": "gh-spacex-8986175002",
+    "title": "Product Counsel, Starlink",
+    "company": "SpaceX",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Product Counsel, Starlink position at SpaceX in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8986175002?gh_jid=8986175002",
+    "posted_at": "2026-12-16T01:52:04Z"
+  },
+  {
+    "id": "gh-databricks-8969148002",
+    "title": "Solutions Architect - Public Sector (SLED)",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Solutions Architect - Public Sector (SLED) position at Databricks in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002",
+    "posted_at": "2026-12-16T01:24:33Z"
+  },
+  {
+    "id": "gh-databricks-8922120002",
+    "title": "Sr. Counsel, Employment",
+    "company": "Databricks",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sr. Counsel, Employment position at Databricks in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922120002",
+    "posted_at": "2026-12-16T01:12:10Z"
+  },
+  {
     "id": "gh-databricks-8922118002",
     "title": "Sr. Counsel, Product",
     "company": "Databricks",
@@ -251,6 +372,58 @@
     "posted_at": "2026-12-15T23:46:35Z"
   },
   {
+    "id": "gh-lightfeatheriollc-5512128008",
+    "title": "SharePoint Content Manager",
+    "company": "LIGHTFEATHER IO LLC",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "SharePoint Content Manager position at LIGHTFEATHER IO LLC in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512128008",
+    "posted_at": "2026-12-15T22:40:36Z"
+  },
+  {
+    "id": "gh-lightfeatheriollc-5512125008",
+    "title": "ServiceNow Platform Engineer",
+    "company": "LIGHTFEATHER IO LLC",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "ServiceNow Platform Engineer position at LIGHTFEATHER IO LLC in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512125008",
+    "posted_at": "2026-12-15T22:39:56Z"
+  },
+  {
+    "id": "gh-lightfeatheriollc-5512119008",
+    "title": "Senior ServiceNow CMDB Engineer",
+    "company": "LIGHTFEATHER IO LLC",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior ServiceNow CMDB Engineer position at LIGHTFEATHER IO LLC in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512119008",
+    "posted_at": "2026-12-15T22:37:53Z"
+  },
+  {
+    "id": "gh-lightfeatheriollc-5512093008",
+    "title": "Oracle Cloud Infrastructure Engineer",
+    "company": "LIGHTFEATHER IO LLC",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Oracle Cloud Infrastructure Engineer position at LIGHTFEATHER IO LLC in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512093008",
+    "posted_at": "2026-12-15T22:18:15Z"
+  },
+  {
     "id": "gh-andurilindustries-5266562007",
     "title": "Military Analyst",
     "company": "Anduril Industries",
@@ -262,6 +435,19 @@
     ],
     "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5266562007?gh_jid=5266562007",
     "posted_at": "2026-12-15T22:14:37Z"
+  },
+  {
+    "id": "gh-lightfeatheriollc-5512083008",
+    "title": "GCP Cloud/DevOps Engineer",
+    "company": "LIGHTFEATHER IO LLC",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "GCP Cloud/DevOps Engineer position at LIGHTFEATHER IO LLC in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512083008",
+    "posted_at": "2026-12-15T22:12:56Z"
   },
   {
     "id": "gh-spacex-8987212002",
@@ -288,6 +474,45 @@
     ],
     "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327653007?gh_jid=5327653007",
     "posted_at": "2026-12-15T22:10:10Z"
+  },
+  {
+    "id": "gh-lightfeatheriollc-5512074008",
+    "title": "Azure Cloud Security Engineer",
+    "company": "LIGHTFEATHER IO LLC",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Azure Cloud Security Engineer position at LIGHTFEATHER IO LLC in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512074008",
+    "posted_at": "2026-12-15T22:06:43Z"
+  },
+  {
+    "id": "gh-lightfeatheriollc-5512069008",
+    "title": "Senior Azure Cloud Engineer",
+    "company": "LIGHTFEATHER IO LLC",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Azure Cloud Engineer position at LIGHTFEATHER IO LLC in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512069008",
+    "posted_at": "2026-12-15T22:04:06Z"
+  },
+  {
+    "id": "gh-semafor-4763099005",
+    "title": "Deputy Editor of Live Journalism",
+    "company": "Semafor",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Deputy Editor of Live Journalism position at Semafor in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/semafor/jobs/4763099005",
+    "posted_at": "2026-12-15T21:34:13Z"
   },
   {
     "id": "gh-andurilindustries-5327330007",
@@ -852,6 +1077,229 @@
     "posted_at": "2026-12-15T16:05:18Z"
   },
   {
+    "id": "gh-recordedfuture-8986828002",
+    "title": "Technical Account Manager (Public Sector)",
+    "company": "Recorded Future",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Technical Account Manager (Public Sector) position at Recorded Future in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8986828002",
+    "posted_at": "2026-12-15T15:50:44Z"
+  },
+  {
+    "id": "lever-ciandt-42d5ab94-31df-40a9-981a-c1a24dad539c",
+    "title": "[Job - 33038] Creative Director, Washington, D.C., USA",
+    "company": "Ciandt",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions. With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC…",
+    "requirements": [
+      "With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application…",
+      "Responsibilities Act as the senior creative partner to OEM brand, marketing, and digital leadership — owning creative direction at the…",
+      "We are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact."
+    ],
+    "apply_url": "https://jobs.lever.co/ciandt/42d5ab94-31df-40a9-981a-c1a24dad539c",
+    "posted_at": "2026-12-15T15:49:18Z"
+  },
+  {
+    "id": "gh-reachdesk-4923482101",
+    "title": "Commercial Account Manager",
+    "company": "Reachdesk Ltd",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Commercial Account Manager position at Reachdesk Ltd in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/reachdesk/jobs/4923482101",
+    "posted_at": "2026-12-15T15:23:34Z"
+  },
+  {
+    "id": "gh-comstock-4553679009",
+    "title": "Part-Time Security Officer Fri-Sat 11pm-7am",
+    "company": "Comstock",
+    "city": "Washington, DC",
+    "job_type": "Part-time",
+    "summary": "Part-Time Security Officer Fri-Sat 11pm-7am position at Comstock in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/comstock/jobs/4553679009",
+    "posted_at": "2026-12-15T15:16:51Z"
+  },
+  {
+    "id": "gh-comstock-4184164009",
+    "title": "Security Officer (Flex)",
+    "company": "Comstock",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Security Officer (Flex) position at Comstock in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/comstock/jobs/4184164009",
+    "posted_at": "2026-12-15T15:14:08Z"
+  },
+  {
+    "id": "lever-cogentanalytics-f1493d99-1f4a-4bb7-ae20-166d25ba485d",
+    "title": "General Manager - Electrical",
+    "company": "Cogentanalytics",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "The General Manager is responsible for overseeing the comprehensive management of Finance, Human Resources, Operations, Quality Control, and Safety within the organization. This role requires a strategic leader who can drive operational efficiency, ensure financial integrity, foster a positive…",
+    "requirements": [
+      "The General Manager will work collaboratively across departments to achieve organizational goals and deliver exceptional value to…"
+    ],
+    "apply_url": "https://jobs.lever.co/cogentanalytics/f1493d99-1f4a-4bb7-ae20-166d25ba485d",
+    "posted_at": "2026-12-15T14:57:34Z"
+  },
+  {
+    "id": "gh-simpletechnologysolutions-6291985004",
+    "title": "Microsoft Power Platform Developer",
+    "company": "Simple Technology Solutions",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Microsoft Power Platform Developer position at Simple Technology Solutions in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/simpletechnologysolutions/jobs/6291985004",
+    "posted_at": "2026-12-15T14:10:06Z"
+  },
+  {
+    "id": "gh-later-8358045002",
+    "title": "Enterprise Account Director",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Enterprise Account Director position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8358045002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8497608002",
+    "title": "Influencer Marketing Account Lead",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Influencer Marketing Account Lead position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8497608002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8738715002",
+    "title": "Manager, Talent Partnerships",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Manager, Talent Partnerships position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8738715002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8943321002",
+    "title": "Market Activation, Event Outreach Coordinator",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Market Activation, Event Outreach Coordinator position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8943321002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8954058002",
+    "title": "Senior Director, Media Measurement & Effectiveness",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Director, Media Measurement & Effectiveness position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8954058002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8811513002",
+    "title": "Senior Engineer (Platform)",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Engineer (Platform) position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8811513002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8811161002",
+    "title": "Senior Engineer (Product)",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Engineer (Product) position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8811161002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8943273002",
+    "title": "Team Lead, Market Activation (BDR)",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Team Lead, Market Activation (BDR) position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8943273002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8377478002",
+    "title": "VP Partnerships",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "VP Partnerships position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8377478002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
+    "id": "gh-later-8726004002",
+    "title": "VP, User Experience",
+    "company": "Later",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "VP, User Experience position at Later in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8726004002",
+    "posted_at": "2026-12-15T14:02:50Z"
+  },
+  {
     "id": "ashby-n8n-58ff2bb3-d077-4d99-9ce3-d60739f09e6a",
     "title": "Deployment Strategist | Remote | US East Coast",
     "company": "N8N",
@@ -904,6 +1352,32 @@
     ],
     "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007",
     "posted_at": "2026-12-15T08:58:42Z"
+  },
+  {
+    "id": "gh-metrostarsystems-8200286003",
+    "title": "Sr. Vice President of Growth (6901)",
+    "company": "MetroStar",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sr. Vice President of Growth (6901) position at MetroStar in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://metrostar.com/job-post/?gh_jid=8200286003",
+    "posted_at": "2026-12-15T04:00:00Z"
+  },
+  {
+    "id": "gh-metrostarsystems-8186958003",
+    "title": "Sr. Vice President of Sales (6901)",
+    "company": "MetroStar",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sr. Vice President of Sales (6901) position at MetroStar in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://metrostar.com/job-post/?gh_jid=8186958003",
+    "posted_at": "2026-12-15T04:00:00Z"
   },
   {
     "id": "gh-andurilindustries-5142328007",
@@ -1560,6 +2034,19 @@
     "posted_at": "2026-12-14T20:04:26Z"
   },
   {
+    "id": "gh-spacex-8935882002",
+    "title": "Sr. Government Affairs Manager (National Security/ Appropriations)",
+    "company": "SpaceX",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sr. Government Affairs Manager (National Security/ Appropriations) position at SpaceX in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8935882002?gh_jid=8935882002",
+    "posted_at": "2026-12-14T20:04:02Z"
+  },
+  {
     "id": "gh-accenturefederalservices-4712305006",
     "title": "SAP Basis Admin",
     "company": "Accenture Federal Services",
@@ -1599,6 +2086,19 @@
     "posted_at": "2026-12-14T20:02:06Z"
   },
   {
+    "id": "gh-spacex-8956339002",
+    "title": "Sr. Government Affairs Manager",
+    "company": "SpaceX",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sr. Government Affairs Manager position at SpaceX in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8956339002?gh_jid=8956339002",
+    "posted_at": "2026-12-14T20:01:43Z"
+  },
+  {
     "id": "gh-accenturefederalservices-4706410006",
     "title": "Oracle EPM Integration Lead",
     "company": "Accenture Federal Services",
@@ -1636,6 +2136,19 @@
     ],
     "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4706320006?gh_jid=4706320006",
     "posted_at": "2026-12-14T19:59:22Z"
+  },
+  {
+    "id": "gh-spacex-8956271002",
+    "title": "Government Affairs Manager (Federal)",
+    "company": "SpaceX",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Government Affairs Manager (Federal) position at SpaceX in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8956271002?gh_jid=8956271002",
+    "posted_at": "2026-12-14T19:58:54Z"
   },
   {
     "id": "gh-accenturefederalservices-4706291006",
@@ -1844,6 +2357,19 @@
     ],
     "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4652138006?gh_jid=4652138006",
     "posted_at": "2026-12-14T19:33:45Z"
+  },
+  {
+    "id": "gh-humanrightswatch-8984044002",
+    "title": "Research Assistant, China",
+    "company": "Human Rights Watch",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Research Assistant, China position at Human Rights Watch in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8984044002",
+    "posted_at": "2026-12-14T19:24:20Z"
   },
   {
     "id": "gh-accenturefederalservices-4622182006",
@@ -2156,603 +2682,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8392790",
     "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8209572",
-    "title": "Director, New Growth Bets - Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Director, New Growth Bets - Strategy & Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8209572",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-7976504",
-    "title": "Director of Sales Enablement, Training & Go-to-Market",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Director of Sales Enablement, Training & Go-to-Market position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7976504",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8274081",
-    "title": "Live Operations Lead, DDfB",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Live Operations Lead, DDfB position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274081",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8436893",
-    "title": "Live Operations Supervisor, DoorDash for Business",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Live Operations Supervisor, DoorDash for Business position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8436893",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8433209",
-    "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Manager, Consumer Integrated Marketing, Strategic Bets position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8433209",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8121933",
-    "title": "Manager, Global Sourcing PMO and Transformation",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Manager, Global Sourcing PMO and Transformation position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8121933",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8476738",
-    "title": "Manager, Local Markets Growth",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Manager, Local Markets Growth position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476738",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8359599",
-    "title": "Manager, New Verticals - In-Store Data Platform Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Manager, New Verticals - In-Store Data Platform Strategy & Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359599",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8384214",
-    "title": "Manager, Sales Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Manager, Sales Strategy & Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384214",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8227346",
-    "title": "Manager, Sales Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Manager, Sales Strategy & Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8227346",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8447752",
-    "title": "Manager, Strategic Sourcing - Marketing",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Manager, Strategic Sourcing - Marketing position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447752",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8041387",
-    "title": "Marketing Manager - Dasher Pillar - Rewards",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Marketing Manager - Dasher Pillar - Rewards position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8041387",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-7797762",
-    "title": "Sales Development Representative",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Sales Development Representative position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7797762",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-7951899",
-    "title": "Sales Development Representative - Mandarin Speaking DR",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Sales Development Representative - Mandarin Speaking DR position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7951899",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8226916",
-    "title": "Senior Associate, AI Solutions Architect, Marketing Technology",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Senior Associate, AI Solutions Architect, Marketing Technology position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8226916",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8396300",
-    "title": "Senior Associate, Commercial Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Senior Associate, Commercial Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8396300",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8105742",
-    "title": "Senior Associate, GTM Systems - SevenRooms powered by DoorDash",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Senior Associate, GTM Systems - SevenRooms powered by DoorDash position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8105742",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8189143",
-    "title": "Senior Associate, New Verticals - Fulfillment Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Senior Associate, New Verticals - Fulfillment Strategy & Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8189143",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-7859504",
-    "title": "Senior Associate, New Verticals - Grocery Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Senior Associate, New Verticals - Grocery Strategy & Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7859504",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8161490",
-    "title": "Senior Associate, New Verticals - Retail Shopping Experience Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Senior Associate, New Verticals - Retail Shopping Experience Strategy & Operations position at DoorDash USA in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8161490",
-    "posted_at": "2026-12-14T19:02:46Z"
-  },
-  {
-    "id": "gh-doordashusa-8484637",
-    "title": "Manager, SMB Business Development - New Bets",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "About the Team Our SMB Business Development team partners with the highest-value small and medium-sized restaurant businesses in the U.S., from standout independents to growing multi-location and franchise operators. We negotiate the partnerships that decide how they grow on DoorDash.",
-    "requirements": [
-      "You have 5–7 years in business development, sales, partnerships or account management, including at least 2 years leading and developing a…",
-      "Experience leading complex, consultative sales with multiple stakeholders and real negotiation, ideally selling to owners and operators who…",
-      "Practical AI fluency: you can identify high-value use cases, help a team adopt new tools and workflows, and apply appropriate judgment…",
-      "The ability to build structure where there isn’t any, prioritize competing opportunities, and turn what you learn into repeatable practice.",
-      "Nice to Have Experience using AI-enabled sales, research, forecasting, or workflow tools to improve seller productivity or decision quality."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484637",
-    "posted_at": "2026-12-14T11:25:51Z"
-  },
-  {
-    "id": "gh-doordashusa-8476061",
-    "title": "Senior Manager, Enterprise Business Development - Restaurants",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Contract",
-    "summary": "About the Team The Enterprise Restaurant Business Development team builds and expands partnerships with the largest restaurant brands across North America. We lead contract renewals and expand existing partnerships through new product adoption, working with corporate-owned brands, multi-concept…",
-    "requirements": [
-      "We’re excited about you because… You have 8+ years of experience in business development, strategic partnerships, enterprise sales, or a…",
-      "You have experience structuring agreements with multiple commercial levers and can make thoughtful trade-offs across growth, profitability…",
-      "Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476061",
-    "posted_at": "2026-12-14T10:14:00Z"
-  },
-  {
-    "id": "gh-lyft-8908913002",
-    "title": "Counsel, Patents & IP",
-    "company": "Lyft",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "Counsel and collaborate with engineering on open source license review and approval for inbound and outbound open source, including license…",
-      "Experience: 5+ years of patent prosecution experience in a relevant area; in-house patent portfolio building/management experience a plus.",
-      "Experience advising on open source license compliance.",
-      "Must be a member of the Patent Bar and have substantial understanding of patent law outside of litigation.",
-      "Must be proactive, self-directed, detail oriented, organized, and have exceptional communication skills."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8908913002?gh_jid=8908913002",
-    "posted_at": "2026-12-14T08:55:18Z"
-  },
-  {
-    "id": "gh-okta-8351434",
-    "title": "Senior Product Manager, AI Products (Auth0)",
-    "company": "Okta",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Balance rapid experimentation with the engineering discipline required to scale features into secure, production-grade products.",
-      "Requirements Senior Product Management Experience: 5–7+ years of product management experience, with a proven track record of building…",
-      "Experience with B2C and B2B SaaS, as well as developer-facing products, is strongly preferred.",
-      "Ability to write code, work directly with APIs and SDKs, and build prototypes that validate customer and developer needs.",
-      "Proven “0-to-1” and Feature Launch Experience : Demonstrated success in building and launching new products, features, or programs from…"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351434",
-    "posted_at": "2026-12-14T06:01:34Z"
-  },
-  {
-    "id": "gh-scaleai-4757137005",
-    "title": "Director & AGC, U.S. Public Sector",
-    "company": "Scale AI",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Scale is at the forefront of powering artificial intelligence. We believe that trust in AI is earned with high-quality data for training, fine-tuning, and evaluating AI systems.",
-    "requirements": [
-      "The ideal candidate will have significant experience negotiating complex commercial and government agreements, but sufficient business and…",
-      "Must have: A current TOP SECRET security clearance with SCI eligibility.",
-      "Ideally you'd have: At least 12+ years combined law firm, in-house, and/or government experience with practical experience in government…",
-      "An ability to translate between business and technical risk and communicate clearly to business and technical constituencies.",
-      "Ability to think strategically at a high-level and deep in the details, in order to drive complex problem solving and develop creative…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4757137005",
-    "posted_at": "2026-12-14T06:00:42Z"
-  },
-  {
-    "id": "gh-helsing-5075907101",
-    "title": "Proposal Strategist",
-    "company": "Helsing",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Who we are Helsing develops artificial intelligence-enabled capabilities to protect and defend democracies. We are growing our US operations, cultivating an ambitio u s and committed team of mission-driven professionals to apply their skills to solve challenging problems.",
-    "requirements": [
-      "We are growing our US operations, cultivating an ambitio u s and committed team of mission-driven professionals to apply their skills to…",
-      "The day-to-day Execute the full proposal development lifecycle including solicitation analysis, compliance matrix creation, storyboarding…",
-      "Nice to have APMP certification or experience with Shipley or similar capture and proposal best practices Familiarity with software, SaaS…",
-      "At Helsing you will have a say in how we (and you!) work, the opportunity to engage on what does and doesn’t work, and to take ownership of…",
-      "The base salary offered to the successful candidate will be determined by a variety of factors including relevant experience…"
-    ],
-    "apply_url": "https://helsing.ai/jobs/5075907101?gh_jid=5075907101",
-    "posted_at": "2026-12-14T04:05:16Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8196313003",
-    "title": "Sr. Azure Cloud Architect I (6907)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Azure Cloud Architect I , you’ll play a key role in operating, modernizing, and automating the Microsoft Azure environment supporting a mission-critical federal program in downtown Washington, DC. You will design, develop, and manage cloud infrastructure using Terraform, build and maintain GitLab…",
-    "requirements": [
-      "This is a hands-on role where your technical expertise, initiative, and ability to deliver practical solutions will have a direct impact on…",
-      "Maintain up-to-date and extensive knowledge of cloud products and technology.",
-      "What you’ll need to succeed: Active Secret clearance with the ability to obtain an Interim Top Secret clearance.",
-      "6+ years in cloud engineering, DevOps, or systems engineering, with substantial hands-on Azure work.",
-      "Solid PowerShell scripting ability for automation and system configuration."
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8196313003",
-    "posted_at": "2026-12-13T07:00:00Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8165012003",
-    "title": "Sr. Program Operations Manager III (6895)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Contract",
-    "summary": "Program Operations Manager III , you will be interfacing with the client/government leadership on topics related to the project; provide overall direction/guidance to the project team; perform all administrative functions related to government contracting (staffing, financials, reporting, etc.)…",
-    "requirements": [
-      "You have, at a minimum, a bachelor’s degree in Computer Science, Information Technology Management or Engineering, or other comparable…",
-      "You have a minimum of ten (10) years of IT Project Management experience, focusing on agile projects.",
-      "You have at least three (3) years specialized experience in business process analysis and change management.",
-      "You have a Project Management Professional (PMP) certification You have experience managing large complex IT programs for Federal customers…",
-      "SALARY RANGE: $129,000 - $211,000 The salary range for this position is determined based on qualifications, skills, and relevant experience."
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8165012003",
-    "posted_at": "2026-12-13T07:00:00Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8226272003",
-    "title": "Customer Relationship Executive - DISA (6928)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "As the Customer Relationship Executive (CRE) , you’ll be responsible for identifying, cultivating, and advancing customer relationships that directly generate new business. The CRE is responsible for identifying leads, qualifying opportunities, and closing deals with new and existing MetroStar…",
-    "requirements": [
-      "Successful candidates will have a track record of sales achievement, as well as experience with: Analyzing the industry trends and…",
-      "Have the drive to meet new people, a thirst for understanding their environment, and the interpersonal skills to be an active listener who…",
-      "What you’ll need to succeed: Bachelor’s degree in Business, Marketing, Computer Science, Systems Engineering, or a related field.",
-      "Strong interpersonal and active listening skills, with the ability to ask relevant, probing questions and translate customer needs into…",
-      "Excellent written and verbal communication, presentation, organization, and planning skills; ability to engage customers, partners, and…"
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8226272003",
-    "posted_at": "2026-12-13T04:00:01Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8221382003",
-    "title": "Sr. Cybersecurity Engineer I (6922)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Cybersecurity Engineer I , you’ll play a pivotal role in safeguarding our organization's digital assets and sensitive information. The ideal candidate is a dedicated professional with a strong background in cybersecurity, a deep understanding of current threats and vulnerabilities, and the ability…",
-    "requirements": [
-      "The ideal candidate is a dedicated professional with a strong background in cybersecurity, a deep understanding of current threats and…",
-      "What you’ll need to succeed: 7+ years of experience as a cybersecurity engineer with a specialization in designing and building…",
-      "Strong skills in specifying and implementing log collection into tools such as Splunk, and performing querying and analysis of aggregated…",
-      "Strong experience in implementing security controls from government regulatory frameworks and security standards (e.g., NIST SP 800-53…",
-      "Experience with implementing controls for cloud, container, and DevSecOps services and solutions within IL5 to IL6+ environments."
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8221382003",
-    "posted_at": "2026-12-13T04:00:01Z"
-  },
-  {
-    "id": "gh-metrostarsystems-7814648003",
-    "title": "Sr. Cybersecurity Engineer III (6708)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Cybersecurity Engineer III , you’ll design and develop technical architecture components enabling application teams to integrate with zero trust authentication and authorization services. You will work closely with application developers, security architects, and infrastructure teams to build…",
-    "requirements": [
-      "What you’ll need to succeed: Minimum 10 years professional experience in software engineering, security engineering, or related roles.",
-      "Bachelors degree OR experience may used in lieu of degree.",
-      "Strong experience designing, developing, and deploying application components leveraging AWS cloud services in IL6+ classified environments.",
-      "Expert-level experience implementing authentication and authorization frameworks (e.g., OAuth 2.0, OIDC, SAML).",
-      "Strong, repeat experience with commercial or open-source identity and access management platforms (e.g., ForgeRock, Okta, Keycloak, Ping…"
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=7814648003",
-    "posted_at": "2026-12-13T04:00:01Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8220014003",
-    "title": "Sr. Director, Delivery Assurance III (6921)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Director, Delivery Assurance III, you’ll report directly to the Executive Vice President of the Intelligence Portfolio. This role oversees quality assurance and customer success.",
-    "requirements": [
-      "What you’ll need to succeed: Active TS//SCI clearance with the ability to obtain a CI polygraph.",
-      "Bachelor’s degree in a relevant field.",
-      "15 years of experience delivering IT and software programs, including hands-on experience in roles such as technical project manager…",
-      "At least 8 years of project or program management experience, with full accountability for cost, schedule, and customer satisfaction on…",
-      "Direct, sustained experience working with federal government customers, including program managers, CORs, CIO organizations, ATO and…"
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8220014003",
-    "posted_at": "2026-12-13T04:00:01Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8044377003",
-    "title": "Sr. Systems Engineer II (6891)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Systems Engineer II, you’ll design, secure, automate, and sustain mission-critical infrastructure and container platforms supporting a highly visible federal customer. You’ll leverage your systems engineering, Kubernetes, containerization, DevSecOps, and infrastructure automation experience to…",
-    "requirements": [
-      "You’ll leverage your systems engineering, Kubernetes, containerization, DevSecOps, and infrastructure automation experience to improve the…",
-      "Support knowledge transfer, platform improvements, and occasional after-hours/on-call activities.",
-      "6+ years in systems, platform, DevOps, infrastructure engineering, or systems administration.",
-      "3+ years of hands-on Kubernetes/container experience.",
-      "Strong experience with Kubernetes, Docker, Helm, and Rancher or OpenShift."
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8044377003",
-    "posted_at": "2026-12-13T04:00:01Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8186347003",
-    "title": "Customer Relationship Executive (6899)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "As a Customer Relationship Executive , (CRE) at MetroStar you will be responsible for identifying, cultivating, and advancing customer relationships that directly generate new business. The CRE is responsible for identifying leads, qualifying opportunities, and closing deals with new and existing…",
-    "requirements": [
-      "This focus requires a candidate with drive to meet new people, a thirst for understanding their environment, and the interpersonal skills…",
-      "Minimum of 8 years of business development experience, including identifying, qualifying, pursuing, and closing federal opportunities…",
-      "Strong interpersonal and active listening skills, with the ability to ask relevant, probing questions and translate customer needs into…",
-      "Excellent written and verbal communication, presentation, organization, and planning skills; ability to engage customers, partners, and…",
-      "Business development experience supporting Intelligence Community customers and established relationships across the IC customer and…"
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8186347003",
-    "posted_at": "2026-12-13T04:00:00Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8226271003",
-    "title": "Customer Relationship Executive - DOS (6927)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "As the Customer Relationship Executive (CRE) , you’ll be responsible for identifying, cultivating, and advancing customer relationships that directly generate new business. The CRE is responsible for identifying leads, qualifying opportunities, and closing deals with new and existing MetroStar…",
-    "requirements": [
-      "Successful candidates will have a track record of sales achievement, as well as experience with: Analyzing the industry trends and…",
-      "Possess the drive to meet new people, a thirst for understanding their environment, and the interpersonal skills to be an active listener…",
-      "What you’ll need to succeed: Bachelor’s degree in Business, Marketing, Computer Science, Systems Engineering, or a related field.",
-      "Strong interpersonal and active listening skills, with the ability to ask relevant, probing questions and translate customer needs into…",
-      "Excellent written and verbal communication, presentation, organization, and planning skills; ability to engage customers, partners, and…"
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8226271003",
-    "posted_at": "2026-12-13T04:00:00Z"
-  },
-  {
-    "id": "gh-metrostarsystems-7801311003",
-    "title": "Sr. Systems Engineer III (6706)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Systems Engineer III (6706) , you’ll serve as chief technologist across software architecture, AI/ML systems, data and enterprise integration. Define technical strategy, reference architectures, and guardrails; assure engineering excellence, security‑by‑design, and interoperability across enclaves.",
-    "requirements": [
-      "10+ years in technical leadership (Chief Engineer, Chief Architect, or equivalent).",
-      "Advanced degree preferred (CS/EE/Data); deep software architecture and enterprise integration expertise.",
-      "This position requires the ability to work onsite five (5) days per week.",
-      "Candidates must be able to meet this onsite requirement for the duration of the role.",
-      "SALARY RANGE:$172,000 - $207,000 The salary range for this position is determined based on qualifications, skills, and relevant experience."
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=7801311003",
-    "posted_at": "2026-12-13T04:00:00Z"
-  },
-  {
-    "id": "gh-coupang-8360398",
-    "title": "Staff IT Operation Engineer",
-    "company": "Coupang",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Company Introduction Coupang, Inc. is a Fortune 150 global technology company headquartered in Seattle and listed on the New York Stock Exchange (NYSE: CPNG).",
-    "requirements": [
-      "Success in this role is defined as much by relationships, responsiveness, and ownership as by technical skill.",
-      "Basic Qualifications 7+ years of experience in IT operations, enterprise IT support, or IT operations engineering, including time as the…",
-      "Demonstrated experience delivering executive and VIP support, ideally in a high-visibility, fast-paced environment.",
-      "Hands-on experience supporting Windows, macOS, and mobile devices.",
-      "Proficiency with MDM tools (Microsoft Intune, Jamf) and enterprise endpoint security solutions."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8360398",
-    "posted_at": "2026-12-13T01:06:14Z"
-  },
-  {
-    "id": "gh-spacex-8961096002",
-    "title": "AI Deployment Manager, Public Sector",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "RESPONSIBILITIES: Own a book of public-sector accounts post-signature, driving customer retention, product adoption, and revenue expansion…",
-      "Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8961096002?gh_jid=8961096002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8880570002",
-    "title": "AI Security Software Engineer (Starshield)",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Prior security engineering experience is preferred but not required.",
-      "A great candidate has experience and/or deep enthusiasm for AI, agent engineering, robust software system design, and network and systems…",
-      "RESPONSIBILITIES: Design and build security-critical agents for Starshield that automate network and systems defense Leverage AI to…",
-      "Python, C++, Golang) PREFERRED SKILLS AND EXPERIENCE: Experience designing and building production software across the stack, including…",
-      "Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8880570002?gh_jid=8880570002",
-    "posted_at": "2026-12-12T23:48:43Z"
-  },
-  {
-    "id": "gh-spacex-8957009002",
-    "title": "Application Security Engineer, X Money",
-    "company": "SpaceX",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
-    "requirements": [
-      "Experience securing fintech, payments, digital wallet, ledger, or similar high-value platforms, where fraud, abuse, and unauthorized…",
-      "RESPONSIBILITIES: Conduct in-depth code reviews and static analysis to identify and mitigate security vulnerabilities in financial…",
-      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
-      "Government export regulations, applicant must be a (i) U.S.",
-      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002",
-    "posted_at": "2026-12-12T23:48:43Z"
   }
 ]
