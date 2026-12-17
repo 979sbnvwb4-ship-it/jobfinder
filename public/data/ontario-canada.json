@@ -1,5 +1,20 @@
 [
   {
+    "id": "ashby-snowflake-598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
+    "title": "Staff Software Engineer",
+    "company": "Snowflake",
+    "city": "Ontario, Canada",
+    "job_type": "Full-time",
+    "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work.",
+    "requirements": [
+      "We own the whole experience of building and running apps, from Cortex AI-assisted development to deployment on secure, scalable…",
+      "The product is early-stage and in public preview, so your work will directly shape the experience developers rely on.",
+      "You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
+    "posted_at": "2026-12-17T02:35:40Z"
+  },
+  {
     "id": "gh-samsara-8207928",
     "title": "Account Development Representative - Canada",
     "company": "Samsara",
@@ -30,6 +45,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
     "posted_at": "2026-12-16T16:41:35Z"
+  },
+  {
+    "id": "gh-reddit-7721851",
+    "title": "Staff Data Scientist, Ads",
+    "company": "Reddit",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Staff Data Scientist, Ads position at Reddit in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7721851",
+    "posted_at": "2026-12-15T22:11:13Z"
   },
   {
     "id": "gh-reddit-6909093",
@@ -780,55 +808,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5078962007",
     "posted_at": "2026-12-03T13:22:19Z"
-  },
-  {
-    "id": "gh-reddit-7931000",
-    "title": "Staff Data Scientist, Marketing",
-    "company": "Reddit",
-    "city": "Ontario, Canada",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Minimum Qualifications: Education: Advanced degree (Master’s or Ph.D.) in Statistics, Economics, Mathematics, or a related quantitative…",
-      "holders: 10+ years of industry experience in marketing science, growth data science, or econometrics.",
-      "holders: 6+ years of industry experience.",
-      "Domain Expertise: Deep understanding of the marketing ecosystem, including hands-on experience with Marketing Mix Modeling (MMM)…",
-      "Technical Skills: Advanced proficiency in Python or R and SQL."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7931000",
-    "posted_at": "2026-12-03T12:11:12Z"
-  },
-  {
-    "id": "gh-reddit-7721851",
-    "title": "Staff Data Scientist, Ads",
-    "company": "Reddit",
-    "city": "Ontario, Canada",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "About the Role: Reddit’s Ads Data Science team is looking for a highly experienced Staff Data Scientist to advance the intelligence…",
-      "Qualifications: Required: Advanced degree (Master's or Ph.D.) in Statistics, Mathematics, Physics, Economics, or Operations Research For…",
-      "holders: 10+ years of industry experience in applied science or data science roles For Ph.D.",
-      "holders: 6+ years of industry experience in applied science or data science roles Deep understanding of the ads ecosystem Demonstrated…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7721851",
-    "posted_at": "2026-12-03T12:11:10Z"
-  },
-  {
-    "id": "gh-fivetran-7980977003",
-    "title": "Senior Software Engineer, Orchestration",
-    "company": "Fivetran",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-    "requirements": [
-      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
-      "Technologies You'll Use Python, Rust, GraphQL, Postgres, Snowflake, Kafka, Kubernetes, Docker, AWS, GCP, Datadog What You'll Do Design and…",
-      "Claude, ChatGPT) to research, author, review, and synthesize SDLC artifacts Bonus Skills Experience in data processing (ETL, ELT) and/or…",
-      "Within the range, individual compensation is determined by additional factors, including job-related skills, experience, relevant education…",
-      "We will work with you to provide reasonable accommodations to facilitate your participation and ensure a fair and accessible interview…"
-    ],
-    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
-    "posted_at": "2026-12-03T04:45:45Z"
   }
 ]

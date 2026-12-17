@@ -1,5 +1,56 @@
 [
   {
+    "id": "gh-try-picnic-8672823002",
+    "title": "Delivery Driver",
+    "company": "Picnic Delivery",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Join Picnic as a Delivery Driver! At Picnic, we’re reinventing the way employees experience lunch at work.",
+    "requirements": [
+      "At Picnic, we’re reinventing the way employees experience lunch at work.",
+      "Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.",
+      "Qualifications: Ability to lift up to 30 pounds and navigate stairs.",
+      "Have a reliable source of transportation iPhone or Android Smartphone License & Insurance: Valid driver’s license, clean driving record…",
+      "Proficiency in English needed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8672823002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-onbe-4643303006",
+    "title": "Sales Executive Senior Director",
+    "company": "Onbe",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Onbe, a fast-growing FinTech, bringing innovation to a rapidly growing global marketplace, stands for “on behalf.” Because that’s exactly how we work: on behalf of our clients, as their comprehensive payments partner. We transform the way payments are imagined — as an opportunity for innovation, a…",
+    "requirements": [
+      "The ideal candidate will possess deep industry knowledge, excel in relationship building, strategic thinking, and negotiation.",
+      "Qualifications: 10+ years in a consultative B2B2C sales role Experience in payments and disbursements preferred.",
+      "Demonstrated ability to sell to multiple C-level personas, including finance, marketing and digital engagement personas.",
+      "Must display excellent verbal and written presentation, interpersonal and communication skills.",
+      "Experience working with a CRM such as Microsoft Dynamics or Salesforce Up to 20% domestic travel may be required The base salary range for…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/onbe/jobs/4643303006",
+    "posted_at": "2026-12-17T05:00:16Z"
+  },
+  {
+    "id": "gh-databento-8497231",
+    "title": "Head of Marketing",
+    "company": "Databento",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Databento is challenging decades of convention in an industry dominated by legacy institutions and brands. We anticipate that within two years, more finance professionals will know how to use Databento than a Bloomberg terminal.",
+    "requirements": [
+      "We anticipate that within two years, more finance professionals will know how to use Databento than a Bloomberg terminal.",
+      "Requirements 7+ years of marketing experience, including 3+ years in a marketing leadership role at a B2B SaaS, API, developer tools, or…",
+      "Exceptional writing and editing skills, with the ability to communicate technical concepts clearly and accurately.",
+      "Strong analytical skills and the ability to independently evaluate funnel performance, attribution, and CRM data.",
+      "Experience hiring and developing marketing teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/databento/jobs/8497231",
+    "posted_at": "2026-12-17T00:55:14Z"
+  },
+  {
     "id": "gh-nextinsurance66-8227848003",
     "title": "People Program Specialist",
     "company": "ERGO NEXT Insurance",
@@ -161,6 +212,23 @@
     ],
     "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5329356007?gh_jid=5329356007",
     "posted_at": "2026-12-16T21:46:04Z"
+  },
+  {
+    "id": "gh-braze-8439187",
+    "title": "Account Manager, Strategic",
+    "company": "Braze",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
+    "requirements": [
+      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
+      "You will work in partnership, but have primary responsibility to develop and close those opportunities up to $100K Proactively analyze…",
+      "Your exact offer may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and…",
+      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…",
+      "Braze is also proudly certified as a Great Place to Work® in the U.S., the UK, Australia, and Singapore."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8439187",
+    "posted_at": "2026-12-16T21:17:02Z"
   },
   {
     "id": "lever-redsox-4993cf19-4bb1-44a6-af29-a9ca8a70688f",
@@ -999,6 +1067,865 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7742807003",
     "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-6664111003",
+    "title": "Staff/Principal Full Stack Software Engineer",
+    "company": "Axon",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "You are a Staff Full Stack Software Engineer with experience building large-scale software applications.",
+      "Come work in an exciting environment where you use your passion, experience, and analytical skills to help bring new solutions to public…",
+      "Reports to: Director, Software Engineering Lead engineering architecture design reviews Set a high technical bar for the team through code…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6664111003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8221356003",
+    "title": "Staff Site Reliability Engineer",
+    "company": "Axon",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Define and standardize how services integrate with SSO/OIDC, RBAC, secrets management, certificate management, and key management so that…",
+      "What You Bring 10+ years of experience, or a clear work history at the Staff or Principal level, in software engineering, with a focus on…",
+      "Deep understanding of software engineering fundamentals, strong programming skills (e.g., Go, TypeScript, Python, Java), using AI-powered…",
+      "Hands-on experience with AWS IAM or Azure Entra RBAC and improving security posture in cloud environments, including secure defaults…",
+      "Experience with Okta for workforce and workload identity (required)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8221356003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8037936003",
+    "title": "Technical Recruiter",
+    "company": "Axon",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Create a positive candidate experience; reinforce exceptional standards and provide timely feedback and follow up status for both…",
+      "What You Bring Bachelor's degree; equivalent years of demonstrated experience will also be considered Minimum of 5 years of experience as a…",
+      "Superb customer service focus, attention to detail and organization skills Benefits that Benefit You Competitive salary and pension program…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8037936003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8202489003",
+    "title": "Vice President - State & Local Government Affairs",
+    "company": "Axon",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Your Impact: As Vice President - State & Local Government Affairs you are a dynamic and experienced leader with deep experience managing US…",
+      "What You Bring: Extensive experience leading US state and local government affairs and public policy programs across multiple states.",
+      "Must possess political savvy sufficient to affect short-term and long-term results in the political environment.",
+      "Demonstrated experience and success working in a bipartisan fashion to achieve results.",
+      "Demonstrated ability to develop and maintain relationships with government decision makers and influencers."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8202489003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "lever-redsox-123eab62-9427-49ae-aca6-23a76b29090d",
+    "title": "2027 Fenway Park Tour Guide",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Internship",
+    "summary": "DEPARTMENT OVERVIEW: Fenway Park Tours Department welcomes over 300,000 visitors and guests year-round as it is a local and international bucket list stop for many. Fenway Park is revered as “America’s Most Beloved Ballpark” by Major League Baseball and baseball enthusiasts and our tour guides…",
+    "requirements": [
+      "Fenway Park is revered as “America’s Most Beloved Ballpark” by Major League Baseball and baseball enthusiasts and our tour guides share…",
+      "With holidays, weekends and evening availability required throughout the year.",
+      "POSITION OVERVIEW: Fenway Park Tours is looking for new Tour Guides to share the history and nostalgia of Fenway Park."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/123eab62-9427-49ae-aca6-23a76b29090d",
+    "posted_at": "2026-12-16T20:52:51Z"
+  },
+  {
+    "id": "lever-redsox-81cc067c-f61d-41f2-b2e3-44beeb252a96",
+    "title": "2027 Ticket Taker",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable experience for every fan that comes to an event at Fenway Park. Our team consists of five groups that work as one to ensure our fans have an outstanding time at Fenway…",
+    "requirements": [
+      "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable…",
+      "To close it out, our Quality Control team ensures your experience, wait time for concessions and the cleanliness of Fenway Park is at the…",
+      "All of these groups work together to ensure that each fan is taken care of and satisfied with their experience at the park.",
+      "Ticket Takers are expected to answer questions from fans as they enter the ballpark and must be willing to troubleshoot minor issues that…",
+      "Ticket Takers must be team players and willing to work cooperatively to make sure their gate runs smoothly throughout their shift."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/81cc067c-f61d-41f2-b2e3-44beeb252a96",
+    "posted_at": "2026-12-16T20:50:17Z"
+  },
+  {
+    "id": "gh-andurilindustries-5329257007",
+    "title": "Senior Product Designer, Mission Autonomy",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "REQUIRED QUALIFICATIONS 5+ years of experience in product design, UX, or HCI, with a proven ability to execute high-craft, technically…",
+      "Demonstrated autonomy in design execution with the ability to independently drive feature-level and system-level work, navigating complex…",
+      "Deep expertise in visual and interaction design with proven ability to design complex technical workflows where precision, clarity, and…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+    "posted_at": "2026-12-16T20:49:54Z"
+  },
+  {
+    "id": "gh-smartsheet-8496668",
+    "title": "Senior Corporate Counsel",
+    "company": "Smartsheet",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents.",
+    "requirements": [
+      "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter.",
+      "We want an attorney with SaaS and technology experience and strong people skills.",
+      "You are encouraged to apply even if your experience does not match every line below.",
+      "You Have: A JD from an accredited law school and active membership in a US state bar 8+ years of relevant legal experience, preferably…",
+      "Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8496668",
+    "posted_at": "2026-12-16T20:49:51Z"
+  },
+  {
+    "id": "gh-charlesriverassociates-8160288",
+    "title": "(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)",
+    "company": "Charles River Associates",
+    "city": "Boston, MA",
+    "job_type": "Internship",
+    "summary": "If your background is in Accounting, Business, or Finance , learn more about internship opportunities at Charles River Associates! About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to…",
+    "requirements": [
+      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
+      "Position Overview Our Summer Analyst/Associate Internship program mirrors the analyst experience to give you an understanding of our…",
+      "During the internship program, you may work on many aspects of a project: Work alongside, and in a collaborative environment with, talented…",
+      "Desired Qualifications Bachelor’s or Master’s degree candidates graduating in December 2027/Summer 2028 with an academic focus in…",
+      "While AI and other technology-enabled tools help our team operate more efficiently, we strive to provide every candidate with a…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288",
+    "posted_at": "2026-12-16T20:45:28Z"
+  },
+  {
+    "id": "ashby-eliseai-b8836e8d-d0f9-44cd-a7ab-1bfad8fb3b31",
+    "title": "Sales Development Representative | Housing",
+    "company": "Eliseai",
+    "city": "Boston, MA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/b8836e8d-d0f9-44cd-a7ab-1bfad8fb3b31",
+    "posted_at": "2026-12-16T20:43:32Z"
+  },
+  {
+    "id": "lever-redsox-f32bbcc8-4113-4140-ab88-97249aaa333d",
+    "title": "2027 Ticket Strategy & Promotions Day of Game",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: The Boston Red Sox Ticketing team plays an integral role in helping the organization to achieve its financial and customer service goals. Typically, the first point of contact a fan has with the Red Sox, the Ticket Office sets the tone for their experience at Fenway Park.",
+    "requirements": [
+      "Typically, the first point of contact a fan has with the Red Sox, the Ticket Office sets the tone for their experience at Fenway Park.",
+      "Game Day Staff play a key role in ensuring the successful execution of special events and ticket offers while providing outstanding…",
+      "From selling tickets for games and events to troubleshooting any issues fans may have, the focus is always on providing top-tier customer…"
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/f32bbcc8-4113-4140-ab88-97249aaa333d",
+    "posted_at": "2026-12-16T20:39:19Z"
+  },
+  {
+    "id": "gh-kuraoncology-6296852004",
+    "title": "Dir/Sr. Director, GPO, Corporate Accounts & Strategic Partnerships",
+    "company": "Kura Oncology",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Are you ready to join a team committed to making a meaningful impact on cancer treatment through the discovery and development of precision medicines? At Kura Oncology, you have an opportunity to be a part of something bigger, with a lasting impact that you can be proud of.",
+    "requirements": [
+      "To succeed at Kura, you will need to have a demonstrated ability for excellence in drug discovery and development and a roll-up your…",
+      "Combines knowledge of the healthcare and biotech industries with evolving payer trends, competitors’ strategies, customer business models…",
+      "COA, NCCN, NCODA) Lead interactions and engagements with GPO networks, market access strategic partners through advisory boards…",
+      "ION, McKesson/Ontada, US Oncology, NCODA, COA, Cardinal Specialty Solutions.) Current relationships with key oncology GPO, IDN, and…",
+      "Launch experience on behalf of a publicly traded company’s first oncology/hematology market entry preferred."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6296852004",
+    "posted_at": "2026-12-16T20:38:54Z"
+  },
+  {
+    "id": "lever-redsox-52bd3897-8689-4694-b05b-0ed8fbd12c45",
+    "title": "2027 Ticket Operations Representative",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "DEPARTMENT OVERVIEW: The Boston Red Sox Ticketing team plays an integral role in helping the organization to achieve its financial and customer service goals. Typically the first point of contact a fan has with the Red Sox, the Ticket Office sets the tone for their experience at Fenway Park.",
+    "requirements": [
+      "Typically the first point of contact a fan has with the Red Sox, the Ticket Office sets the tone for their experience at Fenway Park.",
+      "From selling tickets for games and events to trouble shooting any issues fans may have, the focus is always on providing top-tier customer…",
+      "POSITION OVERVIEW: The Ticket Operations Representatives are on the front-lines when interacting with customers."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/52bd3897-8689-4694-b05b-0ed8fbd12c45",
+    "posted_at": "2026-12-16T20:36:31Z"
+  },
+  {
+    "id": "gh-himarley-8222604003",
+    "title": "Sr. Customer Success Manager",
+    "company": "Hi Marley",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Insurance plays an important role in people’s lives, providing protection and peace of mind through life’s adventures and unexpected turns. In the moments that matter, people want to know their insurer is there for them.",
+    "requirements": [
+      "At Hi Marley, we help insurers deliver on that promise through communication that brings greater clarity and connection to the policyholder…",
+      "About You 7+ years of related experience, including 4+ years in Customer Success owning complex or enterprise customers Experience in P&C…",
+      "The annual base salary for this role is expected to fall within the range of $ 95,200 –$ 149,600 , depending on experience, skills…",
+      "We are committed to building an inclusive work environment representing a variety of backgrounds, perspectives, and skills, where all…"
+    ],
+    "apply_url": "https://www.himarley.com/job-openings?gh_jid=8222604003",
+    "posted_at": "2026-12-16T20:30:00Z"
+  },
+  {
+    "id": "gh-tenstorrent-5329018007",
+    "title": "Staff Infrastructure Engineer, IT - Contractor",
+    "company": "Tenstorrent",
+    "city": "Boston, MA",
+    "job_type": "Contract",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Set secure-by-default access with automated certificates, managed identities, network boundaries and least privilege.",
+      "Experience, skills, education, background and location all impact the actual offer made.",
+      "Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5329018007",
+    "posted_at": "2026-12-16T20:22:38Z"
+  },
+  {
+    "id": "gh-mergeworld-8393532",
+    "title": "Sr. Architect, Data Engineering",
+    "company": "MERGE",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At MERGE, we are Built Different . We are a marketing and technology agency purpose-built for the intersection of health and wellness—where human impact matters most.",
+    "requirements": [
+      "Emerge to the Top of Your Career At MERGE, we strive to create a superior work experience where talented and ambitious people grow.",
+      "An experience that encourages people to think higher and feel deeper.",
+      "An experience where people engage their minds and hearts to do the best work of their careers.",
+      "Senior Stakeholder Influence: Shape strategic priorities and influence senior client executives and cross-functional internal leaders…",
+      "(If managing direct reports, ensure timely timesheet completion and drive career development.) What You'll Bring Education & Experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mergeworld/jobs/8393532",
+    "posted_at": "2026-12-16T20:11:24Z"
+  },
+  {
+    "id": "lever-redsox-aea9e853-b032-4ac1-8a82-97bc65e378e6",
+    "title": "2027 Season Ticket Services Representative",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: The Boston Red Sox Ticketing team plays an integral role in helping the organization to achieve its financial and customer service goals. Typically the first point of contact a fan has with the Red Sox, the Ticket Office sets the tone for their experience at Fenway Park.",
+    "requirements": [
+      "Typically the first point of contact a fan has with the Red Sox, the Ticket Office sets the tone for their experience at Fenway Park.",
+      "The ideal Season Ticket Services rep has strong customer service experience and can represent Season Ticket Holder rewards and benefits…",
+      "From selling tickets for games and events to trouble shooting any issues fans may have, the focus is always on providing top-tier customer…"
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/aea9e853-b032-4ac1-8a82-97bc65e378e6",
+    "posted_at": "2026-12-16T20:00:43Z"
+  },
+  {
+    "id": "gh-acuitymd-6262789004",
+    "title": "Office Manager",
+    "company": "AcuityMD",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Office Manager AcuityMD is the AI platform for MedTech trusted by over 500 MedTech companies – including 16 of the top 20. Commercial leaders use AcuityMD to identify target markets, surface top opportunities, and grow their business.",
+    "requirements": [
+      "You will own the day-to-day experience of our Boston office — ensuring it runs smoothly, feels welcoming, and reflects our culture.",
+      "As our Boston office scales, this role sits at the intersection of People operations and workplace experience, ensuring our headquarters is…",
+      "Office Experience & Hospitality Welcome guests and create a warm, inclusive, and productivity-supportive environment that makes the Boston…",
+      "The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the…",
+      "Base salary range: $76,000-$120,000 You must be based in Boston and have have an eligible work permit in the USA to be considered for this…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/acuitymd/jobs/6262789004",
+    "posted_at": "2026-12-16T19:50:38Z"
+  },
+  {
+    "id": "ashby-semgrep-1e9ac3c3-0e36-4861-ad36-18a77684c3c9",
+    "title": "Enterprise Account Executive",
+    "company": "Semgrep",
+    "city": "Boston, MA",
+    "job_type": "Full-time",
+    "summary": "ABOUT SEMGREP Semgrep, the leader in code security for builders, empowers invention without friction. Teams catch, flag, and fix real issues before they ship, powered by security that learns as they build.",
+    "requirements": [
+      "Semgrep secures code as it’s written and provides guardrails that pave the road for developers to move fast and stay secure.",
+      "Built for builders and trusted by security, Semgrep lives where developers work, delivering fixes without breaking flow, and giving…",
+      "Semgrep gets smarter as you build, with AI that learns your context to cut false positives and prioritize reachable vulnerabilities…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/semgrep/1e9ac3c3-0e36-4861-ad36-18a77684c3c9",
+    "posted_at": "2026-12-16T19:48:17Z"
+  },
+  {
+    "id": "lever-redsox-c78ca1a9-abb0-4daf-9487-4e06e4849365",
+    "title": "2027 Red Sox Foundation Game Day Assistant",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: The Red Sox Foundation is one of the largest team charities in Major League Baseball, strategically using its platform to be a leading source of hope and positivity off the field in the areas of health, education and recreation. By coupling our year-round, direct-service…",
+    "requirements": [
+      "It is the passion of the best fans in baseball that make our work possible.",
+      "POSITION OVERVIEW: The Red Sox Foundation is seeking highly motivated, compassionate, and hard-working individuals as Red Sox Foundation…",
+      "The Red Sox Foundation conducts various activities during Red Sox home games and other major events at Fenway Park to raise charitable…"
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/c78ca1a9-abb0-4daf-9487-4e06e4849365",
+    "posted_at": "2026-12-16T19:47:38Z"
+  },
+  {
+    "id": "lever-redsox-c7964e74-4718-4b55-a703-b53e4f20d84c",
+    "title": "2027 Quality Control Staff Member",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable experience for every fan that comes to an event at Fenway Park. Our team consists of five groups that work as one to ensure our fans have an outstanding time at Fenway…",
+    "requirements": [
+      "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable…",
+      "To close it out, our Quality Control team ensures your experience, wait time for concessions and the cleanliness of Fenway Park is at the…",
+      "All of these groups work together to ensure that each fan is taken care of and satisfied with their experience at the park."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/c7964e74-4718-4b55-a703-b53e4f20d84c",
+    "posted_at": "2026-12-16T19:44:25Z"
+  },
+  {
+    "id": "lever-redsox-a3660750-e7a7-4769-aaf4-cefe0bf457ab",
+    "title": "2027 Mobility Assistance Team - Elevator Operator",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable experience for every fan that comes to an event at Fenway Park. Our team consists of five groups that work as one to ensure our fans have an outstanding time at Fenway…",
+    "requirements": [
+      "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable…",
+      "To close it out, our Quality Control team ensures your experience, wait time for concessions and the cleanliness of Fenway Park is at the…",
+      "All of these groups work together to ensure that each fan is taken care of and satisfied with their experience at the park."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/a3660750-e7a7-4769-aaf4-cefe0bf457ab",
+    "posted_at": "2026-12-16T19:40:18Z"
+  },
+  {
+    "id": "gh-motional-8236986003",
+    "title": "Head of Technical Program Management",
+    "company": "Motional",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "About Motional: Motional is making driverless vehicles a safe, reliable, and accessible reality. Our team is driven by something more.",
+    "requirements": [
+      "What We're Looking For: Proven Executive Leadership: 15+ years in engineering and technical program management, including 7+ years building…",
+      "Deep Hardware & Software Domain Fluency: Hands-on experience navigating the full lifecycle of integrated hardware and software…",
+      "Cross-Functional Influence: Exceptional ability to unite Autonomy, Software, Hardware, Safety, and Operations teams—driving execution…",
+      "Clear Technical Translation: Crisp written and verbal communication skills, with the ability to distill dense engineering challenges into…",
+      "The salary range for this role is an estimate based on a wide range of compensation factors including but not limited to specific skills…"
+    ],
+    "apply_url": "https://motional.com/open-positions/?gh_jid=8236986003#/8236986003",
+    "posted_at": "2026-12-16T19:37:21Z"
+  },
+  {
+    "id": "gh-nextinsurance66-8219677003",
+    "title": "Software Engineer, Developer Experience",
+    "company": "ERGO NEXT Insurance",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Location: Office location (hybrid/remote) ERGO NEXT's mission is to help entrepreneurs thrive. We’re doing that by building the only technology-led, full-stack provider of small business insurance in the industry, taking on the entire value chain and transforming the customer experience.",
+    "requirements": [
+      "We’re doing that by building the only technology-led, full-stack provider of small business insurance in the industry, taking on the entire…",
+      "What You’ll Do: Build the tools, platforms and automation that make our engineers more productive, treating our platform as a product…",
+      "in Computer Science or equivalent experience Proven record of initiating, designing, implementing and leading meaningful projects Strong…",
+      "Claude Code, Cursor) beyond autocomplete, including custom instructions and workflows in daily development Hands-on experience with at…",
+      "Backstage) Experience building internal tools, libraries, CLIs or automation used by other developers Familiarity with observability tools…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/8219677003",
+    "posted_at": "2026-12-16T19:35:44Z"
+  },
+  {
+    "id": "lever-redsox-b6b13dfb-1080-455f-8fa2-6db4bd9066e2",
+    "title": "2027 Kids Crew",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: Fan Services and Entertainment focuses on the overall fan experience, from the customer service provided to the entertainment in our concourse and on Jersey Street to the pre and in-game ceremonies and music played throughout the ballpark. We strive to create an environment…",
+    "requirements": [
+      "DEPARTMENT OVERVIEW: Fan Services and Entertainment focuses on the overall fan experience, from the customer service provided to the…",
+      "The department consists of Fenway Ambassadors and Kids Crew, whose qualities consist of kindness, passion, and positivity, to name a few…",
+      "POSITION OVERVIEW: Members of Kids Crew have a caring and charismatic demeanor as it is essential to creating a positive fan experience."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/b6b13dfb-1080-455f-8fa2-6db4bd9066e2",
+    "posted_at": "2026-12-16T19:31:43Z"
+  },
+  {
+    "id": "gh-klaviyo-8235757003",
+    "title": "Deliverability Strategist",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Deliverability Strategists at Klaviyo are critical to the success of our Professional and Enterprise package customers, ensuring a…",
+      "This role requires a positive, proactive attitude, the ability to lead with solutions rather than concerns, and the presence to engage…",
+      "Duties and Responsibilities Manage an assigned book of business with professionalism and accountability Develop proactive, preventative…",
+      "Maintain a professional demeanor and executive presence in customer interactions, presentations, and internal discussions Participate in…",
+      "The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant…"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8235757003?gh_jid=8235757003",
+    "posted_at": "2026-12-16T19:17:02Z"
+  },
+  {
+    "id": "lever-redsox-57969d3c-093e-49f6-a95e-39557eec51ef",
+    "title": "2027 Grounds Crew Staff",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: The Boston Red Sox Grounds Department is focused on providing a safe, playable, and aesthetically pleasing playing surface, as well as the successful execution of numerous non- baseball events to the highest professional standard. POSITION OVERVIEW: The Grounds Crew team at…",
+    "requirements": [
+      "This is an opportunity to work on the field at America’s Most Beloved Ballpark.",
+      "This opportunity is perfect for applicants who enjoy being outside, working on a team, and have a passion for baseball.",
+      "Members of the Grounds Crew will work Red Sox games, non-baseball events, concerts, and perform daily field maintenance on non-game days."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/57969d3c-093e-49f6-a95e-39557eec51ef",
+    "posted_at": "2026-12-16T19:16:06Z"
+  },
+  {
+    "id": "gh-smxtech-8160088003",
+    "title": "Hybrid New England - Senior Project Manager (5813)",
+    "company": "SMX",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "SMX is hiring a Senior Technical Project Manager to own delivery across multiple concurrent state and local government technical programs. SMX advances state and local missions through software development and 24x7 complex environment operations.",
+    "requirements": [
+      "• Demonstrate required Core Competencies in daily activities: o Attention to Detail — Catches discrepancies in budgets, schedules, and…",
+      "Required Skills: • Bachelor's degree in a technical or business-related discipline • PMP certification or greater • 7+ years managing IT…",
+      "• One or more technical certifications is a plus # LISA1 The SMX salary determination process takes into account a number of factors…",
+      "Our delivery model and unique approaches harness our deep technical and domain knowledge, providing forward-looking insights and practical…"
+    ],
+    "apply_url": "https://www.smxtech.com/careers/?gh_jid=8160088003",
+    "posted_at": "2026-12-16T19:15:01Z"
+  },
+  {
+    "id": "gh-smxtech-8228545003",
+    "title": "Senior AI Solution Architect (5897)",
+    "company": "SMX",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "SMX is seeking a Senior AI Solution Architect for our State & Local Government practice supporting various client initiatives. You will provide architectural guidance and hands-on technical support for solution design, prototyping, proof-of-concept validation, integration, testing, deployment, and…",
+    "requirements": [
+      "This role requires deep multi-platform AI expertise and the ability to advise government executives, lead architecture reviews, and develop…",
+      "Candidate must be within commuting distance of Boston, MA.",
+      "Required Skills & Experience • Provide hands-on advisory and technical support to the AI dev team, including troubleshooting production…",
+      "Desired Skills & Experience • AWS Certified Solutions Architect Professional or equivalent certification.",
+      "• Experience with state or local government agencies such as Transportation, Health and Human Services, or Revenue."
+    ],
+    "apply_url": "https://www.smxtech.com/careers/?gh_jid=8228545003",
+    "posted_at": "2026-12-16T19:15:01Z"
+  },
+  {
+    "id": "gh-smxtech-7818013003",
+    "title": "State and Local Account Director — Massachusetts (5474)",
+    "company": "SMX",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "SMX is hiring an Account Director to own relationship management and organic growth across our Massachusetts state government portfolio. This is a senior, client-facing growth role — not a new-logo hunting position.",
+    "requirements": [
+      "Required Skills & Experience: 10+ years of account management, client executive, or business development experience serving state and local…",
+      "Working knowledge of cloud operations, managed services, and IT professional services delivery models.",
+      "Experience navigating public-sector procurement: task orders, statements of work, competitive RFQ/RFR responses, and contract vehicle…",
+      "Executive presence and communication skills appropriate to cabinet-level government audiences.",
+      "Desired Skills & Experience: Existing relationships within Massachusetts quasi-public authorities and independent agencies."
+    ],
+    "apply_url": "https://www.smxtech.com/careers/?gh_jid=7818013003",
+    "posted_at": "2026-12-16T19:15:01Z"
+  },
+  {
+    "id": "gh-smxtech-7796139003",
+    "title": "State and Local Sr. Product Enterprise Architect/ Growth Lead (5417)",
+    "company": "SMX",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "SMX is seeking a Senior Enterprise Solution Architect and Growth Lead for our State & Local Government practice. You will own product development, solution design, and technical delivery for complex, multi-agency cloud migration, application modernization, AI/ML, and data & analytics engagements.",
+    "requirements": [
+      "Our clients are typically several years into a cloud journey - the infrastructure exists and is managed.",
+      "Lead and grow delivery teams - set technical direction, run design and code reviews, own staffing plans and skills-gap decisions, and…",
+      "Required Skills/Experience: Minimum 15 years in enterprise technology - architecture, engineering, or technical consulting.",
+      "3+ years contributing to or leading business development and capture activities - pipeline development, client relationship management…",
+      "3+ years directly leading engineering teams, including technical direction, mentoring, hiring, and performance management."
+    ],
+    "apply_url": "https://www.smxtech.com/careers/?gh_jid=7796139003",
+    "posted_at": "2026-12-16T19:15:01Z"
+  },
+  {
+    "id": "lever-redsox-2d742503-ace4-4667-b81b-5469cec1d7ba",
+    "title": "2027 Greeter",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable experience for every fan that comes to an event at Fenway Park. Our team consists of five groups that work as one to ensure our fans have an outstanding time at Fenway…",
+    "requirements": [
+      "DEPARTMENT OVERVIEW: The Event Operations Team at the Boston Red Sox is committed to creating a friendly, inclusive, and memorable…",
+      "To close it out, our Quality Control team ensures your experience, wait time for concessions and the cleanliness of Fenway Park is at the…",
+      "All of these groups work together to ensure that each fan is taken care of and satisfied with their experience at the park."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/2d742503-ace4-4667-b81b-5469cec1d7ba",
+    "posted_at": "2026-12-16T19:10:25Z"
+  },
+  {
+    "id": "gh-datadog-8046392",
+    "title": "Technical Account Manager 3 - East",
+    "company": "Datadog",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "We are Datadog's in-house product experts. The technical solutions team enables Datadog's worldwide growth by educating potential clients and ensuring that existing customers are happy and successful.",
+    "requirements": [
+      "Be the customer’s advocate by knowing their goals and use cases then suggesting process changes, product adoption, configuration and…",
+      "Able to sit up to 4 hours, traveling to and from client sites Able to travel via auto, train or air up to 30% of the time Previous…",
+      "If you’re passionate about technology and want to grow your skills, we encourage you to apply.",
+      "Actual compensation is based on factors such as the candidate's skills, qualifications, and experience."
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/8046392/?gh_jid=8046392",
+    "posted_at": "2026-12-16T19:08:45Z"
+  },
+  {
+    "id": "lever-redsox-9045f9b3-7ee8-47e5-a665-5a5e78cbf341",
+    "title": "2027 Game Events & Services Day of Game Staff",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Temporary",
+    "summary": "DEPARTMENT OVERVIEW: The Game Events & Services Team supports both the Premium Sales and Group Sales teams to execute premium packages and group hospitality by facilitating payments, ticket distribution, food-and-beverage orders, gameday itineraries, and general game day details. We ensure client…",
+    "requirements": [
+      "POSITION OVERVIEW: This position entails hosting Premium Sales experiences, Group Sales Hospitality packages, Red Sox Destinations events…",
+      "Game day staff are expected to deliver elite game day service by balancing intricate package details and unique client needs.",
+      "This position is responsible for the on-site client-facing components of high-level hospitality for the duration of the clients’ event."
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/9045f9b3-7ee8-47e5-a665-5a5e78cbf341",
+    "posted_at": "2026-12-16T19:04:53Z"
+  },
+  {
+    "id": "gh-beaconbiosignals-4556683009",
+    "title": "Sensor Algorithm Engineer",
+    "company": "Beacon Biosignals",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Beacon Biosignals is transforming precision medicine for the brain, from clinical development to clinical care. For Life Sciences partners, we offer the leading at-home EEG platform for clinical development of novel therapeutics for neurological, psychiatric, and sleep disorders.",
+    "requirements": [
+      "Beacon's work practices ensure a first-class remote work experience, but we also have in-person office hubs in Boston, New York City and…",
+      "What you will bring You have more than 5 years of industry experience in signal processing, algorithms, and machine learning, particularly…",
+      "You are proficient with digital signal processing (DSP), statistics, and traditional machine learning, and you care about using the right…",
+      "The base salary range for this role is determined based on past experience, specific skills and qualifications."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/beaconbiosignals/jobs/4556683009",
+    "posted_at": "2026-12-16T19:03:04Z"
+  },
+  {
+    "id": "gh-klaviyo-8215593003",
+    "title": "Senior Software Engineer, Applied AI",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "7+ years of experience in a software engineering role.",
+      "Strong experience developing end-to-end software solutions or extensive experience across both front-end and back-end technologies.",
+      "Experience building scalable, customer-facing systems in fast-moving product environments - we operate like a startup inside of Klaviyo.",
+      "Experience leading projects and being accountable for technical and business outcomes.",
+      "Experience mentoring team members or driving initiatives that help the team grow and learn new skills."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8215593003?gh_jid=8215593003",
+    "posted_at": "2026-12-16T19:02:00Z"
+  },
+  {
+    "id": "gh-klaviyo-8035953003",
+    "title": "Senior Machine Learning Platform Engineer",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "You will drive key technical initiatives for training and deploying models , unifying and standardizing feature data , and scaling systems…",
+      "7+ years of experience as a software engineer, ML platform engineer, or similar, building backend or distributed systems.",
+      "Demonstrated experience designing and launching AI/ML systems in production at scale Strong proficiency in Python (or a similar backend…",
+      "Experience with cloud infrastructure and platform fundamentals (AWS, kubernetes): Familiarity with data-intensive systems: streaming or…",
+      "Strong communication skills and a track record of driving technical excellence across teams."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8035953003?gh_jid=8035953003",
+    "posted_at": "2026-12-16T19:01:58Z"
+  },
+  {
+    "id": "gh-klaviyo-8012938003",
+    "title": "Senior Software Engineer - Data Automation",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Position Title: Senior SWE Klaviyo is growing fast and we have openings for all skill levels across all of our teams.",
+      "Engineers come to Klaviyo with experience in a variety of languages and from a number of disciplines.",
+      "Team Tech Stack AWS Terraform Python Kubernetes Clickhouse DynamoDB MySQL Kafka Spark Flink Iceberg Airflow Required Skills BA or BS Degree…",
+      "The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant…"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8012938003?gh_jid=8012938003",
+    "posted_at": "2026-12-16T19:01:58Z"
+  },
+  {
+    "id": "gh-klaviyo-7986459003",
+    "title": "Senior Software Engineer - Identity and Access Management",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Who you are You have 7+ years of experience building and operating production software.",
+      "You have hands-on experience developing production services in Go or Python.",
+      "You have experience with authentication, authorization, identity, or related security systems.",
+      "Nice to have Experience with auth or policy systems.",
+      "Experience building secure platforms used by other engineering teams."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7986459003?gh_jid=7986459003",
+    "posted_at": "2026-12-16T19:01:57Z"
+  },
+  {
+    "id": "gh-klaviyo-7809608003",
+    "title": "Senior Lead Software Engineer - Data Platform",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "You have 12+ years of software engineering experience and deep knowledge of distributed systems, data platform architecture, and…",
+      "You have strong hands-on experience with the kinds of systems this role touches, including Iceberg-based storage, Spark or EMR-based…",
+      "Nice to Have Experience with custom built databases and CDM-style modeled data layers, especially transforming landing data into durable…",
+      "Experience building or extending managed table frameworks such as Materialized Views and related operational tooling.",
+      "Experience with data governance, ownership, discoverability, residency, or regulated-data programs such as GDPR or HIPAA."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7809608003?gh_jid=7809608003",
+    "posted_at": "2026-12-16T19:01:56Z"
+  },
+  {
+    "id": "gh-klaviyo-7801047003",
+    "title": "Sr. Lead Software Engineer",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Sr. Lead Software Engineer position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7801047003?gh_jid=7801047003",
+    "posted_at": "2026-12-16T19:01:55Z"
+  },
+  {
+    "id": "gh-klaviyo-7802698003",
+    "title": "Sr. Lead Engineer, Applied AI (Customer Agent)",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Sr. Lead Engineer, Applied AI (Customer Agent) position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7802698003?gh_jid=7802698003",
+    "posted_at": "2026-12-16T19:01:54Z"
+  },
+  {
+    "id": "gh-klaviyo-7861870003",
+    "title": "Sr. Staff Engineer, Applied AI (Customer Agent)",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Sr. Staff Engineer, Applied AI (Customer Agent) position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7861870003?gh_jid=7861870003",
+    "posted_at": "2026-12-16T19:01:54Z"
+  },
+  {
+    "id": "gh-klaviyo-7780010003",
+    "title": "Sr. Lead Engineer, Applied AI (Customer Agent)",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Sr. Lead Engineer, Applied AI (Customer Agent) position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7780010003?gh_jid=7780010003",
+    "posted_at": "2026-12-16T19:01:52Z"
+  },
+  {
+    "id": "gh-klaviyo-7861843003",
+    "title": "Sr. Staff Engineer, Applied AI (Customer Agent)",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Sr. Staff Engineer, Applied AI (Customer Agent) position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7861843003?gh_jid=7861843003",
+    "posted_at": "2026-12-16T19:01:52Z"
+  },
+  {
+    "id": "gh-klaviyo-7780009003",
+    "title": "Senior Software Engineer, Applied AI (Customer Agent)",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Applied AI (Customer Agent) position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7780009003?gh_jid=7780009003",
+    "posted_at": "2026-12-16T19:01:51Z"
+  },
+  {
+    "id": "gh-klaviyo-7777369003",
+    "title": "Senior Software Engineer - Infrastructure Security",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer - Infrastructure Security position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7777369003?gh_jid=7777369003",
+    "posted_at": "2026-12-16T19:01:50Z"
+  },
+  {
+    "id": "gh-klaviyo-7783904003",
+    "title": "Senior Software Engineer, Platform Engineering",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Platform Engineering position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7783904003?gh_jid=7783904003",
+    "posted_at": "2026-12-16T19:01:50Z"
+  },
+  {
+    "id": "gh-klaviyo-7695230003",
+    "title": "Senior Software Engineer, Applied AI (Customer Agent)",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Applied AI (Customer Agent) position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7695230003?gh_jid=7695230003",
+    "posted_at": "2026-12-16T19:01:48Z"
+  },
+  {
+    "id": "gh-klaviyo-7597868003",
+    "title": "Senior Software Engineer - Profiles, Lists and Segments",
+    "company": "Klaviyo",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer - Profiles, Lists and Segments position at Klaviyo in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7597868003?gh_jid=7597868003",
+    "posted_at": "2026-12-16T19:01:47Z"
+  },
+  {
+    "id": "lever-redsox-4e4affe8-396d-489a-8d87-33542dfe8d07",
+    "title": "2027 Fan & Youth Engagement Staff",
+    "company": "Redsox",
+    "city": "Boston, MA",
+    "job_type": "Part-time",
+    "summary": "DEPARTMENT OVERVIEW: The Boston Red Sox Fan & Youth Department works to ensure the organization provides opportunities for young fans to connect with the organization and foster our relationship with the next generation through a series of programs and events. This includes gameday activations at…",
+    "requirements": [
+      "POSITION OVERVIEW: Red Sox Fan & Youth Engagement team members will be responsible for bringing the Boston Red Sox fan experience to life.",
+      "There will be an opportunity for brand activations at various public and private events through the Red Sox Showcase and concourse…",
+      "These experiences serve to bring the excitement of Fenway Park and the Boston Red Sox out of the ballpark and into the community with a…"
+    ],
+    "apply_url": "https://jobs.lever.co/redsox/4e4affe8-396d-489a-8d87-33542dfe8d07",
+    "posted_at": "2026-12-16T19:00:29Z"
+  },
+  {
+    "id": "gh-andurilindustries-5151610007",
+    "title": "Technical Recruiter",
+    "company": "Anduril Industries",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Technical Recruiter position at Anduril Industries in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5151610007?gh_jid=5151610007",
+    "posted_at": "2026-12-16T18:59:02Z"
+  },
+  {
+    "id": "gh-alumniventures-4556673009",
+    "title": "Executive-in-Residence, Office of the CEO",
+    "company": "Alumni Ventures",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Executive-in-Residence, Office of the CEO position at Alumni Ventures in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alumniventures/jobs/4556673009",
+    "posted_at": "2026-12-16T18:58:42Z"
+  },
+  {
+    "id": "gh-entradatherapeutics-5227648007",
+    "title": "Associate Director, Analytical Development & Quality Control",
+    "company": "Entrada Therapeutics",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Associate Director, Analytical Development & Quality Control position at Entrada Therapeutics in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/entradatherapeutics/jobs/5227648007",
+    "posted_at": "2026-12-16T18:46:32Z"
+  },
+  {
+    "id": "gh-entradatherapeutics-5316272007",
+    "title": "Associate Director, Drug Substance Development & Manufacturing",
+    "company": "Entrada Therapeutics",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Associate Director, Drug Substance Development & Manufacturing position at Entrada Therapeutics in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/entradatherapeutics/jobs/5316272007",
+    "posted_at": "2026-12-16T18:46:32Z"
+  },
+  {
+    "id": "gh-entradatherapeutics-5267340007",
+    "title": "Manager, Commercial Strategy Analytics",
+    "company": "Entrada Therapeutics",
+    "city": "Boston, MA",
+    "job_type": "Other",
+    "summary": "Manager, Commercial Strategy Analytics position at Entrada Therapeutics in Boston, MA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/entradatherapeutics/jobs/5267340007",
+    "posted_at": "2026-12-16T18:46:32Z"
   },
   {
     "id": "ashby-sevenai-30ba158b-4843-41b1-bc96-5290ccc7ba9b",
@@ -2307,883 +3234,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/later/jobs/8943321002",
     "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8863354002",
-    "title": "Senior Data Platform Engineer",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "What you'll bring Experience 6+ years in data engineering, backend engineering, or platform engineering, with a track record of owning…",
-      "Strong backend programming skills (Python or similar), solid SQL, and experience with dbt or a similar transformation framework.",
-      "Hands-on cloud experience, ideally GCP and BigQuery, and comfort working across more than one cloud.",
-      "Experience with infrastructure as code, CI/CD, and workflow orchestration.",
-      "Experience with batch and streaming architectures, and a working understanding of security, access control, and data governance."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8863354002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8954058002",
-    "title": "Senior Director, Media Measurement & Effectiveness",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "If your experience aligns with this opportunity, we encourage you to apply.",
-      "Progressive experience leading media effectiveness, advertising research, or marketing science programs, with ownership of strategy, study…",
-      "Direct experience with retail sales measurement, sales lift, and incrementality testing, including selecting appropriate test and control…",
-      "Experience with visitation studies and creative effectiveness research is also valuable.",
-      "Experience evaluating and managing third-party measurement providers, including methodology assessment, commercial negotiations, and study…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8954058002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8811513002",
-    "title": "Senior Engineer (Platform)",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "Team / Collaboration Grow as a technical mentor to multiply team impact by elevating skills and practices of peers and junior engineers.",
-      "7–10 years of progressive software engineering experience (leadership required) In-depth knowledge of modern software development practices…",
-      "Proficiency or ability to ramp up quickly with typed, functional programming in C# or TypeScript.",
-      "Experience with SQL and NoSQL databases, with PostgreSQL expertise preferred.",
-      "Experience in system architecture, designing secure, scalable, and maintainable platforms."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8811513002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8811161002",
-    "title": "Senior Engineer (Product)",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "What you bring: 7–10 years of progressive software engineering experience (leadership required) In-depth knowledge of modern software…",
-      "Experience with both frontend and backend technologies (polyglot mindset preferred).",
-      "Proficiency in Agile methodologies (Scrum or Kanban) and project delivery.",
-      "Excellent communication skills, with the ability to translate technical concepts for all audiences.",
-      "Strategic problem-solving ability with adaptability in fast-changing environments."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8811161002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8961644002",
-    "title": "Senior Human Resources Business Partner, GTM",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Human Resources Business Partner, GTM position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8961644002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8751067002",
-    "title": "Senior Identity Engineer",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Identity Engineer position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8751067002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8761482002",
-    "title": "Senior Manager, PR",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Manager, PR position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8761482002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8906865002",
-    "title": "Senior Manager, Treasury & Accounting",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Manager, Treasury & Accounting position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8906865002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8552308002",
-    "title": "Senior MLOps Engineer",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior MLOps Engineer position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8552308002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8940295002",
-    "title": "Senior Product Analyst",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Product Analyst position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8940295002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8912014002",
-    "title": "Senior Software Engineer (Security Team)",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer (Security Team) position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8912014002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8750809002",
-    "title": "Staff Engineer (Platform)",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Staff Engineer (Platform) position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8750809002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8943273002",
-    "title": "Team Lead, Market Activation (BDR)",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Team Lead, Market Activation (BDR) position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8943273002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8761453002",
-    "title": "VP, Growth Marketing",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "VP, Growth Marketing position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8761453002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8951922002",
-    "title": "VP of Creator Partnerships & Strategic Growth",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "VP of Creator Partnerships & Strategic Growth position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8951922002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8377478002",
-    "title": "VP Partnerships",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "VP Partnerships position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8377478002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-later-8726004002",
-    "title": "VP, User Experience",
-    "company": "Later",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "VP, User Experience position at Later in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8726004002",
-    "posted_at": "2026-12-15T14:02:50Z"
-  },
-  {
-    "id": "gh-scandit-8487224",
-    "title": "Product & Sales Trainer - Boston",
-    "company": "Scandit",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Location: Boston, Massachusetts, USA Imagine the What. Scandit gives people superpowers.",
-    "requirements": [
-      "Based in London, you will design and deliver product training, sales skills training and competitive intelligence programmes for teams…",
-      "What You Will Do Design, build and deliver product training on Scandit solutions, covering new releases, core use cases, technical…",
-      "All qualified applications will receive consideration for employment without regard to race, colour, nationality, religion, sexual…"
-    ],
-    "apply_url": "https://www.scandit.com/careers/job-description/?gh_jid=8487224",
-    "posted_at": "2026-12-15T11:25:39Z"
-  },
-  {
-    "id": "gh-ashfieldadvisory-8324231",
-    "title": "VP of Global Strategic Accounts, Inizio Ignite",
-    "company": "Inizio Ignite",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Vice President of Global Strategic Accounts Role Location: US East Coast – Boston, New York, Philadelphia areas preferred About Inizio Inizio is a global partner with over 10,500 experts operating in more than 50 countries. We support health and life science companies by turning science into…",
-    "requirements": [
-      "This role requires a deep understanding of the life sciences and healthcare landscape, strong client relationship development skills, and…",
-      "Here’s what you’ll need: Demonstrated experience in sales or business development within life sciences, healthcare consulting, or related…",
-      "Demonstrated experience with one or more sales methodologies that involve pipeline filling / prospecting, advancing existing deals, closing…",
-      "Knowledge and familiarity with Ignite services and solutions (may be limited to one Ignite business today).",
-      "Ability to tailor Ignite services and solutions in a way that delivers optimal client value, even if there is internal ambiguity or…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ashfieldadvisory/jobs/8324231",
-    "posted_at": "2026-12-15T10:57:19Z"
-  },
-  {
-    "id": "gh-putnamassociatesllc-8285006",
-    "title": "Consultant",
-    "company": "Inizio Ignite | Putnam",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Consultant (Case Team Leader) Position Summary As a Consultant at Putnam you will help lead and manage a team of Associate & Life Sciences Consultants to complete projects across all our practice areas. Working with Managers and Partners you will: Interact with clients to understand problems, and…",
-    "requirements": [
-      "Desired Skills and Experience The ideal candidate for the Consultant position will have demonstrated excellence during both her / his…",
-      "Proven analytic abilities, presentation skills, team management experience and a team-oriented attitude are essential.",
-      "A working knowledge of the pharmaceutical or biotechnology industry is also a prerequisite.",
-      "We believe that to create real, lasting change on human health, we must bring out the best in our people, in every way and at every level.",
-      "We strive to create a culture and environment that fosters belonging and authenticity across all levels and values individuals for their…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/putnamassociatesllc/jobs/8285006",
-    "posted_at": "2026-12-15T10:57:15Z"
-  },
-  {
-    "id": "gh-putnamassociatesllc-8284991",
-    "title": "Consultant, VPA",
-    "company": "Inizio Ignite | Putnam",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "The Opportunity Join Putnam’s Value, Pricing & Market Access (VPA) practice and help leading pharmaceutical and biotechnology companies navigate some of their most important commercialization and access challenges. As a Consultant, you will play a key role on client engagements focused on pricing…",
-    "requirements": [
-      "This is an opportunity for someone with life sciences and/or consulting experience who is ready to take on greater responsibility, deepen…",
-      "What We’re Looking For We recognize that great candidates bring different combinations of experience and expertise.",
-      "You may be a strong fit if you have: Relevant professional experience in life sciences consulting, pharmaceutical or biotechnology…",
-      "Experience analyzing complex business questions and turning data and research into strategic recommendations.",
-      "Strong quantitative, problem-solving, and analytical skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/putnamassociatesllc/jobs/8284991",
-    "posted_at": "2026-12-15T10:57:15Z"
-  },
-  {
-    "id": "gh-putnamassociatesllc-8208339",
-    "title": "Market Research Operations Associate",
-    "company": "Inizio Ignite | Putnam",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Position Overview Putnam is seeking a talented and detail-oriented individual to support the execution of primary market research studies. The ideal candidate will provide direct support to consulting teams and will focus on improving Putnam’s data collection capabilities.",
-    "requirements": [
-      "Desired Skills and Experience 0-2 years of primary market research fieldwork experience.",
-      "Bachelor’s degree in Business, Marketing, Social Sciences, Psychology, Sociology preferred.",
-      "Experience with Qualtrics or other survey programming software is beneficial, but not required.",
-      "Strong attention to detail and organizational skills.",
-      "Excellent project management skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/putnamassociatesllc/jobs/8208339",
-    "posted_at": "2026-12-15T10:57:15Z"
-  },
-  {
-    "id": "gh-putnamassociatesllc-8285009",
-    "title": "Senior Consultant",
-    "company": "Inizio Ignite | Putnam",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Consultant (Case Team Leader) Position Summary As a Senior Consultant at Putnam you will help lead and manage teams of Associates & Life Sciences Consultants to complete projects. Working with Managers and Partners you will: Interact with clients to understand problems, and develop and…",
-    "requirements": [
-      "Desired Skills and Experience The ideal candidate for the Senior Consultant position will: Have demonstrated excellence during both her /…",
-      "Minimum degree required is a Bachelors Previous employment experiences (5+ years’ work experience) with other top-tier consulting firms or…",
-      "Proven analytic abilities, presentation skills, Project and People Team management experience and a team-oriented attitude are essential.",
-      "A working knowledge of the pharmaceutical or biotechnology industry is also a prerequisite.",
-      "We believe that to create real, lasting change on human health, we must bring out the best in our people, in every way and at every level."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/putnamassociatesllc/jobs/8285009",
-    "posted_at": "2026-12-15T10:57:15Z"
-  },
-  {
-    "id": "gh-vynamic-8263394",
-    "title": "Director, Consulting",
-    "company": "Inizio Ignite | Vynamic",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Vynamic, we partner with leading pharmaceutical and life sciences organizations to solve complex challenges, translate strategy into action, and deliver meaningful transformation. As a Director , you'll lead high-impact consulting engagements, serve as a trusted advisor to senior client…",
-    "requirements": [
-      "What You Bring Required Qualifications Bachelor's degree in business, life sciences, healthcare, or a related field.",
-      "8+ years of management consulting experience , including leading engagements within the pharmaceutical or life sciences industry.",
-      "Proven experience managing complex engagements, leading teams, and advising senior client stakeholders.",
-      "Demonstrated ability to identify, develop, and convert business development opportunities.",
-      "Strong executive communication, relationship-building, and strategic problem-solving skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vynamic/jobs/8263394",
-    "posted_at": "2026-12-15T10:57:06Z"
-  },
-  {
-    "id": "gh-vynamic-8318298",
-    "title": "Manager, Consulting",
-    "company": "Inizio Ignite | Vynamic",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Vynamic, we partner with leading life sciences and healthcare organizations to solve complex challenges, translate strategy into action, and deliver meaningful transformation. As a Manager , you'll lead consulting engagements, build trusted client relationships, and collaborate with talented…",
-    "requirements": [
-      "Contribute to Firm Growth: Support business development, knowledge sharing, and internal initiatives that strengthen Vynamic's capabilities…",
-      "What You Bring Required Qualifications Bachelor's degree in business, life sciences, healthcare, or a related field.",
-      "4+ years of management consulting experience supporting life sciences, pharmaceutical, biotechnology, or healthcare organizations.",
-      "Demonstrated experience leading consulting projects or workstreams and managing client stakeholders.",
-      "Excellent communication, presentation, and relationship-building skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vynamic/jobs/8318298",
-    "posted_at": "2026-12-15T10:57:06Z"
-  },
-  {
-    "id": "gh-vynamic-8400090",
-    "title": "Senior Director, Consulting",
-    "company": "Inizio Ignite | Vynamic",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Vynamic, we partner with leading pharmaceutical and life sciences organizations to solve complex business challenges, transform how organizations operate, and deliver meaningful, sustainable results. As a Senior Director, you'll lead high-impact consulting engagements, serve as a trusted advisor…",
-    "requirements": [
-      "What You Bring Required Qualifications Bachelor's degree in business, life sciences, organizational development, healthcare, or a related…",
-      "10+ years of management consulting experience , with significant experience leading complex organizational transformation engagements…",
-      "Demonstrated experience advising on AI-enabled transformation, including organizational readiness, business process redesign, technology…",
-      "Proven ability to advise senior executives, influence strategic decisions, and build alignment across complex stakeholder environments.",
-      "Proven ability to develop consulting leaders, build high-performing teams, and foster a collaborative culture."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vynamic/jobs/8400090",
-    "posted_at": "2026-12-15T10:57:06Z"
-  },
-  {
-    "id": "gh-vynamic-8399911",
-    "title": "Senior Manager, Consulting",
-    "company": "Inizio Ignite | Vynamic",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Vynamic, we partner with leading life sciences and healthcare organizations to solve complex challenges, translate strategy into action, and deliver meaningful transformation. As a Senior Manager , you'll lead high-impact consulting engagements, build trusted client relationships, and guide…",
-    "requirements": [
-      "What You Bring Required Qualifications Bachelor's degree in business, life sciences, healthcare, or a related field.",
-      "6+ years of management consulting experience supporting pharmaceutical, biotechnology, life sciences, or healthcare organizations.",
-      "Demonstrated experience leading complex consulting engagements, managing multiple workstreams, and delivering strategic recommendations.",
-      "Proven ability to build client relationships, influence senior stakeholders, and lead cross-functional initiatives.",
-      "Excellent communication, presentation, and team leadership skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vynamic/jobs/8399911",
-    "posted_at": "2026-12-15T10:57:06Z"
-  },
-  {
-    "id": "gh-vynamic-8263313",
-    "title": "Senior Manager, Product Launch",
-    "company": "Inizio Ignite | Vynamic",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Vynamic, we partner with leading pharmaceutical and life sciences organizations to navigate complex challenges, accelerate commercialization, and bring innovative therapies to market. As a Senior Manager, Product Launch , you'll lead high-impact consulting engagements, serve as a trusted advisor…",
-    "requirements": [
-      "What You Bring Required Qualifications Bachelor's degree in life sciences, pharmacy, engineering, business, or a related field.",
-      "6+ years of experience in life sciences management consulting or the pharmaceutical/biotechnology industry , with significant experience in…",
-      "Demonstrated experience leading pharmaceutical product launches from strategic planning through execution.",
-      "Experience collaborating with Commercial, Medical Affairs, Market Access, Regulatory, Manufacturing, Supply Chain, and executive…",
-      "Proven ability to lead complex engagements, manage multiple workstreams, and oversee project financial performance."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vynamic/jobs/8263313",
-    "posted_at": "2026-12-15T10:57:06Z"
-  },
-  {
-    "id": "gh-mongodb-8458372",
-    "title": "Regional Director, Commercial Account Management",
-    "company": "MongoDB",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "MongoDB is seeking a Regional Director, Commercial Account Management to lead a team responsible for retaining, developing and expanding a broad portfolio of commercial customers. This is a people-leadership role at the intersection of customer outcomes and recurring-revenue growth: you will build…",
-    "requirements": [
-      "Help the team prioritize accounts, shape campaigns and messaging, set measurable weekly goals, inspect quality as well as activity, and…",
-      "You can use CRM and customer/account data to diagnose performance, identify risks early, forecast credibly and improve repeatable processes…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8458372",
-    "posted_at": "2026-12-15T10:16:21Z"
-  },
-  {
-    "id": "gh-newrelic-5499837008",
-    "title": "Technical Success Manager I - Onboarding & Value Realization",
-    "company": "New Relic",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "Sitting directly within Technical Solution Sales, you will pick up newly acquired enterprise accounts at closed-won and lead their…",
-      "This role requires 3+ years of technical pre or post sales; implementation engineering, technical account management, or technical…",
-      "2+ years supporting complex, multi-stakeholder enterprise customer environments.",
-      "Solid hands-on technical foundation with proven ability to troubleshoot data pipelines, agent configurations, and telemetry integrations in…",
-      "Strong cross-functional collaboration skills, with the ability to build consensus and drive technical alignment without direct authority."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5499837008",
-    "posted_at": "2026-12-15T08:24:50Z"
-  },
-  {
-    "id": "gh-thetradedesk-5298122007",
-    "title": "Cybersecurity Software Engineer II",
-    "company": "The Trade Desk",
-    "city": "Boston, MA",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "Who you are: 2 to 4 years of professional software engineering experience, or equivalent.",
-      "Proficiency in at least one backend language we use, such as C#, .NET, Python, Go, or Java.",
-      "Experience building web applications or APIs, including some frontend work (React or similar).",
-      "Experience with automated testing, Git, and CI/CD.",
-      "Working knowledge of a cloud platform (AWS, Azure, or GCP) and containers."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5298122007",
-    "posted_at": "2026-12-15T08:03:55Z"
-  },
-  {
-    "id": "gh-eliotcommunityhumanservices-5436230008",
-    "title": "Engagement Counselor - Homeless Services",
-    "company": "Eliot Community Human Services",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Join Eliot – A Place to Belong, Grow, and Inspire Change At Eliot, your work has purpose. You’ll be part of a compassionate, mission-driven team committed to resilience, empowerment, and lasting change.",
-    "requirements": [
-      "Maintain a thorough, current knowledge of local public and private resources including housing, residential programs, and other community…",
-      "Familiarity with the challenges related to homelessness, substance use, mental illness and trauma is a must.",
-      "Qualifications: Bachelor’s degree in the Healing Arts or Education 1 year experience working with adults with mental illness and knowledge…",
-      "Master’s degree in the Healing Arts or Education a plus Compensation: Bachelor's $48,000.00 annually Master's $55,000.00 annually Schedule…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5436230008",
-    "posted_at": "2026-12-15T07:33:07Z"
-  },
-  {
-    "id": "gh-parachutehealth-5246202007",
-    "title": "Chief Customer Officer",
-    "company": "Parachute Health",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Parachute Health is transforming post-acute care as the leading digital ordering platform for medical equipment and supplies. We connect major health systems, health plans, and suppliers to help patients get the life-saving products they need at home.",
-    "requirements": [
-      "You own the customer's experience of Parachute from go-live forward: implementations and delivery, customer support and service, platform…",
-      "Lived scale experience: You have operated through the passage we are in, whether inside a SaaS, network, or healthcare-technology business…",
-      "Home Office and Wellness Stipend Monthly Internet Stipend Annual Learning and Development Stipend Base Salary Band (based on experience and…",
-      "Applicants must be legally authorized to work in the United States at the time of application and for the duration of employment."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/parachutehealth/jobs/5246202007",
-    "posted_at": "2026-12-15T03:42:44Z"
-  },
-  {
-    "id": "gh-nextinsurance66-8228740003",
-    "title": "AI Builder, Growth Marketing",
-    "company": "ERGO NEXT Insurance",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "AI Builder, Growth Marketing position at ERGO NEXT Insurance in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/8228740003",
-    "posted_at": "2026-12-15T01:22:18Z"
-  },
-  {
-    "id": "gh-overstoryhealth-5510677008",
-    "title": "Sales Executive",
-    "company": "Overstory Health",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Sales Executive position at Overstory Health in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/overstoryhealth/jobs/5510677008",
-    "posted_at": "2026-12-14T23:59:30Z"
-  },
-  {
-    "id": "gh-klaviyo-8231493003",
-    "title": "IT Specialist",
-    "company": "Klaviyo",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "IT Specialist position at Klaviyo in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.klaviyo.com/careers/jobs/8231493003?gh_jid=8231493003",
-    "posted_at": "2026-12-14T23:48:29Z"
-  },
-  {
-    "id": "gh-materialbank-8013224003",
-    "title": "Principal Brand Partner Lead",
-    "company": "Material Bank",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Material Bank is the world’s largest material marketplace for the architecture and design industry. Operating in 37 countries, our platform has become the standard for design professionals around the globe.",
-    "requirements": [
-      "What You'll Bring: Depth of experience in B2B consulting, sales or account management.",
-      "Managing a Brand Partner portfolio at Material Bank uses the same skills found in each of these roles: diagnose, research, recommend…",
-      "MBA preferred 5+ years of experience in one or more of: Business consulting: client-facing strategy or advisory work at a consulting firm…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/materialbank/jobs/8013224003?gh_jid=8013224003",
-    "posted_at": "2026-12-14T22:37:20Z"
-  },
-  {
-    "id": "ashby-pearlhealth-3dab92fe-aead-464c-a8eb-ff6530878a22",
-    "title": "Senior Recruiter",
-    "company": "Pearlhealth",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "THE OPPORTUNITY As a Senior Recruiter, you will own recruiting for every non-technical function at Pearl, including but not limited to, go-to-market, marketing, and clinical roles, and you will step in on technical roles when the business needs it. The talent you bring in is how Pearl reaches its…",
-    "requirements": [
-      "You will have real ownership over how we hire, the chance to take on projects beyond day-to-day recruiting, and regular exposure to…",
-      "WHO WE ARE Pearl Health is dedicated to empowering primary care providers, health systems, and physician-led networks to succeed in the…",
-      "Our platform delivers the technology, financial tools, and expert services that enable practices to provide more proactive, effective care…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/pearlhealth/3dab92fe-aead-464c-a8eb-ff6530878a22",
-    "posted_at": "2026-12-14T22:28:09Z"
-  },
-  {
-    "id": "gh-toast-8473353",
-    "title": "Executive Assistant I",
-    "company": "Toast",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Toast is looking for an Executive Assistant I to partner directly with our VP-level executives and collaborate…",
-    "requirements": [
-      "A day in the life (Responsibilities) Own heavy, proactive calendar management for VP-level executives, keeping schedules aligned with top…",
-      "The starting salary will be determined based on skills, experience, and geographic location.",
-      "We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality."
-    ],
-    "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8473353",
-    "posted_at": "2026-12-14T22:24:18Z"
-  },
-  {
-    "id": "gh-andurilindustries-5320781007",
-    "title": "Senior Leadership and Executive Sourcer",
-    "company": "Anduril Industries",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Leadership and Executive Sourcer position at Anduril Industries in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5320781007?gh_jid=5320781007",
-    "posted_at": "2026-12-14T22:22:20Z"
-  },
-  {
-    "id": "gh-thebrattlegroup-4764505005",
-    "title": "Summer Energy Associate - 2027",
-    "company": "The Brattle Group",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Summer Energy Associate - 2027 position at The Brattle Group in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764505005",
-    "posted_at": "2026-12-14T22:19:47Z"
-  },
-  {
-    "id": "gh-realchemistry-5471241008",
-    "title": "21GRAMS- Copy Supervisor",
-    "company": "Real Chemistry",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation…",
-    "requirements": [
-      "Experience #LifeatRealChem.",
-      "The ideal candidate will have the skills and experience to think strategically, but also give creative ideas and concepts.",
-      "What you’ll do: Responsible for writing headlines and body copy for various types of digital tactics, including websites, interactive…",
-      "You are proactive, driven, and resourceful, with strong prioritization skills, intellectual curiosity, and a desire to leverage data to…",
-      "What you should have: 5+ years healthcare/pharmaceutical writing, preferably in an agency setting College degree required Experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5471241008",
-    "posted_at": "2026-12-14T22:01:15Z"
-  },
-  {
-    "id": "gh-ironwoodpharmaceuticals-8224084003",
-    "title": "Senior Manager, Quality Systems & Compliance",
-    "company": "Ironwood Pharmaceuticals",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Manager, Quality Systems & Compliance position at Ironwood Pharmaceuticals in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ironwoodpharmaceuticals/jobs/8224084003",
-    "posted_at": "2026-12-14T22:00:12Z"
-  },
-  {
-    "id": "gh-accelerationpartners-8434255",
-    "title": "Vice President, Marketing",
-    "company": "Acceleration Partners",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Vice President, Marketing position at Acceleration Partners in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accelerationpartners/jobs/8434255",
-    "posted_at": "2026-12-14T21:55:17Z"
-  },
-  {
-    "id": "gh-accelerationpartners-8281832",
-    "title": "Senior Talent Acquisition Partner",
-    "company": "Acceleration Partners",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Talent Acquisition Partner position at Acceleration Partners in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accelerationpartners/jobs/8281832",
-    "posted_at": "2026-12-14T21:47:02Z"
-  },
-  {
-    "id": "gh-accelerationpartners-8473425",
-    "title": "Associate Account Manager, Influencer Marketing",
-    "company": "Acceleration Partners",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Associate Account Manager, Influencer Marketing position at Acceleration Partners in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/accelerationpartners/jobs/8473425",
-    "posted_at": "2026-12-14T21:41:41Z"
-  },
-  {
-    "id": "gh-northmarq-5140954008",
-    "title": "2027 Internship Pipeline",
-    "company": "Northmarq",
-    "city": "Boston, MA",
-    "job_type": "Internship",
-    "summary": "2027 Internship Pipeline position at Northmarq in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/northmarq/jobs/5140954008",
-    "posted_at": "2026-12-14T21:35:51Z"
-  },
-  {
-    "id": "gh-veterinaryemergencygroupst-6288571004",
-    "title": "Emergency Doctor - Boston, MA",
-    "company": "Veterinary Emergency Group (VEG)",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "ABOUT VEG In 2014, VEG was born with a mission to help people and their pets when they need it most. This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-    "requirements": [
-      "This meant challenging the status quo and fixing everything that was wrong with the ER experience.",
-      "Since then, we’ve expanded rapidly, with hospitals nationwide open 24/7, 365 days a year, and created a better emergency experience—not…",
-      "This means transforming how ER works, from our open-concept hospitals, where you can handle emergency cases of every kind (even exotics!)…",
-      "This also means saying yes to creating the greatest experience possible for our VEGgies.",
-      "VEG is a 2025 and 2026 certified Great Place to Work®."
-    ],
-    "apply_url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6288571004?gh_jid=6288571004",
-    "posted_at": "2026-12-14T21:28:39Z"
-  },
-  {
-    "id": "gh-datasystemsanalystsinc-5379638008",
-    "title": "AVEVA PI System Engineer, hybrid",
-    "company": "Data Systems Analysts, Inc.",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "All hired employees are expected to have experience with Microsoft Copilot and / or an approved equivalent AI solution. This role provides Operations Technical Support to the customer.",
-    "requirements": [
-      "All hired employees are expected to have experience with Microsoft Copilot and / or an approved equivalent AI solution.",
-      "Some travel may be required.",
-      "Training to perform additional functions roles may be required and will be provided by DSA.",
-      "Job Responsibilities: Provide operational support and maintenance for the customer's PI system Documentation of PI System administration…",
-      "Minimum Qualifications: 5+ years of OSIsoft/AVEVA PI System experience with Data Archive, Asset Framework, Asset Analytics, and PI Vision…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5379638008",
-    "posted_at": "2026-12-14T21:18:51Z"
-  },
-  {
-    "id": "gh-motional-8202777003",
-    "title": "Senior HR Business Partner",
-    "company": "Motional",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Mission Summary: As a Senior HR Business Partner (HRBP) at Motional, you will play a key role in shaping our workforce strategy and fostering a culture of excellence. This position directly contributes to Motional’s mission of redefining safe, driverless transportation by partnering with leaders to…",
-    "requirements": [
-      "What We're Looking For: To be successful in this role, you should have: At least 5 years of experience as an HR Business Partner or in a…",
-      "Proven ability to influence, coach, and build relationships across all levels of an organization.",
-      "Strong knowledge of employee relations, investigations, compensation, benefits, employment law, and HR program administration.",
-      "Experience working in multi-state and global business environments.",
-      "Proficiency in HR systems, Google Suite, and a willingness to learn new tools quickly."
-    ],
-    "apply_url": "https://motional.com/open-positions/?gh_jid=8202777003#/8202777003",
-    "posted_at": "2026-12-14T21:03:01Z"
-  },
-  {
-    "id": "gh-overstoryhealth-4542890008",
-    "title": "Business Development Representative",
-    "company": "Overstory Health",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Business Development Representative position at Overstory Health in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/overstoryhealth/jobs/4542890008",
-    "posted_at": "2026-12-14T21:01:23Z"
-  },
-  {
-    "id": "gh-klaviyo-8234818003",
-    "title": "Principal Engineer, Enterprise Scalability",
-    "company": "Klaviyo",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Principal Engineer, Enterprise Scalability position at Klaviyo in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.klaviyo.com/careers/jobs/8234818003?gh_jid=8234818003",
-    "posted_at": "2026-12-14T20:58:38Z"
-  },
-  {
-    "id": "ashby-posh-ai-f0f95916-1510-47fc-84b1-6c830d34e043",
-    "title": "Staff Software Engineer",
-    "company": "Posh Ai",
-    "city": "Boston, MA",
-    "job_type": "Full-time",
-    "summary": "ABOUT POSH At Posh, we’re revolutionizing the way financial institutions serve their communities. Through innovative AI solutions, we make customer support more accessible, fast, and enjoyable for both callers and staff members.",
-    "requirements": [
-      "Our AI assistants span digital (web and mobile) and voice (phone) channels, while our internal-facing solutions directly augment staff…",
-      "WHAT YOU’LL DO - Own core AI systems and knowledge ingestion pipelines end to end, from design and implementation through production…",
-      "We believe the most successful AI products are built on a symbiotic relationship between humans and AI, with each empowered to put their…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/posh-ai/f0f95916-1510-47fc-84b1-6c830d34e043",
-    "posted_at": "2026-12-14T20:55:04Z"
-  },
-  {
-    "id": "gh-mongodb-8469970",
-    "title": "Solutions Architect",
-    "company": "MongoDB",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Solutions Architect position at MongoDB in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8469970",
-    "posted_at": "2026-12-14T20:30:26Z"
-  },
-  {
-    "id": "gh-manifoldbio-5318817007",
-    "title": "Senior Research Associate/Associate Scientist, Target Protein and Inventory Manager, Biotherapeutics",
-    "company": "Manifold Bio",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Senior Research Associate/Associate Scientist, Target Protein and Inventory Manager, Biotherapeutics position at Manifold Bio in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5318817007",
-    "posted_at": "2026-12-14T19:39:08Z"
-  },
-  {
-    "id": "gh-dlrgroup-5489316008",
-    "title": "Project Manager, Data Center Design",
-    "company": "DLR Group",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Project Manager, Data Center Design position at DLR Group in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5489316008",
-    "posted_at": "2026-12-14T19:37:01Z"
-  },
-  {
-    "id": "gh-dlrgroup-5489304008",
-    "title": "Project Architect, Data Center Design",
-    "company": "DLR Group",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Project Architect, Data Center Design position at DLR Group in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5489304008",
-    "posted_at": "2026-12-14T19:36:38Z"
-  },
-  {
-    "id": "gh-formlabs-8372071",
-    "title": "Commodity Manager - Photopolymers",
-    "company": "Formlabs",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Commodity Manager - Photopolymers position at Formlabs in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.formlabs.com/job/8372071/apply/?gh_jid=8372071",
-    "posted_at": "2026-12-14T19:34:47Z"
-  },
-  {
-    "id": "gh-pliancy-4727009005",
-    "title": "IT Consultant (Boston)",
-    "company": "Pliancy",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "IT Consultant (Boston) position at Pliancy in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/pliancy/jobs/4727009005",
-    "posted_at": "2026-12-14T19:24:17Z"
-  },
-  {
-    "id": "gh-axon-8234695003",
-    "title": "Recruiter II",
-    "company": "Axon",
-    "city": "Boston, MA",
-    "job_type": "Other",
-    "summary": "Recruiter II position at Axon in Boston, MA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8234695003",
-    "posted_at": "2026-12-14T19:19:32Z"
   }
 ]

@@ -34,6 +34,23 @@
     "posted_at": "2026-12-16T22:43:16Z"
   },
   {
+    "id": "gh-kodiak-4557313009",
+    "title": "Senior Autonomy Software Engineer, Mapping",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "Robotics Engineers with strong C++ skills to help build and refine our autonomy stack.",
+      "In this role, you will: Write modern C++ in production environment Design, implement, and improve mapping features Improve how the autonomy…",
+      "You have experience writing clear, concise design documentation to gather feedback from across the team to find the best solution.",
+      "Actual starting pay will be based on job-related factors including: work location, experience, relevant training, education, skill level…",
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4557313009",
+    "posted_at": "2026-12-16T22:10:31Z"
+  },
+  {
     "id": "gh-waymo-8487535",
     "title": "Staff Systems Engineer, Vehicle Controls (Autonomous Driving & Active Safety)",
     "company": "Waymo",
@@ -48,6 +65,23 @@
     ],
     "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8487535",
     "posted_at": "2026-12-16T21:48:08Z"
+  },
+  {
+    "id": "gh-intrinsicrobotics-5989863004",
+    "title": "Manager, Executive Business Partner",
+    "company": "Intrinsic",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Intrinsic is an AI robotics group at Google aiming to reimagine the potential of industrial robotics. Our team believes that advances in AI, perception and simulation will redefine what’s possible for industrial robotics in the near future – with software and data at the core.",
+    "requirements": [
+      "Skills you will need to be successful Executive support experience: Minimum of 5 years of direct executive or administrative business…",
+      "Team leadership and coaching: Demonstrated experience coaching peers or leading administrative workstreams, setting clear priorities…",
+      "Adaptability and feedback resilience: Proven ability to partner effectively with direct, fast-paced leadership styles, receive and act on…",
+      "Program execution and policy fluency: Strong working knowledge of corporate operations, procurement, expense management, budgets, and…",
+      "Google Workspace and AI fluency: Deep proficiency in Google Workspace and hands-on experience using AI productivity tools (such as Gemini)…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/intrinsicrobotics/jobs/5989863004?gh_jid=5989863004",
+    "posted_at": "2026-12-16T20:29:43Z"
   },
   {
     "id": "gh-waymo-8495382",
@@ -2733,6 +2767,55 @@
     "posted_at": "2026-12-11T00:51:59Z"
   },
   {
+    "id": "gh-sentinellabs-7687876003",
+    "title": "Future Opportunity: Commercial Account Executive",
+    "company": "SentinelOne",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Our Purpose At SentinelOne, we are driven by a clear purpose: to give the advantage to those who secure our future. As AI reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever.",
+    "requirements": [
+      "Drive revenue growth across your assigned territory through a mix of inbound leads, outbound prospecting, and partner-driven opportunities…",
+      "4+ years of success in a high-tech cybersecurity sales role A track record of consistently hitting or exceeding quota Experience selling to…",
+      "When you join SentinelOne, your work helps protect global enterprises, critical infrastructure, and the technologies shaping tomorrow."
+    ],
+    "apply_url": "https://www.sentinelone.com/jobs/?gh_jid=7687876003",
+    "posted_at": "2026-12-10T22:38:47Z"
+  },
+  {
+    "id": "gh-sentinellabs-8196290003",
+    "title": "Senior FP&A Manager",
+    "company": "SentinelOne",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Our Purpose At SentinelOne, we are driven by a clear purpose: to give the advantage to those who secure our future. As AI reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever.",
+    "requirements": [
+      "What Skills and Knowledge Will You Bring?",
+      "Ideal candidates will have: BA or BS degree required, preferably in Finance, Economics, Accounting, Mathematics, Engineering, etc.",
+      "5 or more years of Finance experience (Corp FP&A, Business Partnership, or Strategic Finance) with forecasting and financial cycle…",
+      "Excellent written, verbal, quantitative, and presentation skills; innovative, organized.",
+      "Advanced Excel, financial modeling, and forecasting skills."
+    ],
+    "apply_url": "https://www.sentinelone.com/jobs/?gh_jid=8196290003",
+    "posted_at": "2026-12-10T22:38:47Z"
+  },
+  {
+    "id": "gh-sentinellabs-8184241003",
+    "title": "Senior Manager, Talent Brand and Social Impact",
+    "company": "SentinelOne",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Our Purpose At SentinelOne, we are driven by a clear purpose: to give the advantage to those who secure our future. As AI reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever.",
+    "requirements": [
+      "Primary responsibilities include: Develop and execute a global talent brand strategy that strengthens SentinelOne's reputation as an…",
+      "Lead our Great Place To Work certification and workplace recognition programs, managing award strategy, submissions, timelines, stakeholder…",
+      "What Skills and Knowledge Will You Bring?",
+      "Ideal candidates will have: 10 or more years of experience in talent brand, employer branding, communications, content marketing, social…",
+      "Exceptional writing, editing, and storytelling skills, with the ability to translate complex ideas into compelling, authentic content that…"
+    ],
+    "apply_url": "https://www.sentinelone.com/jobs/?gh_jid=8184241003",
+    "posted_at": "2026-12-10T22:38:47Z"
+  },
+  {
     "id": "gh-kodiak-4424222009",
     "title": "Staff Vehicle Manufacturing Engineer",
     "company": "Kodiak",
@@ -2776,70 +2859,5 @@
     ],
     "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
     "posted_at": "2026-12-10T22:06:38Z"
-  },
-  {
-    "id": "gh-waymo-8380137",
-    "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Machine Learning Engineer, Driver Refinement & Validation position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
-    "posted_at": "2026-12-10T21:59:37Z"
-  },
-  {
-    "id": "gh-waymo-8283558",
-    "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Internship",
-    "summary": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
-    "posted_at": "2026-12-10T21:58:19Z"
-  },
-  {
-    "id": "gh-lightmatter-5505938008",
-    "title": "System Mechanical Design Engineer",
-    "company": "Lightmatter",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "System Mechanical Design Engineer position at Lightmatter in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5505938008?gh_jid=5505938008",
-    "posted_at": "2026-12-10T21:44:44Z"
-  },
-  {
-    "id": "gh-samayaai-4648919007",
-    "title": "Machine Learning Engineer",
-    "company": "Samaya AI",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Machine Learning Engineer position at Samaya AI in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/samayaai/jobs/4648919007",
-    "posted_at": "2026-12-10T19:18:56Z"
-  },
-  {
-    "id": "gh-nuro-8196053",
-    "title": "Senior Commercial Counsel",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Commercial Counsel position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8196053",
-    "posted_at": "2026-12-10T18:56:09Z"
   }
 ]

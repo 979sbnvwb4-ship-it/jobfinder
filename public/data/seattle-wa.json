@@ -1,5 +1,267 @@
 [
   {
+    "id": "gh-doordashusa-8294468",
+    "title": "Applied Scientist, Experimentation — New Graduate PhD",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Role We are seeking a new PhD graduate Applied Scientist to help advance our experimentation platform and develop statistical and machine learning methods that support better decisions at scale. You will partner with data scientists, engineers, and business teams to design experiments…",
+    "requirements": [
+      "Experience developing statistical models and applying them to real-world problems.",
+      "Experience may be gained through academic research, internships, coursework, or other projects.",
+      "Preferred Qualifications Research or practical experience in experimentation, causal inference, or adaptive learning.",
+      "Experience translating research into software used by others.",
+      "Ability to communicate technical concepts and findings to both technical and nontechnical audiences."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+    "posted_at": "2026-12-17T12:25:45Z"
+  },
+  {
+    "id": "ashby-socure-95f73fc1-e123-4b19-8648-6ee4b7eea174",
+    "title": "Head of Solution Consulting, Channel",
+    "company": "Socure",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
+    "requirements": [
+      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.",
+      "We hire people who want high ownership and real impact.",
+      "You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/95f73fc1-e123-4b19-8648-6ee4b7eea174",
+    "posted_at": "2026-12-17T10:40:07Z"
+  },
+  {
+    "id": "gh-otter-8728737002",
+    "title": "Analytics Engineer",
+    "company": "Otter",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "What we're looking for We value diversity of experience and are looking for engineers excited to own complex, high-impact systems.",
+      "Basic Qualifications 4+ years of experience in analytics engineering or data engineering, ideally at a growing startup.",
+      "Strong SQL skills and hands-on experience integrating tools for orchestration, transformation, and data quality, including familiarity with…",
+      "Hands-on experience writing and maintaining version-controlled software in a general-purpose language such as Python, Java, or Go.",
+      "Experience designing for scale on datasets typically containing hundreds of millions of rows or more, with familiarity across batch…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8728737002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-otter-8527107002",
+    "title": "Engineering Manager - Data Engineering & Insights",
+    "company": "Otter",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "What we’re looking for Blended Team Leadership: 4+ years of experience leading engineering teams across both data/platform and product…",
+      "Forward-Looking Mindset: A genuine interest in establishing AI-ready data foundations and building AI-enabled insights on top of certified…",
+      "Desirable Technical Skills Data Platform & Analytics Engineering Hands-on experience with SQLMesh, dbt, and Cube.",
+      "Pipeline CI/CD, data observability, and orchestration (Flink / or similar batch tools) ClickHouse, Pinot, or Trino Data access controls…",
+      "In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8527107002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-otter-8950282002",
+    "title": "Mid-Market Account Executive",
+    "company": "Otter",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "What we are looking for 4+ years in B2B sales with a record of hitting or beating a new-business quota.",
+      "Experience selling to owners, founders, or multi-unit operators, where cycles are shorter, fewer people decide, and there is little room…",
+      "Experience selling into franchise or multi-unit businesses, where buying decisions sit with the brand, the franchisees, or both, and the…",
+      "Strong communication, and the ability to run a deal from first call to close with help from internal teammates.",
+      "Nice to have Background in restaurant technology, such as ordering, POS, delivery, loyalty, or digital platforms Experience selling…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8950282002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-otter-8403076002",
+    "title": "Senior Backend Software Engineer",
+    "company": "Otter",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "What we’re looking for We value diversity of experience and are looking for engineers excited to own complex, high-impact systems.",
+      "Basic Qualifications Proficiency in a general-purpose backend language (e.g., Java, Go, or Python).",
+      "Experience with databases (e.g., PostgreSQL, CockroachDB) and writing performant queries.",
+      "Strong debugging skills and an instinct for reliability in systems that integrate with unpredictable third parties.",
+      "Experience operating services in production, and a collaborative, product-minded approach."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8403076002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-otter-8660927002",
+    "title": "Senior Full Stack Engineer - Product-Led Growth",
+    "company": "Otter",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "What you’ll do Build systems and features up and down the stack to ship a net-new product area in Otter Work across team boundaries to…",
+      "In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030.",
+      "Actual compensation will be determined on an individual basis and may vary depending on experience, skills, and qualifications."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8660927002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-otter-8538726002",
+    "title": "Senior Software Engineer - Revenue Recapture",
+    "company": "Otter",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "Strong backend experience in Java building reliable, distributed systems and integrations, with the ability to work across the stack…",
+      "In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030.",
+      "Actual compensation will be determined on an individual basis and may vary depending on experience, skills, and qualifications."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8538726002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-otter-8929264002",
+    "title": "Strategic Enterprise Account Executive",
+    "company": "Otter",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are In the past, to be a successful restaurateur, you simply had to have a passion for food and a passion for people - but to succeed as a digital restaurateur you also need to have a passion for technology. We believe in the joy of serving others, and that's why we created Otter – to help…",
+    "requirements": [
+      "What we're looking for 6+ years in enterprise sales, with a record of landing a new logo and then growing it.",
+      "Experience selling into franchise systems, where the franchisor cannot simply mandate adoption and the franchisees decide.",
+      "Nice to have Background in restaurant technology, such as ordering, POS, delivery, loyalty, or digital platforms Experience selling to more…",
+      "In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030.",
+      "Actual compensation will be determined on an individual basis and may vary depending on experience, skills, and qualifications."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8929264002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-try-picnic-8505001002",
+    "title": "Delivery Driver",
+    "company": "Picnic Delivery",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Picnic as a Delivery Driver! At Picnic, we’re reinventing the way employees experience lunch at work.",
+    "requirements": [
+      "At Picnic, we’re reinventing the way employees experience lunch at work.",
+      "Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.",
+      "Qualifications: Ability to lift up to 30 pounds and navigate stairs.",
+      "Have a reliable source of transportation iPhone or Android Smartphone License & Insurance: Valid driver’s license, clean driving record…",
+      "Proficiency in English needed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8505001002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-try-picnic-8904400002",
+    "title": "Market Manager",
+    "company": "Picnic Delivery",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are At Picnic, we’re reinventing the way employees experience lunch at work. By partnering with top local restaurants and batching hundreds of orders, we make it easy for companies to offer high-quality, individually packed meals without fees or tips.",
+    "requirements": [
+      "Who we are At Picnic, we’re reinventing the way employees experience lunch at work.",
+      "Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.",
+      "What we’re looking for 2-5 years of relevant experience including 2+ years in growth, startup founder role, business development…",
+      "Demonstrated success in an people-facing, unstructured environment where you had to figure out BOTH what to do and how to do it Bachelor’s…",
+      "Work with purpose: Join a mission-driven team focused on making the workplace experience better for thousands of people."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8904400002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-try-picnic-8510441002",
+    "title": "Tower Ambassador",
+    "company": "Picnic Delivery",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are At Picnic, we’re reinventing the way employees experience lunch at work. By partnering with top local restaurants and batching hundreds of orders, we make it easy for companies to offer high-quality, individually packed meals, without fees or tips.",
+    "requirements": [
+      "Who we are At Picnic, we’re reinventing the way employees experience lunch at work.",
+      "Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.",
+      "Qualifications: Ability to lift up to 30 pounds and navigate stairs.",
+      "iPhone or Android Smartphone Effective communication skills in person and electronically.",
+      "Proficiency in English needed."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8510441002",
+    "posted_at": "2026-12-17T05:44:12Z"
+  },
+  {
+    "id": "gh-zenoti-8207947003",
+    "title": "Senior Sales Engineer",
+    "company": "Zenoti",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Zenoti provides an all-in-one, cloud-based software solution for the beauty and wellness industry. Our solution allows users to seamlessly manage every aspect of the business in a comprehensive mobile solution: online appointment bookings, POS, CRM, employee management, inventory management…",
+    "requirements": [
+      "We are also proud to be recognized as a Great Place to Work CertifiedTM for 2021-2022 as this reaffirms our commitment to empowering people…",
+      "In the event customer's needs cannot be met, the Sales Engineer works with the product planning teams to see if the required functionality…",
+      "Utilizes a strong technical background to respond to security, network architecture, industry compliance standards and other technical…",
+      "Experience or an understanding of the beauty & wellness or fitness industry is a plus.",
+      "4+ years of strong technical sales/solutions architect background, preferably in a SaaS environment."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8207947003",
+    "posted_at": "2026-12-17T05:31:55Z"
+  },
+  {
+    "id": "gh-amperity-8497159",
+    "title": "Senior Manager, Forward Deployed Engineering",
+    "company": "Amperity",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Amperity—Why This, Why Now Most customer data is a lie by omission. Every consumer brand wants to know its customers.",
+    "requirements": [
+      "We started Amperity ten years ago because that gap—between what a brand believes about its customers and what is true—is the most expensive…",
+      "About You Significant experience in software engineering, forward-deployed engineering, or solutions engineering, including proven…",
+      "Strong executive presence and communication skills, with the ability to engage credibly with customer executives, enterprise architects…",
+      "Proven ability to partner cross-functionally across Product, Engineering, and Go-to-Market teams to influence product priorities using…",
+      "Preferred: Experience with Customer Data Platforms (CDPs), enterprise SaaS, cloud data warehouses, SQL, Python, or deploying applied…"
+    ],
+    "apply_url": "https://amperity.com/careers?gh_jid=8497159#openpositions",
+    "posted_at": "2026-12-17T03:00:22Z"
+  },
+  {
+    "id": "gh-morsecorp-7984084003",
+    "title": "Contracts Specialist",
+    "company": "MORSE Corp",
+    "city": "Seattle, WA",
+    "job_type": "Contract",
+    "summary": "MORSE Corp is an employee owned, small business based in Cambridge, MA, Arlington, VA, and Seattle, WA with a history of fielding cutting-edge technology. MORSE boasts a specially selected team of scientists, engineers, and software developers to deliver best-in-class technical solutions that solve…",
+    "requirements": [
+      "SKILLS AND REQUIREMENTS 3+ years of work experience in defense contracts management and/or procurement Bachelor's degree in business or…",
+      "Security Clearance MORSE Corp’s salary range for this role carefully considers a wide range of compensation factors, including but not…",
+      "MORSE is seeking a Contract Specialist to join our Business Operations team."
+    ],
+    "apply_url": "https://boards.greenhouse.io/morsecorp/jobs/7984084003?gh_jid=7984084003",
+    "posted_at": "2026-12-17T01:56:47Z"
+  },
+  {
+    "id": "ashby-brinc-ad3dae85-aa0c-4dca-8437-ee581563454c",
+    "title": "Mechanical Engineer",
+    "company": "Brinc",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT BRINC: At BRINC, we are building the technology that will define the future of emergency response. As a vertically integrated U.S.",
+    "requirements": [
+      "They ideally have experience with precision actuators, gimbals and related mechanical systems for drone applications.",
+      "drone technology company, BRINC designs and manufactures unmanned aircraft systems, autonomous drone stations, command-and-control…",
+      "Today, BRINC deploys Drone as First Responder (DFR) networks that dispatch drones directly to 911 calls, providing real-time aerial…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/brinc/ad3dae85-aa0c-4dca-8437-ee581563454c",
+    "posted_at": "2026-12-17T01:31:11Z"
+  },
+  {
     "id": "gh-truveta-6297239004",
     "title": "Senior Applied Research Scientist – Maternal & Child Health",
     "company": "Truveta",
@@ -306,6 +568,57 @@
     "posted_at": "2026-12-16T23:21:37Z"
   },
   {
+    "id": "gh-carta-8203822003",
+    "title": "Tax Senior",
+    "company": "Carta",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run…",
+    "requirements": [
+      "About You Must have US Federal tax experience for the preparation and filing of tax returns and IRS e-filings, focusing on partnership tax…",
+      "You must be confident navigating your way around complex tax structures and documentation in relation to this.",
+      "Passionate and knowledgeable about venture capital: you intimately understand the pressures facing our clients and are ready to roll up…",
+      "Our expected cash compensation (salary + commission if applicable) range for this role is: $100,440.00 - $118,000.00 in Seattle, WA We are…",
+      "Disclosures: We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/8203822003",
+    "posted_at": "2026-12-16T23:21:37Z"
+  },
+  {
+    "id": "gh-gomotive-8981939002",
+    "title": "Lead Incident Response Engineer",
+    "company": "Motive",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system.",
+    "requirements": [
+      "What You’ll Be Looking For 5+ years of experience in incident response, security operations, digital forensics, detection engineering, or a…",
+      "Demonstrated experience leading investigations involving cloud resources, virtual/container environments, endpoint, identity, network, or…",
+      "Hands-on experience with SIEM, EDR, cloud security, incident management, and security orchestration tools.",
+      "Proficiency with scripting or programming languages such as Python, Bash, or PowerShell.",
+      "Experience developing playbooks, automating security workflows, leveraging AI for alert triage/investigation and improving incident…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gomotive/jobs/8981939002",
+    "posted_at": "2026-12-16T23:05:35Z"
+  },
+  {
+    "id": "gh-blacksky-8942126002",
+    "title": "Sr Engineer, Constellation Operations",
+    "company": "BlackSky",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Sr Engineer, Constellation Operations About Us: BlackSky is a real-time intelligence company. We own and operate the world's most advanced space-based intelligence platform and provide customers satellite imagery, automated analytics and high-frequency monitoring of strategic locations, economic…",
+    "requirements": [
+      "Specifically, you will train to operate the satellites while providing recommendations on operations procedure and process improvement from…",
+      "With basic Python skills, you will begin contributing to a growing repository of software tools designed to streamline operations, reduce…",
+      "This position requires a rotational on-call support, as well as occasional short-duration 24/7 support, including launch activities and…",
+      "Required Qualifications: Bachelor's degree in Aerospace, Mechanical or Electrical Engineering, or Computer Science or equivalent experience…",
+      "At least four years of experience in a relevant technical engineering field."
+    ],
+    "apply_url": "https://boards.greenhouse.io/blacksky/jobs/8942126002?gh_jid=8942126002",
+    "posted_at": "2026-12-16T22:53:52Z"
+  },
+  {
     "id": "gh-qualtrics-8283643",
     "title": "Associate Instructional Designer",
     "company": "Qualtrics",
@@ -566,6 +879,40 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/fluidstack/61968320-7b30-4db9-9902-af20e4ffdeed",
     "posted_at": "2026-12-16T21:19:50Z"
+  },
+  {
+    "id": "gh-braze-8439197",
+    "title": "Account Manager, Strategic",
+    "company": "Braze",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.",
+    "requirements": [
+      "To flourish here, you must be prepared to set a high bar for yourself and those around you.",
+      "You will work in partnership, but have primary responsibility to develop and close those opportunities up to $100K Proactively analyze…",
+      "Your exact offer may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and…",
+      "Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid…",
+      "Braze is also proudly certified as a Great Place to Work® in the U.S., the UK, Australia, and Singapore."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8439197",
+    "posted_at": "2026-12-16T21:17:02Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4546642009",
+    "title": "Senior Software Engineer, Applications (Remote)",
+    "company": "Fanatics Collectibles",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Mentor engineers through code reviews, pair programming, and knowledge sharing.",
+      "What We’re Looking For 5+ years of experience developing and supporting productiongrade, event-driven web applications",
+      "Strong proficiency in Elixir and the Phoenix framework (experience with LiveView is a significant plus)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4546642009",
+    "posted_at": "2026-12-16T20:58:17Z"
   },
   {
     "id": "gh-axon-8203575003",
@@ -991,6 +1338,652 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8038248003",
     "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8219024003",
+    "title": "Recruiter II",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Create a positive candidate experience; reinforce exceptional standards and provide timely feedback and follow up status for both…",
+      "What You Bring Bachelor's degree; equivalent years of demonstrated experience will also be considered Minimum of 5 years of experience as a…",
+      "Superb customer service focus, attention to detail and organization skills Benefits that Benefit You Competitive salary and 401k with…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8219024003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7672456003",
+    "title": "Senior Sales Engineer, Enterprise Air",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Director, Sales Engineering Profile of Success Strategic Customer Leadership: Strategic, customer-facing technical leader with 8+ years of…",
+      "Discovery expert that deeply understands customers’ core challenges and objectives even if not explicitly stated, and translates them into…",
+      "Education: Bachelor’s degree in Engineering, Computer Science, or a related field, or equivalent practical experience Thought Leadership &…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7672456003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8201710003",
+    "title": "Senior Sales Recruiter",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Deliver a candidate experience that reflects Axon’s brand—direct, respectful, fast, and human.",
+      "What You Bring 5+ years of full-cycle recruiting experience (corporate required; agency experience a plus) Proven success recruiting sales…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8201710003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7728075003",
+    "title": "Senior Site Reliability Engineer I",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "What You'll Do Drive agentic coding workflows, infrastructure as code practices, and technical code reviews across the platform Lead long…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…",
+      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7728075003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7700624003",
+    "title": "Senior Software Embedded Engineer",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "What You Bring 8+ years of professional software development experience.",
+      "Experience designing SDKs with stable ABIs, clear versioning strategies, and cross-language FFI design.",
+      "Experience with hardware-accelerated video pipelines a plus.",
+      "Hands-on experience with inference at the edge using NPUs or GPUs — TensorRT, CUDA, ONNX Runtime, or similar a plus.",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7700624003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8076931003",
+    "title": "Senior Software Engineer, Axon AI",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "What You Bring Required Skills Bachelor’s degree or equivalent experience.",
+      "9+ years of software development experience, including ownership of complex product capabilities in production.",
+      "Strong engineering judgement under uncertainty; ability to simplify, choose trade-offs, and make decisions stick.",
+      "Experience designing, building, and operating cloud-native systems that scale, including reliability and observability best practices.",
+      "Product judgement to ship: ability to frame problems, define MVP scope, set success metrics, and drive to measurable customer outcomes."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8076931003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7704335003",
+    "title": "Senior Software Engineer I",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Direct Reports: None Lead engineering architecture design reviews, incorporating AI-driven insights and system modeling Set a high…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…",
+      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7704335003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7865792003",
+    "title": "Senior Technical Program Manager II",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Your Impact As a Technical Program Manager, you will leverage your leadership skills and expertise to partner with engineering and product…",
+      "What You Bring Bachelor’s degree in Computer Science, Software/Electrical Engineering, Data Science, or other related field 10+ years…",
+      "High degree of competency and proven success with project management including: Agile Software Development Lifecycle methodology…",
+      "Strong interpersonal skills including mentoring, coaching, collaborating, influencing and team building Strong written and verbal English…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7865792003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7748930003",
+    "title": "Software Engineer II",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…",
+      "in Computer Engineering, Computer Science, Electrical Engineering or equivalent 8-14 years of real-world Industry Firmware or Embedded…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7748930003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7791969003",
+    "title": "Solutions Architect, Software Deployments (Conversions)",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Operating with a high degree of autonomy, the Data Solutions Engineer II, Data Conversion is responsible for achieving superior customer…",
+      "Up to 30% travel required.",
+      "What You Bring Bachelor’s Degree in a technical or quantitative field, OR graduate of coding boot camp OR 5+ years of technical experience…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7791969003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-6308656003",
+    "title": "Sr Director, Software Engineering - Core Infrastructure",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Reports to: Vice President, Platform Services Direct Reports: A team of engineering managers and technical leads Define the long-term…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…",
+      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6308656003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7788918003",
+    "title": "Sr Machine Learning Engineer II",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "What You Bring Bachelor’s or Master’s degree in Computer Science, Electrical Engineering, Applied Mathematics, or related field — or…",
+      "8+ years of experience developing and deploying machine learning systems in real-world applications.",
+      "Well-developed proficiency in Python and experience with ML frameworks such as PyTorch, TensorFlow, or similar.",
+      "Experience deploying ML systems in production environments (cloud, edge, or embedded systems).",
+      "Experience working with large, noisy, or multi-modal datasets."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7788918003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8036139003",
+    "title": "Sr. Principal Technical Program Manager",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "You will identify problems and opportunities before requirements exist, define the strategy, translate that strategy into an executable…",
+      "The ideal candidate combines deep technical judgment, strong executive presence and the ability to drive accountability across…",
+      "What You Bring Bachelor's degree in Computer Science, Engineering, Science or a related field.",
+      "12 to 15+ years of experience managing complex software or hardware/software delivery.",
+      "2 to 3 years of experience as a technical individual contributor, engineer or equivalent hands-on technical role, or comparable technical…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8036139003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8110766003",
+    "title": "Sr Recruiting Manager, Sales",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "You will operate across hiring strategy, recruiter execution, process design, and candidate experience, while owning a high-impact…",
+      "What You Bring 6+ years of experience in Sales or GTM recruiting, with 2+ years of team leadership or mentoring responsibility Experience…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8110766003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-7815534003",
+    "title": "Sr. Site Reliability Engineer I",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "What You'll Do Own the architecture and operation of Axon's centralized logging platforms (Splunk, Grafana Loki + Alloy, and ClickHouse for…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
+      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…",
+      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7815534003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8030785003",
+    "title": "Sr. Technical Animator, VR",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "We are on a moonshot mission to reduce police-related gun violence by 50% over the course of 10 years.",
+      "Officers who do learn a skill at in-service practice it once or twice, then are expected to remember it eight months later, under stress.",
+      "We call this \"Roll Call\" training: training that can be done before and after a shift to keep skills sharp.",
+      "On any given day you may find yourself: Owning the animation pipeline from DCC to engine: rigs, mocap ingest, retargeting, export, import…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8030785003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-6688794003",
+    "title": "Sr Technical Program Manager - Cloud Cost Optimization",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Your Impact As a Technical Program Manager, you will leverage your leadership skills and expertise to partner with engineering and product…",
+      "We’re looking for an experienced Technical Program Manager who’s already worked for several years with engineering teams in cloud-hosted…",
+      "Working knowledge of the public cloud providers Working knowledge of how networking works in AWS and Azure 2+ years of experience in Cloud…",
+      "Strong principles of financial analysis Analytical skills and experience with cost optimization Excellent SQL querying, Excel, and…",
+      "High degree of competency and proven success with project management including: Agile Software Development Lifecycle methodology…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6688794003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-6576640003",
+    "title": "Staff Embedded Application Software Engineer",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…",
+      "What You Bring 12+ years of professional software development experience, with extensive expertise in C/C++, Go, Python, or comparable…",
+      "At least 7+ years mentoring senior engineers and leading complex, strategic engineering projects across multiple teams.",
+      "Extensive experience with network protocols (TCP/IP, VPN, DNS, DHCP) and advanced networking configurations.",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6576640003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-6308703003",
+    "title": "Staff/Principal Full Stack Software Engineer",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "You are a Staff Full Stack Software Engineer with experience building large-scale software applications.",
+      "Come work in an exciting environment where you use your passion, experience, and analytical skills to help bring new solutions to public…",
+      "Reports to: Director, Software Engineering Lead engineering architecture design reviews Set a high technical bar for the team through code…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6308703003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8009627003",
+    "title": "Staff Site Reliability Engineer",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Define and standardize how services integrate with SSO/OIDC, RBAC, secrets management, certificate management, and key management so that…",
+      "What You Bring 10+ years of experience, or a clear work history at the Staff or Principal level, in software engineering, with a focus on…",
+      "Deep understanding of software engineering fundamentals, strong programming skills (e.g., Go, TypeScript, Python, Java), using AI-powered…",
+      "Hands-on experience with AWS IAM or Azure Entra RBAC and improving security posture in cloud environments, including secure defaults…",
+      "Experience with Okta for workforce and workload identity (required)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-6672318003",
+    "title": "Staff Software Engineer, Justice & Corrections",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Using your experience building large-scale cloud services, you will collaborate with other Staff and Senior Engineers to shape and drive…",
+      "Your strong system design skills will aid you in taking a holistic approach to ensuring our products meet high standards including…",
+      "Reports to: Director of Engineering Lead by example, drive major projects from design to production Set a high bar on standards of…",
+      "Frontend experience with JavaScript, Typescript, React, Angular or similar technologies.",
+      "Experience working directly with end users or customers to understand their needs and user journey."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6672318003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8037935003",
+    "title": "Technical Recruiter",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "Create a positive candidate experience; reinforce exceptional standards and provide timely feedback and follow up status for both…",
+      "What You Bring Bachelor's degree; equivalent years of demonstrated experience will also be considered Minimum of 5 years of experience as a…",
+      "Superb customer service focus, attention to detail and organization skills Benefits that Benefit You Competitive salary and pension program…",
+      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
+      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8037935003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-axon-8040053003",
+    "title": "Unity Developer - Internal Tools",
+    "company": "Axon",
+    "city": "Seattle, WA",
+    "job_type": "Internship",
+    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
+    "requirements": [
+      "What You Bring 0-3 years of experience in software development or infrastructure engineering, including internships or substantial project…",
+      "Hands on experience building applications in Unity, with a willingness to deepen your skills on customer facing products.",
+      "Working knowledge of CI/CD systems, build automation, and deployment workflows, or a strong interest in learning them quickly.",
+      "Familiarity with observability, monitoring, and diagnostics, and the ability to use them to track down the root cause of issues.",
+      "Experience writing automated tests, and curiosity about test frameworks and test execution platforms."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8040053003",
+    "posted_at": "2026-12-16T20:55:50Z"
+  },
+  {
+    "id": "gh-andurilindustries-5329256007",
+    "title": "Senior Product Designer, Mission Autonomy",
+    "company": "Anduril Industries",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "REQUIRED QUALIFICATIONS 5+ years of experience in product design, UX, or HCI, with a proven ability to execute high-craft, technically…",
+      "Demonstrated autonomy in design execution with the ability to independently drive feature-level and system-level work, navigating complex…",
+      "Deep expertise in visual and interaction design with proven ability to design complex technical workflows where precision, clarity, and…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+    "posted_at": "2026-12-16T20:49:16Z"
+  },
+  {
+    "id": "gh-jobsatphamily-5511828008",
+    "title": "Clinical Care RN Lead (Greater Seattle)",
+    "company": "Phamily",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Clinical Care RN Lead Location: Greater Seattle Area, WA (On-site, five days per week) Job Type: Full-Time Schedule: Monday–Friday, 9:00 AM–6:00 PM Pay: $100,000–$125,000 annually, with excellent benefits package. Job Reports To: Director of Clinical Operations About Jaan Health/Phamily Jaan Health…",
+    "requirements": [
+      "Requirements Registered Nurse with an active, unrestricted compact license and 4+ years of experience in care management or clinical care…",
+      "Previous experience managing and supervising a team.",
+      "Previous leadership, coaching, mentoring, or training experience.",
+      "Strong critical thinking and problem-solving skills in a fast-paced environment.",
+      "Ability to independently manage a digital patient panel and prioritize escalations effectively."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/jobsatphamily/jobs/5511828008",
+    "posted_at": "2026-12-16T20:21:01Z"
+  },
+  {
+    "id": "gh-digitalocean98-8193253",
+    "title": "Principal Engineer, Inference Memory and Storage Systems",
+    "company": "DigitalOcean",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
+    "requirements": [
+      "What You'll Be Doing: Defining and evolving a unified memory layer spanning GPU memory, pinned host memory, RDMA-accessible memory, local…",
+      "The salary range for this position is based on market data, relevant years of experience, and skills.",
+      "If you have a growth mindset, naturally like to think big and bold, and are energized by the fast-paced environment of a true industry…"
+    ],
+    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8193253",
+    "posted_at": "2026-12-16T20:16:18Z"
+  },
+  {
+    "id": "gh-digitalocean98-8193240",
+    "title": "Principal Engineer, Rack-Scale GPU Architecture",
+    "company": "DigitalOcean",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Dive in and do the best work of your career at DigitalOcean. Journey alongside a strong community of top talent who are relentless in their drive to build the simplest scalable cloud.",
+    "requirements": [
+      "What You'll Be Doing: Owning the end-to-end reference architecture for rack-scale inference systems—GB300 NVL72 today, Vera Rubin–class…",
+      "The salary range for this position is based on market data, relevant years of experience, and skills.",
+      "If you have a growth mindset, naturally like to think big and bold, and are energized by the fast-paced environment of a true industry…"
+    ],
+    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8193240",
+    "posted_at": "2026-12-16T20:16:16Z"
+  },
+  {
+    "id": "gh-doordashusa-8161490",
+    "title": "Senior Associate, New Verticals - Retail Shopping Experience Strategy & Operations",
+    "company": "DoorDash USA",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About the Team The New Verticals team is building the future of local commerce by expanding our product offerings on our marketplace platform. We launched in 2020 and have since then built world-class operations to delight our customers with access to Grocery, Convenience, Alcohol, and Retail…",
+    "requirements": [
+      "We’re excited about you because… You have 2-4+ years of experience.",
+      "You’ve succeeded in similar cultures that are highly analytical and cross-functional (e.g., startups, tech, operations, strategy…",
+      "Rapid change and learning is exciting to you, and you thrive in ambiguous, startup environment You have a completed Bachelor’s Degree.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8161490",
+    "posted_at": "2026-12-16T20:00:54Z"
+  },
+  {
+    "id": "gh-twitch-8792844002",
+    "title": "Director, Head of Creative",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion…",
+      "You Have: Leadership experience: 10+ years in creative direction, marketing, or advertising leadership, with proven success managing teams…",
+      "Strategic vision: Ability to design and execute team structures and strategies that navigate ambiguity and meet business objectives.",
+      "Communication skills: Exceptional ability to synthesize and present complex creative concepts to executive audiences.",
+      "Data-driven mindset: Experience using performance insights and market trends to inform creative decisions and campaign strategies."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8792844002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8963188002",
+    "title": "Incident Manager",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "You Will: Respond to incidents escalated from across the business, such as severe or trending harms to the community or breakdowns in our…",
+      "Final compensation will be determined based on factors including experience, qualifications, and location.",
+      "We’re about community, inside and out."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8963188002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8818976002",
+    "title": "Product Engineering Manager",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "About the Role Creators are the backbone of Twitch, and they rely on their ability to earn a living doing what they love.",
+      "You Have: Track record of leading teams to design, implement and operate consumer-facing full stack applications (This is important) 8+…",
+      "Final compensation will be determined based on factors including experience, qualifications, and location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8818976002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8931183002",
+    "title": "Senior Financial Analyst, AI Transformation",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "Support the annual planning and budgeting process, including data gathering, analysis, and coordination across departments Business…",
+      "Final compensation will be determined based on factors including experience, qualifications, and location.",
+      "We’re about community, inside and out."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8931183002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8931458002",
+    "title": "Senior Manager, Global Creator Programs",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "Our operations managers lead the execution and efficiency of critical processes used to support the Partner experience.",
+      "You Will: Own the operational strategy and execution of the scaled retention program: community infrastructure, progression systems, and…",
+      "Experience running cohort-based programs (accelerators, bootcamps, creator programs) and creator onboarding/retention Familiarity with…",
+      "Final compensation will be determined based on factors including experience, qualifications, and location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8931458002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8969110002",
+    "title": "Senior Manager, GTM Strategy & Operations",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "You Have: 6+ years in go-to-market, product marketing, or strategy and operations, with experience spanning both B2C and B2B businesses A…",
+      "Final compensation will be determined based on factors including experience, qualifications, and location.",
+      "We’re about community, inside and out."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8969110002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8931343002",
+    "title": "Software Dev Engineer I - Security Platform",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "You Have: Bachelor's degree in Computer Science, Engineering, or equivalent practical experience.",
+      "Experience developing software in a professional environment.",
+      "Prior experience building internal tooling/products for other developers.",
+      "Bonus Points Experience building software and services using AWS technologies such as ECS, DynamoDB, Lambda, SQS, and Step Functions…",
+      "Experience working with large-scale event or log data, including event-driven architectures, asynchronous processing, or batch/streaming…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8931343002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8949388002",
+    "title": "Software Engineer I, Commerce",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "You Will: Work with product managers, designers, technical leads, and other engineers to design, develop, launch, and operate interactive…",
+      "Minimum of Bachelor’s degree in Computer Science or equivalent experience Bonus Points Experience with languages/frameworks we use at…",
+      "Final compensation will be determined based on factors including experience, qualifications, and location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8949388002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8906750002",
+    "title": "Software Engineer I - Engagement Growth",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "We're constantly improving the experience for our users, and we're looking for new team members who share that passion for the end user.",
+      "You Will: Learn and contribute across the full stack of our software Backend (Go), Frontend (React) Collaborate with fellow engineers…",
+      "Proficiency in Go, Java, Python or another Object-oriented language An eagerness to grow as a Software Engineer Bonus Points Familiarity…",
+      "Final compensation will be determined based on factors including experience, qualifications, and location."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8906750002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-twitch-8903136002",
+    "title": "Sr. Product Manager, Premium Content Experience",
+    "company": "Twitch",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day.",
+    "requirements": [
+      "We are looking for a product leader who has experience leading product initiatives from concept to successful launch especially in the…",
+      "The ideal candidate is a strong communicator with high levels of customer obsession, strong technical judgment, demonstrated ability to…",
+      "Product Manager at Twitch, you’ll have an end-to-end ownership of the product(s), design, and technology required to ensure our end…",
+      "Experience contributing to engineering discussions around technology decisions and strategy related to a product Own your launches by…",
+      "You Have: 5+ years of work experience as a Product Manager Experience leading cross-functional initiatives Experience defining 1-2 year…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8903136002",
+    "posted_at": "2026-12-16T19:44:37Z"
+  },
+  {
+    "id": "gh-amperity-8485418",
+    "title": "Product Genius",
+    "company": "Amperity",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Amperity—Why This, Why Now Most customer data is a lie by omission. Every consumer brand wants to know its customers.",
+    "requirements": [
+      "We started Amperity ten years ago because that gap—between what a brand believes about its customers and what is true—is the most expensive…",
+      "A Field that can sell it: Every seller and FDE can run the core Pér demo and pitch, measured by certification and by usage of the…",
+      "We care more about what you built than about years in a title.",
+      "You learn products by using them, you experience the product, you experiment with the ideas, you build your own demos, and you use AI tools…",
+      "Experience with customer data, marketing technology, or AI products sold to consumer brands is a plus but not required."
+    ],
+    "apply_url": "https://amperity.com/careers?gh_jid=8485418#openpositions",
+    "posted_at": "2026-12-16T19:44:11Z"
   },
   {
     "id": "gh-lokainc-4423474007",
@@ -2316,969 +3309,5 @@
     ],
     "apply_url": "https://stripe.com/jobs/search?gh_jid=8329719",
     "posted_at": "2026-12-15T22:31:50Z"
-  },
-  {
-    "id": "gh-stripe-8333074",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Rapidly learn new technologies and approaches, demonstrating a strong ability to ask insightful questions and communicate the status of…",
-      "Who you are Minimum requirements A deep understanding of computer science, obtained through the pursuit of a Master's degree in Computer…",
-      "Practical experience with programming and machine learning, evidenced by projects, classwork, or research.",
-      "Expertise in areas of machine learning such as supervised and unsupervised learning techniques, ML operations, and possibly experience in…",
-      "Demonstrated ability to work on collaborative projects, with experience in receiving and applying feedback from various stakeholders."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "posted_at": "2026-12-15T22:31:50Z"
-  },
-  {
-    "id": "gh-stripe-8348327",
-    "title": "OpenRouter Product Accounting",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "About the team The Stripe Accounting Team is responsible for supporting all products at Stripe, consulting on accounting implications, and…",
-      "Ideally you will have both public accounting and industry experience in tech or financial services, as well as experience working for…",
-      "Minimum requirements 7+ years of relevant public accounting and/or industry experience B.A.",
-      "or B.S degree in Accounting or Finance (CPA strongly preferred) Fluency in U.S.",
-      "GAAP and ability to research complex accounting issues Proven track record of managing high volumes of complex transactions and financial…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8348327",
-    "posted_at": "2026-12-15T22:31:50Z"
-  },
-  {
-    "id": "gh-stripe-8328662",
-    "title": "PhD Machine Learning Engineer, Intern",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Rapidly learn new technologies and approaches, demonstrating a strong ability to ask insightful questions and communicate the status of…",
-      "Practical experience with programming and machine learning, evidenced by projects, classwork, or research.",
-      "Expertise in areas of machine learning such as supervised and unsupervised learning techniques, ML operations, and possibly experience in…",
-      "Demonstrated ability to work on collaborative projects, with experience in receiving and applying feedback from various stakeholders.",
-      "A proactive approach to learning unfamiliar systems and a demonstrated ability to understand complex systems independently."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8328662",
-    "posted_at": "2026-12-15T22:31:50Z"
-  },
-  {
-    "id": "gh-stripe-8332681",
-    "title": "Product Design Intern",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale.",
-    "requirements": [
-      "And our significant advances in risk and fraud infrastructure over many years are making the internet economy safer and more accessible.",
-      "Key responsibilities include: Work on a product design project with a product team, translating business ideas into real experience.",
-      "Apply problem-solving skills and human-centered approaches to address complex and ambiguous business and user problems.",
-      "Minimum Requirements Currently pursuing a Bachelor’s or Master’s degree in a design-related field, such as UX/UI, Interaction Design, Human…",
-      "Some experience using computer programs to design, such as Figma/Canva."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8332681",
-    "posted_at": "2026-12-15T22:31:50Z"
-  },
-  {
-    "id": "gh-stripe-8350920",
-    "title": "Revenue and Go-to-Market Accounting Lead",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "About the team The Stripe Product Accounting Team is responsible for supporting all products at Stripe, consulting on accounting…",
-      "Minimum requirements 10+ years of relevant public accounting and/or industry experience in accounting, and a B.A.",
-      "degree in Accounting or Finance Fluency in U.S.",
-      "GAAP and the ability to research complex accounting issues with a focus on ASC 606, plus experience with internal controls (design…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8350920",
-    "posted_at": "2026-12-15T22:31:50Z"
-  },
-  {
-    "id": "gh-stripe-8326189",
-    "title": "Sales Manager, Billing",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "What you’ll do As a Sales Manager (Billing), you will use your leadership and management skills to manage and grow a team of Account…",
-      "You will build and lead a team of sellers, while collaborating with the core sales leadership, marketing, product marketing, and product…",
-      "Coach and guide the team in developing consultative and solution-based sales skills through all facets of the sales cycle.",
-      "You see value in competitive situations and enjoy working on products that require both deep product understanding and technical knowledge…",
-      "You’re as comfortable working with clients as with internal stakeholders (including executives) and are excited to become an expert and…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8326189",
-    "posted_at": "2026-12-15T22:31:50Z"
-  },
-  {
-    "id": "gh-stripe-8287910",
-    "title": "AI Transformation Lead, Marketing",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies — from the world's largest enterprises to the most ambitious startups — use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Responsibilities Identify and document the highest-leverage workflow transformations within your cohort's day-to-day work by deeply…",
-      "You either have direct experience in marketing or quickly learn the workflows, deliverables, tools, and pressures of your assigned cohort.",
-      "Your skills and experience are valuable across the company.",
-      "Minimum requirements 5+ years of professional experience in a role requiring diagnostic thinking, problem-solving, and cross-functional…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8287910",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8311069",
-    "title": "Android Engineer, Identity",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "The Identity Product Experience team owns Stripe Identity’s mobile SDKs for iOS, Android, and React Native.",
-      "Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security…",
-      "Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term…",
-      "Minimum requirements 3+ years of professional software-development experience, including meaningful experience building and shipping mobile…",
-      "Experience developing for at least one major mobile platform using technologies such as Kotlin or Java for Android."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8311069",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8465328",
-    "title": "Android Engineer, Terminal, US",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements Have a strong technical background, with 2–6 years of experience in Android development.",
-      "Preferred qualifications Custom hardware experience on the Android platform Payments expertise or knowledge Backend infrastructure or…",
-      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8465328",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8301946",
-    "title": "Engineering Manager, Sandboxes",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Own delivery from problem definition through rollout and ongoing operation, improving both system performance and the user experience.",
-      "Minimum requirements 4+ years of engineering management experience, directly managing and growing teams of 5+ engineers building and…",
-      "8+ years of full-time software development experience.",
-      "Experience building reusable, extensible software that supports a range of user needs, with strong user empathy and a commitment to…",
-      "Strong problem-solving skills, with a track record of finding practical solutions to complex challenges."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8301946",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8318680",
-    "title": "Financial Services Transfer Pricing Strategist",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "As Stripe expands its product portfolio and international footprint, our transfer pricing policies and documentation must evolve alongside…",
-      "This individual will work closely with teams across the organization and must be an excellent communicator who can explain complex transfer…",
-      "The ideal candidate will have transfer pricing experience in payments, fintech, banking, or another regulated financial services…",
-      "Minimum requirements A bachelor’s degree or higher in accounting, economics, business, law, or a related field, and 10+ years of relevant…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8318680",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8311082",
-    "title": "iOS Engineer, Identity",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "The Identity Product Experience team owns Stripe Identity’s mobile SDKs for iOS, Android, and React Native.",
-      "Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security…",
-      "Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term…",
-      "Minimum requirements 3+ years of professional software-development experience, including meaningful experience building and shipping mobile…",
-      "Experience developing for at least one major mobile platform using technologies such as Swift or Objective-C for iOS Strong software-design…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8311082",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8306158",
-    "title": "Product Manager, Radar - Fraud and Abuse Prevention",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the team Radar helps businesses prevent fraud and abuse without getting in the way of legitimate customers. We combine machine learning powered by Stripe’s global network with intuitive dashboard experiences and developer APIs, to give our users comprehensive controls and insights to protect…",
-    "requirements": [
-      "Own product performance, user experience, and business metrics to guide iteration and communicate progress.",
-      "Minimum requirements 8+ years of Product Management experience Highly analytical, with a rigorous approach to quantitative and qualitative…",
-      "Scrappy and resourceful, with experience taking products from zero to one.",
-      "Proven cross-functional leadership, including experience partnering with B2B sales teams on customer discovery, product positioning, and…",
-      "Experience shipping Dashboard and API products, with empathy for both end users and developers and an understanding of their different…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8306158",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8318506",
-    "title": "Software Engineer, Terminal Developer Productivity",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "With Terminal, businesses can unify their in-person and online experiences, unlocking payments use cases that are right for their business…",
-      "Engage directly with internal teams to understand their workflows and pain points, gather feedback and ensure the tools and infrastructure…",
-      "Minimum requirements BS or MS in Computer Science or a related field, or equivalent practical experience.",
-      "6+ years of software engineering experience, including substantial work across mobile and backend systems.",
-      "Demonstrated experience designing, building and operating scalable, resilient and observable systems across the stack."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8318506",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8287912",
-    "title": "Staff Software Engineer, Radar",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 10+ years of backend and/or full-stack software development experience, with a track record of owning large, ambiguous…",
-      "Strong coding skills in any programming language, with experience building and maintaining production software Demonstrated technical…",
-      "Experience leading and unblocking a group of engineers on a substantial project as a senior individual contributor.",
-      "Ability to work across systems and technologies, learn unfamiliar codebases, and make thoughtful technical trade-offs Ability to operate…",
-      "Excellent cross-functional and cross-organizational collaboration skills, with the ability to align teams with different systems…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8287912",
-    "posted_at": "2026-12-15T22:31:49Z"
-  },
-  {
-    "id": "gh-stripe-8238489",
-    "title": "Engineering Manager, Self Serve Direct Onboarding",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "The team builds self-service experiences that guide users through providing business information and completing required checks.",
-      "At the heart of this work is a shared product activation experience: a consistent way for businesses to start using new financial…",
-      "We’re improving today’s experience while building the foundations for agent-led onboarding.",
-      "Minimum requirements 4+ years of engineering management experience, directly managing and growing teams of 5+ engineers building and…",
-      "8+ years of full-time software development experience."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8238489",
-    "posted_at": "2026-12-15T22:31:48Z"
-  },
-  {
-    "id": "gh-stripe-8240148",
-    "title": "Equity and Reporting Accounting",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 7+ years of relevant public accounting and/or industry experience B.A.",
-      "or B.S degree in Accounting or Finance (CPA strongly preferred) Fluency in U.S.",
-      "GAAP and ability to research complex accounting issues Excellent communication and organizational skills, both written and verbal Strong…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8240148",
-    "posted_at": "2026-12-15T22:31:48Z"
-  },
-  {
-    "id": "gh-stripe-8257500",
-    "title": "Partner Marketing Leader, Alliances & Channel",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 15+ years of relevant B2B marketing experience, including substantial experience in partner, ecosystem, channel, or…",
-      "Experience building, leading, and developing a distributed team of experienced marketers, including setting direction and accountability…",
-      "Demonstrated ability to lead complex cross-functional initiatives with a high degree of autonomy, build trusted relationships with partner…",
-      "Excellent written and verbal communication skills, with the judgment to simplify complex issues, articulate a compelling vision, and turn…",
-      "Preferred qualifications Experience developing marketing strategies for Services, GSI, Technology, or ISV partners in a global, high-growth…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8257500",
-    "posted_at": "2026-12-15T22:31:48Z"
-  },
-  {
-    "id": "gh-stripe-8248092",
-    "title": "People Partner, Go To Market",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "* Please note this position requires someone to work out of a Stripe office 50% of the month. Relocation may be provided.",
-    "requirements": [
-      "Minimum requirements 10+ years of experience as an HR business partner, preferably with a mix of experience in fast-growing technology…",
-      "Who we are About Stripe Stripe is a financial infrastructure platform for businesses.",
-      "Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8248092",
-    "posted_at": "2026-12-15T22:31:48Z"
-  },
-  {
-    "id": "gh-stripe-8248088",
-    "title": "Product Tax Specialist",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 7 or more years of cross-border tax experience at an accounting or law firm, in-house, or in the financial services or…",
-      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead.",
-      "That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8248088",
-    "posted_at": "2026-12-15T22:31:48Z"
-  },
-  {
-    "id": "gh-stripe-8248507",
-    "title": "SaaS Platform and AI Partner Marketing Lead",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 15+ years of relevant B2B marketing experience, including substantial experience in partner, ecosystem, channel, or…",
-      "Experience building, leading, and developing a distributed team of experienced marketers, including setting direction and accountability…",
-      "Demonstrated ability to lead complex cross-functional initiatives with a high degree of autonomy, build trusted relationships with partner…",
-      "Excellent written and verbal communication skills, with the judgment to simplify complex issues, articulate a compelling vision, and turn…",
-      "Preferred qualifications Experience developing marketing strategies for SaaS platform or AI partners in a global, high-growth technology…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8248507",
-    "posted_at": "2026-12-15T22:31:48Z"
-  },
-  {
-    "id": "gh-stripe-8194291",
-    "title": "Data Analyst, Intern",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start…",
-    "requirements": [
-      "And our significant advances in risk and fraud infrastructure over many years are making the internet economy safer and more accessible.",
-      "Minimum requirements Enrolled in a quantitative Bachelor’s or Master's degree program (e.g.",
-      "Data Analytics, Statistics, Economics, Mathematics, etc.) with the expectation of graduating in December 2027 or spring/summer 2028…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8194291",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8203216",
-    "title": "Editorial Director, Brand & Creative Partnerships",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Who you are We are looking for someone with exceptional editorial judgment and a demonstrated ability to make complicated ideas compelling.",
-      "You may have developed that experience in a newsroom, independent publication, creative studio, agency, research institution, technology…",
-      "You have 8+ years of relevant experience in editorial, writing, creative development, journalism, publishing, media, brand strategy, or a…",
-      "This may include experience writing consistently for a large online followership, even if not professionally.",
-      "You have an exceptional portfolio of published or public-facing work that demonstrates strong writing and editing, original thinking, and…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8203216",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8224607",
-    "title": "Healthcare Industry Lead, Americas",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "You have experience developing business strategy, supporting business development, and building GTM models.",
-      "Minimum requirements 12+ years of relevant experience in healthcare, healthcare technology, enterprise software, payments, consulting, or…",
-      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8224607",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8227563",
-    "title": "Partner Solutions Engineer, Ecosystem",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Please note - for candidates living within 35 miles of a Stripe office (San Francisco, Seattle, New York, Chicago or Georgia) we operate a hybrid work policy where 50% office attendance per month is expected. For candidates more than 35 miles from an office, fully remote work can be approved.",
-    "requirements": [
-      "We deliver priority partner implementations, and we turn the lessons from those implementations into Product feedback, reference…",
-      "You will identify recurring technical barriers, help Product teams distinguish isolated partner requests from broader platform needs, and…",
-      "Maintain reference architectures, implementation guidance, testing standards, and certification paths.",
-      "Preferred qualifications are useful but not required.",
-      "Minimum requirements 6+ years of experience in solutions engineering, partner engineering, software engineering, technical consulting…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8227563",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8194283",
-    "title": "PhD Data Scientist, Intern",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start…",
-    "requirements": [
-      "And our significant advances in risk and fraud infrastructure over many years are making the internet economy safer and more accessible.",
-      "Data Science, Statistics, Economics, Mathematics, etc.) with the expectation of graduating in December 2027 or spring/summer 2028…",
-      "More than 10 million businesses build on Stripe, spanning the economic frontier—from solo founders to established enterprises—united by a…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8194283",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8197135",
-    "title": "Software Engineer, High Availability and Disaster Recovery",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses.",
-    "requirements": [
-      "Write code, scope, design, implement, and deploy solutions using multiple technologies, including: Ruby, Java, Mongo, Postgres, and other…",
-      "Who you are Minimum requirements Must have a Bachelor’s degree or foreign equivalent in Computer Science, or a related field, plus five (5)…",
-      "In the alternative, the employer is willing to accept a Master’s Degree or foreign equivalent degree in Computer Science, or a related…",
-      "Must also have three (3) years of experience in each of the following: Go, Ruby, or Java programming languages; Database internals…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8197135",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8226893",
-    "title": "Staff Product Manager, Agentic Commerce",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "They will have access to our entire suite of connected sellers, and can focus on the experience with the end-user.",
-      "Strong analytical skills: comfort diving into data to test hypotheses and make informed trade-offs.",
-      "Minimum requirements 12+ years of Product Management experience Computer Science background or equivalent technical experience Demonstrated…",
-      "Preferred qualifications Experience building APIs or new integration experiences for users You enjoy using social media to interact…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8226893",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8293644",
-    "title": "Staff Software Engineer, Code Forge",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "We spend time with the engineers who use our systems, we measure their experience, and we let what we learn guide our decisions.",
-      "Minimum requirements BS or MS in Computer Science or a related field 10+ years of professional software engineering experience, including…",
-      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8293644",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8209967",
-    "title": "Staff Software Engineer, High Availability and Disaster Recovery",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "This team is creating greenfield solutions which will serve as the basis for Stripe’s architecture 5, 10, or 20 years into the future.",
-      "Minimum requirements Have 10 years or more of distributed and cloud native software development experience at a highly-scaled or…",
-      "Have experience influencing, planning, scoping, and leading large projects across many teams Thrive in a collaborative environment…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8209967",
-    "posted_at": "2026-12-15T22:31:47Z"
-  },
-  {
-    "id": "gh-stripe-8181024",
-    "title": "Account Executive Product - Fraud & Risk",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "You will collaborate with product, engineering and marketing teams to develop deep product and industry knowledge and drive strategic deals.",
-      "You’re excited to become an expert and to share your knowledge.",
-      "Requirements 10+ years of customer facing experience at a leading technology or payments company and a track record of top performance…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8181024",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8190050",
-    "title": "Account Executive, Product Sales - Billing",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "You'll collaborate with the core sales, marketing, product marketing, and product teams to develop deep product and industry knowledge and…",
-      "You're used to building value in competitive situations and enjoy working on products that require deep product understanding, combined…",
-      "You're excited to become an expert and to share your knowledge.",
-      "Minimum requirements 8+ years of sales or prospecting experience at a technology company and a track record of top performance Owning a…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8190050",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8178692",
-    "title": "Customer Success Manager, Enterprise",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Share customer feedback and insights to Product Management, Engineering, Support, Marketing, and Sales on the innovation and improvement…",
-      "Minimum requirements • 6+ years of experience in a client-facing role in Enterprise relationship management, partnering with large, global…",
-      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead."
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8178692",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8175671",
-    "title": "Manager, Competitive Programs",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "This is a player-coach role: you will build the team, lead the most complex programs, and apply the same skills to other high-priority GTM…",
-      "Minimum requirements 9+ years of experience in program management, business operations, GTM strategy, management consulting, or a related…",
-      "2+ years of people-management experience, including setting objectives, allocating work, coaching experienced ICs, and managing performance.",
-      "Experience establishing goals, work plans, operating cadences, decision forums, and success measures for initiatives spanning regions…",
-      "Ability to navigate senior stakeholders with differing incentives and decision rights; drive alignment while making trade-offs and…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8175671",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8181022",
-    "title": "Manager, Customer Success Platforms",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Ideal candidates will have management and leadership experience scaling a technology Customer Success team, superior communication skills…",
-      "Coach, mentor, and guide the team in developing consultative customer success and sales skills Effectively work cross-functionally across…",
-      "We’re looking for someone who has: 12+ years of customer-facing experience in customer success, account management, or sales with 3-5 years…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8181022",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8186541",
-    "title": "Product Manager, Connected Account Onboarding Experiences",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 6+ years of product management or product-focused founder experience Experience leading complex, multi-quarter product…",
-      "Ability to operate with autonomy in a dynamic environment.",
-      "Experience working in high growth companies and products.",
-      "Preferred qualifications Experience in payments, financial technology, or financial infrastructure Experience building user onboarding…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8186541",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8175673",
-    "title": "Program Manager, Competitive Intelligence",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "While the initial assignment is Competitive Programs, we are looking for a versatile program manager who can apply the same skills to other…",
-      "You will not be expected to make Product roadmap, commercial-policy, or account-strategy decisions yourself; instead, you will ensure the…",
-      "You will need (1) superior communication skills to work across senior stakeholders from different functions and (2) are someone who thrives…",
-      "Coordinate competitive deal-triage and swarm mechanisms for priority opportunities, ensuring each deal has a clear commercial owner…",
-      "Apply the same program-design and execution skills to other strategic GTM priorities over time, as business needs and the team’s mandate…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8175673",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8181036",
-    "title": "Sales Manager, Product- Fraud & Risk",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Stripe is investing in the growth of its Fraud & Risk business, helping users balance strong controls with seamless customer experience.",
-      "Build strong feedback loops with Product, Engineering, and Marketing to surface market needs, unblock critical deals, and improve the…",
-      "Minimum requirements 10+ years of technology sales experience 5+ years of people leadership experience 3+ years of experience in payments…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8181036",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8175627",
-    "title": "Scale Partner Marketing Lead",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "Minimum requirements 15+ years of relevant B2B partner marketing experience 5+ years of direct people management experience, including…",
-      "Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead.",
-      "That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8175627",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-stripe-8165265",
-    "title": "Staff Product Manager, Infrastructure",
-    "company": "Stripe",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
-    "requirements": [
-      "We partner closely with Stripe’s CTO, Engineering leads and Product leads across Stripe to define technology vision, product capabilities…",
-      "Minimum requirements Our ideal Product Manager will be relentlessly user-focused, highly analytical, comfortable in ambiguity, have strong…",
-      "Both passion for and experience shipping APIs and tools for developers.",
-      "Experience with agentic workflows and familiarity with observability products (including user experience) 5+ years of Product Management…"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8165265",
-    "posted_at": "2026-12-15T22:31:46Z"
-  },
-  {
-    "id": "gh-andurilindustries-5327007007",
-    "title": "Senior System Safety Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "You will leverage extensive knowledge of advanced System Safety tools and methodologies to drive excellence in our safety processes from…",
-      "WHAT YOU'LL DO Develop and implement tailored System Safety program plans aligned with MIL-STD-882E and the needs of Anduril and its…",
-      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience with…",
-      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience or familiarity…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327007007?gh_jid=5327007007",
-    "posted_at": "2026-12-15T08:58:42Z"
-  },
-  {
-    "id": "gh-andurilindustries-5158089007",
-    "title": "Staff System Safety Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU'LL DO Define System Safety methodology org-wide and establish discipline philosophy across product lines Lead System Safety across…",
-      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Deep experience with…",
-      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience or familiarity…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5158089007?gh_jid=5158089007",
-    "posted_at": "2026-12-15T08:58:42Z"
-  },
-  {
-    "id": "gh-andurilindustries-5327008007",
-    "title": "System Safety Engineer",
-    "company": "Anduril Industries",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "WHAT YOU'LL DO Execute System Safety program plans aligned with MIL-STD-882E and program-specific requirements Conduct safety analyses…",
-      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience with…",
-      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience or familiarity…",
-      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007",
-    "posted_at": "2026-12-15T08:58:42Z"
-  },
-  {
-    "id": "gh-newrelic-5480591008",
-    "title": "Account Manager - Renewals (West)",
-    "company": "New Relic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "What you'll do You will utilize your skills in customer success, renewals, and sales methodologies to exceed customer expectations and…",
-      "Coordinate Customer Business Reviews Contribute to Account Plans Complete the Renewal Process & Discussions Increase Adoption: Support…",
-      "Data-Driven Strategy: Use strong analytical skills and experience working with data to professionally advise strategy, identify industry…",
-      "This role requires 5+ years of experience in a quota-carrying role, managing renewals, or customer success role, closing large complex…",
-      "Proven ability to build deep, strategic relationships with customer contacts at all levels of technical and non-technical depth, including…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5480591008",
-    "posted_at": "2026-12-15T08:47:01Z"
-  },
-  {
-    "id": "gh-thetradedesk-5297148007",
-    "title": "Sr AI Enablement Engineer",
-    "company": "The Trade Desk",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "Who you are: You have a Bachelor's/Master's level degree in computer science or relevant engineering-related field or equivalent experience.",
-      "You have 6-8+ years of experience in software engineering, forward deployed engineering, solutions engineering, or technical consulting…",
-      "You are proficient in Python and/or TypeScript and comfortable with additional languages such as C# or SQL.",
-      "You have hands-on experience with LLM APIs, tool use, and prompt engineering, and you've built MCP servers or equivalent function-calling…",
-      "You have experience with enterprise identity and access, including OAuth, SSO/Entra ID, and scoping permissions so an agent can only do…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5297148007",
-    "posted_at": "2026-12-15T08:03:50Z"
-  },
-  {
-    "id": "gh-thetradedesk-5297281007",
-    "title": "Sr AI Software Engineer",
-    "company": "The Trade Desk",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "Who you are: You have a Bachelor's/Master's level degree in computer science or relevant engineering-related field or equivalent experience.",
-      "You have 6-8+ years of experience in software engineering, forward deployed engineering, solutions engineering, or technical consulting…",
-      "You are proficient in Python and/or TypeScript and comfortable with additional languages such as C# or SQL.",
-      "You have hands-on experience with LLM APIs, tool use, and prompt engineering, and you've built MCP servers or equivalent function-calling…",
-      "You have experience with enterprise identity and access, including OAuth, SSO/Entra ID, and scoping permissions so an agent can only do…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5297281007",
-    "posted_at": "2026-12-15T08:03:50Z"
-  },
-  {
-    "id": "gh-thetradedesk-5297279007",
-    "title": "Sr Forward Deployed Engineer",
-    "company": "The Trade Desk",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "Who you are: You have a Bachelor's/Master's level degree in computer science or relevant engineering-related field or equivalent experience.",
-      "You have 6-8+ years of experience in software engineering, forward deployed engineering, solutions engineering, or technical consulting…",
-      "You are proficient in Python and/or TypeScript and comfortable with additional languages such as C# or SQL.",
-      "You have hands-on experience with LLM APIs, tool use, and prompt engineering, and you've built MCP servers or equivalent function-calling…",
-      "You have experience with enterprise identity and access, including OAuth, SSO/Entra ID, and scoping permissions so an agent can only do…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5297279007",
-    "posted_at": "2026-12-15T08:03:50Z"
-  },
-  {
-    "id": "gh-thetradedesk-5294149007",
-    "title": "Sr Software Engineer, Agentic Applications",
-    "company": "The Trade Desk",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "Who you are: BS degree in Engineering related discipline and 8+ years of software engineering experience, with at least 2 years building…",
-      "Deep fluency in Python and TypeScript/JavaScript, with hands-on experience in agentic frameworks — LangChain/LangGraph, CrewAI, AutoGen…",
-      "Experience building full-stack applications end to end — from data pipelines and backend services to the front-end tools sellers and…",
-      "Nice to have: Prior experience in Sales/RevOps tooling, GTM engineering, or internal tooling domains — especially in ad tech, media, or…",
-      "Experience evaluating and red-teaming LLM agents for safety, reliability, and correctness in revenue-critical business contexts."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5294149007",
-    "posted_at": "2026-12-15T08:03:47Z"
-  },
-  {
-    "id": "gh-thetradedesk-5293762007",
-    "title": "Senior Front-End Engineer - Front-End Fundamentals",
-    "company": "The Trade Desk",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "User experience can make or break our business, and it’s crucial that we deliver a simple interface to our powerful and sophisticated…",
-      "But we think that for a successful candidate, most of these will be true: You have 7+ years of experience building and delivering front-end…",
-      "You have deep experience in in JavaScript/TypeScript, React, and browser APIs You are passionate about building beautiful and seamless user…",
-      "You have experience building enterprise level services.",
-      "You have credentials or solid experience equivalent to a bachelor’s degree in computer science."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5293762007",
-    "posted_at": "2026-12-15T08:03:38Z"
-  },
-  {
-    "id": "gh-thetradedesk-5135067007",
-    "title": "Senior Cloud Engineer",
-    "company": "The Trade Desk",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
-    "requirements": [
-      "ABOUT THE ROLE: As a SRE you will: Create and maintain in-house service oriented solutions at scale for the infrastructure required to run…",
-      "WHO WE ARE LOOKING FOR: Skills and Experience Experience writing clean, maintainable, and well-tested code in any of the following…",
-      "Experience building always-on systems, working across a variety of technologies and service layers.",
-      "Practical problem solving, superb communication and documentation skills.",
-      "The actual amount may differ based on non-discriminatory factors such as experience, knowledge, skills, and location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5135067007",
-    "posted_at": "2026-12-15T08:03:11Z"
-  },
-  {
-    "id": "gh-stanley1913-us-5437098008",
-    "title": "Data & Business Intelligence Manager",
-    "company": "Stanley 1913",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About us: Stanley 1913 - Built for Life® since 1913. The Stanley 1913 brand has fueled the human experience since the iconic Stanley vacuum bottle revolutionized the way people enjoyed food and beverage.",
-    "requirements": [
-      "The Stanley 1913 brand has fueled the human experience since the iconic Stanley vacuum bottle revolutionized the way people enjoyed food…",
-      "Ability to work with both technical and business partners to scope out a project and ensure expectations are aligned.",
-      "Experience and Skills: 7+ years of experience working in analytics, ideally in a retail or commercial environment.",
-      "Demonstrated experience in data visualization, reporting, and business intelligence, applying tools like Tableau, Power BI, and SQL.",
-      "Bachelor’s degree or equivalent experience in Data Science, Business Analytics, Information Systems, or a related field; Master’s degree…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/stanley1913-us/jobs/5437098008",
-    "posted_at": "2026-12-15T06:55:35Z"
-  },
-  {
-    "id": "gh-stanley1913-us-5440054008",
-    "title": "Commercial Insights Manager",
-    "company": "Stanley 1913",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About us: Stanley 1913 - Built for Life® since 1913. The Stanley 1913 brand has fueled the human experience since the iconic Stanley vacuum bottle revolutionized the way people enjoyed food and beverage.",
-    "requirements": [
-      "The Stanley 1913 brand has fueled the human experience since the iconic Stanley vacuum bottle revolutionized the way people enjoyed food…",
-      "While the role is insights focused, it will also support proto-typing new reports and visualizations in partnership with the Data &…",
-      "The successful candidate’s actual pay will be based on multiple factors such as work location, job-related knowledge, skills…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/stanley1913-us/jobs/5440054008",
-    "posted_at": "2026-12-15T06:14:34Z"
-  },
-  {
-    "id": "gh-anthropic-5510980008",
-    "title": "Staff+ Software Engineer, Developer Experience",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Key responsibilities Build tools and workflows that help engineers and AI agents take a change from idea to production – quickly and safely…",
-      "Annual Salary: $405,000 — $485,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008",
-    "posted_at": "2026-12-15T05:39:44Z"
-  },
-  {
-    "id": "gh-zenoti-8004393003",
-    "title": "Director of GTM - Payments",
-    "company": "Zenoti",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Zenoti provides an all-in-one, cloud-based software solution for the beauty and wellness industry. Our solution allows users to seamlessly manage every aspect of the business in a comprehensive mobile solution: online appointment bookings, POS, CRM, employee management, inventory management…",
-    "requirements": [
-      "We are also proud to be recognized as a Great Place to Work CertifiedTM for 2021-2022 as this reaffirms our commitment to empowering people…",
-      "Qualifications Required 10+ years of experience in payments or fintech, with a strong record in GTM, product marketing, business…",
-      "Proven success scaling a payments or fintech product Experience working with sales teams and moving pipeline to closed revenue.",
-      "Executive presence, with the ability to represent a product line to customers, partners and senior leadership.",
-      "Strong analytical skills and comfort with pipeline, funnel and revenue metrics."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004393003",
-    "posted_at": "2026-12-15T05:00:36Z"
-  },
-  {
-    "id": "gh-pinterest-8470797",
-    "title": "Manager II, Engineering – Ads Measurement",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What we are looking for: Minimum 7 years of industry experience building software, ML, or large-scale data systems, with 3+ years of…",
-      "Meaningful experience with ads measurement, ad effectiveness, or incrementality, including areas such as conversion lift, brand lift…",
-      "Demonstrated ability to set a compelling technical vision, develop multi-year roadmaps, and drive scalable, production-quality systems from…",
-      "Ability to make principled decisions and guide teams through trade-offs involving methodological rigor, product usability, system…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470797",
-    "posted_at": "2026-12-15T02:19:38Z"
-  },
-  {
-    "id": "gh-adaptivebiotechnologies-8969836002",
-    "title": "Clinical Lab Technologist III",
-    "company": "Adaptive Biotechnologies",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Clinical Lab Technologist III position at Adaptive Biotechnologies in Seattle, WA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8969836002",
-    "posted_at": "2026-12-15T00:40:48Z"
-  },
-  {
-    "id": "gh-adaptivebiotechnologies-8960732002",
-    "title": "Clinical Lab Technologist I/II",
-    "company": "Adaptive Biotechnologies",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Clinical Lab Technologist I/II position at Adaptive Biotechnologies in Seattle, WA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8960732002",
-    "posted_at": "2026-12-15T00:40:29Z"
-  },
-  {
-    "id": "gh-peregrinetechnologies-4762226005",
-    "title": "VP Sales, North America (SLG)",
-    "company": "Peregrine Technologies",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Backed by leading Silicon Valley investors, Peregrine helps public safety organizations, state and local and governments, federal agencies , and private-sector institutions address society’s challenges with unprecedented speed and accuracy. Our AI-enabled platform turns siloed and disconnected data…",
-    "requirements": [
-      "How the role grows: within about two years, we expect this to become a third-line leadership role.",
-      "Experience with complex, consultative technology sales.",
-      "What We Look For 10+ years in B2B technology sales, including 5+ years leading other sales managers (second-line leadership).",
-      "Experience leading a multi-region organization of 40+ quota-carrying sellers.",
-      "Experience selling complex software or data platforms with complex sales cycles."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4762226005",
-    "posted_at": "2026-12-15T00:19:59Z"
-  },
-  {
-    "id": "gh-anthropic-5510787008",
-    "title": "Strategic Business Development Lead, Cyber",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Strategic Business Development Lead, Cyber position at Anthropic in Seattle, WA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5510787008",
-    "posted_at": "2026-12-15T00:03:59Z"
-  },
-  {
-    "id": "gh-stanley1913-us-5471660008",
-    "title": "Lifecycle Marketing Specialist",
-    "company": "Stanley 1913",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Lifecycle Marketing Specialist position at Stanley 1913 in Seattle, WA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/stanley1913-us/jobs/5471660008",
-    "posted_at": "2026-12-14T23:40:19Z"
   }
 ]
