@@ -1,5 +1,70 @@
 [
   {
+    "id": "gh-databricks-8980040002",
+    "title": "Staff Business System Analyst, FP&A",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ128R109 Databricks is seeking a highly analytical, strategic, and experienced Staff Business System Analyst to join our Finance Business Systems Team. You will play a key role in engaging with our cross functional partners to deliver best in class Finance and Headcount planning systems.",
+    "requirements": [
+      "The ideal candidate possesses deep functional knowledge of financial forecasting and Headcount planning process paired with hands-on…",
+      "What we look for Bachelor’s degree in Finance, Business Administration, Information Systems, Computer Science, or a related field.",
+      "5 or more years of hands-on experience architecting, building and maintaining models in Anaplan.",
+      "Demonstrable experience in translating complex business requirements into scalable, enterprise-level Anaplan solutions in financial…",
+      "Hands-on experience with Anaplan Data Orchestrator (ADO), Workflows and polaris."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002",
+    "posted_at": "2026-12-17T00:12:43Z"
+  },
+  {
+    "id": "gh-earnin-8001075",
+    "title": "Staff Analytics, Product Growth",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "WHAT WE'RE LOOKING FOR 7+ years in analytics, data science with deep hands‑on execution.",
+      "Strong technical skills in SQL, Python, experimentation, and statistical modeling",
+      "Experience building AI‑driven analytics workflows (LLMs, agents, automation, or similar).",
+      "Experience with causal inference, uplift modeling, and experimentation frameworks"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8001075",
+    "posted_at": "2026-12-16T22:43:16Z"
+  },
+  {
+    "id": "gh-waymo-8487535",
+    "title": "Staff Systems Engineer, Vehicle Controls (Autonomous Driving & Active Safety)",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "Work with onboard software, perception, product and actuator teams to align vehicle behavior, interface definitions and close requirement…",
+      "Has written requirements for vehicle functions beyond motion control, such as power modes and wake-up, vehicle access, body controls…",
+      "Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and…"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8487535",
+    "posted_at": "2026-12-16T21:48:08Z"
+  },
+  {
+    "id": "gh-waymo-8495382",
+    "title": "Staff Machine Learning Engineer, Special Vehicle Compliance",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "Build and scale data and closed-loop evaluation pipelines that mine rare fleet encounters, automate data curation and labeling, and prevent…",
+      "Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and…"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8495382",
+    "posted_at": "2026-12-16T18:35:15Z"
+  },
+  {
     "id": "gh-gleanwork-4656281005",
     "title": "Staff Software Engineer, Billing & Revenue Platform",
     "company": "Glean",
@@ -2776,59 +2841,5 @@
     ],
     "apply_url": "https://nuro.ai/careersitem?gh_jid=8196053",
     "posted_at": "2026-12-10T18:56:09Z"
-  },
-  {
-    "id": "gh-waymo-8140624",
-    "title": "Specialist, Incident Readiness",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Specialist, Incident Readiness position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8140624",
-    "posted_at": "2026-12-10T18:56:09Z"
-  },
-  {
-    "id": "ashby-commure-12623528-dbce-490c-b2f5-2c4a1ffa6acb",
-    "title": "Staff Software Engineer, AI Integrations",
-    "company": "Commure",
-    "city": "Mountain View, CA",
-    "job_type": "Full-time",
-    "summary": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating…",
-    "requirements": [
-      "Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it.",
-      "Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over…",
-      "Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Commure/12623528-dbce-490c-b2f5-2c4a1ffa6acb",
-    "posted_at": "2026-12-10T15:53:17Z"
-  },
-  {
-    "id": "gh-waymo-7460470",
-    "title": "Technical Lead Manager, Machine Learning, Maneuvering Tech",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Technical Lead Manager, Machine Learning, Maneuvering Tech position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=7460470",
-    "posted_at": "2026-12-10T04:01:48Z"
-  },
-  {
-    "id": "gh-waymo-7839759",
-    "title": "Staff Technical Lead Manager, Scenes",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Staff Technical Lead Manager, Scenes position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=7839759",
-    "posted_at": "2026-12-10T03:59:14Z"
   }
 ]

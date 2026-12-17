@@ -1,5 +1,37 @@
 [
   {
+    "id": "gh-samsara-8207928",
+    "title": "Account Development Representative - Canada",
+    "company": "Samsara",
+    "city": "Ontario, Canada",
+    "job_type": "Internship",
+    "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping…",
+    "requirements": [
+      "In this role, you will: Provide a timely response to inquiries from prospective customers, and book demos of Samsara’s products Receive…",
+      "As most roles are not required to be in the office, we are able to hire remotely where Samsara has an established presence.",
+      "If a role is required to be in a certain location and candidates do not have work authorization for that location, Samsara will conduct an…",
+      "If the role is not required to be in a specific location, Samsara will move forward with the remote location that works best for the…",
+      "All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company."
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
+    "posted_at": "2026-12-16T21:45:01Z"
+  },
+  {
+    "id": "gh-reddit-7131934",
+    "title": "Machine Learning Engineer",
+    "company": "Reddit",
+    "city": "Ontario, Canada",
+    "job_type": "Internship",
+    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
+    "requirements": [
+      "What You’ll Work On As a Machine Learning Engineer at Reddit, you will design and build production ML systems that power core experiences…",
+      "Partner cross-functionally with Product, Data Science, Infrastructure, and Engineering teams to translate complex problems into ML…",
+      "Every day, Reddit users submit, vote, and comment on the topics they care most about."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
+    "posted_at": "2026-12-16T16:41:35Z"
+  },
+  {
     "id": "gh-reddit-6909093",
     "title": "Senior Software Engineer, Ads",
     "company": "Reddit",
@@ -11,6 +43,22 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/6909093",
     "posted_at": "2026-12-15T22:09:38Z"
+  },
+  {
+    "id": "gh-reddit-6512458",
+    "title": "Software Engineer, Ads",
+    "company": "Reddit",
+    "city": "Ontario, Canada",
+    "job_type": "Internship",
+    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
+    "requirements": [
+      "Engineers at this level must be able to code independently, but may work with senior engineers on the design of complex solutions.",
+      "The most important skills an engineer at this level must possess are 1) coachability and an eagerness to grow, 2) deep passion for coding…",
+      "Required Qualifications: 3+ years of software development experience in one or more general purpose programming languages (Java, Scala, Go…",
+      "Bonus Points: Experience working in the Ads domain Experience or interest in the advertising business and understanding customer needs…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/6512458",
+    "posted_at": "2026-12-15T22:08:49Z"
   },
   {
     "id": "gh-samsara-8478589",
@@ -333,6 +381,36 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/hootsuite/jobs/8463303",
     "posted_at": "2026-12-08T21:21:29Z"
+  },
+  {
+    "id": "gh-mongodb-8173737",
+    "title": "Staff Engineer, Atlas Agent Engine",
+    "company": "MongoDB",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "We are seeking a Staff Engineer to join our growing team to provide technical direction and implement core parts of a new platform we are building to make it easier for customers to build AI applications using MongoDB. As a Staff Engineer on this new team, you will be responsible for providing…",
+    "requirements": [
+      "Position Expectations Work closely with product management, product engineering, product design peers as well as other teams within the…",
+      "Good verbal and written technical communication skills, desire to collaborate with colleagues Bonus points for experience with…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8173737",
+    "posted_at": "2026-12-08T19:28:38Z"
+  },
+  {
+    "id": "gh-mongodb-8399041",
+    "title": "Staff Technical Program Manager, Growth",
+    "company": "MongoDB",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "As a Staff Technical Program Manager, you will own the successful delivery of complex, cross-functional efforts. You will partner closely with stakeholders across the organization from Engineering, Product, Product Design, and even Field-facing teams to develop and execute against our overall…",
+    "requirements": [
+      "Position Expectations Leverage technical acumen and analytical skills to drive engineering programs forward and maximize business value…",
+      "This involves discerning when to provide direct guidance and when to empower teams by establishing clear frameworks and guidelines for…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8399041",
+    "posted_at": "2026-12-08T19:28:38Z"
   },
   {
     "id": "gh-quadbridge-4540280009",
@@ -752,83 +830,5 @@
     ],
     "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
     "posted_at": "2026-12-03T04:45:45Z"
-  },
-  {
-    "id": "gh-reddit-6512458",
-    "title": "Software Engineer, Ads",
-    "company": "Reddit",
-    "city": "Ontario, Canada",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Engineers at this level must be able to code independently, but may work with senior engineers on the design of complex solutions.",
-      "The most important skills an engineer at this level must possess are 1) coachability and an eagerness to grow, 2) deep passion for coding…",
-      "Required Qualifications: 3+ years of software development experience in one or more general purpose programming languages (Java, Scala, Go…",
-      "Bonus Points: Experience working in the Ads domain Experience or interest in the advertising business and understanding customer needs…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/6512458",
-    "posted_at": "2026-12-02T21:36:27Z"
-  },
-  {
-    "id": "gh-mongodb-8406987",
-    "title": "Senior Product Manager, Atlas Agent Engine",
-    "company": "MongoDB",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "We're growing our product team for Atlas Agent Engine to help shape how customers build, deploy, and operate AI agents on the MongoDB Platform. This is an early hire on a growing team—you'll join while the team is still taking shape, with the opportunity to have real impact from the start.",
-    "requirements": [
-      "The team gets together periodically for planning, relationship-building, and the kind of work that's better done face to face What you'll…",
-      "In an early-stage team, this is the job Bonus points Experience building developer tools, AI agents and AI platforms, or MLOps/LLMOps…",
-      "You'll report to a Director of Product Management based in Europe, working async-first with partners across India, EMEA, and North America."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8406987",
-    "posted_at": "2026-12-02T16:00:06Z"
-  },
-  {
-    "id": "gh-mongodb-8173737",
-    "title": "Staff Engineer, Atlas Agent Engine",
-    "company": "MongoDB",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "We are seeking a Staff Engineer to join our growing team to provide technical direction and implement core parts of a new platform we are building to make it easier for customers to build AI applications using MongoDB. As a Staff Engineer on this new team, you will be responsible for providing…",
-    "requirements": [
-      "Position Expectations Work closely with product management, product engineering, product design peers as well as other teams within the…",
-      "Good verbal and written technical communication skills, desire to collaborate with colleagues Bonus points for experience with…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8173737",
-    "posted_at": "2026-12-02T16:00:06Z"
-  },
-  {
-    "id": "gh-mongodb-8399041",
-    "title": "Staff Technical Program Manager, Growth",
-    "company": "MongoDB",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "As a Staff Technical Program Manager, you will own the successful delivery of complex, cross-functional efforts. You will partner closely with stakeholders across the organization from Engineering, Product, Product Design, and even Field-facing teams to develop and execute against our overall…",
-    "requirements": [
-      "Position Expectations Leverage technical acumen and analytical skills to drive engineering programs forward and maximize business value…",
-      "This involves discerning when to provide direct guidance and when to empower teams by establishing clear frameworks and guidelines for…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8399041",
-    "posted_at": "2026-12-02T16:00:06Z"
-  },
-  {
-    "id": "gh-samsara-8207928",
-    "title": "Account Development Representative - Canada",
-    "company": "Samsara",
-    "city": "Ontario, Canada",
-    "job_type": "Internship",
-    "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping…",
-    "requirements": [
-      "In this role, you will: Provide a timely response to inquiries from prospective customers, and book demos of Samsara’s products Receive…",
-      "As most roles are not required to be in the office, we are able to hire remotely where Samsara has an established presence.",
-      "If a role is required to be in a certain location and candidates do not have work authorization for that location, Samsara will conduct an…",
-      "If the role is not required to be in a specific location, Samsara will move forward with the remote location that works best for the…",
-      "All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company."
-    ],
-    "apply_url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
-    "posted_at": "2026-12-02T15:47:46Z"
   }
 ]

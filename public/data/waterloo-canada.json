@@ -1,5 +1,83 @@
 [
   {
+    "id": "gh-carta-8035084003",
+    "title": "Senior Software Engineer II, Investors",
+    "company": "Carta",
+    "city": "Waterloo, Canada",
+    "job_type": "Other",
+    "summary": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run…",
+    "requirements": [
+      "About You The Tech Stack: You have experience with (or a desire to learn) our core technologies: Python, Django, React, Postgres, and Kafka…",
+      "Experience: We recommend 8+ years of professional software engineering experience for this level.",
+      "Our minimum cash compensation (salary + commission if applicable) range for this role is: $181,050 CAD - $213,000 CAD in Toronto, Ontario…",
+      "Disclosures: We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/8035084003",
+    "posted_at": "2026-12-16T23:21:37Z"
+  },
+  {
+    "id": "gh-carta-8035089003",
+    "title": "Staff Software Engineer, Investors",
+    "company": "Carta",
+    "city": "Waterloo, Canada",
+    "job_type": "Other",
+    "summary": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run…",
+    "requirements": [
+      "Experience: We recommend 10+ years of professional software engineering experience with a track record of high-level technical leadership.",
+      "Our minimum cash compensation (salary + commission if applicable) range for this role is: $205,600 CAD - $257,000 CAD in Toronto, Ontario…",
+      "Disclosures: We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/8035089003",
+    "posted_at": "2026-12-16T23:21:37Z"
+  },
+  {
+    "id": "gh-geotab-5505214008",
+    "title": "Outbound Sales Development Representative",
+    "company": "Geotab",
+    "city": "Waterloo, Canada",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
+      "To be successful in this role you will be a persistent self-starter with strong communication and interpersonal skills, capable of building…",
+      "In addition, the successful candidate will have a strong technical aptitude, an entrepreneurial mindset, and the ability to articulate…",
+      "Maintain comprehensive technical knowledge of Geotab’s offerings and effectively communicate the value proposition to prospects, acting as…",
+      "Maintain up-to-date knowledge of all Geotab products, marketplace products, technology platforms and industry trends that impact the…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5505214008",
+    "posted_at": "2026-12-16T20:26:46Z"
+  },
+  {
+    "id": "ashby-jobber-571309e6-9c10-4816-bc74-e56b0af28640",
+    "title": "Staff Security Software Engineer",
+    "company": "Jobber",
+    "city": "Waterloo, Canada",
+    "job_type": "Full-time",
+    "summary": "Are you an experienced software developer with a passion for making a cross functional impact on security engineering? Then Jobber might be the place for you!",
+    "requirements": [
+      "We have a range of experience levels on teams which allow for mentor/mentee opportunities.",
+      "Through continuous 1:1s, dedicated feedback and support from your manager and our Learning and Development team, and your own sense of…",
+      "The role: You are a software engineer whose experience and expertise are security, or a security engineer who has built production-grade…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/571309e6-9c10-4816-bc74-e56b0af28640",
+    "posted_at": "2026-12-16T18:50:39Z"
+  },
+  {
+    "id": "ashby-jobber-75abc468-44f1-40c2-a8d2-54c2002228b4",
+    "title": "Senior Software Security Engineer",
+    "company": "Jobber",
+    "city": "Waterloo, Canada",
+    "job_type": "Full-time",
+    "summary": "Are you an experienced software developer with a passion for security? Then Jobber might be the place for you!",
+    "requirements": [
+      "We have a range of experience levels on teams which allow for mentor/mentee opportunities.",
+      "Through continuous 1:1s, dedicated feedback and support from your manager and our Learning and Development team, and your own sense of…",
+      "The role: You are a software engineer whose experience and expertise are security, or a security engineer who has built production-grade…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/75abc468-44f1-40c2-a8d2-54c2002228b4",
+    "posted_at": "2026-12-16T18:39:36Z"
+  },
+  {
     "id": "ashby-jobber-404a9c70-0ce4-473a-b69f-48b70478234c",
     "title": "Senior Manager, Customer Onboarding",
     "company": "Jobber",
@@ -27,6 +105,57 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/sonderaustralia/jobs/8986176002",
     "posted_at": "2026-12-15T00:31:35Z"
+  },
+  {
+    "id": "gh-geotab-5482045008",
+    "title": "Senior AI-Native Software Developer",
+    "company": "Geotab",
+    "city": "Waterloo, Canada",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
+      "To be successful in this role, you will be self-directed, adaptable, and curious, with clear written communication skills and comfort…",
+      "What you'll bring to this role: Post-secondary diploma or degree specialization in Computer Science, Software Engineering, or a related…",
+      "5–8 years of previous experience building and shipping production software applications (web, mobile, backend, or data) as a Software…",
+      "A strong foundation in software engineering principles—including design, data structures, testing, debugging, performance, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5482045008",
+    "posted_at": "2026-12-14T20:47:57Z"
+  },
+  {
+    "id": "gh-geotab-5448762008",
+    "title": "Head of MyG Core Workflows",
+    "company": "Geotab",
+    "city": "Waterloo, Canada",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
+      "Oversee the hiring, onboarding, development, and performance management of a cross-functional team consisting of product managers…",
+      "What you'll bring to the role: Bachelor's degree in Computer Science, Engineering, or a related technical field.",
+      "Equivalent combination of education and work experience in a related field may be substituted.",
+      "5+ years of relevant industry experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5448762008",
+    "posted_at": "2026-12-14T20:47:56Z"
+  },
+  {
+    "id": "gh-geotab-5422219008",
+    "title": "Lead Software Developer",
+    "company": "Geotab",
+    "city": "Waterloo, Canada",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
+      "To be successful in this role you will be a strong team-player and mentor with an entrepreneurial mindset, comfortable working under…",
+      "In addition, the successful candidate will have expert technical competence in design and architecture, exceptional analytical and…",
+      "What you'll bring to this role 7+ years of required of professional experience developing and supporting production software using C#/.NET…",
+      "Experience integrating AI-driven tools and workflows into engineering processes, code reviews, and technical documentation to streamline…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5422219008",
+    "posted_at": "2026-12-14T20:47:54Z"
   },
   {
     "id": "ashby-jobber-b2e8698e-ed06-4391-8ca4-ece85a95c6db",
@@ -85,6 +214,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/conga/jobs/5273098007",
     "posted_at": "2026-12-09T17:16:02Z"
+  },
+  {
+    "id": "ashby-jobber-47dd0497-076e-4677-a927-9f0757962192",
+    "title": "Senior Customer Success Operations Manager",
+    "company": "Jobber",
+    "city": "Waterloo, Canada",
+    "job_type": "Full-time",
+    "summary": "DO YOU GET ENERGIZED BY TURNING COMPLEX CUSTOMER SUCCESS PROBLEMS INTO PROCESSES, TOOLS, AND AUTOMATIONS THAT SCALE? Then Jobber might be the place for you!",
+    "requirements": [
+      "With Jobber they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
+      "With an Executive team that has over thirty years of industry experience of leading the way, we've come a long way from our first customer…",
+      "You'll partner with Customer Success leaders on initiatives that improve the customer experience, support retention and expansion, and help…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jobber/47dd0497-076e-4677-a927-9f0757962192",
+    "posted_at": "2026-12-09T15:32:11Z"
   },
   {
     "id": "ashby-jobber-5723e3ee-15f5-4fe0-a076-9fe5965593a3",
@@ -282,122 +426,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/jobber/2344fd85-4705-461f-8e88-1d393fc02f6d",
     "posted_at": "2026-12-03T15:25:57Z"
-  },
-  {
-    "id": "ashby-jobber-47dd0497-076e-4677-a927-9f0757962192",
-    "title": "Senior Customer Success Operations Manager",
-    "company": "Jobber",
-    "city": "Waterloo, Canada",
-    "job_type": "Full-time",
-    "summary": "DO YOU GET ENERGIZED BY TURNING COMPLEX CUSTOMER SUCCESS PROBLEMS INTO PROCESSES, TOOLS, AND AUTOMATIONS THAT SCALE? Then Jobber might be the place for you!",
-    "requirements": [
-      "With Jobber they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
-      "With an Executive team that has over thirty years of industry experience of leading the way, we've come a long way from our first customer…",
-      "You'll partner with Customer Success leaders on initiatives that improve the customer experience, support retention and expansion, and help…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/jobber/47dd0497-076e-4677-a927-9f0757962192",
-    "posted_at": "2026-12-02T20:55:22Z"
-  },
-  {
-    "id": "gh-geotab-5448762008",
-    "title": "Head of MyG Core Workflows",
-    "company": "Geotab",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
-    "requirements": [
-      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
-      "Oversee the hiring, onboarding, development, and performance management of a cross-functional team consisting of product managers…",
-      "What you'll bring to the role: Bachelor's degree in Computer Science, Engineering, or a related technical field.",
-      "Equivalent combination of education and work experience in a related field may be substituted.",
-      "5+ years of relevant industry experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5448762008",
-    "posted_at": "2026-12-02T14:18:17Z"
-  },
-  {
-    "id": "gh-geotab-5254440008",
-    "title": "Lead Software Developer",
-    "company": "Geotab",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
-    "requirements": [
-      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
-      "To be successful in this role you will be a strong team-player and mentor with an entrepreneurial mindset, comfortable working under…",
-      "In addition, the successful candidate will have expert technical competence in design and architecture, exceptional analytical and…",
-      "What you'll bring to this role 10 - 12 years of experience as a Software Developer using object-oriented programming to build scalable…",
-      "Post-secondary Diploma/Degree with specialization in Computer Science, Software Engineering, or a related field, or equivalent working…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5254440008",
-    "posted_at": "2026-12-02T14:18:17Z"
-  },
-  {
-    "id": "gh-geotab-5422219008",
-    "title": "Lead Software Developer",
-    "company": "Geotab",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
-    "requirements": [
-      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
-      "To be successful in this role you will be a strong team-player and mentor with an entrepreneurial mindset, comfortable working under…",
-      "In addition, the successful candidate will have expert technical competence in design and architecture, exceptional analytical and…",
-      "What you'll bring to this role 7+ years of required of professional experience developing and supporting production software using C#/.NET…",
-      "Experience integrating AI-driven tools and workflows into engineering processes, code reviews, and technical documentation to streamline…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5422219008",
-    "posted_at": "2026-12-02T14:18:17Z"
-  },
-  {
-    "id": "gh-geotab-5482045008",
-    "title": "Senior AI-Native Software Developer",
-    "company": "Geotab",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
-    "requirements": [
-      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
-      "To be successful in this role, you will be self-directed, adaptable, and curious, with clear written communication skills and comfort…",
-      "What you'll bring to this role: Post-secondary diploma or degree specialization in Computer Science, Software Engineering, or a related…",
-      "5–8 years of previous experience building and shipping production software applications (web, mobile, backend, or data) as a Software…",
-      "A strong foundation in software engineering principles—including design, data structures, testing, debugging, performance, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5482045008",
-    "posted_at": "2026-12-02T14:18:17Z"
-  },
-  {
-    "id": "gh-geotab-5453368008",
-    "title": "Senior Vehicle Systems Engineering",
-    "company": "Geotab",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
-    "requirements": [
-      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
-      "You will also bring strong analytical and problem-solving skills, technical leadership, and the ability to plan and deliver complex work…",
-      "What you'll bring to the role: 5–8 years of related experience with vehicle systems, sensors, actuators, controls, diagnostics, and…",
-      "A bachelor’s degree or post-secondary degree/diploma in Mechanical, Mechatronics, Electrical, Computer, Systems Design, Automotive…",
-      "Strong knowledge of vehicle architecture, embedded systems, and CAN bus communication protocols, with proficiency in OBD-II (J1979), J1939…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5453368008",
-    "posted_at": "2026-12-02T14:18:17Z"
-  },
-  {
-    "id": "gh-geotab-5446132008",
-    "title": "Vehicle Systems Engineering",
-    "company": "Geotab",
-    "city": "Waterloo, Canada",
-    "job_type": "Other",
-    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
-    "requirements": [
-      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
-      "To be successful in this role, you will be an analytical, resourceful problem-solver with strong written and verbal communication skills.",
-      "What you'll bring to the role: 1–3 years of experience with vehicle systems, sensors, actuators, control systems, diagnostics, and vehicle…",
-      "1–3 years of experience with automotive diagnostic standards such as SAE J1939, SAE J1979, KWP2000, UDS (ISO 14229), or WWH-OBD (ISO 27145).",
-      "1–3 years of experience with vehicle communication physical layers such as CAN bus, K-Line/ISO 9141, VPW/PWM, or Single Wire CAN."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5446132008",
-    "posted_at": "2026-12-02T14:18:17Z"
   }
 ]
