@@ -1,5 +1,411 @@
 [
   {
+    "id": "ashby-cohere-dce2cef0-07cf-494a-b2ae-4270f6de6512",
+    "title": "Engineering Manager, FDE Agentic Platform",
+    "company": "Cohere",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
+    "requirements": [
+      "- Define and implement processes that scale agent development and deployment across multiple client environments WHAT WE'RE LOOKING FOR…",
+      "We’re training and deploying frontier models for enterprises who are building AI systems.",
+      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512",
+    "posted_at": "2026-12-17T23:25:44Z"
+  },
+  {
+    "id": "gh-epicgames-6295555004",
+    "title": "Senior Research Programmer, Epic Developer Assistant",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years.",
+      "In this role, you will Design and build LLM-driven agents and tools that operate directly inside Unreal Engine, including engine-side…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6295555004?gh_jid=6295555004",
+    "posted_at": "2026-12-17T21:35:56Z"
+  },
+  {
+    "id": "ashby-directive-459c4b14-cb01-4119-ad88-07b5097482eb",
+    "title": "Associate Director, Commerce (Remote Canada)",
+    "company": "Directive",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT DIRECTIVE COMMERCE Directive Commerce is a brand-new B2B commerce marketing division purpose-built for industrial distributors, manufacturers, and complex B2B sellers. We sit at the intersection of technical commerce infrastructure and performance marketing — helping companies with large…",
+    "requirements": [
+      "WHAT YOU'LL OWN Feeds & Marketplace — The Core - Lead product feed strategy across a portfolio of B2B clients from initial audit through…",
+      "We're building this from zero.",
+      "That's not a warning."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/directive/459c4b14-cb01-4119-ad88-07b5097482eb",
+    "posted_at": "2026-12-17T21:12:09Z"
+  },
+  {
+    "id": "gh-epicgames-6270596004",
+    "title": "Senior Engine Programmer, Verse Framework",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "PROGRAMMING - UNREAL ENGINE What We Do Unreal Engine-powered projects have been on the bleeding edge of real-time entertainment for over 20…",
+      "In this role, you will Design and implement low-level engine systems across Scene Graph, networking, analytics, and the language toolchain…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6270596004?gh_jid=6270596004",
+    "posted_at": "2026-12-17T21:06:05Z"
+  },
+  {
+    "id": "gh-epicgames-6142411004",
+    "title": "ML Programmer, Memory",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Systems must decide what is worth keeping and improve from experience.",
+      "You will work with researchers on projects across the company that require memory in different modalities to define general solutions that…",
+      "In this role, you will Design new memory architectures that work across problems, modalities and products Define new ways to measure and…",
+      "local deployment and model post-training of open weights models Memory, state, or long-horizon behaviour in foundation models: your…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6142411004?gh_jid=6142411004",
+    "posted_at": "2026-12-17T21:01:24Z"
+  },
+  {
+    "id": "gh-epicgames-6250173004",
+    "title": "Senior Backend Programmer (SCM & CI/CD)",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Our mission is to provide world class tools and platforms to improve the experience of our developers and make it easier, faster, and safer…",
+      "In this role, you will Design, build and operate the backend infrastructure for our CI/CD and artifact platforms on AWS and GCP Lead…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6250173004?gh_jid=6250173004",
+    "posted_at": "2026-12-17T20:35:42Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6264516004",
+    "title": "Programmeur backend sénior (gestion de code source et CI/CD)",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6264516004?gh_jid=6264516004",
+    "posted_at": "2026-12-17T20:32:08Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6258345004",
+    "title": "Programmeur backend principal (plateforme pour développeurs)",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
+      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6258345004?gh_jid=6258345004",
+    "posted_at": "2026-12-17T20:26:40Z"
+  },
+  {
+    "id": "gh-epicgames-6258000004",
+    "title": "Principal Backend Programmer (Developer Platform)",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Our mission is to provide world class tools and platforms to improve the experience of our developers and make it easier, faster, and safer…",
+      "In this role, you will Set the forward-looking technical strategy and design for the developer platform, across source control, CI/CD…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6258000004?gh_jid=6258000004",
+    "posted_at": "2026-12-17T20:25:53Z"
+  },
+  {
+    "id": "gh-doordashcanada-8498193",
+    "title": "Account Executive Team Lead, Enterprise Ad Sales - CPG",
+    "company": "DoorDash Canada",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "About the Team The Ad sales team is responsible for the advertising vision, development, and growth of our largest advertising partnerships. The growing DoorDash ads business will quickly become the single best place for merchants and brands to market to local customers, in an ecosystem that…",
+    "requirements": [
+      "You’re excited about this opportunity because you will… Be part of the growing DoorDash Ads & Promos team Lead end-to-end marketing…",
+      "About the Role As an Account Executive Team Lead, you will build partnerships that create tangible value for both DoorDash and advertisers.",
+      "In this role, you will manage the ads strategy across a focused portfolio of accounts, and drive adoption of our growing ads and promotions…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8498193",
+    "posted_at": "2026-12-17T19:55:29Z"
+  },
+  {
+    "id": "gh-epicgames-6229255004",
+    "title": "Senior Tools Programmer, UI & AI Workflows",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "PROGRAMMING - UNREAL ENGINE What We Do Unreal Engine-powered projects have been on the bleeding edge of real-time entertainment for over 20…",
+      "In this role, you will Design, build, and integrate AI-powered tools and frameworks for UI authoring, iteration, and debugging Own and…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6229255004?gh_jid=6229255004",
+    "posted_at": "2026-12-17T19:31:03Z"
+  },
+  {
+    "id": "gh-epicgamesfrench-6229264004",
+    "title": "Développeur sénior, outils de jouabilité, interface utilisateur (UI) et IA",
+    "company": "Epic Games (French)",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
+    "requirements": [
+      "Ce dont vous serez responsable Concevoir, bâtir et intégrer des outils et des cadres de travail propulsés par l’IA pour la création…",
+      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
+      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6229264004?gh_jid=6229264004",
+    "posted_at": "2026-12-17T19:29:24Z"
+  },
+  {
+    "id": "gh-epicgames-6193455004",
+    "title": "Senior Mobile Programmer",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "You'll work with the latest in Unreal Engine software and mobile hardware offerings to design and implement platform APIs, guide…",
+      "Help us embrace, support, extend, and enhance our engine for future hardware What we're looking for Strong programming background and C++…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6193455004?gh_jid=6193455004",
+    "posted_at": "2026-12-17T19:01:16Z"
+  },
+  {
+    "id": "lever-bhvr-5f8a67c9-3605-4342-bb2c-26d32c5378d7",
+    "title": "Lead Brand Manager - Dead By Daylight | Gestionnaire de Marque - Dead By Daylight",
+    "company": "Bhvr",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms.",
+    "requirements": [
+      "We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour…",
+      "Our day to day revolves around two core business focuses: Services and Original Games.",
+      "Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional…"
+    ],
+    "apply_url": "https://jobs.lever.co/bhvr/5f8a67c9-3605-4342-bb2c-26d32c5378d7",
+    "posted_at": "2026-12-17T18:20:24Z"
+  },
+  {
+    "id": "gh-epicgames-6021022004",
+    "title": "Lead Gameplay Programmer",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "In this role, you will Manage a team of seasoned gameplay programmers and be the primary hub of communication and information for other…",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
+      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6021022004?gh_jid=6021022004",
+    "posted_at": "2026-12-17T18:15:30Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-a1ee4273-7312-4fb5-ae42-13555c315e8b",
+    "title": "Software Development Manager",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market?",
+    "requirements": [
+      "We are looking for a leader with a solid, demonstrable technical background, who can earn the respect of developers with their knowledge…",
+      "You will enjoy problem-solving and removing blockers to the team’s progress, and will have experience collaborating with Product teams and…",
+      "Well… you might just be in the right place!"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/a1ee4273-7312-4fb5-ae42-13555c315e8b",
+    "posted_at": "2026-12-17T18:13:14Z"
+  },
+  {
+    "id": "lever-rws-a204dc3e-b7e6-4c44-958e-a372a4f9d78e",
+    "title": "AI Language Evaluators - French (Canada)",
+    "company": "Rws",
+    "city": "Montreal, Canada",
+    "job_type": "Contract",
+    "summary": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in French (Canada). Participants will help assess how AI-generated content aligns with local language use, cultural…",
+    "requirements": [
+      "Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date…",
+      "Formal linguistics education is not required.",
+      "Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences.",
+      "English Proficiency: Ability to understand project instructions and survey materials in English.",
+      "AI Familiarity (Preferred): Interest in AI technologies, virtual assistants, language models, or previous experience with evaluation…"
+    ],
+    "apply_url": "https://jobs.lever.co/rws/a204dc3e-b7e6-4c44-958e-a372a4f9d78e",
+    "posted_at": "2026-12-17T18:09:56Z"
+  },
+  {
+    "id": "gh-epicgames-6138140004",
+    "title": "Machine Learning Intern",
+    "company": "Epic Games",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
+    "requirements": [
+      "Improved user experience : personalised game recommendation, game representation, spam detection, etc.",
+      "Model distillation for realtime performance What we're looking for An ongoing or recently completed (within the last 12 months) PhD in…",
+      "You know their limits and hold your work to a high bar for quality Internship Details Duration : 5-12 months initially (depending on your…",
+      "Applicants must be legally authorized to work in the posting location for the duration of the internship.",
+      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…"
+    ],
+    "apply_url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
+    "posted_at": "2026-12-17T17:47:34Z"
+  },
+  {
+    "id": "gh-samsara-8498750",
+    "title": "Senior Applied Scientist",
+    "company": "Samsara",
+    "city": "Montreal, Canada",
+    "job_type": "Internship",
+    "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping…",
+    "requirements": [
+      "Experience building or adapting vision-language and other multimodal models for problems involving real-world imagery, video, or sensor…",
+      "An ideal candidate also has: Experience deploying models at the edge or working within tight latency, compute, or bandwidth constraints.",
+      "Experience with video understanding, sensor fusion, or applied research in robotics, transportation, industrial settings, or another…",
+      "Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and…",
+      "All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in…"
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8498750?gh_jid=8498750",
+    "posted_at": "2026-12-17T17:22:22Z"
+  },
+  {
+    "id": "ashby-directive-241d7c79-e549-42d3-96ae-156493271de0",
+    "title": "B2B Writer (Remote Canada)",
+    "company": "Directive",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "At Directive, we’re a remote-first team of performance marketers obsessed with driving measurable growth for B2B SaaS and tech companies. We believe in data-backed strategy, radical accountability, and world-class execution across every channel — Paid Media, SEO & Content, CRO, Creative, and RevOps.",
+    "requirements": [
+      "The role also requires a strong grasp of B2B marketing funnels, an ability to collaborate with internal and external stakeholders, and a…",
+      "- Daily time tracking for content drafting and revision tasks in approved time tracking platform (ex: Harvest) - Content brief creation…",
+      "We’re building the next era of integrated marketing leadership, where creativity meets commercial discipline."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/directive/241d7c79-e549-42d3-96ae-156493271de0",
+    "posted_at": "2026-12-17T16:37:56Z"
+  },
+  {
+    "id": "lever-alimentiv-2-f9ce3699-591c-4cc9-ae56-9b9f07df1690",
+    "title": "Quality Assurance Specialist",
+    "company": "Alimentiv 2",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD…",
+    "requirements": [
+      "GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic…",
+      "What you'll do Implement QA plans and processes, and define the indicators that show whether quality is where it needs to be In…",
+      "We operate as a private, profit-with-purpose company, channeling our commercial success back into scientific research, technology, and our…"
+    ],
+    "apply_url": "https://jobs.lever.co/alimentiv-2/f9ce3699-591c-4cc9-ae56-9b9f07df1690",
+    "posted_at": "2026-12-17T16:04:17Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-72167170-1de1-4c65-8bdb-3668e4784030",
+    "title": "Gestionnaire principal de programme, Finances",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Merci de ta visite 👋 Es-tu activement à la recherche d’une nouvelle opportunité? Ou tu ne fais que jeter un coup d’œil au marché?",
+    "requirements": [
+      "Eh bien… tu te trouves au bon endroit!",
+      "En tant que gestionnaire de programme principal, vous dirigerez la mise en œuvre d’initiatives clés au sein du portefeuille d’activités…",
+      "Vous collaborerez étroitement avec les équipes de commercialisation (GTM) et l’ensemble de l’organisation Lightspeed afin d’assurer la…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/72167170-1de1-4c65-8bdb-3668e4784030",
+    "posted_at": "2026-12-17T15:30:04Z"
+  },
+  {
+    "id": "ashby-lightspeedhq-c08eb2ea-a777-4418-8027-e627fa0c6f14",
+    "title": "Senior Program Manager, Finance",
+    "company": "Lightspeedhq",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market?",
+    "requirements": [
+      "- A solid understanding of performance metrics and commercial outcomes with every program - Ability to use change management principles to…",
+      "- Team up collaboratively, as required, with Business Leads and commercial modelling /analysts; to execute together for velocity and…",
+      "Well… you might just be in the right place!"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/c08eb2ea-a777-4418-8027-e627fa0c6f14",
+    "posted_at": "2026-12-17T15:27:29Z"
+  },
+  {
+    "id": "ashby-cohere-9a0abb63-0d77-404c-b6f5-1a7dec9944f1",
+    "title": "Analyst Relations Manager",
+    "company": "Cohere",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
+    "requirements": [
+      "A strategic thinker who balances long-term positioning with operational excellence, this is the perfect job for an executive-level…",
+      "We’re training and deploying frontier models for enterprises who are building AI systems.",
+      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cohere/9a0abb63-0d77-404c-b6f5-1a7dec9944f1",
+    "posted_at": "2026-12-17T14:25:07Z"
+  },
+  {
+    "id": "gh-suitsupply-4778027",
+    "title": "Style Advisor",
+    "company": "Suitsupply",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "As a Style Advisor, you have a contagious energy and possess an entrepreneurial spirit. You have a strong sense of your own personal style and are enthusiastic about dressing people.",
+    "requirements": [
+      "What you will do: Successfully participate in a multi-layered training cycle to develop your expertise and skillset aligning with brand…",
+      "You have an opinion and share that with others through genuine and straight to the point communication.",
+      "Style Advisors are excited to build relationships and have a personal approach to each interaction."
+    ],
+    "apply_url": "https://careersatsuitsupply.com/en-us/vacancies/4778027?gh_jid=4778027",
+    "posted_at": "2026-12-17T13:49:25Z"
+  },
+  {
+    "id": "gh-suitsupply-6714247",
+    "title": "Tailor",
+    "company": "Suitsupply",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "As a Tailor at Suitsupply, you will play a critical role in delivering an exceptional shopping experience by ensuring every garment fits our customers perfectly. You will work closely with store management and sales associates, performing expert alterations and adjustments to meet client needs.",
+    "requirements": [
+      "As a Tailor at Suitsupply, you will play a critical role in delivering an exceptional shopping experience by ensuring every garment fits…",
+      "Your attention to detail and passion for quality will directly enhance the customer experience and strengthen the brand’s reputation for…",
+      "Provide high-level customer service by delivering timely and precise alterations, contributing to an elevated in-store experience.",
+      "Who you are: Previous experience in garment alterations, preferably in men’s tailoring or formalwear.",
+      "Proficient in sewing techniques and the use of basic tailoring equipment and machines."
+    ],
+    "apply_url": "https://careersatsuitsupply.com/en-us/vacancies/6714247?gh_jid=6714247",
+    "posted_at": "2026-12-17T13:49:25Z"
+  },
+  {
     "id": "ashby-cohere-4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
     "title": "Forward Deployed Engineer - Product Infra",
     "company": "Cohere",
@@ -326,6 +732,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8985459002",
     "posted_at": "2026-12-16T00:39:48Z"
+  },
+  {
+    "id": "lever-cirquedusoleil-62ddb3ad-1e32-4c58-8b6d-0d9cfba721bf",
+    "title": "Coordonnateur.trice, Opérations et projets – Produits et Technologies | Administrative Coordinator, Operations and Projects – Products and Technology",
+    "company": "Cirquedusoleil",
+    "city": "Montreal, Canada",
+    "job_type": "Part-time",
+    "summary": "Coordonnateur.trice, Opérations et projets Produits et Technologies À propos de nous Nous sommes nés d'une troupe éclectique. Viens vivre l'expérience d'être toi-même au quotidien pour créer l'extraordinaire.",
+    "requirements": [
+      "Notre mission Depuis 1984, le Groupe Cirque du Soleil mise sur un travail toujours plus créatif et féerique afin de repousser sans cesse…",
+      "L'innovation et la créativité sont au cœur de nos spectacles et continueront de transcender nos productions à venir à travers le monde…",
+      "L'opportunité À titre de Coordonnateur.trice, Opérations et projets au Cirque du Soleil, vous assurerez le soutien administratif des…"
+    ],
+    "apply_url": "https://jobs.lever.co/cirquedusoleil/62ddb3ad-1e32-4c58-8b6d-0d9cfba721bf",
+    "posted_at": "2026-12-15T22:09:23Z"
   },
   {
     "id": "gh-drweng-8324747",
@@ -900,6 +1321,21 @@
     ],
     "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8966127002?gh_jid=8966127002",
     "posted_at": "2026-12-14T08:55:18Z"
+  },
+  {
+    "id": "ashby-cohere-34b9814a-4f06-4d30-91de-c16f8b8a01f7",
+    "title": "Senior Account Executive - Public Sector (Higher Education)",
+    "company": "Cohere",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
+    "requirements": [
+      "We’re training and deploying frontier models for enterprises who are building AI systems.",
+      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.",
+      "We obsess over what we build."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cohere/34b9814a-4f06-4d30-91de-c16f8b8a01f7",
+    "posted_at": "2026-12-14T02:08:35Z"
   },
   {
     "id": "ashby-hinge-health-079f06a3-e524-4aad-8420-4f6cc84c176a",
@@ -1756,6 +2192,21 @@
     "posted_at": "2026-12-10T20:18:56Z"
   },
   {
+    "id": "gh-wppmedia-5500920008",
+    "title": "Senior Associate Programmatic",
+    "company": "WPP Media",
+    "city": "Montreal, Canada",
+    "job_type": "Other",
+    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and…",
+    "requirements": [
+      "Key Accountabilities: Ensure campaign timelines are adhered at every step of the process – plan deadlines, creative trafficking, go-live…",
+      "Participate and share ideas in client meetings, brainstorms and presentations Innovation – come to managers with new…",
+      "Education and Work Experience: 1+ years experience in hands-on experience with programmatic trading in (The Trade Desk, DV360, Amazon, or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5500920008",
+    "posted_at": "2026-12-10T18:32:38Z"
+  },
+  {
     "id": "ashby-lightspeedhq-4aa73334-3397-42c0-a37f-a20444523d13",
     "title": "Chef d'équipe, Ventes - Restauration",
     "company": "Lightspeedhq",
@@ -1919,6 +2370,19 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/vasco/de53a16a-c55f-4faa-8220-4d25c3430b64",
     "posted_at": "2026-12-10T03:01:54Z"
+  },
+  {
+    "id": "lever-cirquedusoleil-443415f6-06af-4a1c-8d58-01ea2447ffea",
+    "title": "Chef·fe - Systèmes Talent | Manager - Talent Systems",
+    "company": "Cirquedusoleil",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "Chef·fe - Systèmes Talent | Manager - Talent Systems position at Cirquedusoleil in Montreal, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://jobs.lever.co/cirquedusoleil/443415f6-06af-4a1c-8d58-01ea2447ffea",
+    "posted_at": "2026-12-09T21:37:32Z"
   },
   {
     "id": "ashby-lightspeedhq-31ad4036-54b0-433e-a6de-4d5208127fdd",
@@ -2493,454 +2957,5 @@
     ],
     "apply_url": "https://epicgames.com/careers/jobs/6193459004?gh_jid=6193459004",
     "posted_at": "2026-12-08T17:31:06Z"
-  },
-  {
-    "id": "gh-flighthub-8463587",
-    "title": "Gestionnaire des relations fournisseurs / Supplier Relationship Manager",
-    "company": "FlightHub",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Gestionnaire des relations fournisseurs / Supplier Relationship Manager position at FlightHub in Montreal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flighthub/jobs/8463587",
-    "posted_at": "2026-12-08T16:32:21Z"
-  },
-  {
-    "id": "ashby-lightspeedhq-408b6920-ee0a-4492-8839-982e9145c202",
-    "title": "Account Manager I, Golf",
-    "company": "Lightspeedhq",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Thanks for stopping by 👋 Lightspeed is looking for an Account Manager to join our Golf team in North America. We are ideally looking for someone Bilingual in Montreal, Quebec (but we are also open to remote candidates within Canada).",
-    "requirements": [
-      "- Perform various projects and initiatives to improve our customer’s experience with Lightspeed, which would increase CSAT.",
-      "- Be involved in team and/or region-wide initiatives, and in continual improvements to how we communicate and work together And a little…",
-      "In this role, you will manage a portfolio of golf course customers and help them get the most value from the Lightspeed platform."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/408b6920-ee0a-4492-8839-982e9145c202",
-    "posted_at": "2026-12-08T16:31:23Z"
-  },
-  {
-    "id": "gh-coveoen-8931238002",
-    "title": "Senior Solution Architect, AI Labs",
-    "company": "Coveo",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Senior Solution Architect, AI Labs position at Coveo in Montreal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8931238002",
-    "posted_at": "2026-12-08T16:25:48Z"
-  },
-  {
-    "id": "gh-wppmedia-5500896008",
-    "title": "Coordonateur-ice Numérique",
-    "company": "WPP Media",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Coordonateur-ice Numérique position at WPP Media in Montreal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5500896008",
-    "posted_at": "2026-12-08T16:15:30Z"
-  },
-  {
-    "id": "gh-wppmedia-5500894008",
-    "title": "Account Coordinator, Search and Social",
-    "company": "WPP Media",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Account Coordinator, Search and Social position at WPP Media in Montreal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5500894008",
-    "posted_at": "2026-12-08T16:15:06Z"
-  },
-  {
-    "id": "gh-smcp-8976479002",
-    "title": "Retail Keyholder, Sandro, Royalmount",
-    "company": "SMCP NORTH AMERICA (US, CANADA)",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "SMCP - Sandro, Maje, Claudie Pierlot PT Keyholder at SMCP (Sandro & Maje) Location: [Insert Location] About SMCP: At SMCP, we embody the essence of Parisian elegance with our renowned brands, Sandro and Maje. With a commitment to accessible luxury, we bring high-fashion designs and sustainability…",
-    "requirements": [
-      "As a Keyholder , you’ll support the store leadership team to ensure the smooth operation of the store and deliver an exceptional customer…",
-      "You’ll use your passion for fashion and your customer service skills to create memorable moments for our clients.",
-      "Whether you’re guiding clients to the perfect outfit or ensuring store operations run seamlessly, you’ll help create a shopping experience…",
-      "Customer Service & Sales Provide exceptional customer service with product knowledge and personal recommendations.",
-      "Brand Experience & Client Engagement Create an inclusive, personalized shopping experience, welcoming clients to our collections."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/smcp/jobs/8976479002",
-    "posted_at": "2026-12-08T16:09:23Z"
-  },
-  {
-    "id": "ashby-directive-0a6dc8dd-f81c-4045-940a-36b5e63b947c",
-    "title": "PR & Communications Manager (Remote Canada)",
-    "company": "Directive",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "PR & Communications Manager Are you a sharp PR practitioner with a nose for a great B2B story and a track record of landing coverage that actually matters? Do you thrive in a fast-paced agency environment where the best idea wins and real results are the metrics that count?",
-    "requirements": [
-      "Then you may be the PR & Communications Manager we've been looking for.",
-      "Directive is the leading marketing agency for B2B.",
-      "We’re the go-to partner for enterprise brands tackling complex marketing challenges."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/directive/0a6dc8dd-f81c-4045-940a-36b5e63b947c",
-    "posted_at": "2026-12-08T15:29:07Z"
-  },
-  {
-    "id": "gh-behavox-8463226",
-    "title": "Strategic Customer Success Manager",
-    "company": "Behavox",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Strategic Customer Success Manager position at Behavox in Montreal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/behavox/jobs/8463226",
-    "posted_at": "2026-12-08T15:09:07Z"
-  },
-  {
-    "id": "gh-behavox-8463214",
-    "title": "Strategic Account Manager",
-    "company": "Behavox",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Strategic Account Manager position at Behavox in Montreal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/behavox/jobs/8463214",
-    "posted_at": "2026-12-08T15:09:00Z"
-  },
-  {
-    "id": "gh-epicgamesfrench-6209690004",
-    "title": "Programmeur senior en recherche, Epic Developer Assistant",
-    "company": "Epic Games (French)",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "CE QUI NOUS REND EPIC ? Au cœur du succès d'Epic se trouvent des personnes talentueuses et passionnées.",
-    "requirements": [
-      "Epic est fière de créer un environnement collaboratif, accueillant et créatif.",
-      "Que ce soit en développant des jeux primés ou en concevant une technologie de moteur qui permet à d'autres de créer des expériences…",
-      "Faire partie d'Epic, c'est rejoindre une équipe qui s'efforce continuellement de faire ce qui est juste pour sa communauté et ses…"
-    ],
-    "apply_url": "https://epicgames.com/careers/jobs/6209690004?gh_jid=6209690004",
-    "posted_at": "2026-12-08T15:01:13Z"
-  },
-  {
-    "id": "gh-epicgames-6209681004",
-    "title": "Senior Research Programmer, Epic Developer Assistant",
-    "company": "Epic Games",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment.",
-    "requirements": [
-      "PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years.",
-      "In this role, you will Design and build LLM-driven agents and tools that operate directly inside Unreal Engine, including engine-side…",
-      "For over 30 years we've been making award-winning games and engine technology that empowers others to make visually stunning games and 3D…",
-      "Epic's award-winning Unreal Engine technology not only provides game developers the ability to build high-fidelity, interactive experiences…"
-    ],
-    "apply_url": "https://epicgames.com/careers/jobs/6209681004?gh_jid=6209681004",
-    "posted_at": "2026-12-08T15:01:13Z"
-  },
-  {
-    "id": "gh-doordashcanada-8462127",
-    "title": "Strategic Account Executive",
-    "company": "DoorDash Canada",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "About the Team On the Inside Sales team, our mission is to promote growth in local economies by building connections with hospitality businesses across Canada and promoting the DoorDash platform. Stationed locally, this team owns new business development by creating deep partnerships with the most…",
-    "requirements": [
-      "About the Role We're looking for a Bilingual (English and knowledge of 1 more language is a plus) Strategic Account Executive to join our…",
-      "We expect this role to be mainly remote with some in-office presence & the ability to travel as needed for in-person collaboration through…",
-      "You’re excited about this opportunity because you will… Help transform the way restaurants increase their revenue through our on-demand…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8462127",
-    "posted_at": "2026-12-08T09:03:14Z"
-  },
-  {
-    "id": "ashby-vasco-9253e651-34e9-49f8-8332-f7417496b40e",
-    "title": "Account Executive",
-    "company": "Vasco",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT VASCO Vasco is the revenue context layer for AI agents. The product was built around one idea: confident is not the same as correct, and revenue decisions get made on confidence all the time.",
-    "requirements": [
-      "KEY RESPONSIBILITIES - Respond first to inbound leads, qualifying each one and routing it to the right next step - Own opportunities for…",
-      "We structure CRM, billing, calls, and support data into a semantic layer where every metric is sourced, every definition is locked, and…",
-      "Our cofounders Guillaume and Seb already built and sold one startup together; today they are building the product they wished they had."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/vasco/9253e651-34e9-49f8-8332-f7417496b40e",
-    "posted_at": "2026-12-08T02:35:59Z"
-  },
-  {
-    "id": "gh-towerresearchcapital-8460562",
-    "title": "Office Manager",
-    "company": "Tower Research Capital",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Tower Research Capital est une société renommée de négociation quantitative fondée en 1998. Tower a fondé ses affaires en se basant sur une plateforme à haute performance et sur des équipes de négociation indépendantes.",
-    "requirements": [
-      "Qualifications This position requires proficiency in both French and English, both spoken and written.",
-      "English proficiency is required as the position involves regular interactions with international anglophone team members.",
-      "At least 2 years of experience working in a corporate environment or human resources Experience working in Montreal for a US based company…"
-    ],
-    "apply_url": "https://www.tower-research.com/open-positions/?gh_jid=8460562",
-    "posted_at": "2026-12-07T23:12:02Z"
-  },
-  {
-    "id": "gh-captiveaire-8580821002",
-    "title": "Commercial HVAC Service Technician",
-    "company": "CaptiveAire",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "*$2000 Signing Bonus* NO EXPERIENCE/LICENSING REQUIRED! Employment Eligibility: Applicants must currently be legally authorized to work in Canada.",
-    "requirements": [
-      "*$2000 Signing Bonus* NO EXPERIENCE/LICENSING REQUIRED!",
-      "Employment Eligibility: Applicants must currently be legally authorized to work in Canada.",
-      "Service Area: Montreal and the surrounding areas Salary Salary based on experience Monthly bonus based on productivity and profits Why Work…",
-      "Leader in the industry for over 40 years with innovative technologies, unmatched service, competitive pricing, and rapid lead times.",
-      "Customer Care: Communicate clearly and professionally with facility managers, property owners, and team members regarding system status…"
-    ],
-    "apply_url": "https://www.captiveaire.com/Careers/Opening.asp?id=8580821002&gh_jid=8580821002",
-    "posted_at": "2026-12-07T21:19:24Z"
-  },
-  {
-    "id": "gh-tiree-5442906008",
-    "title": "Communauté de talents de Montréal – Portefeuille de bâtiments publics / Montreal Talent Community – Public Buildings Portfolio",
-    "company": "Tiree",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Outiller aujourd’hui, façonner demain Tiree, dont le siège social est situé à Ottawa, est une firme de gestion de projets bien établie qui compte plus de 25 ans d’expérience dans la réalisation de projets complexes de bâtiments et d’infrastructures dans les secteurs public et privé, de la…",
-    "requirements": [
-      "______________________________________________________________________________________________________ Empowering Today, Shaping Tomorrow…",
-      "Join Our Talent Community We’re connecting with Project Managers at all levels who have experience delivering public-sector building…",
-      "Public Buildings Experience We’re interested in professionals who have delivered projects in public buildings such as: Post-secondary and…",
-      "Instead of waiting to spot the right posting, your background goes directly to our Talent Acquisition team, so you’re front of mind when a…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tiree/jobs/5442906008",
-    "posted_at": "2026-12-07T20:55:39Z"
-  },
-  {
-    "id": "gh-lawzero-4224703009",
-    "title": "Mathematical Scientist for AI Safety Research",
-    "company": "LawZero",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Frontier AI companies are throwing billions of dollars into scaling existing architectures and methods such as next-token-prediction, direct preference optimization (DPO), reinforcement learning with human feedback (RLHF), and reinforcement learning with verified rewards (RLVR). These methods are…",
-    "requirements": [
-      "Share your knowledge about AI Safety and help researchers and engineers at LawZero better design and implement new ML algorithms and…",
-      "Skills and qualifications A PhD in machine learning, computer science, mathematics, statistics, or an adjacent area relevant to the…",
-      "Strong interest and ideally experience with technical AI safety, including an exceptional ability for abstract systems thinking.",
-      "Clear communications: the ability to articulate complex ideas verbally and in writing to both technical and non-technical audiences.",
-      "The ability to work in a collaborative environment and contribute to collective research goals."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lawzero/jobs/4224703009",
-    "posted_at": "2026-12-07T20:03:59Z"
-  },
-  {
-    "id": "gh-appdirect-8974589002",
-    "title": "Responsable des opérations de la place de marché - ITCloud",
-    "company": "AppDirect",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "À propos d’AppDirect Devenez un citoyen du monde à l’ère numérique et outillez une nouvelle génération d’entrepreneurs branchés aux quatre coins du globe. AppDirect offre une plateforme d’abonnement permettant de vendre n’importe quel produit en tant que service, et ce, par n’importe quel canal et…",
-    "requirements": [
-      "Nous alimentons des millions d’abonnements pour le compte d’organisations de partout dans le monde.",
-      "Notre action est toujours guidée par nos valeurs et notre culture – une culture qui vous permet d’être vu, de rester authentique et…",
-      "À propos d’ITCloud, une filiale d’AppDirect Ce poste relève de notre division ITCloud."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/appdirect/jobs/8974589002",
-    "posted_at": "2026-12-07T18:28:10Z"
-  },
-  {
-    "id": "ashby-lightspeedhq-79698a90-fcfa-4cf3-b47a-625a97527e4d",
-    "title": "Analyste principal(e) en information financière",
-    "company": "Lightspeedhq",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Merci de ta visite 👋 Es-tu activement à la recherche d’une nouvelle opportunité? Ou tu ne fais que jeter un coup d’œil au marché?",
-    "requirements": [
-      "Eh bien… tu te trouves au bon endroit!",
-      "Nous recherchons un(e) analyste principal(e) en information financière pour joindre notre équipe des finances à Montréal.",
-      "Relevant de la Gestionnaire, Information financière, tu seras un membre clé de l’équipe de l’information financière et tu participeras…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/79698a90-fcfa-4cf3-b47a-625a97527e4d",
-    "posted_at": "2026-12-07T18:21:45Z"
-  },
-  {
-    "id": "ashby-lightspeedhq-b37d1aad-f10f-4afe-abb2-ed23f71a0f69",
-    "title": "Senior Analyst, Financial Reporting",
-    "company": "Lightspeedhq",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market?",
-    "requirements": [
-      "What you’ll be doing: - Contribute to the preparation and review of quarterly/annual financial reports (Financial Statements, MD&A…",
-      "Well… you might just be in the right place!",
-      "We’re looking for a Senior Analyst, Financial Reporting to join our Finance team in Montreal."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/b37d1aad-f10f-4afe-abb2-ed23f71a0f69",
-    "posted_at": "2026-12-07T18:21:22Z"
-  },
-  {
-    "id": "lever-bhvr-9978c97f-bebf-412e-a9ba-6b392188768c",
-    "title": "Network & Systems Administration Team Lead - IT | Chef·fe d'équipe Administration de réseaux et systèmes - TI",
-    "company": "Bhvr",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms.",
-    "requirements": [
-      "We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour…",
-      "Our day to day revolves around two core business focuses: Services and Original Games.",
-      "Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional…"
-    ],
-    "apply_url": "https://jobs.lever.co/bhvr/9978c97f-bebf-412e-a9ba-6b392188768c",
-    "posted_at": "2026-12-07T15:29:19Z"
-  },
-  {
-    "id": "ashby-lightspeedhq-aed2fa5f-3d47-43ac-9ac7-a34612e141d0",
-    "title": "Administrateur(trice) réseau",
-    "company": "Lightspeedhq",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Merci de t'arrêter ici 👋 Tu cherches activement une nouvelle opportunité? Ou tu prends simplement le pouls du marché?",
-    "requirements": [
-      "Eh bien… tu pourrais être exactement à la bonne place!",
-      "On cherche une personne pour le rôle d'administrateur(trice) réseau afin de joindre notre équipe des opérations réseau à Montréal, Québec.",
-      "Dans ce rôle, tu contribueras à assurer la disponibilité, la performance et la sécurité du réseau d'entreprise interne de Lightspeed à…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/aed2fa5f-3d47-43ac-9ac7-a34612e141d0",
-    "posted_at": "2026-12-07T02:40:31Z"
-  },
-  {
-    "id": "gh-samsara-8236004",
-    "title": "Implementation Consultant",
-    "company": "Samsara",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Implementation Consultant position at Samsara in Montreal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
-    "posted_at": "2026-12-07T02:00:12Z"
-  },
-  {
-    "id": "ashby-serverobotics-937c9d76-c7b4-4019-a32e-93a3a0cfdf42",
-    "title": "Staff Product Security Engineer",
-    "company": "Serverobotics",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "At Serve Robotics, we’re reimagining how things move in cities. Our personable sidewalk robot is our vision for the future.",
-    "requirements": [
-      "WHO WE ARE We are tech industry veterans in software, hardware, and design who are pooling our skills to build the future we want to live…",
-      "We are solving real-world problems leveraging robotics, machine learning and computer vision, among other disciplines, with a mindful eye…",
-      "It’s designed to take deliveries away from congested streets, make deliveries available to more people, and benefit local businesses."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/serverobotics/937c9d76-c7b4-4019-a32e-93a3a0cfdf42",
-    "posted_at": "2026-12-05T00:08:59Z"
-  },
-  {
-    "id": "ashby-serverobotics-8d3291c3-e8f6-4ebb-b8a2-736cfa8969bc",
-    "title": "Staff Information Security Engineer",
-    "company": "Serverobotics",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "At Serve Robotics, we’re reimagining how things move in cities. Our personable sidewalk robot is our vision for the future.",
-    "requirements": [
-      "WHO WE ARE We are tech industry veterans in software, hardware, and design who are pooling our skills to build the future we want to live…",
-      "We are solving real-world problems leveraging robotics, machine learning and computer vision, among other disciplines, with a mindful eye…",
-      "- Engineer endpoint, email, browser, and collaboration security controls to mitigate phishing, account takeover, malware, and data exposure…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/serverobotics/8d3291c3-e8f6-4ebb-b8a2-736cfa8969bc",
-    "posted_at": "2026-12-05T00:07:35Z"
-  },
-  {
-    "id": "ashby-serverobotics-05b97d79-b3d2-453d-b505-e5a5e20ddfa6",
-    "title": "Staff Cloud Security Engineer",
-    "company": "Serverobotics",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "At Serve Robotics, we’re reimagining how things move in cities. Our personable sidewalk robot is our vision for the future.",
-    "requirements": [
-      "WHO WE ARE We are tech industry veterans in software, hardware, and design who are pooling our skills to build the future we want to live…",
-      "We are solving real-world problems leveraging robotics, machine learning and computer vision, among other disciplines, with a mindful eye…",
-      "Qualifications - Master's or Bachelor’s in computer science, engineering, or a related field.",
-      "- Eight years of relevant security or infrastructure engineering experience, including four years in cloud security.",
-      "- Hands-on security engineering experience in Google Cloud or AWS, covering IAM, networking, secr"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/serverobotics/05b97d79-b3d2-453d-b505-e5a5e20ddfa6",
-    "posted_at": "2026-12-05T00:01:42Z"
-  },
-  {
-    "id": "gh-behavox-8448450",
-    "title": "Strategic Account Manager",
-    "company": "Behavox",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "About Behavox Behavox is shaping the future for how businesses harness their most important raw material - data. Our mission is bold: Organize enterprise data into actionable information that protects and promotes the business growth of multinational companies around the world.",
-    "requirements": [
-      "The impact of the role is reliable account coverage: clients experience consistent, well-documented engagement, and senior Strategic…",
-      "Working knowledge of how communications surveillance, trade surveillance, compliant archiving, and policy management combine into a unified…",
-      "What You'll Do Client Engagement Cadence — Conducts scheduled client meetings and check-ins within the defined engagement cadence by…",
-      "Playbook Application — Applies established engagement plays across onboarding, adoption, and renewal preparation by selecting the right…",
-      "During the process we will begin by exploring the core factors regarding salary and location along with core experience and skills and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/behavox/jobs/8448450",
-    "posted_at": "2026-12-04T22:43:50Z"
-  },
-  {
-    "id": "ashby-xona-space-3a5d08fb-1290-42b0-988d-a4cf509a5a68",
-    "title": "Junior GNSS Specialist",
-    "company": "Xona Space",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "Xona is the navigational intelligence company bringing real-time, centimeter-level certainty to any device, anywhere on Earth. With Pulsar – the world’s most advanced PNT satellite infrastructure in Low Earth Orbit – Xona will offer a future-proof, backwards-compatible global positioning system…",
-    "requirements": [
-      "The ideal candidate is a hands-on engineer with a solid background in GNSS fundamentals, strong programming skills, and a passion for…",
-      "A significant portion of the role will involve supporting Pulsar timing performance testing, along with broader Pulsar and GNSS validation…",
-      "Xona is seeking a detail-oriented and highly motivated Junior GNSS Specialist to support the development, validation, and performance…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xona-space/3a5d08fb-1290-42b0-988d-a4cf509a5a68",
-    "posted_at": "2026-12-04T21:12:18Z"
-  },
-  {
-    "id": "ashby-baseten-3911c239-deab-42e3-b435-eb983ffa11b4",
-    "title": "Systems Engineer, Fleet Infrastructure",
-    "company": "Baseten",
-    "city": "Montreal, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT BASETEN Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer. By uniting applied AI research, flexible infrastructure, and seamless developer tooling, we enable companies operating at the…",
-    "requirements": [
-      "REQUIREMENTS - Experience administering and troubleshooting production Linux servers.",
-      "- Experience with hardware diagnostics and out-of-band management tools such as BMC, Redfish, or IPMI.",
-      "- Ability to automate operational workflows using Python, Bash, or similar tools.",
-      "- Experience driving vendor investigations, evaluating diagnoses, and verifying repairs."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4",
-    "posted_at": "2026-12-04T21:05:50Z"
-  },
-  {
-    "id": "gh-wppmedia-5500922008",
-    "title": "Canada - NA Template",
-    "company": "WPP Media",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and…",
-    "requirements": [
-      "Les certifications DSP constituent un atout, mais ne sont pas obligatoires.",
-      "WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at…",
-      "Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5500922008",
-    "posted_at": "2026-12-04T20:28:31Z"
   }
 ]
