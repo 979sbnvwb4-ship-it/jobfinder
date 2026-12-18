@@ -1,5 +1,249 @@
 [
   {
+    "id": "gh-doordashusa-8176863",
+    "title": "Product Design, Intern (Summer 2027)",
+    "company": "DoorDash USA",
+    "city": "New York, NY",
+    "job_type": "Internship",
+    "summary": "About the Team At DoorDash, design shapes how millions of people connect with their local economy and we put our customers at the center of our product strategy. Our design team crafts thoughtful experiences across the ecosystem, from consumers ordering their favorite meals to merchants growing…",
+    "requirements": [
+      "You will have the opportunity to join one of our core teams: Consumer, Merchant, Dasher, Ads & Promos, or Customer Experience & Integrity.",
+      "Based on your skills, interests, and business priorities you’ll be paired with a dedicated manager and supported by a community of…",
+      "We're excited about you because… You’re currently pursuing a degree in design or tech (e.g.",
+      "AI is already part of your process, and your portfolio includes at least one case study showing how you applied AI in your work or designed…",
+      "Applications for this position are accepted on an ongoing basis Compensation Actual compensation within the pay range listed below will be…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
+    "posted_at": "2026-12-18T12:48:33Z"
+  },
+  {
+    "id": "gh-nebius-5054683101",
+    "title": "Senior Product Manager, Growth",
+    "company": "Nebius",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "The skill is finding the one step in the funnel where a real change compounds, and having the discipline to ignore the rest.",
+      "Work with the developer experience owner on the surfaces the funnel runs through, including docs, onboarding, and the console.",
+      "What We’re Looking For 5+ years of product management experience, with a meaningful portion owning a growth or self-serve funnel.",
+      "Strong data skills: you can query the data yourself, design a test that answers the question, and tell a real result from noise.",
+      "Experience with a developer-facing or technical product, where the funnel runs through docs and an API rather than a marketing site."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5054683101",
+    "posted_at": "2026-12-18T12:42:42Z"
+  },
+  {
+    "id": "gh-nebius-4973737101",
+    "title": "Senior Product Manager, Enterprise",
+    "company": "Nebius",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "We expect you to have 6+ years of product management experience, with a meaningful part of it spent on enterprise products in B2B…",
+      "Experience building developer-facing or API products, with real understanding of what makes an API good to build against.",
+      "Experience building platform capabilities that enterprises depend on, such as identity, permissions, quotas, usage controls, audit, or…",
+      "The ability to turn many messy customer conversations into one clear, prioritized product argument.",
+      "Proven ability to drive alignment without formal authority, including with product owners who do not report to you."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4973737101",
+    "posted_at": "2026-12-18T12:41:57Z"
+  },
+  {
+    "id": "gh-nebius-5026688101",
+    "title": "Senior Full Stack Engineer (Agentic Search) - Platform",
+    "company": "Nebius",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "In this position, your responsibility will be to: Design and ship features end to end, from the interface to the services and data behind…",
+      "Go, C++ or C with some Python experience also fits Have built and operated latency-sensitive, high- QPS APIs: caching, async work, queues…",
+      "Actual compensation will be determined based on job-related factors, including experience, skills, qualifications, the level at which the…",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5026688101",
+    "posted_at": "2026-12-18T12:41:14Z"
+  },
+  {
+    "id": "gh-nebius-4919759101",
+    "title": "Senior SWE (Agentic Search) - Billing",
+    "company": "Nebius",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "Whether it's powering sales assistants, research copilots, or internal knowledge tools, we're the missing link between LLMs and the real…",
+      "Correctness is non-negotiable: every event must be measured precisely and every invoice must be right to the cent.",
+      "‌ In this position, your responsibility will be to: Design and operate the billing platform end to end, from usage events to invoices Build…",
+      "Actual compensation will be determined based on job-related factors, including experience, skills, qualifications, the level at which the…",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4919759101",
+    "posted_at": "2026-12-18T12:41:14Z"
+  },
+  {
+    "id": "gh-nebius-4906480101",
+    "title": "Senior/Lead Site Reliability Engineer - Kubernetes, Terraform",
+    "company": "Nebius",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "In this position, your responsibility will be to Design and operate reliable infrastructure for high-throughput data processing and…",
+      "Actual compensation will be determined based on job-related factors, including experience, skills, qualifications, the level at which the…",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4906480101",
+    "posted_at": "2026-12-18T12:41:04Z"
+  },
+  {
+    "id": "gh-nebius-4880295101",
+    "title": "Forward Deployed Engineer, Enterprise - Tavily",
+    "company": "Nebius",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "We expect you to have: 5+ years of software engineering experience, ideally in a customer-facing technical role such as Forward Deployed…",
+      "Strong hands-on engineering ability, especially with Python, APIs, backend systems, and production software development.",
+      "Experience building with LLMs, Retrieval-Augmented Generation, agent architectures, context engineering, and modern AI application stacks.",
+      "Experience working with enterprise customers, including technical discovery, POCs, solution design, stakeholder management, and production…",
+      "Ability to communicate clearly with both technical and executive stakeholders, including engineering leaders, product teams, AI teams, and…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4880295101",
+    "posted_at": "2026-12-18T12:40:57Z"
+  },
+  {
+    "id": "gh-nebius-4825218101",
+    "title": "Forward Deployed Engineer, Ecosystem - Tavily",
+    "company": "Nebius",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "We expect you to have: 3+ years of software engineering experience, ideally in a partner-facing, developer-facing, or customer-facing…",
+      "Strong hands-on engineering ability, especially with Python, APIs, SDKs, backend systems, and developer-facing integrations.",
+      "Experience building with LLMs, Retrieval-Augmented Generation, agent architectures, context engineering, and AI application frameworks.",
+      "Experience with at least one major agent or LLM orchestration framework, such as LangChain, LlamaIndex, LangGraph, OpenAI Agents SDK…",
+      "Strong product intuition and ability to design integrations that are technically sound, easy to use, and valuable for developers."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4825218101",
+    "posted_at": "2026-12-18T12:40:21Z"
+  },
+  {
+    "id": "gh-doordashusa-8393356",
+    "title": "Director, Product Design (IC), Merchant",
+    "company": "DoorDash USA",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About the role Restaurants are the heart of every neighborhood, yet most run on a patchwork of disconnected tools. We’re building DashOS, the operating system for the restaurant of the future.",
+    "requirements": [
+      "Experience leading and mentoring senior designers and raising the bar across design teams.",
+      "Experience with multi-surface, hardware-adjacent, or B2B operator products, and a strong point of view on AI-native design.",
+      "We expect this position to be filled by 01-16-2027 Compensation The successful candidate’s starting pay will fall within the pay range…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8393356",
+    "posted_at": "2026-12-18T12:11:08Z"
+  },
+  {
+    "id": "gh-doordashusa-8209943",
+    "title": "Design Program Manager, Logistics",
+    "company": "DoorDash USA",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About the Team Design Program Managers make DoorDash's Design Studio run better. As owner of the Logistics pillar within Design Operations, you're accountable for one of our most important operating outcomes: maximizing the bandwidth of the team.",
+    "requirements": [
+      "We're excited about you because you have… 5+ years in operations, program management, or business operations, building systems and tools…",
+      "Design/product/creative org experience is a plus; EA or Chief of Staff backgrounds are welcome if you've built beyond pure execution.",
+      "The ability to own an outcome independently at L4/L5 scope — you don't need the problem pre-scoped for you.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8209943",
+    "posted_at": "2026-12-18T12:07:36Z"
+  },
+  {
+    "id": "gh-doordashusa-8155050",
+    "title": "Staff Product Designer, Support",
+    "company": "DoorDash USA",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About the Team At DoorDash, design means making experiences for the people who order, the people who prepare, and the people who deliver. As a Designer at DoorDash, you want to build things that matter to real people.",
+    "requirements": [
+      "You will report to the head design for Customer Experience and Integrity, working alongside designers focused on support experience…",
+      "You’re excited about this opportunity because you will… Define projects with a clear point of view on what to build, writing briefs that…",
+      "You're at your best when you can move from idea to shipped product quickly, bringing experiences to life that reach and influence users at…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155050",
+    "posted_at": "2026-12-18T12:02:42Z"
+  },
+  {
+    "id": "gh-doordashusa-8230773",
+    "title": "Staff Product Designer, New Bets",
+    "company": "DoorDash USA",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About the Role At DoorDash we are redefining what it means to be a designer. We are building towards a team of makers, builders, and doers.",
+    "requirements": [
+      "You have a portfolio that shows projects that demonstrate craft excellence, systems thinking, and leadership through influence You reach…",
+      "Between 2005 and 2015, \"web designer\" became \"product designer\" and the scope widened.",
+      "The same shift is happening now — LLMs are expanding the T again, toward strategy on one end and direct execution on the other."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8230773",
+    "posted_at": "2026-12-18T12:01:41Z"
+  },
+  {
+    "id": "gh-doordashusa-8155051",
+    "title": "Staff Product Designer, Merchant Marketing",
+    "company": "DoorDash USA",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About the Role A neighborhood bakery doesn't have a marketing team. It has an owner who closes at 8pm and still has to figure out why Tuesdays are slow.",
+    "requirements": [
+      "You'll own the design vision for two connected areas: Agentic marketing: the ML- and LLM-powered experience that helps merchants set goals…",
+      "This role reports to the Design director for Ads & Promotions (Restaurant Experience Team) and can be based in New York City, San…",
+      "You're excited about this opportunity because you will… Set the vision and define projects with a clear point of view, writing briefs that…",
+      "Compensation The successful candidate's starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155051",
+    "posted_at": "2026-12-18T12:00:23Z"
+  },
+  {
+    "id": "gh-robinhood-7997547",
+    "title": "Assistant General Counsel, Derivatives",
+    "company": "Robinhood",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Join us in building the future of finance. Our mission is to democratize finance for all.",
+    "requirements": [
+      "We are looking for an attorney with experience in prediction markets, futures, securities and futures commission merchant/broker-dealer…",
+      "Our office experience is intentional, energizing, and designed to fully support high-performing teams.",
+      "degree (or foreign equivalent) and membership in at least 1 U.S.",
+      "state bar 7+ years of legal practice, including in-house experience, specializing in CFTC and/or SEC regulatory law Knowledge or expertise…",
+      "Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not."
+    ],
+    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7997547?t=gh_src=&gh_jid=7997547",
+    "posted_at": "2026-12-18T11:53:10Z"
+  },
+  {
+    "id": "gh-fanaticsfbg-4437956009",
+    "title": "Senior Software Engineering Manager (REMOTE)",
+    "company": "Fanatics Betting & Gaming",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Overview : As a Senior Engineering Manager at Fanatics, you will be a technical leader with the ability to grow and scale engineering teams…",
+      "Fundamentally, we are one team in everything we do, from the user experience to coding and architecture.",
+      "Drive reliable and predictable team execution by setting clear objectives, using data and KPIs to drive transparency, and champion…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4437956009",
+    "posted_at": "2026-12-18T11:48:26Z"
+  },
+  {
     "id": "gh-onemedical-8499949",
     "title": "Float Medical Phlebotomist (Chelsea)",
     "company": "One Medical",
@@ -2915,247 +3159,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/saatva/jobs/4549243009",
     "posted_at": "2026-12-12T00:34:48Z"
-  },
-  {
-    "id": "gh-purestorage-8401113",
-    "title": "Senior Director, Executive & Equity Compensation",
-    "company": "Everpure",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI…",
-    "requirements": [
-      "Executive and equity compensation programs must directly support this strategy by reinforcing long-term value creation, sustainable ARR…",
-      "Executive Offer Design Partner closely with executive recruiting to ensure offers are competitive in real market conditions, not only in…",
-      "Direct experience supporting Compensation Committee governance processes and recurring executive compensation cycles.",
-      "Advanced financial modeling capability and ability to translate complex analyses into executive-ready materials.",
-      "Proven ability to build structured governance and operating processes for high-visibility programs."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8401113",
-    "posted_at": "2026-12-12T00:31:22Z"
-  },
-  {
-    "id": "gh-baselayer-5494879008",
-    "title": "Partnerships Manager",
-    "company": "Baselayer",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "ABOUT BASELAYER Every business in America needs a bank account to exist. The system that decides whether they're real, who's behind them, and whether they're a risk, runs on infrastructure from the 1980s.",
-    "requirements": [
-      "The legacy credit bureaus took 50 years to build something that gets 60% match rates.",
-      "We've built something that gets 98% in under two years.",
-      "WHAT YOU'LL DO Own and scale strategic partnerships end-to-end, from sourcing and structuring to activation, enablement, and long-term…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/baselayer/jobs/5494879008",
-    "posted_at": "2026-12-12T00:30:34Z"
-  },
-  {
-    "id": "gh-glance-8474069",
-    "title": "Director – Demand Partnerships, Glance TV",
-    "company": "Glance",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Glance Glance is an intelligent shopping agent, redefining the commerce experience. Powered by proprietary agentic intelligence and generative AI, Glance delivers a hyper-personalized consumer experience across mobile and TV — shaping the new era of shopping.",
-    "requirements": [
-      "Glance Glance is an intelligent shopping agent, redefining the commerce experience.",
-      "Powered by proprietary agentic intelligence and generative AI, Glance delivers a hyper-personalized consumer experience across mobile and…",
-      "Location: This is an on-site role based in our New York, NY, or San Mateo, CA, office Travel will be required for industry events and…",
-      "The Experience We Need: Track Record & Relationships 10+ years of experience in advertising, ad tech, digital media monetization, or…",
-      "Demonstrated ability to originate partnerships, negotiate complex commercial agreements, and independently drive revenue outcomes."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/glance/jobs/8474069",
-    "posted_at": "2026-12-12T00:11:38Z"
-  },
-  {
-    "id": "ashby-neko-health-d9b6ef68-1e65-4f7d-9176-dffdf9d79f89",
-    "title": "Clinic Communications Lead",
-    "company": "Neko Health",
-    "city": "New York, NY",
-    "job_type": "Full-time",
-    "summary": "MISSION Neko Health is a health technology company that opened its first clinic in Stockholm in 2018, founded by Daniel Ek and Hjalmar Nilsonne. In one hour, our scan combines radiation-free imaging, heart and circulation measurements, and same-visit blood results with time to talk it through with…",
-    "requirements": [
-      "What You'll Deliver in the First 6-12 Months - A 2027 Clinic Comms roadmap, agreed with clinic leaders and the People team, that sets out…",
-      "We design and build our own hardware, software and clinical protocols, and more than 100,000 members have already had a scan, with 75%…",
-      "As a team, we chase 10X, not 10%, and we’re looking for people who think the same way to help us scale what we’ve started in Sweden, the…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/neko-health/d9b6ef68-1e65-4f7d-9176-dffdf9d79f89",
-    "posted_at": "2026-12-12T00:09:14Z"
-  },
-  {
-    "id": "ashby-handshake-7e52439a-ce4f-48f9-95ea-f263f248823b",
-    "title": "Strategic Projects Lead, Benchmarks",
-    "company": "Handshake",
-    "city": "New York, NY",
-    "job_type": "Full-time",
-    "summary": "ABOUT HANDSHAKE Handshake was founded on a simple belief that everyone deserves a path to a great career, regardless of where they went to school or who they know. Today, we power 25 million job seekers, 1 million+ employers, and 1,600 educational institutions.",
-    "requirements": [
-      "We believe that data spend for AI training will increase by 3-5x in the next few years and continue for much longer as models take on new…",
-      "In 2025, we started Handshake AI and built the fastest-growing AI data business in history.",
-      "We work directly with frontier AI lab researchers to create evaluations, publish benchmarks, and push the boundary of data."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/handshake/7e52439a-ce4f-48f9-95ea-f263f248823b",
-    "posted_at": "2026-12-12T00:07:07Z"
-  },
-  {
-    "id": "ashby-astronomer-39113faa-9a91-46d5-902c-aff48864b220",
-    "title": "Director, Editorial Content and Strategy",
-    "company": "Astronomer",
-    "city": "New York, NY",
-    "job_type": "Full-time",
-    "summary": "Astronomer empowers data teams to bring mission-critical software, analytics, and AI to life and is the company behind Astro, the industry-leading unified DataOps platform powered by Apache Airflow®. Astro accelerates building reliable data products that unlock insights, unleash AI value, and power…",
-    "requirements": [
-      "Trusted by more than 900 of the world’s leading enterprises, including Datadog, American Express, Expedia, Adobe, Autodesk, Together AI…",
-      "To learn more, visit www.astronomer.io http://www.astronomer.io.",
-      "ABOUT ASTRONOMER AND THE ROLE We're at a key inflection point in our growth, and the stories we tell matter more than ever."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/astronomer/39113faa-9a91-46d5-902c-aff48864b220",
-    "posted_at": "2026-12-12T00:06:03Z"
-  },
-  {
-    "id": "gh-flex-4743455005",
-    "title": "Senior Director, New Vertical Sales- Mortgage (Remote)",
-    "company": "Flex",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and…",
-    "requirements": [
-      "What you’ll bring 10+ years of experience in enterprise sales, business development, or strategic partnerships — with meaningful experience…",
-      "Deep knowledge of the mortgage ecosystem: You understand the dynamics between lenders and consumers — and you know how payment flexibility…",
-      "Compensation The compensation range for this role will be commensurate with the candidate's experience and Flex's internal leveling…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flex/jobs/4743455005",
-    "posted_at": "2026-12-12T00:04:38Z"
-  },
-  {
-    "id": "gh-flex-4687391005",
-    "title": "Vice President of Sales, New Verticals",
-    "company": "Flex",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and…",
-    "requirements": [
-      "Key Qualifications 12+ years of experience in enterprise sales, strategic partnerships, or business development within FinTech or payments…",
-      "Experience building and managing high-performing sales teams in a growth-stage or early-stage environment; you know how to hire, ramp, and…",
-      "Demonstrated ability to close first-of-kind, complex enterprise deals involving novel product offerings and multi-party negotiations.",
-      "High proficiency with Salesforce and data-driven sales methodologies; strong forecasting and pipeline management discipline.",
-      "Compensation Flex takes a market-based approach to pay, ensuring compensation is commensurate with a candidate's experience and our…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flex/jobs/4687391005",
-    "posted_at": "2026-12-12T00:04:38Z"
-  },
-  {
-    "id": "gh-anthropic-5430205008",
-    "title": "Security Risk & Compliance, Data Centers & Compute",
-    "company": "Anthropic",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "The compliance team uses this understanding to provide direction to internal partners on the priorities of security and safety requirements…",
-      "This opportunity is unique, as we work to secure today’s most novel and valuable asset types, we must build a new kind of compliance…",
-      "Coordinate engagements with independent assessors to earn security and privacy certifications and attestations important to Anthropic…",
-      "Minimum qualifications Have 8+ years of progressive experience in audit and compliance roles, with direct ownership of…",
-      "Thrive in ambiguous, fast-paced environments where you'll need to build processes from scratch Are comfortable organizing time-bounded task…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5430205008",
-    "posted_at": "2026-12-12T00:01:32Z"
-  },
-  {
-    "id": "gh-coast-6290860004",
-    "title": "Senior Compliance Manager, Product and Marketing",
-    "company": "Coast",
-    "city": "New York, NY",
-    "job_type": "Contract",
-    "summary": "What is Coast Coast is the spend management platform for businesses that run in the field and office — contractors, trades companies, and field service businesses. Coast's cards and software give businesses one place to see and control every dollar moving through their business: fuel, field…",
-    "requirements": [
-      "Requirements 8+ years of experience in product compliance, compliance advisory, or regulatory risk roles within fintech, payments, card…",
-      "Working knowledge of advertising and B2B marketing regulation (UDAP laws, FTC advertising standards, CAN-SPAM, TCPA) and of the commercial…",
-      "Experience advising Product and Engineering teams during development of technology-enabled financial products, influencing decisions…",
-      "Working knowledge of privacy requirements as they apply to products and marketing (such as consent, tracking technologies, and privacy…",
-      "Experience working with bank partners or within a bank partnership model, including supporting partner reviews, audits, or regulatory…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/coast/jobs/6290860004",
-    "posted_at": "2026-12-12T00:01:31Z"
-  },
-  {
-    "id": "gh-wizinc-4735492006",
-    "title": "Global Director, Security Outcome Architects (SOA)",
-    "company": "Wiz, Inc.",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context.",
-    "requirements": [
-      "At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth.",
-      "Minimum qualifications Bachelor's degree in Computer Science, Engineering, Cybersecurity, a related technical field, or equivalent…",
-      "12 years of experience leading post-sales technical delivery, enterprise solutions architecture, professional services, or customer…",
-      "Experience operating with an AI-first mindset—re-architecting post-sales delivery workflows from first principles with AI agents, automated…",
-      "Demonstrated experience serving as an executive sponsor and trusted advisor to enterprise C-suite leaders (CISOs, CIOs, VPs of Engineering)…"
-    ],
-    "apply_url": "https://www.wiz.io/careers/job/4735492006/:title?gh_jid=4735492006",
-    "posted_at": "2026-12-11T13:11:08Z"
-  },
-  {
-    "id": "gh-financialtimes33-5042359101",
-    "title": "US Markets Editor",
-    "company": "Financial Times",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "About us The Financial Times is one of the world’s leading news organisations, globally recognised for its authority, integrity and accuracy, with a mission to deliver quality information and services worldwide. At the FT, curiosity thrives and ambitious thinking is rewarded.",
-    "requirements": [
-      "With no fixed path, you’ll discover new skills and forge a career that can take you anywhere.",
-      "The US markets editor must have a strong grasp of the technical aspects of markets, while also being able to break down jargon into…",
-      "They will frequently be called on to write splashes during periods of financial turmoil, so strong writing skills are crucial.",
-      "Their success will be measured by their ability to pull back the curtain on the institutions, people and forces driving financial markets —…",
-      "To ensure pay fairness, the successful candidate will be offered a salary within the estimated salary range based on a number of…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5042359101",
-    "posted_at": "2026-12-11T13:00:59Z"
-  },
-  {
-    "id": "gh-clear-8476272",
-    "title": "Senior Manager, Strategic Partnerships - TSA PreCheck",
-    "company": "CLEAR - Corporate",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "CLEAR is building THE secure identity company of the future. Our mission is to make experiences safer and easier—physically and digitally.",
-    "requirements": [
-      "What you'll do: Develop and execute CLEAR’s out-of-airport PreCheck distribution strategy, building a 12-18 month roadmap to expand…",
-      "The base salary range for this role is $145,000 - $175,000, depending on levels of skills and experience.",
-      "Salaries will vary depending on various factors which include, but are not limited to location, education, skills, experience and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/clear/jobs/8476272",
-    "posted_at": "2026-12-11T12:51:51Z"
-  },
-  {
-    "id": "gh-usenourish-5507891008",
-    "title": "Senior / Staff Product Manager, Growth (Acquisition)",
-    "company": "Nourish",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost, bad patient experience. We're building a new system from the ground up.",
-    "requirements": [
-      "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost…",
-      "Founded four years ago, we've completed millions of appointments, tripled year-over-year, and partnered with health plans covering 200M+…",
-      "Key Responsibilities: Own the end-to-end experience to help new patients discover and get started with Nourish, across our website and…",
-      "We’d love to hear from you if: You have 5+ years of product management experience, with measurable success in growth-focused roles where…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/usenourish/jobs/5507891008",
-    "posted_at": "2026-12-11T12:43:17Z"
-  },
-  {
-    "id": "gh-hellofresh-8473614",
-    "title": "Manager, Center of Excellence, Global Indirect Procurement",
-    "company": "HelloFresh",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "The Role You will join the global Centre of Excellence, which designs and safeguards how Indirect Procurement works across processes, systems, governance and data. You will be the functional expert for our spend data platform (Sievo), lead cross-functional projects in alignment with the category…",
-    "requirements": [
-      "What you'll bring Solid experience in spend analytics, procurement data or a similar analytical role, ideally in indirect procurement.",
-      "Hands-on experience with a spend analytics platform such as Sievo, or comparable tools.",
-      "Experience with Workday Procurement is a plus.",
-      "Strong analytical skills, including advanced spreadsheet skills, data modelling and a working understanding of databases.",
-      "Experience defining savings methodologies and tracking savings in a way that is defensible to Finance."
-    ],
-    "apply_url": "https://careers.hellofresh.com/global/en/job/8473614?gh_jid=8473614",
-    "posted_at": "2026-12-11T12:21:22Z"
   }
 ]
