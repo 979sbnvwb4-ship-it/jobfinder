@@ -1,5 +1,167 @@
 [
   {
+    "id": "lever-grailbio-25201ec9-8da2-447f-a006-abd4ffebe251",
+    "title": "Staff Software Development Engineer - Enterprise AI Platform #5069",
+    "company": "Grailbio",
+    "city": "Sunnyvale, CA",
+    "job_type": "Full-time",
+    "summary": "Our mission is to detect cancer early, when it can be cured. We are working to change the trajectory of cancer mortality and bring stakeholders together to adopt innovative, safe, and effective technologies that can transform cancer care.",
+    "requirements": [
+      "This role is expected to set a high bar for architectural simplicity, reliability, security, analytical and evaluation rigor, and user…",
+      "We are a healthcare company, pioneering new technologies to advance early cancer detection.",
+      "We have built a multi-disciplinary organization of scientists, engineers, and physicians and we are using the power of next-generation…"
+    ],
+    "apply_url": "https://jobs.lever.co/grailbio/25201ec9-8da2-447f-a006-abd4ffebe251",
+    "posted_at": "2026-12-18T23:41:59Z"
+  },
+  {
+    "id": "gh-yugabyte-4737581006",
+    "title": "Senior Corporate Counsel",
+    "company": "YugabyteDB",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Senior Corporate Counsel position at YugabyteDB in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/yugabyte/jobs/4737581006",
+    "posted_at": "2026-12-18T22:50:00Z"
+  },
+  {
+    "id": "gh-ceribell-6113860004",
+    "title": "Senior Manager, Applied AI Engineering",
+    "company": "Ceribell, Inc",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Senior Manager, Applied AI Engineering position at Ceribell, Inc in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ceribell/jobs/6113860004",
+    "posted_at": "2026-12-18T21:52:35Z"
+  },
+  {
+    "id": "gh-coreweave-4735126006",
+    "title": "Revenue Operations Process Lead, Quote-to-Cash",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Revenue Operations Process Lead, Quote-to-Cash position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4735126006&board=coreweave&gh_jid=4735126006",
+    "posted_at": "2026-12-18T21:28:11Z"
+  },
+  {
+    "id": "ashby-leadbank-33723023-2adb-4284-8557-6f6bb466d32e",
+    "title": "Program Lead, Risk & Compliance Technology",
+    "company": "Leadbank",
+    "city": "Sunnyvale, CA",
+    "job_type": "Full-time",
+    "summary": "About Lead Bank Lead is a banking infrastructure platform trusted by the most innovative companies to power complex financial products. We enable fintechs to offer compliant, programmable services like payments, lending, and digital assets at scale.",
+    "requirements": [
+      "Today, Lead is one of the only API-first, developer-focused partner banks with the financial, regulatory, and legal expertise required to…",
+      "Banking has moved beyond traditional institutions and is now embedded directly into everyday experiences, meaning companies need modern…",
+      "We operate offices in San Francisco, Sunnyvale, and New York City, and an FDIC-insured bank in Kansas City."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/leadbank/33723023-2adb-4284-8557-6f6bb466d32e",
+    "posted_at": "2026-12-18T20:49:43Z"
+  },
+  {
+    "id": "gh-doordashusa-8500223",
+    "title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement",
+    "company": "DoorDash USA",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement position at DoorDash USA in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500223",
+    "posted_at": "2026-12-18T19:39:48Z"
+  },
+  {
+    "id": "gh-doordashusa-8501052",
+    "title": "Associate Manager, Marketing Science, Organic Search & AI Discovery",
+    "company": "DoorDash USA",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Associate Manager, Marketing Science, Organic Search & AI Discovery position at DoorDash USA in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8501052",
+    "posted_at": "2026-12-18T19:28:32Z"
+  },
+  {
+    "id": "gh-apptronik-6266166004",
+    "title": "Engineering Manager - Dexterous Manipulation",
+    "company": "Apptronik",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Engineering Manager - Dexterous Manipulation position at Apptronik in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/apptronik/jobs/6266166004?gh_jid=6266166004",
+    "posted_at": "2026-12-18T18:48:57Z"
+  },
+  {
+    "id": "gh-doordashusa-8500235",
+    "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
+    "company": "DoorDash USA",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate) position at DoorDash USA in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
+    "posted_at": "2026-12-18T18:26:10Z"
+  },
+  {
+    "id": "gh-coreweave-4734103006",
+    "title": "Senior Security Engineer, OT Security Operations",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Senior Security Engineer, OT Security Operations position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006",
+    "posted_at": "2026-12-18T18:16:52Z"
+  },
+  {
+    "id": "ashby-illumio-572ba245-e6d4-46ca-bdce-f966c14aec03",
+    "title": "Sr. Product Marketing Manager, Segmentation",
+    "company": "Illumio",
+    "city": "Sunnyvale, CA",
+    "job_type": "Full-time",
+    "summary": "Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments –…",
+    "requirements": [
+      "Illumio Segmentation — built on our Zero Trust Segmentation approach and recognized as a Leader in the Forrester Wave™ for…",
+      "Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the…",
+      "LOCATION: 4 ON-SITE DAYS A WEEK IN SUNNYVALE, CA."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/illumio/572ba245-e6d4-46ca-bdce-f966c14aec03",
+    "posted_at": "2026-12-18T17:53:54Z"
+  },
+  {
+    "id": "gh-coreweave-4736351006",
+    "title": "Associate AI Operations Engineer",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Associate AI Operations Engineer position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006",
+    "posted_at": "2026-12-18T16:38:01Z"
+  },
+  {
     "id": "gh-coreweave-4717610006",
     "title": "Senior Security Operations Engineer",
     "company": "CoreWeave",
@@ -2758,203 +2920,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507781009",
     "posted_at": "2026-12-11T22:10:53Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4507789009",
-    "title": "Summer 2027 Internship - Manufacturing Planning & Analytics Intern",
-    "company": "Fanatics Collectibles",
-    "city": "Sunnyvale, CA",
-    "job_type": "Internship",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "What You Bring Required Qualifications Currently pursuing a bachelor's degree in Industrial Engineering, Supply Chain, Operations…",
-      "Data analysis skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009",
-    "posted_at": "2026-12-11T22:10:53Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4471570009",
-    "title": "Supervisor, Environmental Health and Safety",
-    "company": "Fanatics Collectibles",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "Qualifications: Bachelor’s degree in Environmental Science, Occupational Health and Safety, or related field.",
-      "Minimum 3 years of experience in EHS management or a similar role."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4471570009",
-    "posted_at": "2026-12-11T22:10:53Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4506467009",
-    "title": "Supervisor, Security & Loss Prevention - 2nd Shift",
-    "company": "Fanatics Collectibles",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Together, we are reimagining every part of the collectibles experience for fans, partners, and creators.",
-      "This role requires excellent situational awareness, attention to detail, self-initiative, and strong conflict resolution & de-escalation…",
-      "Time Management & Task Prioritization Demonstrate effective time management and organizational skills to independently manage competing…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4506467009",
-    "posted_at": "2026-12-11T22:10:53Z"
-  },
-  {
-    "id": "gh-coreweave-4712580006",
-    "title": "Sr Technical Due Diligence Design Engineer",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "This position demands strong engineering judgment, the ability to interpret information across multiple disciplines, and the confidence to…",
-      "Frequent travel to prospective data center locations is required.",
-      "Support site evaluation and feasibility efforts by identifying technical risks, constraints, opportunities, and required upgrades.",
-      "Collaborate with internal SMEs and the broader design team as required—resolving early-stage questions independently where possible and…",
-      "Review site infrastructure capabilities, including power availability, redundancy options, upstream utility constraints, delivery…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4712580006&board=coreweave&gh_jid=4712580006",
-    "posted_at": "2026-12-11T20:54:53Z"
-  },
-  {
-    "id": "gh-coreweave-4735688006",
-    "title": "Technical Project Manager, Machine Infra",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Key Responsibilities: Own end-to-end master scheduling of raw material deliveries across multiple data center projects Generate bills of…",
-      "The starting salary will be determined by job-related knowledge, skills, experience, and the market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4735688006&board=coreweave&gh_jid=4735688006",
-    "posted_at": "2026-12-11T20:41:37Z"
-  },
-  {
-    "id": "gh-crestwoodcareers-8232835003",
-    "title": "Licensed Vocational Nurse (LVN) | Registered Nurse (RN)",
-    "company": "Crestwood Behavioral Health",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Are you looking for a meaningful role in behavioral health and have the desire to work with an organization that puts people first? If you have a passion for helping others along their recovery journey, then we invite you to join our Crestwood family!",
-    "requirements": [
-      "For more than 50+ years Crestwood has been committed to creating innovative recovery programs and developing compassionate communities that…",
-      "Our model of care focuses on a personal and self-directed process that empowers the people we serve and helps them to develop the skills to…",
-      "Knowledge of general nursing theory and practice.",
-      "Ability to supervise.",
-      "Ability to work cooperatively with other staff members."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/crestwoodcareers/jobs/8232835003",
-    "posted_at": "2026-12-11T20:12:18Z"
-  },
-  {
-    "id": "ashby-crusoe-86648ef3-257a-4914-9704-4dab3a0d39ef",
-    "title": "Senior Staff Software Engineer - Linux Security",
-    "company": "Crusoe",
-    "city": "Sunnyvale, CA",
-    "job_type": "Full-time",
-    "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads.",
-    "requirements": [
-      "About the Role: The Crusoe Cloud Software Development team is seeking a passionate and experience Senior Staff Software Engineer - Linux…",
-      "When you join Crusoe, you join a team that is building the future, faster.",
-      "We're in the midst of the greatest industrial revolution of our time."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Crusoe/86648ef3-257a-4914-9704-4dab3a0d39ef",
-    "posted_at": "2026-12-11T20:02:53Z"
-  },
-  {
-    "id": "gh-lotusworks-4600137101",
-    "title": "Mechanical Commissioning Engineer",
-    "company": "LotusWorks",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "LotusWorks is an Engineering Services provider specializing in managing Commissioning, Construction Services, Calibration, Operations & Maintenance scopes of work within global manufacturing facilities. LotusWorks operates globally across EMEA and North America partnering with the world's leading…",
-    "requirements": [
-      "This role requires strong technical knowledge, documentation skills, and the ability to coordinate with multiple project stakeholders.",
-      "Validate cleanroom AHU performance and required certifications.",
-      "Skills Required: Minimum 4 years commissioning HVAC, boilers, chillers, air handlers, roof top units in a semiconductor environment.",
-      "Strong knowledge of ASHRAE commissioning guidelines and energy standards.",
-      "Experience with cleanroom and critical environment systems is highly desirable."
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4600137101",
-    "posted_at": "2026-12-11T19:45:48Z"
-  },
-  {
-    "id": "gh-coreweave-4612021006",
-    "title": "Staff Software Engineer - Build, Test, Deployment",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "You'll set the technical vision across CI and build infrastructure, test experience, and delivery systems.",
-      "Qualifications 10+ years of experience in software or infrastructure engineering, with a track record of building and operating production…",
-      "Strong proficiency in Go as a primary programming language for building production systems.",
-      "Expert-level knowledge of Kubernetes, including its architecture, core components, and extension points (operators, CRDs, admission…",
-      "Extensive hands-on experience with CI/CD systems (GitHub Actions, Buildkite, ArgoCD, Flux), GitOps-based delivery, and progressive…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4612021006&board=coreweave&gh_jid=4612021006",
-    "posted_at": "2026-12-11T19:34:57Z"
-  },
-  {
-    "id": "gh-seyond-6290503004",
-    "title": "Sales Manager, West",
-    "company": "Seyond",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Seyond™ is a global leader in high fidelity LiDAR solutions, powering the future of mobility across ADAS, ITS, Robotics, Stationary and Off-Road industries. Seyond delivers a dynamic portfolio of robust, high resolution LiDAR sensors, perception software, and the Seyond ITS Management Platform…",
-    "requirements": [
-      "Maintain updated knowledge and proficiency of product lines and pricing strategy.",
-      "Apply the domain knowledge in intelligent sensors to provide value-adding services for customers and market intelligence for our future…",
-      "What qualifications and skills will make you succeed in this role?",
-      "Bachelor's degree in engineering, business administration, or related discipline.",
-      "3-4+ years’ experience working as Business Development, Sales, Technical Sales, Product Manager, or Subject Matter Expert in sensors…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/seyond/jobs/6290503004",
-    "posted_at": "2026-12-11T19:34:00Z"
-  },
-  {
-    "id": "gh-lotusworks-4655756101",
-    "title": "Instrumentation and Controls Commissioning Engineer",
-    "company": "LotusWorks",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "LotusWorks is an Engineering Services provider specializing in managing Commissioning, Construction Services, Calibration, Operations & Maintenance scopes of work within global manufacturing facilities. LotusWorks operates globally across EMEA and North America partnering with the world's leading…",
-    "requirements": [
-      "Skills Required: Experience in instrumentation and controls commissioning within semiconductor, advanced manufacturing, pharmaceutical…",
-      "Experience with PLC, SCADA, DCS, BMS, and associated industrial control platforms.",
-      "Knowledge of pressure, temperature, flow, level, and analytical instrumentation.",
-      "Experience performing loop checks, point-to-point testing, calibration, and functional performance testing.",
-      "Ability to interpret P&IDs, control schematics, wiring diagrams, instrumentation drawings, and sequences of operation."
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4655756101",
-    "posted_at": "2026-12-11T19:29:23Z"
-  },
-  {
-    "id": "gh-thegialliancemanagementllccompany-4008336008",
-    "title": "Gastroenterology Physician, Sunnyvale, TX",
-    "company": "The Specialty Alliance",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Discover the advantages of Advanced Independent Practice - Texas Digestive Disease Consultants (TDDC) - Sunnyvale - powered by GI Alliance. As a member of GI Alliance (GIA), TDDC - Sunnyvale is supported by the nation’s leading patient-focused, excellence-driven gastroenterology network that is…",
-    "requirements": [
-      "This partnership empowers TDDC - Sunnyvale to deliver superior, individualized patient care by leveraging GI Alliance’s robust, world-class…",
-      "Practice Model: Outpatient only No ER call No nights or weekends 3 Physician practice with APPs Investment opportunity in a top-ranked ASC…",
-      "Every decision we make is anchored in strengthening patient care."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/4008336008",
-    "posted_at": "2026-12-11T18:44:02Z"
   }
 ]

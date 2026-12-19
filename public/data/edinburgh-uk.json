@@ -1,5 +1,135 @@
 [
   {
+    "id": "gh-fanduel-7201317",
+    "title": "Data Engineering Manager",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Data Engineering Manager position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=7201317",
+    "posted_at": "2026-12-18T20:39:25Z"
+  },
+  {
+    "id": "gh-fanduel-8201022",
+    "title": "Data Platform Engineer",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Data Platform Engineer position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8201022",
+    "posted_at": "2026-12-18T20:39:25Z"
+  },
+  {
+    "id": "gh-fanduel-8258210",
+    "title": "Product Manager - Delivery",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Product Manager - Delivery position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8258210",
+    "posted_at": "2026-12-18T20:39:25Z"
+  },
+  {
+    "id": "gh-fanduel-8112079",
+    "title": "Senior Software Engineer - Core Marketing Platforms",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer - Core Marketing Platforms position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8112079",
+    "posted_at": "2026-12-18T20:39:25Z"
+  },
+  {
+    "id": "gh-fanduel-8402152",
+    "title": "Senior Staff Software Engineer",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Senior Staff Software Engineer position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8402152",
+    "posted_at": "2026-12-18T20:39:25Z"
+  },
+  {
+    "id": "gh-fanduel-8112084",
+    "title": "Software Engineer - Core Marketing Platforms",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Software Engineer - Core Marketing Platforms position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8112084",
+    "posted_at": "2026-12-18T20:39:25Z"
+  },
+  {
+    "id": "gh-fanduel-8433559",
+    "title": "Technical Release Specialist",
+    "company": "FanDuel",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Technical Release Specialist position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8433559",
+    "posted_at": "2026-12-18T20:39:25Z"
+  },
+  {
+    "id": "gh-realchemistry-5514939008",
+    "title": "Associate Account Director (PR/Comms)",
+    "company": "Real Chemistry",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Associate Account Director (PR/Comms) position at Real Chemistry in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5514939008",
+    "posted_at": "2026-12-18T13:48:36Z"
+  },
+  {
+    "id": "gh-realchemistry-5504754008",
+    "title": "Senior Account Director (PR & Comms)",
+    "company": "Real Chemistry",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Senior Account Director (PR & Comms) position at Real Chemistry in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5504754008",
+    "posted_at": "2026-12-18T13:33:21Z"
+  },
+  {
+    "id": "gh-realchemistry-5507528008",
+    "title": "Account Director (PR & Comms)",
+    "company": "Real Chemistry",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Account Director (PR & Comms) position at Real Chemistry in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5507528008",
+    "posted_at": "2026-12-18T13:10:41Z"
+  },
+  {
     "id": "ashby-hopper-e240c421-c857-43dc-bff7-32581d77619d",
     "title": "Staff Machine Learning Engineer, Pricing and Customization",
     "company": "Hopper",
@@ -123,6 +253,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5404546008",
     "posted_at": "2026-12-16T17:03:49Z"
+  },
+  {
+    "id": "gh-esri-5301186007",
+    "title": "DevOps Engineer II – ArcGIS Location Services",
+    "company": "Esri",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "DevOps Engineer II – ArcGIS Location Services position at Esri in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.esri.com/careers/5301186007?gh_jid=5301186007",
+    "posted_at": "2026-12-16T15:57:51Z"
   },
   {
     "id": "ashby-mimica-28f7e977-bce1-4d1e-9cf4-0501a24417dd",
@@ -729,20 +872,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/wordsmith/134dd960-8d96-49cf-925a-2fb1722d0eb9",
     "posted_at": "2026-12-05T13:33:15Z"
-  },
-  {
-    "id": "gh-esri-5301186007",
-    "title": "DevOps Engineer II – ArcGIS Location Services",
-    "company": "Esri",
-    "city": "Edinburgh, UK",
-    "job_type": "Other",
-    "summary": "Overview Join Esri's team of passionate and technical engineers in our UK Research and Development centers where you'll design, build and deploy new geospatial tools as web services. As part of the team, you’ll support services powering key geospatial capabilities, including Network Analysis and…",
-    "requirements": [
-      "Responsibilities Collaborating with engineering teams to design and deliver services Configuring, deploying, and administering Windows…",
-      "Compensation decisions and the base range for this role take into account many factors including but not limited to skill sets; experience…",
-      "We need a candidate who is technically driven, an effective communicator, and possess the initiative to tackle challenging problems."
-    ],
-    "apply_url": "https://www.esri.com/careers/5301186007?gh_jid=5301186007",
-    "posted_at": "2026-12-04T21:34:45Z"
   }
 ]
