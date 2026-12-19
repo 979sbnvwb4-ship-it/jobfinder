@@ -1,5 +1,50 @@
 [
   {
+    "id": "ashby-xero-c2a928ed-990f-4677-85e2-f3a670adde78",
+    "title": "Senior Engineer - Data-In",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE Every business runs on documents: bills, receipts, invoices, bank statements. Data-In is building the platform that brings them into Xero and uses AI to turn them into accurate, trusted accounting data, so businesses and their advisors spend less time on data entry and more time…",
+    "requirements": [
+      "Our ambition is for the books to keep themselves: a customer sends a document from anywhere, and Xero does the rest.",
+      "The work combines applied AI with complex engineering problems in correctness, resilience and scale, on a platform that the rest of Xero…",
+      "As a Senior Engineer on the new Vancouver team, you'll own initiatives end to end, from design through to production."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/c2a928ed-990f-4677-85e2-f3a670adde78",
+    "posted_at": "2026-12-19T02:47:56Z"
+  },
+  {
+    "id": "ashby-xero-eb3d3503-d79b-4970-bcff-a125dcef9e4a",
+    "title": "Senior Engineer - Payments Platform",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE For a small business, getting paid isn’t an abstract technical problem. It affects whether they can pay their people, buy supplies and take on their next opportunity.",
+    "requirements": [
+      "Lili brings extensive experience building platforms and leading engineering teams in Silicon Valley.",
+      "We connect money movement with financial context to help small businesses manage cash flow with greater confidence.",
+      "Payments is one of Xero’s biggest areas of investment and growth."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/eb3d3503-d79b-4970-bcff-a125dcef9e4a",
+    "posted_at": "2026-12-19T02:44:17Z"
+  },
+  {
+    "id": "ashby-xero-898d2caa-8bce-4363-840e-44fae3023309",
+    "title": "Senior Engineer - Accounting Core",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE Accounting Core builds the foundations behind Xero’s accounting records, helping ensure that when a business records invoices, payments and other activity, its accounting stays accurate and dependable. You’ll help evolve a mature platform by decoupling key accounting capabilities…",
+    "requirements": [
+      "He has over 10 years of SaaS software experience, including six years building platforms and growing teams at Samsara.",
+      "As a Senior Engineer, you’ll own significant end-to-end initiatives from technical design through to production, helping decide how…",
+      "You’ll stay hands-on in production code, work through trade-offs where accounting-data integrity and scalability matter, and collaborate…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/898d2caa-8bce-4363-840e-44fae3023309",
+    "posted_at": "2026-12-19T02:41:42Z"
+  },
+  {
     "id": "ashby-xero-bfd66fcf-5fd8-4c27-b79a-242a662ab379",
     "title": "Lead Engineer - Data-In",
     "company": "Xero",
@@ -113,6 +158,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/penninteractive/jobs/6301660004",
     "posted_at": "2026-12-18T21:06:43Z"
+  },
+  {
+    "id": "ashby-xero-c182a8b2-d16c-49e8-83b5-986dcf924e12",
+    "title": "Senior Software Engineer - Reporting & Insights",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "The role and its impact Reporting, Insights and Data-In builds reporting experiences and shared platform capabilities that help small businesses and their advisors understand how their business is performing and answer meaningful financial questions. The team is moving beyond static reports to more…",
+    "requirements": [
+      "- Modernization alongside delivery: Improve architecture and developer experience incrementally while continuing to deliver customer value.",
+      "- Strong systems thinking and engineering judgement, including the ability to make sound architectural trade-offs across APIs, data sto",
+      "With more than 160 million reports run each month, the work combines customer impact with engineering challenges in performance, financial…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/c182a8b2-d16c-49e8-83b5-986dcf924e12",
+    "posted_at": "2026-12-18T21:00:58Z"
   },
   {
     "id": "ashby-xero-782f66b8-4b24-4c50-b9e5-16684e5956ab",
@@ -388,6 +448,36 @@
     ],
     "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5040543101",
     "posted_at": "2026-12-18T15:03:31Z"
+  },
+  {
+    "id": "gh-mongodb-8213748",
+    "title": "Senior Project Manager - Professional Services",
+    "company": "MongoDB",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About the Team MongoDB Professional Services serves as the delivery owner for complex customer initiatives, translating strategic goals into disciplined execution and measurable business outcomes across modernization, migration, cloud, data, and AI-related programs. The team drives delivery…",
+    "requirements": [
+      "They must bring strong services delivery leadership, executive communication skills, and the ability to operate effectively in technically…",
+      "What you will do: Lead complex Professional Services engagements from kickoff through closeout, maintaining continuity, accountability, and…",
+      "Rather than focusing on process, you act as the architect of the delivery experience—shaping priorities, navigating complex trade-offs, and…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8213748",
+    "posted_at": "2026-12-18T14:55:47Z"
+  },
+  {
+    "id": "gh-mongodb-8397701",
+    "title": "Senior Software Engineer, Cloud Payments",
+    "company": "MongoDB",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "MongoDB’s mission is to empower innovators to create, transform and disrupt industries by unleashing the power of software and data. Cloud Payments helps make that possible by ensuring that usage of MongoDB Atlas and our growing suite of products becomes accurate, reliable revenue every day.",
+    "requirements": [
+      "What you’ll do Lead the technical design and delivery of substantial backend capabilities, from problem definition and requirements through…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "Our systems support the financial foundation of MongoDB’s cloud business, processing large volumes of usage and billing data where…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8397701",
+    "posted_at": "2026-12-18T14:43:23Z"
   },
   {
     "id": "gh-taketwo-8473369",
@@ -808,6 +898,21 @@
     "posted_at": "2026-12-17T19:55:29Z"
   },
   {
+    "id": "gh-doordashcanada-8464981",
+    "title": "Account Executive, Enterprise Ad Sales - CPG",
+    "company": "DoorDash Canada",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "About the Team The Ad sales team is responsible for the advertising vision, development, and growth of our largest advertising partnerships. The growing DoorDash ads business will quickly become the single best place for merchants and brands to market to local customers, in an ecosystem that…",
+    "requirements": [
+      "You’re excited about this opportunity because you will… Be part of the growing DoorDash Ads & Promos team Lead end-to-end marketing…",
+      "About the Role As an Account Executive, you will build partnerships that create tangible value for both DoorDash and advertisers.",
+      "In this role, you will manage the ads strategy across a focused portfolio of accounts, and drive adoption of our growing ads and promotions…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8464981",
+    "posted_at": "2026-12-17T19:55:29Z"
+  },
+  {
     "id": "gh-epicgames-6248467004",
     "title": "Senior Language Programmer",
     "company": "Epic Games",
@@ -937,6 +1042,23 @@
     ],
     "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5083295101",
     "posted_at": "2026-12-17T17:24:33Z"
+  },
+  {
+    "id": "gh-asana-7380414",
+    "title": "Staff Security Engineer, Threat Response",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Our Security team keeps Asana's employees, users, and customers safe, by proactively addressing threats and fostering a culture of security throughout our product and operations. We are looking for a savvy Security Engineer to join our Blue Team.",
+    "requirements": [
+      "About you: 8+ years of experience in threat detection, security operations, or incident response , including investigating incidents across…",
+      "Proficient in Python (Bash, Go, or JavaScript/TypeScript is a plus) for security scripting and automation, with hands-on experience across…",
+      "Hands-on experience investigating software supply chain threats, with fluency in auditing modern developer ecosystems (e.g., npm, PyPI)…",
+      "Strong experience with SIEM platforms (e.g., Panther, Splunk, Elastic Security) for log analysis, alert correlation, and dashboard creation.",
+      "Deep working knowledge of endpoint detection and response (EDR) tools (e.g., CrowdStrike, SentinelOne) with specialized expertise in macOS…"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/7380414?gh_jid=7380414",
+    "posted_at": "2026-12-17T17:16:52Z"
   },
   {
     "id": "gh-feverup-5083258101",
@@ -1176,6 +1298,23 @@
     "posted_at": "2026-12-16T19:13:50Z"
   },
   {
+    "id": "gh-asana-8471258",
+    "title": "Senior Software Engineer, Performance & Scalability",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "We are looking for a Senior Software Engineer to join the Performance & Scalability team, which keeps Asana fast, predictable, and scalable for our customers. We are a horizontal team that directly contributes to, and empowers, other Asana engineers in a common mission to make everything we build…",
+    "requirements": [
+      "We collaborate with other engineering teams, using cutting-edge web technologies and methodologies to enhance Asana's infrastructure and…",
+      "This role requires a blend of deep technical expertise, problem-solving skills, and effective communication.",
+      "About you 5+ years of professional software engineering experience working in large, complex codebases.",
+      "2+ years of experience with modern frontend web technologies, focused on frontend infrastructure (data fetching, routing, build systems)…",
+      "Experience leading challenging technical projects and driving changes in complex systems, with sound judgment in balancing speed of…"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8471258?gh_jid=8471258",
+    "posted_at": "2026-12-16T19:13:49Z"
+  },
+  {
     "id": "gh-asana-8097997",
     "title": "Staff Software Engineer, AI Teammates Platform",
     "company": "Asana",
@@ -1336,6 +1475,23 @@
     "posted_at": "2026-12-16T19:11:22Z"
   },
   {
+    "id": "gh-asana-8367463",
+    "title": "Technical Lead, Performance & Scalability",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "We are looking for a Tech Lead to take on a key technical leadership role on the Performance & Scalability team, which keeps Asana fast, predictable, and scalable for our customers. We are a horizontal team that directly contributes to, and empowers, other Asana engineers in a common mission to…",
+    "requirements": [
+      "We collaborate with other engineering teams to enhance Asana’s infrastructure and customer experience.",
+      "This role requires a blend of deep technical expertise, problem-solving skills, and effective communication.",
+      "You’ll lead, design, and execute next-generation technical initiatives that make Asana dramatically faster for years to come, such as…",
+      "About you 7+ years of experience in software engineering, with at least 3+ years of experience leading initiatives and projects Experience…",
+      "Interest or experience in a role blend involving frontend and backend domain aspects."
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8367463?gh_jid=8367463",
+    "posted_at": "2026-12-16T19:11:22Z"
+  },
+  {
     "id": "gh-asana-8367548",
     "title": "Staff UX Researcher, AI",
     "company": "Asana",
@@ -1360,6 +1516,23 @@
     ],
     "apply_url": "https://www.asana.com/jobs/apply/8369142?gh_jid=8369142",
     "posted_at": "2026-12-16T19:11:18Z"
+  },
+  {
+    "id": "gh-asana-8375542",
+    "title": "Program Manager, R&D Strategy & Ops",
+    "company": "Asana",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "We are looking for a detail-oriented, collaborative Product Operations Program Manager to help strengthen the day-to-day execution and alignment between Product, Engineering, Design, and our customer-facing GTM teams. In this role, you will maintain core operational rhythms, maintain data and…",
+    "requirements": [
+      "As an individual contributor with strong project coordination skills, you will help in driving key operational workflows—from release…",
+      "About you Required: 2–4 years of total professional experience, with at least 1–2 years in Product Operations, Program/Project Management…",
+      "Strong project management and organizational skills, with the ability to track multiple workstreams, manage timelines, and keep…",
+      "Effective communication and collaboration skills, with a track record of working smoothly across functions (Engineering, Product, Design…",
+      "Comfort working in a fast-paced environment where priorities evolve, with the ability to bring structure and clarity to day-to-day…"
+    ],
+    "apply_url": "https://www.asana.com/jobs/apply/8375542?gh_jid=8375542",
+    "posted_at": "2026-12-16T19:11:15Z"
   },
   {
     "id": "gh-asana-8415618",
@@ -2623,6 +2796,21 @@
     "posted_at": "2026-12-11T17:33:46Z"
   },
   {
+    "id": "gh-2k-8201826003",
+    "title": "Senior Gameplay AI Audio Software Engineer",
+    "company": "2K",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "WHO WE ARE Founded in 2023, Small Axe Studios is 2K’s newest stand-alone studio, built to push the boundaries of game development and bring 2K’s next groundbreaking sports franchise to life. Headquartered in Burnaby, we are assembling a world-class team of visionaries, builders, and passionate…",
+    "requirements": [
+      "At Small Axe Studios, we believe big things start with sharp focus—and we’re crafting an exceptional, player-first experience from the…",
+      "WHAT YOU’LL DO Implement and debug core C++ game logic for audio features, such as dynamic crowd reactions, player-specific commentary, and…",
+      "However, base pay offered is based on market location, and may vary further depending on individualized factors for job candidates, such as…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8201826003",
+    "posted_at": "2026-12-11T17:19:45Z"
+  },
+  {
     "id": "ashby-jobber-17b5f86d-acee-4779-97de-dd2d825e56ce",
     "title": "Account Executive, Outbound - Future Opportunities",
     "company": "Jobber",
@@ -2758,185 +2946,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8335388",
     "posted_at": "2026-12-11T00:36:58Z"
-  },
-  {
-    "id": "ashby-scribdinc-277cbb34-de20-447d-97e6-dbab1b046265",
-    "title": "Senior Security Engineer - Corporate Security",
-    "company": "Scribdinc",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "is on a mission to advance human understanding. Our four products — Scribd®, Slideshare®, Everand™, and Fable — help billions of people across the globe move beyond access and into insight, application, and expertise.",
-    "requirements": [
-      "Occasional in-person attendance is required for all Scribd, Inc.",
-      "CULTURE AT SCRIBD, INC.",
-      "We support a culture where our employees can be real and be bold; where we debate and commit as we embrace plot twists; and where every…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/ScribdInc/277cbb34-de20-447d-97e6-dbab1b046265",
-    "posted_at": "2026-12-11T00:24:12Z"
-  },
-  {
-    "id": "gh-aloyoga-6250984004",
-    "title": "Operations Lead (Full-Time) - Oakridge Centre",
-    "company": "ALO",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "Operations Lead (Full-Time) - Oakridge Centre position at ALO in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6250984004?gh_jid=6250984004",
-    "posted_at": "2026-12-10T23:04:04Z"
-  },
-  {
-    "id": "gh-aloyoga-6193069004",
-    "title": "Visual Lead - Pacific Centre",
-    "company": "ALO",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Visual Lead - Pacific Centre position at ALO in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6193069004?gh_jid=6193069004",
-    "posted_at": "2026-12-10T23:04:04Z"
-  },
-  {
-    "id": "gh-asana-8443370",
-    "title": "Software Engineer Intern",
-    "company": "Asana",
-    "city": "Vancouver, Canada",
-    "job_type": "Internship",
-    "summary": "We’re looking for students aspiring to be efficient, productive, and impactful software developers to join our Summer 2027 Engineering Internship Program. Jumpstart your career in a supportive environment that enables you to take on challenging work that directly impacts the business.",
-    "requirements": [
-      "Experience growth and development by being paired with a mentor who will support and guide you through opportunities to stretch and learn.",
-      "About you Your anticipated graduation date is between December 2027 and July 2028 A constant desire to learn and improve A foundational…",
-      "Passion for creating a user-friendly experience, down to those little details that matter Appreciate productivity and care deeply about…",
-      "Asana has been named a Top 10 Best Workplace for 5 years in a row, is Fortune's #1 Best Workplace in the Bay Area, and one of Glassdoor’s…",
-      "Asana has been named to Fortune's Best Workplaces for 7+ years and recognized by Fast Company, Forbes, and Gartner for excellence in…"
-    ],
-    "apply_url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-    "posted_at": "2026-12-10T22:35:19Z"
-  },
-  {
-    "id": "gh-atomiccartoons-7565498003",
-    "title": "Expression Of Interest - Vancouver",
-    "company": "Atomic Cartoons",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Due to the fast paced nature of our industry our needs are always changing. Don't see the role you are looking for at our VANCOUVER Studio ?",
-    "requirements": [
-      "and Blue Ant Studios are an equal opportunity employer and employ personnel without regard to race, ancestry, place of origin, colour…",
-      "Apply here and select the department you are interested in and we will keep you in mind for future opportunities at our VANCOUVER studio!",
-      "If we have a suitable opportunity for you in the future one of our recruitment team members will reach out to you then."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/atomiccartoons/jobs/7565498003",
-    "posted_at": "2026-12-10T22:32:05Z"
-  },
-  {
-    "id": "gh-bosapropertiesinc-5495664008",
-    "title": "Snr Residential Admin Coordinator",
-    "company": "Bosa Properties Inc.",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "About The Company Bosa Properties Inc. (“BPI”) is an end-to-end real estate company offering human-centered solutions for property development and management.",
-    "requirements": [
-      "What You'll Do Welcoming and greeting clients, realtors, and visitors to the sales & leasing gallery to ensure a positive experience…",
-      "Supporting the sales & leasing team with ad hoc administrative tasks as required.",
-      "Lead FINTRAC Compliancy Officer – managing process end to end, compliancy manual updates as needed, auditing of files, suspicious…",
-      "Salesforce) will be considered an asset; Ability to speak multiple languages will be considered an asset.",
-      "Base salary is determined by a combination of factors including, but not limited to, education and training, years of relevant experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/bosapropertiesinc/jobs/5495664008",
-    "posted_at": "2026-12-10T21:06:02Z"
-  },
-  {
-    "id": "gh-brex-8979098002",
-    "title": "Enterprise Account Executive II",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
-    "requirements": [
-      "Adapt and thrive in ambiguity regardless of customer size or industry Cross-Functional Collaboration: Collaborate effectively with…",
-      "Quickly create impactful change to our product by communicating customer needs and pain points and drive alignment internally Requirements…",
-      "The starting wage will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal…"
-    ],
-    "apply_url": "https://www.brex.com/careers/8979098002?gh_jid=8979098002",
-    "posted_at": "2026-12-10T20:10:59Z"
-  },
-  {
-    "id": "gh-employerdirecthealthcare-5244551007",
-    "title": "Don't See Your Role? Apply Here!",
-    "company": "Lantern",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "About Lantern Lantern is the specialty care platform connecting people with the best care when they need it most. By curating a Network of Excellence comprised of the nation's top specialists for surgery, cancer care, infusions and more, Lantern delivers excellent care with significant cost savings…",
-    "requirements": [
-      "Where You'd Be Joining Us We've built three hubs, each with its own character, and we're growing in all of them: Vancouver, BC — where much…",
-      "This is often where our members' experience of Lantern is most directly shaped, day to day.",
-      "Lantern also pairs members with a dedicated care team, including Care Advocates and nurses, for the entirety of their care journey, helping…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/employerdirecthealthcare/jobs/5244551007",
-    "posted_at": "2026-12-10T19:02:41Z"
-  },
-  {
-    "id": "gh-kaseya-6231559004",
-    "title": "Account Manager",
-    "company": "Kaseya Careers",
-    "city": "Vancouver, Canada",
-    "job_type": "Internship",
-    "summary": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments…",
-    "requirements": [
-      "Cross-Functional Collaboration: Partner closely with Customer Success, Sales, and other internal teams to deliver a seamless customer…",
-      "Required Qualifications 2-5+ years of experience in an account management or relationship-focused sales role.",
-      "Proven ability to meet or exceed sales targets.",
-      "Excellent communication, organizational and interpersonal skills.",
-      "Preferred Qualifications Experience in B2B sales managing or working with Small to Mid-Sized Businesses or Managed Service Provider (MSP)…"
-    ],
-    "apply_url": "https://www.kaseya.com/careers/jobs/id/6231559004/?gh_jid=6231559004",
-    "posted_at": "2026-12-10T18:44:10Z"
-  },
-  {
-    "id": "gh-kaseya-6146942004",
-    "title": "AI/ML Engineer — Agentic AI Systems",
-    "company": "Kaseya Careers",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "AI/ML Engineer — Agentic AI Systems position at Kaseya Careers in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.kaseya.com/careers/jobs/id/6146942004/?gh_jid=6146942004",
-    "posted_at": "2026-12-10T18:44:10Z"
-  },
-  {
-    "id": "gh-kaseya-6238459004",
-    "title": "Senior Staff Program Manager",
-    "company": "Kaseya Careers",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Senior Staff Program Manager position at Kaseya Careers in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.kaseya.com/careers/jobs/id/6238459004/?gh_jid=6238459004",
-    "posted_at": "2026-12-10T18:44:10Z"
-  },
-  {
-    "id": "gh-later-8811161002",
-    "title": "Senior Engineer (Product)",
-    "company": "Later",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible…",
-    "requirements": [
-      "What you bring: 7–10 years of progressive software engineering experience (leadership required) In-depth knowledge of modern software…",
-      "Experience with both frontend and backend technologies (polyglot mindset preferred).",
-      "Proficiency in Agile methodologies (Scrum or Kanban) and project delivery.",
-      "Excellent communication skills, with the ability to translate technical concepts for all audiences.",
-      "Strategic problem-solving ability with adaptability in fast-changing environments."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/later/jobs/8811161002",
-    "posted_at": "2026-12-10T18:31:39Z"
   }
 ]

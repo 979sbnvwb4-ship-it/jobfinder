@@ -1,5 +1,68 @@
 [
   {
+    "id": "ashby-valinor-b76739d0-21f0-4f3f-8ea4-9da9484c87bb",
+    "title": "Procurement & Supply Chain",
+    "company": "Valinor",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "Valinor is a different type of defense and government tech company focused on solving the problems others don’t. Our unique model of centralized go-to-market and decentralized engineering allows us to move with unparalleled efficiency to identify unmet needs, build right-sized solutions, and get…",
+    "requirements": [
+      "WHAT YOU'LL DO - Run the end-to-end flow of inventory parts and components, including demand planning, purchasing, expediting, receiving…",
+      "Unlike others in the space, who focus on the flashy problems, Valinor exists to solve the quiet, unaddressed problems – the unobvious but…",
+      "Backed by General Catalyst, Founders Fund, and Friends & Family Capital, Valinor was founded in 2024."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/valinor/b76739d0-21f0-4f3f-8ea4-9da9484c87bb",
+    "posted_at": "2026-12-19T10:53:23Z"
+  },
+  {
+    "id": "gh-okta-8486261",
+    "title": "Senior Site Reliability Engineer (Auth0)",
+    "company": "Okta",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "Working closely with the product engineers, quality engineers, platform engineers, and architecture teams, your primary focus will be on…",
+      "Your work is critical to meeting the demands of ever-increasing traffic and user growth for our customers who rely on us to provide a…",
+      "You might be a good fit if you: Have 5+ years of industry experience as a Site Reliability Engineer, supporting large-scale…",
+      "Have demonstrable experience participating in a 24/7 on-call rotation.",
+      "Have demonstrable experience managing infrastructure as code with Terraform at scale."
+    ],
+    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
+    "posted_at": "2026-12-19T09:01:44Z"
+  },
+  {
+    "id": "ashby-cohere-72a20be2-ca94-4b48-9c5a-23d4046dd6fb",
+    "title": "Senior Account Executive, US Federal Defense and Intelligence",
+    "company": "Cohere",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
+    "requirements": [
+      "We’re training and deploying frontier models for enterprises who are building AI systems.",
+      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.",
+      "We obsess over what we build."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb",
+    "posted_at": "2026-12-19T04:13:29Z"
+  },
+  {
+    "id": "gh-chaosindustries-5331894007",
+    "title": "IT Support Specialist",
+    "company": "CHAOS Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "CHAOS Industries is redefining modern defense with a multi-product portfolio that gives the ultimate advantage—domain dominance. The company's products are powered by Coherent Distributed Networks (CDN™), empowering warfighters, commercial air operators, and border protection teams to act faster…",
+    "requirements": [
+      "In this hands-on role, you’ll ensure a seamless and high-quality IT support experience for our executive team and staff by resolving…",
+      "Responsibilities: Deliver responsive, white-glove technical support to executive leadership, senior stakeholders, and the broader Los…",
+      "Citizen or permanent resident) required due to access to U.S.-only systems and data Preferred Requirements: Experience supporting…",
+      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/chaosindustries/jobs/5331894007",
+    "posted_at": "2026-12-19T03:28:33Z"
+  },
+  {
     "id": "gh-peregrinetechnologies-4762226005",
     "title": "VP Sales, North America (SLG)",
     "company": "Peregrine Technologies",
@@ -15,6 +78,22 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4762226005",
     "posted_at": "2026-12-19T00:32:21Z"
+  },
+  {
+    "id": "gh-chaosindustries-5328931007",
+    "title": "IT Support Lead",
+    "company": "CHAOS Industries",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "CHAOS Industries is redefining modern defense with a multi-product portfolio that gives the ultimate advantage—domain dominance. The company's products are powered by Coherent Distributed Networks (CDN™), empowering warfighters, commercial air operators, and border protection teams to act faster…",
+    "requirements": [
+      "Contribute to broader IT initiatives including system upgrades, infrastructure improvements, and software deployments Identify operational…",
+      "Minimum Requirements: Bachelor’s degree in Information Technology, Computer Science, or related technical discipline (or equivalent…",
+      "Citizen or permanent resident) required due to access to U.S.-only systems and data Preferred Requirements: Experience supporting…",
+      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/chaosindustries/jobs/5328931007",
+    "posted_at": "2026-12-19T00:18:47Z"
   },
   {
     "id": "gh-divergent-5489194008",
@@ -47,6 +126,39 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/divergent/jobs/5490072008",
     "posted_at": "2026-12-18T23:49:37Z"
+  },
+  {
+    "id": "gh-alliancedefendingfreedom-5515996008",
+    "title": "Legal Administrative Assistant",
+    "company": "Alliance Defending Freedom",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Make a difference with us! At Alliance Defending Freedom, we believe God has brought you here for His purpose—to stand for truth and defend the God-given right to live and speak it.",
+    "requirements": [
+      "Minimum Qualifications 1+ years of legal administrative experience.",
+      "Experience with Microsoft Office, including Word, Excel, and Outlook.",
+      "Strong administrative, organizational, and communication skills.",
+      "This range is a good-faith estimate, and the actual salary may vary based on the candidate’s experience, skills, qualifications, and office…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alliancedefendingfreedom/jobs/5515996008?gh_jid=5515996008",
+    "posted_at": "2026-12-18T23:41:26Z"
+  },
+  {
+    "id": "gh-saildroneinc-4112316009",
+    "title": "Staff Software Engineer, Security",
+    "company": "Saildrone",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "THE COMPANY Saildrone is a maritime defense company and the global leader in autonomous unmanned surface vehicles (USVs). With more ocean miles and real-world operational experience than any USV manufacturer or operator, Saildrone maintains active, combat-deployed systems supporting national…",
+    "requirements": [
+      "With more ocean miles and real-world operational experience than any USV manufacturer or operator, Saildrone maintains active…",
+      "THE RESPONSIBILITIES Designing, building, and operating automated security systems for our drones and shore-side infrastructure Reviewing…",
+      "Bachelor’s degree in a computer-related engineering field such as computer science or computer engineering, or equivalent experience.",
+      "An advanced degree in a computer-related engineering field such as computer science or computer engineering would be nice.",
+      "Proficiency with at least two languages from the set {Python, C/C++, TypeScript, Go} and one other language."
+    ],
+    "apply_url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4112316009",
+    "posted_at": "2026-12-18T23:13:42Z"
   },
   {
     "id": "gh-andurilindustries-5331249007",
@@ -261,6 +373,23 @@
     "posted_at": "2026-12-18T21:39:04Z"
   },
   {
+    "id": "gh-metrostarsystems-8237119003",
+    "title": "Sr. Product Manager I (6941)",
+    "company": "MetroStar",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Product Manager I , you’ll serve in a hybrid role that combines product management, IT program management, and stakeholder relationship management. You'll partner with the Product Owner and government stakeholders to help define product direction, prioritize requirements and tradeoffs, guide the…",
+    "requirements": [
+      "COMPETENCIES/SKILLS: Product Management Lifecycle (PMLC) Functional Specification Market Integration Testing Product Roadmap Management New…",
+      "Candidates must be able to meet this onsite requirement for the duration of the role.",
+      "SALARY RANGE: $166,000 – $189,000 The salary range for this position is determined based on qualifications, skills, and relevant experience.",
+      "The final salary offered will be determined based on several factors including: The candidate's professional background and relevant work…",
+      "What we want you to know: In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in…"
+    ],
+    "apply_url": "https://metrostar.com/job-post/?gh_jid=8237119003",
+    "posted_at": "2026-12-18T21:37:20Z"
+  },
+  {
     "id": "gh-fwdus-8500982",
     "title": "Director of External Affairs",
     "company": "FWD.us",
@@ -276,6 +405,23 @@
     ],
     "apply_url": "http://www.fwd.us/careers/?gh_jid=8500982",
     "posted_at": "2026-12-18T21:34:00Z"
+  },
+  {
+    "id": "gh-metrostarsystems-7979040003",
+    "title": "Forward Deployed Engineer III (6706)",
+    "company": "MetroStar",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "As Forward Deployed Engineer III (6706) , you’ll serve as chief technologist across software architecture, AI/ML systems, data and enterprise integration. Define technical strategy, reference architectures, and guardrails; assure engineering excellence, security‑by‑design, and interoperability…",
+    "requirements": [
+      "Bachelor's degree in Computer Science, Engineering, IT, or related technical field.",
+      "Advanced degree preferred (CS/EE/Data); deep software architecture and enterprise integration expertise.",
+      "10+ years of relevant engineering experience.",
+      "Strong hands-on Python development skills.",
+      "Experience developing and integrating REST APIs, web services, and software applications."
+    ],
+    "apply_url": "https://metrostar.com/job-post/?gh_jid=7979040003",
+    "posted_at": "2026-12-18T21:32:50Z"
   },
   {
     "id": "gh-peregrinetechnologies-4724092005",
@@ -341,6 +487,23 @@
     ],
     "apply_url": "https://metrostar.com/job-post/?gh_jid=8239131003",
     "posted_at": "2026-12-18T21:08:55Z"
+  },
+  {
+    "id": "gh-metrostarsystems-8226272003",
+    "title": "Customer Relationship Executive - DISA (6928)",
+    "company": "MetroStar",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "As the Customer Relationship Executive (CRE) , you’ll be responsible for identifying, cultivating, and advancing customer relationships that directly generate new business. The CRE is responsible for identifying leads, qualifying opportunities, and closing deals with new and existing MetroStar…",
+    "requirements": [
+      "Successful candidates will have a track record of sales achievement, as well as experience with: Analyzing the industry trends and…",
+      "Have the drive to meet new people, a thirst for understanding their environment, and the interpersonal skills to be an active listener who…",
+      "What you’ll need to succeed: Bachelor’s degree in Business, Marketing, Computer Science, Systems Engineering, or a related field.",
+      "Business development experience supporting Defense Information Systems Agency (DISA) and established relationships across the DISA customer…",
+      "Strong interpersonal and active listening skills, with the ability to ask relevant, probing questions and translate customer needs into…"
+    ],
+    "apply_url": "https://metrostar.com/job-post/?gh_jid=8226272003",
+    "posted_at": "2026-12-18T21:05:22Z"
   },
   {
     "id": "gh-anthropic-5433952008",
@@ -424,6 +587,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/8196594003",
     "posted_at": "2026-12-18T20:41:18Z"
+  },
+  {
+    "id": "gh-ironmountainsolutions-5331408007",
+    "title": "Product Support Manager",
+    "company": "IronMountain Solutions",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "501774 Product Support Manager Job Title: Product Support Manager Work Location: Washington, DC; Government authorized hybrid work may be available Schedule: Full time Relocation: Not provided IronMountain Solutions, LLC (IMS) is seeking a Product Support Manager to support the U.S. Coast Guard…",
+    "requirements": [
+      "The selected candidate must be available to participate in a virtual oral presentation to the Government during the week of January 25…",
+      "Participation may include presenting the candidate’s qualifications, relevant experience, proposed responsibilities, and approach to…",
+      "Required Skills, Competencies and Abilities: Candidates must have: U.S.",
+      "One of the following current certifications: Certified in Logistics, Transportation and Distribution ( CLTD ); Certified Supply Chain…",
+      "Ability to oversee lifecycle support and long term sustainment of product systems."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/ironmountainsolutions/jobs/5331408007",
+    "posted_at": "2026-12-18T20:37:20Z"
   },
   {
     "id": "gh-andurilindustries-5211164007",
@@ -628,6 +808,23 @@
     "posted_at": "2026-12-18T20:04:46Z"
   },
   {
+    "id": "gh-metrostarsystems-7695093003",
+    "title": "Sr. PKI Engineer I (6227)",
+    "company": "MetroStar",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "PKI Engineer I , you’ll work as part of a collaborative and high-performing team providing your expertise to deliver solutions within the highest levels of the federal government. We know that you can’t have great technology services without amazing people.",
+    "requirements": [
+      "Establish and maintain a high level of customer trust and confidence with your active directory knowledge and skills.",
+      "BA/BS degree; relevant experience can be substituted.",
+      "Minimum 5 years of relevant experience supporting projects of similar size, scope, and complexity.",
+      "Experience in PKI infrastructure engineering with strong knowledge of cryptographic principles, certificate lifecycle management, and key…",
+      "Expertise in PKI-related security and compliance frameworks Ability to lead modernization initiatives and perform technical evaluations."
+    ],
+    "apply_url": "https://metrostar.com/job-post/?gh_jid=7695093003",
+    "posted_at": "2026-12-18T20:03:17Z"
+  },
+  {
     "id": "gh-southernpovertylawcenter-8993380002",
     "title": "Intern, Development - Digital Fundraising (Summer 2027)",
     "company": "Southern Poverty Law Center",
@@ -807,6 +1004,37 @@
     "posted_at": "2026-12-18T19:28:32Z"
   },
   {
+    "id": "gh-scaleai-4631848005",
+    "title": "Machine Learning Engineer, Public Sector",
+    "company": "Scale AI",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "The goal of a Machine Learning Engineer at Scale is to leverage techniques in the fields of generative AI, computer vision, reinforcement learning, and agentic AI to improve Scale's products and customer experience in production environments. Our machine learning engineers take advantage of robust…",
+    "requirements": [
+      "The goal of a Machine Learning Engineer at Scale is to leverage techniques in the fields of generative AI, computer vision, reinforcement…",
+      "You will: Take state of the art models developed internally and from the community, use them in production to solve problems for our…",
+      "Experience with geospatial data or maps - GIS tooling, spatial reference systems, or imagery.",
+      "The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4631848005",
+    "posted_at": "2026-12-18T19:25:52Z"
+  },
+  {
+    "id": "gh-scaleai-4732798005",
+    "title": "Senior Machine Learning Engineer, Public Sector",
+    "company": "Scale AI",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "The goal of a Senior Machine Learning Engineer at Scale is to own how we apply generative AI, agentic AI, computer vision, and reinforcement learning to mission-critical problems in production. Our senior machine learning engineers are handed problems that don't yet have an established approach…",
+    "requirements": [
+      "You will: Own the design and delivery of agent capabilities end to end - architecture, implementation, and the evaluation that proves they…",
+      "AWS or GCP) and deploying machine learning models in cloud environments Experience with computer vision, generative AI models, large…",
+      "The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4732798005",
+    "posted_at": "2026-12-18T19:25:52Z"
+  },
+  {
     "id": "gh-accenturefederalservices-4719101006",
     "title": "Content Designer",
     "company": "Accenture Federal Services",
@@ -837,6 +1065,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
     "posted_at": "2026-12-18T18:26:10Z"
+  },
+  {
+    "id": "gh-fanaticsfbg-4533037009",
+    "title": "Software Engineer III - Backend/Kotlin (Remote)",
+    "company": "Fanatics Betting & Gaming",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Responsibilities Power consumer-facing mobile Sportsbook and Casino experiences Own backend-for-frontend (BFF) services that aggregate…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4533037009",
+    "posted_at": "2026-12-18T18:23:55Z"
   },
   {
     "id": "gh-katalyst-5988875004",
@@ -988,6 +1231,271 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8002339003",
     "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-allenintegratedsolutions-7849578003",
+    "title": "Intelligence Solutions Integrator - Senior - #871",
+    "company": "Allen Integrated Solutions",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Intelligence Solutions Integrator - Senior - #871 Location: Joint Base Lewis-McChord , WA TS/SCI w/CI Poly REQUIRED Qualifications: 4 years of demonstrated experience providing data integration support in the form of data governance, data architecture, data warehousing, data quality management…",
+    "requirements": [
+      "Intelligence Solutions Integrator - Senior - #871 Location: Joint Base Lewis-McChord , WA TS/SCI w/CI Poly REQUIRED Qualifications: 4 years…",
+      "4 years demonstrated experience leading a team and managing work tasks of subordinates conducting intelligence planning, collection…",
+      "Demonstrated experience in foreign disclosure, intelligence dissemination, or demonstrated ability to deliver professional briefings and…",
+      "Demonstrated ability to draft and maintain documentation such as Standard Operating Procedures and ability to produce reports incorporating…",
+      "Education: Desired: Bachelor’s degree in an area related to the labor category from a college or university accredited by an agency…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/7849578003",
+    "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-allenintegratedsolutions-8197187003",
+    "title": "Logistics Technical Planner/Integrator - #944",
+    "company": "Allen Integrated Solutions",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Logistics Technical Planner/Integrator - #944 Location: US-DC-Washington, DC Active TS/SCI clearance with CI Polygraph required Responsibilities: Evaluate logistics operations across the Intelligence Community enterprise, identifying opportunities to improve information systems, operational…",
+    "requirements": [
+      "Logistics Technical Planner/Integrator - #944 Location: US-DC-Washington, DC Active TS/SCI clearance with CI Polygraph required…",
+      "Qualifications: Active TS/SCI clearance with CI Polygraph required.",
+      "Bachelor's degree required.",
+      "12+ years of relevant experience in logistics operations, operational planning, program/project management, or related disciplines within…",
+      "Experience supporting strategic logistics planning, supply chain operations, process improvement, and information systems integration."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8197187003",
+    "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-allenintegratedsolutions-8215713003",
+    "title": "Move Manager - #946",
+    "company": "Allen Integrated Solutions",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Move Manager - #946 Location: Washington, DC TS/SCI REQUIRED/Current CI Poly Responsibilities: Plan, coordinate, and oversee personnel relocations and facility moves from initial planning through execution and completion. Collaborate with project managers, designers, engineers, quality assurance…",
+    "requirements": [
+      "Move Manager - #946 Location: Washington, DC TS/SCI REQUIRED/Current CI Poly Responsibilities: Plan, coordinate, and oversee personnel…",
+      "Qualifications: Active TS/SCI clearance with CI Polygraph Bachelor’s degree in Facilities Management, Business Administration, Project…",
+      "Experience coordinating personnel relocations, facility moves, space management, or occupancy planning activities.",
+      "Experience with ARCHIBUS or comparable Computer-Aided Facility Management systems.",
+      "Ability to read and interpret architectural drawings, blueprints, and facility floor plans."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8215713003",
+    "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-allenintegratedsolutions-8223819003",
+    "title": "Senior Scientific Advisor to the Office Director - #952",
+    "company": "Allen Integrated Solutions",
+    "city": "Washington, DC",
+    "job_type": "Part-time",
+    "summary": "Senior Scientific Advisor to the Office Director - #952 LOE: 1.0 FTE (Part-Time/Full-Time) Location: Remote Travel: Up to ~25% as required Clearance required: Public Trust Position summary: The Senior Scientific Advisor provides independent scientific and strategic advice to PHO leadership. The…",
+    "requirements": [
+      "Senior Scientific Advisor to the Office Director - #952 LOE: 1.0 FTE (Part-Time/Full-Time) Location: Remote Travel: Up to ~25% as required…",
+      "Required qualifications: Advanced degree (MD/PhD) in a relevant scientific, clinical, public health, or related field.",
+      "Substantial experience conducting, evaluating, or overseeing research relevant to health or prevention.",
+      "Ability to assess scientific evidence, research proposals, project plans, and progress toward technical milestones.",
+      "Experience communicating complex scientific information clearly to senior leaders and varied audiences."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8223819003",
+    "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-allenintegratedsolutions-7805076003",
+    "title": "Space Auditor - #836",
+    "company": "Allen Integrated Solutions",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Space Auditor Location: Washington, DC TS/SCI REQUIRED/Current CI Poly Responsibilities: Support the FLS Space Management Team in maintaining accurate space, occupancy, and utilization data. Coordinate directly with Directorate and Office Space Coordinators, Site Chiefs, Building Managers, and…",
+    "requirements": [
+      "Space Auditor Location: Washington, DC TS/SCI REQUIRED/Current CI Poly Responsibilities: Support the FLS Space Management Team in…",
+      "Perform space audits at facilities worldwide, including domestic and international travel, on a bi-monthly or quarterly basis or more…",
+      "Qualifications: Active TS/SCI clearance with CI Polygraph Bachelor's degree in Architecture, Interior Design, Facilities Management…",
+      "Experience supporting space management, occupancy planning, facility planning, space auditing, or a related function.",
+      "Prior experience using ARCHIBUS or a comparable Computer-Aided Facility Management system."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/7805076003",
+    "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-allenintegratedsolutions-8215719003",
+    "title": "Space Data Manager - #947",
+    "company": "Allen Integrated Solutions",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Space Data Manager - #947 Location: Washington, DC TS/SCI REQUIRED/Current CI Poly Responsibilities: Manage, analyze, and maintain complex datasets related to facility space utilization, occupancy, and building configurations. Conduct routine data validation, quality checks, and reconciliation to…",
+    "requirements": [
+      "Space Data Manager - #947 Location: Washington, DC TS/SCI REQUIRED/Current CI Poly Responsibilities: Manage, analyze, and maintain complex…",
+      "Qualifications: Active TS/SCI clearance with CI Polygraph Bachelor’s degree in Facilities Management, Information Systems, Data Analytics…",
+      "Experience managing and analyzing complex datasets related to facilities, space utilization, or occupancy.",
+      "Experience with AutoCAD, Revit, or similar design software for reviewing and updating floor plans.",
+      "Ability to read and interpret architectural drawings, blueprints, and facility layouts."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8215719003",
+    "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-allenintegratedsolutions-8223764003",
+    "title": "Technical SETA - Cell and Molecular Neurobiologist - #951",
+    "company": "Allen Integrated Solutions",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Technical SETA - Cell and Molecular Neurobiologist - #951 Location: Remote Travel: Up to ~25% as required Clearance required: Public Trust Position Summary This is a Science and Engineering Technical Advisor (SETA) role in support of the Advanced Research Projects Agency for Health (ARPA-H). The…",
+    "requirements": [
+      "Technical SETA - Cell and Molecular Neurobiologist - #951 Location: Remote Travel: Up to ~25% as required Clearance required: Public Trust…",
+      "Position Responsibilities Provide reports on the state of the art for regenerative neurotech and related spaces Provide insights on…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8223764003",
+    "posted_at": "2026-12-18T16:51:04Z"
+  },
+  {
+    "id": "gh-fanaticscollectibles-4426010009",
+    "title": "Engineering Manager, Client Platform (iOS, Android, and Web) REMOTE",
+    "company": "Fanatics Collectibles",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
+    "requirements": [
+      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
+      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
+      "Qualifications Required 8+ years of professional software engineering experience 2+ years of experience managing and developing engineers…",
+      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4426010009",
+    "posted_at": "2026-12-18T16:34:01Z"
+  },
+  {
+    "id": "gh-comstock-4560000009",
+    "title": "Parking Garage Attendant Mon-Fri 3pm-7pm",
+    "company": "Comstock",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Job Overview Under the supervision and direction of the Location Manager, the Valet Parking Attendant provides exceptional service to customers, tenants, and guests in an attentive, friendly, and efficient manner. In this key role, you will be responsible for parking and retrieving vehicles in a…",
+    "requirements": [
+      "Responsibilities: Comply with traffic regulations to operate vehicles in a safe manner Exhibit a professional and courteous demeanor with…",
+      "These may include, but are not limited to, your skills, experience, training, licensure, certifications, and the specific needs of the…",
+      "Assist customers, tenants, and guests upon arrival and departure at Reston Station."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/comstock/jobs/4560000009",
+    "posted_at": "2026-12-18T16:25:16Z"
+  },
+  {
+    "id": "gh-altentechnologyusa-5331164007",
+    "title": "Test and Commissioning Engineer",
+    "company": "ALTEN Technology USA",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "We’re ALTEN Technology USA, an engineering company helping clients bring groundbreaking ideas to life—from advancing space exploration and life-saving medical devices to building autonomous electric vehicles. With 3,000+ experts across North America, we partner with leading companies in aerospace…",
+    "requirements": [
+      "Qualifications: Bachelor's degree in Engineering, Engineering Technology, Electronics, Computer Systems, Automation, or a related technical…",
+      "Minimum 5 years of experience in installation, testing, commissioning, or Verification & Validation (V&V) of railway, transit, APM, CBTC…",
+      "Demonstrated hands-on field testing experience with train control and railway signaling systems.",
+      "Experience executing static, dynamic, integration, and commissioning tests, including PICO, SAT, and SIT.",
+      "Strong troubleshooting skills involving hardware, software, communications networks, and signaling equipment."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5331164007",
+    "posted_at": "2026-12-18T16:18:21Z"
+  },
+  {
+    "id": "gh-vast-4728072006",
+    "title": "Associate General Counsel",
+    "company": "Vast",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Vast is developing next-generation space stations and space infrastructure using an incremental, hardware-rich, and capital-efficient approach. Vast is rapidly developing its multi-module Haven Station to support a continuous human presence in space for America and its allies, enabling advanced…",
+    "requirements": [
+      "Support export classification determinations and export authorizations (including TAAs, DSP5s, EAR licenses and license exceptions).",
+      "Partner with Government Affairs on rule making comments, agency engagement, and policy positions Cross-Functional Partnership: Work closely…",
+      "security clearance (Secret or above) Ability to inspire trust, forge relationships quickly, and earn the confidence of engineering and…",
+      "$216,000 — $337,000 USD We calibrate level and compensation to the selected candidate's experience and demonstrated capability.",
+      "We welcome applicants across a range of experience levels to apply."
+    ],
+    "apply_url": "https://boards.greenhouse.io/vast/jobs/4728072006?gh_jid=4728072006",
+    "posted_at": "2026-12-18T15:35:06Z"
+  },
+  {
+    "id": "gh-mongodb-7991447",
+    "title": "Senior Salesforce Engineer",
+    "company": "MongoDB",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "The IT SaaS Engineering Team plays a critical role in optimizing MongoDB sales processes, streamlining customer interactions, and maximizing the efficiency of our sales efforts. By leveraging Salesforce, the team ensures that business users have the tools, automation, security, and governance…",
+    "requirements": [
+      "New York City, San Francisco, Austin, Palo Alto) What you’ll do Design, build, and maintain scalable Salesforce solutions across the core…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "With deep expertise in Salesforce development, platform governance, automation, and system operations, the team continuously enhances the…"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7991447",
+    "posted_at": "2026-12-18T15:12:48Z"
+  },
+  {
+    "id": "gh-mongodb-6982487",
+    "title": "Staff Site Reliability Engineer, Infrastructure Security",
+    "company": "MongoDB",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "InfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so…",
+    "requirements": [
+      "What You’ll Do Harden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and…",
+      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
+      "This role can be based out of our office or remotely in the United States."
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=6982487",
+    "posted_at": "2026-12-18T15:07:31Z"
+  },
+  {
+    "id": "gh-mongodb-8367103",
+    "title": "Startup Lifecycle Marketing Lead",
+    "company": "MongoDB",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Startup Lifecycle Marketing Lead position at MongoDB in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8367103",
+    "posted_at": "2026-12-18T14:43:46Z"
+  },
+  {
+    "id": "gh-mongodb-8397699",
+    "title": "Senior Software Engineer, Cloud Payments",
+    "company": "MongoDB",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Cloud Payments position at MongoDB in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+    "posted_at": "2026-12-18T14:43:23Z"
+  },
+  {
+    "id": "ashby-socure-270785c5-e75c-4761-87ac-5e14b146ddb1",
+    "title": "GTM Lead",
+    "company": "Socure",
+    "city": "Washington, DC",
+    "job_type": "Full-time",
+    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
+    "requirements": [
+      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.",
+      "We hire people who want high ownership and real impact.",
+      "You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/270785c5-e75c-4761-87ac-5e14b146ddb1",
+    "posted_at": "2026-12-18T14:10:37Z"
+  },
+  {
+    "id": "gh-accenturefederalservices-4737116006",
+    "title": "Brokerage App Architect",
+    "company": "Accenture Federal Services",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Brokerage App Architect position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4737116006?gh_jid=4737116006",
+    "posted_at": "2026-12-18T14:03:15Z"
   },
   {
     "id": "gh-robinhood-7997547",
@@ -1152,6 +1660,19 @@
     "posted_at": "2026-12-17T22:11:47Z"
   },
   {
+    "id": "gh-bluestarfamilies-5514321008",
+    "title": "Director, Events",
+    "company": "Blue Star Families",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Director, Events position at Blue Star Families in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/bluestarfamilies/jobs/5514321008",
+    "posted_at": "2026-12-17T22:04:31Z"
+  },
+  {
     "id": "ashby-kaizenlabs-343945e5-9ef9-4e8c-8937-0cdb216112ba",
     "title": "Proposal & Capture (DoW)",
     "company": "Kaizenlabs",
@@ -1262,6 +1783,19 @@
     "posted_at": "2026-12-17T21:24:57Z"
   },
   {
+    "id": "gh-metrostarsystems-8196323003",
+    "title": "Sr. Oracle Cloud Engineer I",
+    "company": "MetroStar",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Sr. Oracle Cloud Engineer I position at MetroStar in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://metrostar.com/job-post/?gh_jid=8196323003",
+    "posted_at": "2026-12-17T20:58:11Z"
+  },
+  {
     "id": "ashby-lilt-corporate-cfbe979d-d305-4834-8afa-625546c1cd85",
     "title": "Lead Product Manager, Enterprise Agentic Platform",
     "company": "Lilt Corporate",
@@ -1327,6 +1861,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008",
     "posted_at": "2026-12-17T20:23:06Z"
+  },
+  {
+    "id": "gh-okta-7617976",
+    "title": "Senior Database Reliability Engineer (DBRE)",
+    "company": "Okta",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Senior Database Reliability Engineer (DBRE) position at Okta in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976",
+    "posted_at": "2026-12-17T20:19:51Z"
   },
   {
     "id": "gh-spacex-8980343002",
@@ -1816,6 +2363,32 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/m9solutions/jobs/5323096007",
     "posted_at": "2026-12-17T16:25:46Z"
+  },
+  {
+    "id": "gh-datadog-7426707",
+    "title": "Enterprise Sales Executive",
+    "company": "Datadog",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Enterprise Sales Executive position at Datadog in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/7426707/?gh_jid=7426707",
+    "posted_at": "2026-12-17T16:22:04Z"
+  },
+  {
+    "id": "gh-datadog-7426680",
+    "title": "Enterprise Sales Executive (FED)",
+    "company": "Datadog",
+    "city": "Washington, DC",
+    "job_type": "Other",
+    "summary": "Enterprise Sales Executive (FED) position at Datadog in Washington, DC. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.datadoghq.com/detail/7426680/?gh_jid=7426680",
+    "posted_at": "2026-12-17T16:22:04Z"
   },
   {
     "id": "gh-axon-7766519003",
@@ -2423,603 +2996,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5166545007",
     "posted_at": "2026-12-16T21:10:12Z"
-  },
-  {
-    "id": "gh-axon-8229919003",
-    "title": "Director, Federal Policy",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "What You Bring ~10+ years of relevant experience, with a track record in public service across senior staff, government affairs, or policy…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
-      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…",
-      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8229919003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8043981003",
-    "title": "Director, Product Finance (Devices)",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "Come work with us in a dynamic environment in which you’ll use your passion, technical experience, and strong problem-solving skills.",
-      "actuals reviews You will support the company-wide Strategic Portfolio Planning Process by assisting in the creation of Investment Business…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
-      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8043981003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8228555003",
-    "title": "Executive Assistant",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "What You Bring Ability to navigate ambiguity and adapt to changing priorities.",
-      "Exceptional planning and organizational skills, with the ability to manage multiple projects at once.",
-      "Strong interpersonal skills and the ability to build relationships with stakeholders at all levels.",
-      "Excellent written and verbal communication skills.",
-      "Basic Qualifications Minimum 3 years of experience in an executive administrative support role."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8228555003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8014524003",
-    "title": "Executive Assistant",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "This role requires exceptional judgment, the ability to anticipate needs before they arise, and comfort operating in a fast-paced…",
-      "Key Responsibilities Calendar & Schedule Management Own and manage complex, ever-changing calendars across multiple time zones Proactively…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
-      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8014524003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7754071003",
-    "title": "Federal Strategic Account Executive, Civilian",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "Working closely with product leaders, technical experts, and federal stakeholders, you will design and deliver solutions that meet the…",
-      "Success in this role requires deep knowledge of the federal market, the ability to navigate complex buying environments, and the drive to…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7754071003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8205772003",
-    "title": "Principal Technical Program Manager",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "What you'll bring Required An engineering or science background, or a BS degree.",
-      "12+ years of experience managing software or hardware and software programs successfully, including 2 to 3 years as a technical individual…",
-      "Experience leading large, complex programs across several teams or organizations, such as a cloud, platform or infrastructure build-out or…",
-      "The ability to present to senior executives, drive consensus and escalate with candor.",
-      "Knowledge of several program management methods, such as Scrum, Agile and SAFe, and the judgment to choose, apply and teach the right one."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8205772003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7902827003",
-    "title": "Senior Data Scientist - Product Intelligence Analytics",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "You have the instinct and ability to stop or redirect analysis when it becomes clear it's answering the wrong question, rather than seeing…",
-      "Because this is an applied, decision-focused role, not a research role, it requires strong influencing and communication skills and a…",
-      "Reduce reliance on tribal knowledge by keeping analysis and definitions discoverable and well-documented.",
-      "What You Bring 6+ years in product analytics or a closely related role, with strong exposure to user engagement and product adoption…",
-      "Advanced SQL and data modeling skills, plus working knowledge of programming for analytical workflows."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7902827003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8197791003",
-    "title": "Senior Director of Domestic Order Management",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "This key operational leader will have a direct impact on customer experience, order accuracy, compliance, and downstream fulfillment and…",
-      "Lead cross-functional transformation initiatives that improve the accuracy, scalability, control environment, customer experience, and…",
-      "What You Bring 10+ years of experience in Order Management,Revenue Operations, Commercial Operations, or related Order-to-Cash functions.",
-      "Billing Operations experience is strongly preferred.",
-      "5+ years of people management experience, including leadership of globally distributed teams."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8197791003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8225678003",
-    "title": "Senior Director, Sales",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "A successful Sales Director must understand how to motivate and mentor each and every individual on his or her team.",
-      "What You’ll Do Manage and grow revenue and market share at designated agencies to maximize customer satisfaction and achieve Axon Federal’s…",
-      "Must commit and take responsibility for the accuracy and achievement of the sales forecast Reporting: Verify daily results, productivity…",
-      "Demonstrate clear ability to correlate activity standards with Business Results.",
-      "Collaboration: Work with other Axon business functions to improve ability to improve the effectiveness of cross-functional processes Spirit…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8225678003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7692779003",
-    "title": "Senior Director, Talent Acquisition",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "We are looking for a Senior Director of Talent Acquisition (can be packaged as a Head of Recruiting for R&D) to lead our global R&D…",
-      "You will partner directly with R&D executives to understand where the business is going, anticipate the talent required to get there, and…",
-      "What You Will Do Location: Hybrid at our Seattle Office, Tuesday - Friday Reports To: Senior Vice President, Talent Acquisition Direct…",
-      "You use data to diagnose problems, determine root causes, forecast outcomes, and change decisions Deep knowledge of global technical talent…",
-      "You create clarity, make decisions, and move the organization forward without waiting for perfect information A reputation for candor…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7692779003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8082307003",
-    "title": "Senior Product Builder, Field Experience and GTM, Fusus",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "We’re looking for a hands-on product builder to own that field experience.",
-      "Build the experience end to end.",
-      "Connect those activities into a coherent experience and take responsibility for the points where it breaks down.",
-      "What You’ll Bring 8+ years in product management, engineering, or founding and running a product, with direct ownership of a technical…",
-      "Practical experience building with AI, automation, or software."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8082307003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7577011003",
-    "title": "Senior Product Manager, Defeat | Dedrone by Axon",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "What You’ll Do Location: Onsite at our Sterling, VA office 4 days a week Reports to: VP of Product, Dedrone Direct Reports: N/A Own the…",
-      "security clearance eligibility required) Benefits that Benefit You Competitive salary and 401k with employer match Discretionary paid time…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7577011003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7984524003",
-    "title": "Senior Staff Software Engineer, Networking",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "Reports to: Vice President, Platform Services Direct Reports: N/A Define the architecture and technical strategy for Axon's cloud…",
-      "The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business…",
-      "If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification…",
-      "Important Notes The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities…",
-      "All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7984524003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7933317003",
-    "title": "Senior Technical Program Manager II - AI",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "Basic Qualifications Education: Bachelor’s Degree in Computer Science, Engineering, Mathematics, Physics, or a related highly technical…",
-      "Core TPM Experience: 7+ years of hands-on experience in a software development organization building large-scale distributed systems as a…",
-      "Machine Learning Track Record: 5+ years of dedicated experience managing complex machine learning programs from concept to production…",
-      "Technical Communication: Proven ability to author clear, high-quality technical specifications and architectural documentation for complex…",
-      "Preferred Qualifications Advanced Degree: Master’s or Ph.D."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7933317003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7612070003",
-    "title": "Site Reliability Engineer II",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared…",
-      "Example: TLS certificate management and automation is a sprawling responsibility in large systems, a mine-field of potential unforced…",
-      "A demonstrated experience and inclination towards networking topics, anything from infrastructure to services (e.g.",
-      "service mesh applications, rate limiting, public and private ingress and egress) Excellent problem-solving skills, with the ability to…",
-      "Design and delivery of infrastructure-as-code on public cloud (Axon uses Azure, but other experience is fine) Experience operating…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7612070003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-8199185003",
-    "title": "Sr. Software Engineer II",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "What You Bring 10+ years of professional software engineering (or evidence of performing at a senior level), with a record of owning…",
-      "Deep experience with infrastructure as code (Terraform or equivalent), Kubernetes and containers, and at least one major cloud (AWS, Azure…",
-      "Multi-cloud or migration experience is a plus.",
-      "Experience running production releases safely: staged rollouts, rollback, and change management for services with real uptime expectations.",
-      "Strong programming skills in Go or Python, and comfort in TypeScript."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8199185003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-axon-7821054003",
-    "title": "Sr. Technical Program Manager - FinOps",
-    "company": "Axon",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life.",
-    "requirements": [
-      "Your Impact As a Technical Program Manager, you will leverage your leadership skills and expertise to partner with engineering and product…",
-      "We’re looking for an experienced Technical Program Manager who’s already worked for several years with engineering teams in cloud-hosted…",
-      "Working knowledge of the public cloud providers Working knowledge of how networking works in AWS and Azure 2+ years of experience in Cloud…",
-      "Strong principles of financial analysis Analytical skills and experience with cost optimization Excellent SQL querying, Excel, and…",
-      "High degree of competency and proven success with project management including: Agile Software Development Lifecycle methodology…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7821054003",
-    "posted_at": "2026-12-16T20:55:50Z"
-  },
-  {
-    "id": "gh-accenturefederalservices-4735203006",
-    "title": "SAP BTP Identity & Access (IAS) Consultant",
-    "company": "Accenture Federal Services",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SAP BTP Identity & Access (IAS) Consultant position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4735203006?gh_jid=4735203006",
-    "posted_at": "2026-12-16T20:54:40Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8009785003",
-    "title": "Sr. Cybersecurity Engineer I (6861)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Cybersecurity Engineer I , you will support a government program by applying NIST SP 800-53 controls, monitoring security posture, analyzing vulnerabilities, and coordinating remediation across AWS, applications, APIs, and infrastructure. The role also includes junior Business Analyst and Project…",
-    "requirements": [
-      "What you’ll do: Communicate regularly with DHS customers and internal engineering teams to lead required RMF process/steps to assess and…",
-      "Design and execute the security testing plan of all requirements and analysis required to complete a RMF package document for submittal and…",
-      "Complete ISSO USCIS provided training as required.",
-      "What you’ll need to succeed: Minimum of five years of IT experience as a Security Lead or Information Security Analyst, including…",
-      "Bachelor’s degree in Computer Science or a comparable field, or equivalent experience."
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8009785003",
-    "posted_at": "2026-12-16T20:36:14Z"
-  },
-  {
-    "id": "gh-databricks-8199399002",
-    "title": "Global RFx & Questionnaires Program Manager",
-    "company": "Databricks",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Global RFx & Questionnaires Program Manager position at Databricks in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8199399002",
-    "posted_at": "2026-12-16T20:22:13Z"
-  },
-  {
-    "id": "gh-doordashusa-8161490",
-    "title": "Senior Associate, New Verticals - Retail Shopping Experience Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "About the Team The New Verticals team is building the future of local commerce by expanding our product offerings on our marketplace platform. We launched in 2020 and have since then built world-class operations to delight our customers with access to Grocery, Convenience, Alcohol, and Retail…",
-    "requirements": [
-      "We’re excited about you because… You have 2-4+ years of experience.",
-      "You’ve succeeded in similar cultures that are highly analytical and cross-functional (e.g., startups, tech, operations, strategy…",
-      "Rapid change and learning is exciting to you, and you thrive in ambiguous, startup environment You have a completed Bachelor’s Degree.",
-      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8161490",
-    "posted_at": "2026-12-16T20:00:54Z"
-  },
-  {
-    "id": "gh-andurilindustries-5328047007",
-    "title": "Sr. Analyst, Proposals and Capture",
-    "company": "Anduril Industries",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "In this role, you will provide essential project management and content generation skills, expertly navigating the dynamic environment of a…",
-      "REQUIRED QUALIFICATIONS 2 - 3 years experience in the Government contracting or defense contracting space is a must.",
-      "Experience does not need to relate directly to proposals (e.g., finance, engineering, project management, contracting, etc.) but should be…",
-      "Excellent writing and critical analysis skills."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5328047007?gh_jid=5328047007",
-    "posted_at": "2026-12-16T19:31:03Z"
-  },
-  {
-    "id": "gh-avepoint-8488351",
-    "title": "Director, Analyst Relations",
-    "company": "AvePoint",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Director, Analyst Relations position at AvePoint in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8488351",
-    "posted_at": "2026-12-16T19:24:15Z"
-  },
-  {
-    "id": "gh-acog-4535768009",
-    "title": "Director, Practice Sustainability and Business Solutions",
-    "company": "American College of Obstetricians and Gynecologists",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "The Director of Practice Sustainability and Business Solutions is responsible for operationalizing ACOG's Practice Sustainability product strategy by transforming the current coding-focused portfolio into a comprehensive suite of resources, services, and partnerships that support the evolving needs…",
-    "requirements": [
-      "Required Skills/Abilities: Excellent organizational and prioritization skills; rigorous attention to detail.",
-      "Ability to manage multiple projects and adhere to strict deadlines.",
-      "Excellent interpersonal skills, including the ability to negotiate favorable contract terms while maintaining strong external partner…",
-      "Ability to work independently, take initiative, manage multiple projects, exercise sound professional judgment and make decisions…",
-      "Excellent verbal, written, presentation, and interpersonal communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/acog/jobs/4535768009",
-    "posted_at": "2026-12-16T19:21:53Z"
-  },
-  {
-    "id": "gh-helsing-5059521101",
-    "title": "Test and Evaluation Engineer (Warhead Integration and Range Testing)",
-    "company": "Helsing",
-    "city": "Washington, DC",
-    "job_type": "Full-time",
-    "summary": "Test and Evaluation Engineer (Warhead Integration and Range Testing) Full time Washington, DC Who we are Helsing develops artificial intelligence enabled capabilities to protect and defend democracies. We are growing our US operations, cultivating an ambitious and committed team of mission driven…",
-    "requirements": [
-      "We are growing our US operations, cultivating an ambitious and committed team of mission driven professionals to apply their skills to…",
-      "You should apply if you Have 7+ years of experience in munition or weapon test and evaluation, including system integration, system level…",
-      "Have hands on warhead and IM test experience, such as arena, fragmentation, blast overpressure, and IM tests.",
-      "Have completed explosive safety training and have hands on experience handling energetic materials.",
-      "Are proficient in Python or MATLAB for test data analysis."
-    ],
-    "apply_url": "https://helsing.ai/jobs/5059521101?gh_jid=5059521101",
-    "posted_at": "2026-12-16T19:19:59Z"
-  },
-  {
-    "id": "gh-okta-8331368",
-    "title": "People Partner Specialist",
-    "company": "Okta",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-    "requirements": [
-      "Requirements 5 years of related experience in a professional role with a Bachelor’s degree; or an advanced degree without experience; or…",
-      "Experience in HR operations, HR coordination, PBP support, or HR Generalist roles, preferably within tech or a regulated/government…",
-      "Practical experience using Workday (updating organizational structures, positions, and employee details) and HR ticketing systems such as…",
-      "Solid skills in Google Sheets and Excel (pivot tables and standard formulas) with the ability to turn workforce data into clear…",
-      "Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location."
-    ],
-    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331368",
-    "posted_at": "2026-12-16T19:18:33Z"
-  },
-  {
-    "id": "gh-andurilindustries-5277788007",
-    "title": "2027 New Grad Product Manager",
-    "company": "Anduril Industries",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Required Qualifications Must be pursuing or have recently completed a bachelor’s or master’s degree in computer science…",
-      "Ability to write clearly and precisely about technical subjects — a spec, a design doc, a lab report, or a thorough README all count.",
-      "Experience collaborating with engineers on a shared technical goal — a class project, a research group, a hackathon team, or an internship.",
-      "Person due to required access to U.S."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007",
-    "posted_at": "2026-12-16T18:55:19Z"
-  },
-  {
-    "id": "ashby-hadrian-automation-1f431197-de61-46c2-a479-7514e700636f",
-    "title": "Federal Portfolio Manager",
-    "company": "Hadrian Automation",
-    "city": "Washington, DC",
-    "job_type": "Full-time",
-    "summary": "HADRIAN - MANUFACTURING THE FUTURE Hadrian is building autonomous factories to reindustrialize America. By combining AI, advanced software, robotics, and full-stack manufacturing, we help aerospace and defense companies build rockets, satellites, aircraft, ships, and other mission-critical systems…",
-    "requirements": [
-      "The Role: · Support the identification and prospecting of new federal business opportunities with the government or as a subcontractor to…",
-      "Following our $1.37B Series D at a $7.87B valuation, Hadrian is rapidly expanding our manufacturing footprint, launching new capabilities…",
-      "Backed by leading investors including JPMorgan Chase, Valor Equity Partners, Andreessen Horowitz, Founders Fund, 137 Ventures, Lux Capital…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hadrian-automation/1f431197-de61-46c2-a479-7514e700636f",
-    "posted_at": "2026-12-16T18:48:23Z"
-  },
-  {
-    "id": "gh-accenturefederalservices-4735281006",
-    "title": "Dataverse & Platform Integration Engineer",
-    "company": "Accenture Federal Services",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Dataverse & Platform Integration Engineer position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4735281006?gh_jid=4735281006",
-    "posted_at": "2026-12-16T18:41:52Z"
-  },
-  {
-    "id": "gh-tpgcareers-8041646003",
-    "title": "Y Analytics, Climate Impact, Associate",
-    "company": "TPG Careers Page",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "About TPG TPG is a leading global alternative asset management firm, founded in San Francisco in 1992. TPG invests across a broadly diversified set of strategies, including private equity, impact, credit, real estate, and market solutions, and our unique strategy is driven by collaboration…",
-    "requirements": [
-      "Our teams combine deep product and sector experience with broad capabilities and expertise to develop differentiated insights and add value…",
-      "The quality of our investments and our ability to build great companies depend on the originality of our insights.",
-      "The work requires an inquisitive mindset and the ability to think deeply, logically, and critically about nuances in impact.",
-      "The associate must deliver high-quality deliverables at a fast pace in line with TPG’s private equity diligence cycle.",
-      "This requires strong attention to detail, the ability to work efficiently and identify what truly matters, and a pragmatic client service…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tpgcareers/jobs/8041646003",
-    "posted_at": "2026-12-16T18:37:39Z"
-  },
-  {
-    "id": "gh-accenturefederalservices-4709154006",
-    "title": "Pega Software Developer",
-    "company": "Accenture Federal Services",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Pega Software Developer position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4709154006?gh_jid=4709154006",
-    "posted_at": "2026-12-16T18:27:31Z"
-  },
-  {
-    "id": "gh-accenturefederalservices-4735827006",
-    "title": "SAP Payroll Success Factors Security Support",
-    "company": "Accenture Federal Services",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "SAP Payroll Success Factors Security Support position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4735827006?gh_jid=4735827006",
-    "posted_at": "2026-12-16T18:27:10Z"
-  },
-  {
-    "id": "gh-accenturefederalservices-4706304006",
-    "title": "Oracle Integration Cloud (OIC) Lead",
-    "company": "Accenture Federal Services",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "Oracle Integration Cloud (OIC) Lead position at Accenture Federal Services in Washington, DC. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4706304006?gh_jid=4706304006",
-    "posted_at": "2026-12-16T18:27:08Z"
-  },
-  {
-    "id": "gh-anthropic-5421566008",
-    "title": "Technical Architect",
-    "company": "Anthropic",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Just as important, you'll train the trainers who carry that knowledge to everyone else.",
-      "You'll work alongside customer engineering organizations, teaching them about Claude Code and shepherding rollouts with advanced admin…",
-      "Run train-the-trainer programs for customer technologists and champions, and certify them to deliver Anthropic's material.",
-      "You may be a good fit if you have 5+ years as a software engineer, solutions architect, developer advocate or similar.",
-      "Experience running Claude on Amazon Bedrock or Google Cloud Vertex AI."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
-    "posted_at": "2026-12-16T18:26:18Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8196315003",
-    "title": "Azure Cloud Engineer (6908)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "As an Azure Cloud Engineer , you’ll play a key role in operating, modernizing, and automating the Microsoft Azure environment supporting a mission-critical federal program in downtown Washington, DC. You will design, develop, and manage cloud infrastructure using Terraform, build and maintain…",
-    "requirements": [
-      "This is a hands-on role where your technical expertise, initiative, and ability to deliver practical solutions will have a direct impact on…",
-      "What you’ll need to succeed: Active Secret clearance with the ability to obtain an Interim Top Secret clearance.",
-      "3+ years in cloud engineering, DevOps, or systems engineering, with substantial hands-on Azure work.",
-      "PowerShell scripting ability for automation and system configuration.",
-      "Working experience troubleshooting CI/CD pipelines in GitLab."
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8196315003",
-    "posted_at": "2026-12-16T18:20:05Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8002516003",
-    "title": "Cleared Talent Referral – TS/SCI Opportunities",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "MetroStar is accepting referrals of cleared technical professionals for current and anticipated opportunities supporting national security missions. Our primary hiring need is for Senior DevSecOps Engineers across multiple experience levels.",
-    "requirements": [
-      "Our primary hiring need is for Senior DevSecOps Engineers across multiple experience levels.",
-      "We are also interested in connecting with qualified professionals for the following roles: Senior Cloud Engineer Senior Information Systems…",
-      "An active CI Polygraph is preferred but not required for all opportunities.",
-      "Please submit the candidate’s resume and requested information with the candidate’s knowledge and consent.",
-      "What we want you to know: In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in…"
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8002516003",
-    "posted_at": "2026-12-16T18:20:05Z"
-  },
-  {
-    "id": "gh-metrostarsystems-8186347003",
-    "title": "Customer Relationship Executive (6899)",
-    "company": "MetroStar",
-    "city": "Washington, DC",
-    "job_type": "Other",
-    "summary": "As a Customer Relationship Executive , (CRE) at MetroStar you will be responsible for identifying, cultivating, and advancing customer relationships that directly generate new business. The CRE is responsible for identifying leads, qualifying opportunities, and closing deals with new and existing…",
-    "requirements": [
-      "This focus requires a candidate with drive to meet new people, a thirst for understanding their environment, and the interpersonal skills…",
-      "Minimum of 8 years of business development experience, including identifying, qualifying, pursuing, and closing federal opportunities…",
-      "Strong interpersonal and active listening skills, with the ability to ask relevant, probing questions and translate customer needs into…",
-      "Excellent written and verbal communication, presentation, organization, and planning skills; ability to engage customers, partners, and…",
-      "Business development experience supporting Intelligence Community customers and established relationships across the IC customer and…"
-    ],
-    "apply_url": "https://metrostar.com/job-post/?gh_jid=8186347003",
-    "posted_at": "2026-12-16T18:20:05Z"
   }
 ]
