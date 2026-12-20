@@ -1,5 +1,138 @@
 [
   {
+    "id": "gh-newsbreak-4736022006",
+    "title": "Staff AI Agent Product Manager",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "Requirements Bachelor’s degree or above in Computer Science, Artificial Intelligence, Information Systems, or a related field.",
+      "8+ years of product management experience, including at least 3 years of hands-on experience building AI-powered products or AI agent…",
+      "Solid understanding of AI Agent architectures and the ability to design task decomposition, execution workflows, tool integration, and…",
+      "Strong product sense and the ability to identify opportunities for AI automation within complex business processes.",
+      "Strong analytical skills and the ability to use data and user feedback to drive product decisions."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4736022006",
+    "posted_at": "2026-12-20T03:17:03Z"
+  },
+  {
+    "id": "gh-newsbreak-4736017006",
+    "title": "Senior AI Agent Engineer",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "Requirements Bachelor’s or Master’s degree in Computer Science, Software Engineering, or a related field.",
+      "Strong programming skills in Python or TypeScript, with solid software engineering and system design fundamentals.",
+      "Deep understanding of LLM technologies and practical experience with Prompt Engineering, RAG, Function Calling, and Structured Outputs.",
+      "Hands-on experience building AI Agent applications using frameworks such as LangGraph, LangChain, AutoGen, or CrewAI.",
+      "Strong problem-solving skills and the ability to translate complex business requirements into scalable technical solutions."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4736017006",
+    "posted_at": "2026-12-20T03:11:59Z"
+  },
+  {
+    "id": "gh-newsbreak-4712875006",
+    "title": "Senior Recommendation Engineer",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "Ranking is never for sale, and the objective functions you design must reflect that.",
+      "Qualifications Required 5+ years of machine-learning or software engineering, including 3+ years shipping recommendation or ranking systems…",
+      "Substantial online experimentation experience on ranking changes, and can explain at least one test that failed and why.",
+      "Strong Python plus at least one of Java, Scala, or Go; production experience with feature stores and streaming pipelines.",
+      "Ability to explain modeling decisions to product and business stakeholders and to defend experimental design under commercial pressure."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712875006",
+    "posted_at": "2026-12-20T02:56:32Z"
+  },
+  {
+    "id": "gh-newsbreak-4712873006",
+    "title": "Senior Software Engineer, Lifecycle & Messaging Platform",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "Qualifications Required 5+ years of backend software engineering, including ownership of a messaging, notification, or lifecycle platform.",
+      "Hands-on production experience with a major messaging provider or platform (for example Twilio, SendGrid, Braze, Iterable, Customer.io, or…",
+      "Strong proficiency in at least one of Go, Java, Kotlin, Python, or TypeScript, plus SQL.",
+      "Experience building experimentation infrastructure.",
+      "Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712873006",
+    "posted_at": "2026-12-20T02:56:07Z"
+  },
+  {
+    "id": "gh-newsbreak-4712850006",
+    "title": "Head of Growth & Go-to-Market",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "Qualifications Required 8+ years in growth or marketing, including several years owning an organic acquisition channel end to end.",
+      "Preferred Experience in home services, local services, or another regulated lead-generation category, including its advertising-compliance…",
+      "Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712850006",
+    "posted_at": "2026-12-20T02:55:52Z"
+  },
+  {
+    "id": "gh-newsbreak-4712782006",
+    "title": "Senior Product Designer",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "The same experience has to work as a guided flow and as a conversational one, serve a broad consumer audience with widely varying digital…",
+      "On the other side of the marketplace, service professionals need an experience that makes the economics and the expectations legible before…",
+      "Qualifications Required 6+ years of product design experience for Senior; 9+ years, including time at a staff or lead level, for Staff.",
+      "Experience designing conversion-critical flows such as onboarding, forms, or transactions where user error carries real cost, with measured…",
+      "Shipped work that met a recognized accessibility standard and was tested with users of varying ability."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712782006",
+    "posted_at": "2026-12-20T02:54:47Z"
+  },
+  {
+    "id": "gh-newsbreak-4734878006",
+    "title": "Senior Product Manager, Short Drama Monetization",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "You'll shape the ad experience, the hybrid model of ads, subscriptions and unlocks, and a new promotion product for producers.",
+      "You'll work across the ads, ranking and content teams, and you'll use data to balance viewer experience, producer earnings and platform…",
+      "Responsibilities Own ad products for short dramas inside NewsBreak: formats, placements and frequency, including between-episode ads…",
+      "Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4734878006",
+    "posted_at": "2026-12-20T02:53:44Z"
+  },
+  {
+    "id": "gh-newsbreak-4732312006",
+    "title": "Head of Business Operations & Revenue Strategy",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "Bring hands-on revenue modeling, forecasting, pricing and monetization experience, independent analytics and AI-native productivity.",
+      "What You'll Bring 5–8+ years of experience in B2B Revenue Strategy & Operations at a SaaS business, or tech Strategy & Operations / BizOps…",
+      "Top-tier consulting or investment banking followed by substantive operating experience is strongly preferred Track record of leading…",
+      "Nice to Have Python, advanced API integrations, Hive/Spark or experimentation Strategic program leadership, cross-functional operating…",
+      "Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4732312006",
+    "posted_at": "2026-12-20T02:48:52Z"
+  },
+  {
     "id": "gh-coupang-8416336",
     "title": "Senior Enterprise Data Governance Platform Engineer",
     "company": "Coupang",
@@ -2171,6 +2304,23 @@
     "posted_at": "2026-12-16T18:35:15Z"
   },
   {
+    "id": "gh-databricks-8635182002",
+    "title": "Sr. Staff Software Engineer, Agentic Applications",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "P-1578 About Us: The Enterprise Platform Group (EPG) builds the agents and apps that internal functions such as marketing, go-to-market, finance and legal run on, using Databricks' own platform. Its teams are customer zero for Databricks products at enterprise scale.",
+    "requirements": [
+      "The impact you’ll have : Build the agentic applications marketers use to plan, create, publish and measure their work Lead self-serve…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
+      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002",
+    "posted_at": "2026-12-16T18:20:53Z"
+  },
+  {
     "id": "gh-doordashusa-8240747",
     "title": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations",
     "company": "DoorDash USA",
@@ -2405,6 +2555,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8243783",
     "posted_at": "2026-12-16T02:28:07Z"
+  },
+  {
+    "id": "gh-earnin-8430726",
+    "title": "Chief Compliance Officer",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "banking, regulatory, and third party due diligence reviews) and all internal and external audits and certification programs, and oversee…",
+      "Our team is diverse not only in background and experience but also in perspective."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8430726",
+    "posted_at": "2026-12-16T02:25:28Z"
   },
   {
     "id": "gh-databricks-8984921002",
@@ -2755,169 +2920,5 @@
     ],
     "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679972002",
     "posted_at": "2026-12-16T00:26:38Z"
-  },
-  {
-    "id": "gh-databricks-8679970002",
-    "title": "Sr Business Systems Analyst, Finance Systems",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr Business Systems Analyst, Finance Systems position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679970002",
-    "posted_at": "2026-12-16T00:26:35Z"
-  },
-  {
-    "id": "gh-databricks-8570009002",
-    "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "GAQ327R248 About the Role Databricks is looking for an experienced commercial attorney to join our Commercial Legal team, with a primary focus on supporting our Healthcare and Life Sciences (HLS) sales teams. Our HLS customers - health systems, pharmaceutical and biotechnology companies, medical…",
-    "requirements": [
-      "The role requires strong commercial judgment, the ability to build trust with sales teams and customers alike, and a practical approach to…",
-      "Our team is actively building and using AI-powered tools for contract review, research, drafting, and knowledge management, and you'll be…",
-      "The impact you will have: Lead complex commercial transactions from first engagement through signature, including drafting and negotiating…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002",
-    "posted_at": "2026-12-16T00:17:58Z"
-  },
-  {
-    "id": "gh-databricks-8560772002",
-    "title": "Staff Product Manager, Agentic AI Applications",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Internship",
-    "summary": "Location: San Francisco or Mountain View, California GAQ327R225 Databricks is building an Agentic Enterprise applications Platform a scalable, governed AI application platform built on Databricks that enables any internal team (GTM, Finance, HR, Legal, Product) to build production grade agentic…",
-    "requirements": [
-      "You will work across agent runtime, MCP connectors, intelligence layer, evaluation framework, developer experience, and governance to…",
-      "Define the three layer data architecture: knowledge graph (curated domain knowledge), context graph (live entity state from systems of…",
-      "Design the developer experience.",
-      "SDK, CLI, sandbox environments, agent templates, and documentation — the paved road must be faster than building bespoke.",
-      "What we look for: 8+ years of product management experience, with at least 3 years on internal platform, infrastructure, or…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002",
-    "posted_at": "2026-12-16T00:14:15Z"
-  },
-  {
-    "id": "gh-databricks-8510921002",
-    "title": "Sr. Engineering Manager - Agentic Service Platform",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "RDQ427R330 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
-    "requirements": [
-      "What we look for: 8+ years of engineering experience building and operating large-scale distributed systems, service frameworks, or…",
-      "Demonstrated success in attracting, hiring, and retaining top-tier talent and experience coaching and mentoring line managers or…",
-      "Proven ability to handle complex performance management and promotion cases.",
-      "Existing experience building and running cloud platforms, or demonstrated ability to quickly learn new concepts in the SaaS space.",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8510921002",
-    "posted_at": "2026-12-16T00:11:56Z"
-  },
-  {
-    "id": "gh-databricks-8472398002",
-    "title": "Engineering Manager - Databricks SQL Control Plane",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "RDQ326R233 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
-    "requirements": [
-      "Creating a culture of excellence on the team while leading with empathy What we look for: 5+ years experience working in, database systems…",
-      "Comfort working cross functionality with product management and partners to build products that drive user growth Preferred Experience…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8472398002",
-    "posted_at": "2026-12-16T00:09:51Z"
-  },
-  {
-    "id": "gh-databricks-8422798002",
-    "title": "Senior Manager, Global Premier Support",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "CSQ227R21 As a leader within the Premier Support team at Databricks, you’ll be responsible for leading and managing a team of Designated Support Engineers which deliver white-glove support experiences for Databricks’ enterprise customers. You will be hiring, mentoring, and developing a team of…",
-    "requirements": [
-      "You will be hiring, mentoring, and developing a team of strong customer technical advocates while closely partnering with go-to-market…",
-      "The impact you will have: Hire, onboard, and develop a top-tier team of Designated Support Engineers (DSE) Identify and operationalize…",
-      "Contribute to program enhancements and offerings tailored to evolving customer needs Coordinate execution and collaborate across customers…",
-      "Open to occasional travel to team locations Experience working cross-functionally with other teams such as Sales, Field Engineering…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8422798002",
-    "posted_at": "2026-12-16T00:06:39Z"
-  },
-  {
-    "id": "gh-databricks-8407875002",
-    "title": "Staff Production Engineer - Realtime Products",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "CSQ127R154 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
-    "requirements": [
-      "The Impact You Will Have Design and build observability and early-detection systems for stateful, distributed realtime products at scale…",
-      "in Computer Science, Engineering, or a related field, or equivalent practical experience Pay Range Transparency Databricks is committed to…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407875002",
-    "posted_at": "2026-12-16T00:05:29Z"
-  },
-  {
-    "id": "gh-databricks-8635216002",
-    "title": "Senior Software Engineer, AI Native Web Platform",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "P-1580 About Us: The Web Engineering team at Databricks builds and owns the public-facing web experiences that represent Databricks to the world, across databricks.com, the blog, landing pages, hubs, microsites, and event properties. We are rebuilding the platform from the ground up, AI native from…",
-    "requirements": [
-      "The impact you’ll have : Build and scale platform infrastructure including CI/CD pipelines, deployment automation, secrets management, and…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635216002",
-    "posted_at": "2026-12-16T00:05:19Z"
-  },
-  {
-    "id": "gh-databricks-8203285002",
-    "title": "Sr Product Manager, Employee Experience",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr Product Manager, Employee Experience Location: San Francisco, CA or Mountain View, CA GAQ426R322 About Databricks At Databricks, our mission is to help data teams solve the world’s toughest problems and that starts with empowering our own employees. The Databricks IT organization is a…",
-    "requirements": [
-      "Sr Product Manager, Employee Experience Location: San Francisco, CA or Mountain View, CA GAQ426R322 About Databricks At Databricks, our…",
-      "We’re reimagining how employees and managers interact with internal tools; designing a unified, AI-driven experience that integrates data…",
-      "This role is a \"zero to one\" initiative focused on building next-generation agentic workflows on top of Databricks to fundamentally enhance…",
-      "This team is responsible for defining and delivering product vision to simplify and unify the employee experience, designing an integrated…",
-      "What You’ll Do Own the Zero-to-One Vision: Define and evolve the long-term strategy for the unified employee and manager experience…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8203285002",
-    "posted_at": "2026-12-15T23:59:28Z"
-  },
-  {
-    "id": "ashby-normalcomputing-468572cb-828e-4350-84b0-f49eae30c0ec",
-    "title": "Hardware Engineer, Analog Design",
-    "company": "Normalcomputing",
-    "city": "Mountain View, CA",
-    "job_type": "Full-time",
-    "summary": "NORMAL COMPUTING | BUILD WITH US Normal Computing is building a new paradigm of AI hardware to power human progress. We build inference servers and rack-scale systems designed to increase efficiency and interactivity.",
-    "requirements": [
-      "We use AI to accelerate silicon co-design and product development.",
-      "Our primary offices are in New York City, London, and Mountain View.",
-      "THE ROLE Hybrid: 3 days a week in the office, in Mountain View, New York or London."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/NormalComputing/468572cb-828e-4350-84b0-f49eae30c0ec",
-    "posted_at": "2026-12-15T23:57:24Z"
   }
 ]

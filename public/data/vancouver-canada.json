@@ -1,5 +1,22 @@
 [
   {
+    "id": "gh-rivaltechnologies-5516456008",
+    "title": "IT Operations Manager",
+    "company": "Rival Technologies",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "Location: Vancouver, BC | Employment Type: Full-Time | Reports to: CEO Reporting to the CEO, we’re looking for a curious, collaborative and solutions-oriented IT Operations Manager to join Rival Group. In this role, you’ll lead and modernize our IT function, supporting approximately 200 employees…",
+    "requirements": [
+      "What you bring 10+ years of experience in IT operations, service desk management, or a similar leadership role.",
+      "Proven experience leading, mentoring, or managing small IT teams.",
+      "Strong proficiency with macOS environments and Microsoft technologies including Microsoft 365, Entra ID (Azure AD), and Intune.",
+      "Experience deploying or supporting AI productivity tools and workflow automation solutions.",
+      "Experience managing SaaS ecosystems, software licensing, vendor relationships, and technology spend."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/rivaltechnologies/jobs/5516456008",
+    "posted_at": "2026-12-20T07:54:53Z"
+  },
+  {
     "id": "lever-thinkingbox-f5bd450b-1337-48f5-8bed-7245fd6e6d7c",
     "title": "Talent Acquisition Specialist - Thinkingbox",
     "company": "Thinkingbox",
@@ -2919,22 +2936,5 @@
     ],
     "apply_url": "https://jobs.lever.co/lvs1/93631379-de0d-4e23-aa99-8ceb2d9b8897",
     "posted_at": "2026-12-11T14:38:03Z"
-  },
-  {
-    "id": "gh-neteasegames-5238470007",
-    "title": "Lead Animation Technical Artist",
-    "company": "NetEase Games",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Job Description Responsible for the technical R&D and quality breakthroughs of the runtime animation system for the dual-perspective shooting game, systematically improving character movement, aiming, weapon handling, combat states, and the overall shooting experience. Personally design, validate…",
-    "requirements": [
-      "Job Description Responsible for the technical R&D and quality breakthroughs of the runtime animation system for the dual-perspective…",
-      "Personally design, validate, and implement core solutions for aiming and weapon handling experience, procedural animation, animation…",
-      "Responsible for technical direction, coaching on complex issues, capability building, and experience accumulation, while enhancing the…",
-      "Job Requirements Many years of experience in game animation and animation TA R&D, having worked on top-tier high-quality realistic PvP…",
-      "Experience in runtime animation development for Call of Duty PvP or equivalent-level shooting projects is preferred."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/neteasegames/jobs/5238470007",
-    "posted_at": "2026-12-11T05:19:59Z"
   }
 ]
