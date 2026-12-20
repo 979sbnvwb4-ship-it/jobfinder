@@ -940,6 +940,19 @@
     "posted_at": "2026-12-16T02:00:03Z"
   },
   {
+    "id": "gh-databricks-8973050002",
+    "title": "Head of Marketing, ANZ",
+    "company": "Databricks",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Head of Marketing, ANZ position at Databricks in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973050002",
+    "posted_at": "2026-12-16T01:25:36Z"
+  },
+  {
     "id": "gh-databricks-8929492002",
     "title": "Strategic Account Executive",
     "company": "Databricks",
@@ -1322,6 +1335,19 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "http://block.xyz/careers/jobs/5480446008?gh_jid=5480446008",
+    "posted_at": "2026-12-15T17:07:02Z"
+  },
+  {
+    "id": "gh-block-5183226008",
+    "title": "Channel Sales Technical Integration Manager",
+    "company": "Block",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Channel Sales Technical Integration Manager position at Block in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://block.xyz/careers/jobs/5183226008?gh_jid=5183226008",
     "posted_at": "2026-12-15T17:07:02Z"
   },
   {
@@ -1999,6 +2025,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/appian/jobs/8370932",
     "posted_at": "2026-12-12T05:02:33Z"
+  },
+  {
+    "id": "gh-appian-8278280",
+    "title": "Account Executive",
+    "company": "Appian Corporation",
+    "city": "Melbourne, Australia",
+    "job_type": "Other",
+    "summary": "Account Executive position at Appian Corporation in Melbourne, Australia. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/appian/jobs/8278280",
+    "posted_at": "2026-12-12T05:02:27Z"
   },
   {
     "id": "gh-andurilindustries-4972426007",
@@ -2945,50 +2984,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/airtrunk/jobs/8006410003",
     "posted_at": "2026-12-10T01:06:02Z"
-  },
-  {
-    "id": "gh-airtrunk-8046836003",
-    "title": "Workplace Coordinator",
-    "company": "AirTrunk",
-    "city": "Melbourne, Australia",
-    "job_type": "Other",
-    "summary": "Workplace Coordinator position at AirTrunk in Melbourne, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/airtrunk/jobs/8046836003",
-    "posted_at": "2026-12-10T01:06:02Z"
-  },
-  {
-    "id": "gh-bursonglobalcareers-5507353008",
-    "title": "Freelance Account Manager / Senior Account Manager",
-    "company": "Burson",
-    "city": "Melbourne, Australia",
-    "job_type": "Contract",
-    "summary": "Who we are: Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can…",
-    "requirements": [
-      "Skills and experience Consumer PR agency experience at Account Manager or Senior Account Manager level.",
-      "Strong writing and pitching skills, with sound judgement about what makes a compelling story.",
-      "Experience delivering integrated consumer campaigns, including events or brand activations.",
-      "Confident client communication and the ability to manage multiple deadlines and stakeholders.",
-      "A hands-on approach and the ability to work independently within an established account team."
-    ],
-    "apply_url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5507353008",
-    "posted_at": "2026-12-09T23:41:19Z"
-  },
-  {
-    "id": "ashby-xero-c76dedbe-8de2-40ff-895a-fd34ebf3a855",
-    "title": "Senior Engineer - AI Platform",
-    "company": "Xero",
-    "city": "Melbourne, Australia",
-    "job_type": "Internship",
-    "summary": "SENIOR ENGINEER, AI PLATFORM (LAUNCH CREW) THE ROLE / IMPACT Every engineering team at Xero is working out how to build with AI. Launch Crew is the team that makes that safe, fast and repeatable.",
-    "requirements": [
-      "- An agent platform: A new platform for running AI agents that automate engineering work, with an increasingly accessible experience for…",
-      "We own Xero's internal AI platform: the foundation that lets engineers (and increasingly non-engineers) create, deploy and run AI-powered…",
-      "As a Senior Engineer, you'll work in AI-native ways every day, shipping in small iterations and getting ideas into production quickly."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/c76dedbe-8de2-40ff-895a-fd34ebf3a855",
-    "posted_at": "2026-12-09T23:37:32Z"
   }
 ]
