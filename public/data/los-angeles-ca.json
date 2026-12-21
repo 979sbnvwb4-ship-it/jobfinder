@@ -1,5 +1,38 @@
 [
   {
+    "id": "gh-communitymanager-5324490007",
+    "title": "Maintenance Supervisor",
+    "company": "Avanath",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Overview Avanath is proud to be named one of the top property management companies to provide affordable housing for the workforce. Cultivating the American Dream is the purpose that binds the Avanath team.",
+    "requirements": [
+      "Whether it is helping residents call one of our communities’ home, providing excellence in customer service, or championing our workforce…",
+      "The incumbent in this role must possess a high degree of professionalism and positive engagement for our residents and the workforce.",
+      "An Aptitude for Connecting - Must possess a strong sense for creating a sense of community, as well as the drive to go the extra mile to…",
+      "Qualifications At least 3 years of multifamily property maintenance experience.",
+      "One year of supervisory experience required."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/communitymanager/jobs/5324490007",
+    "posted_at": "2026-12-20T23:44:02Z"
+  },
+  {
+    "id": "gh-waymo-8047200",
+    "title": "External Vendor Partner Safety Operations Audit- Remediation Program Manager - Autonomous Vehicles (AVs)",
+    "company": "Waymo",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "Provide regular updates to leadership about partner remediation performance You have: Bachelor's degree in Business Administration, Safety…",
+      "Benefits for this role include: Health, dental, vision, life, disability insurance Retirement Benefits: 401(k) with company match Paid Time…",
+      "Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and…"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8047200",
+    "posted_at": "2026-12-20T17:50:55Z"
+  },
+  {
     "id": "gh-reddit-8049518",
     "title": "Client Account Manager, Large Customer Sales (Tech)",
     "company": "Reddit",
@@ -29,6 +62,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8244090",
     "posted_at": "2026-12-20T12:20:11Z"
+  },
+  {
+    "id": "gh-reddit-8448397",
+    "title": "Senior Client Account Executive, Mid-Market (B2C Services)",
+    "company": "Reddit",
+    "city": "Los Angeles, CA",
+    "job_type": "Internship",
+    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
+    "requirements": [
+      "Please note that this role is required to work in person from our LA office 1–2 days per week.",
+      "Proactively share best practices and learnings across the broader team Leverage your sales expertise to mentor other Account Executives on…",
+      "Excellent communication skills - written, verbal, and visual - with a strong ability to craft and present narratives that drive action.",
+      "Proficiency in Excel/Google Sheets and strong understanding of performance measurement and attribution.",
+      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8448397",
+    "posted_at": "2026-12-20T12:18:45Z"
   },
   {
     "id": "gh-sonyinteractiveentertainmentglobal-6117397004",
@@ -487,6 +537,57 @@
     "posted_at": "2026-12-19T20:29:44Z"
   },
   {
+    "id": "gh-generalmatter-5514052008",
+    "title": "Senior Storage Engineer",
+    "company": "General Matter",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About the Company At General Matter, we’re strengthening America’s capacity in nuclear energy to create a new set of possibilities, from generating clean energy at scale to forging energy security. With nuclear energy powering the next wave of American progress, we’re ensuring our country has the…",
+    "requirements": [
+      "Our R&D and production programs generate data that must be durable, recoverable, and available, and in a secure environment where it must…",
+      "We are looking for someone with deep production experience, sound judgment about trade-offs, and the rigor to operate where data loss is…",
+      "Basic Qualifications Evidence of exceptional ability (prior projects, portfolio of work, completed products, etc.).",
+      "Ability to perform trade studies and make clear recommendations using first principles and engineering fundamentals even with partial…",
+      "7+ years of hands-on experience administering production storage systems at meaningful scale."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5514052008",
+    "posted_at": "2026-12-19T20:29:38Z"
+  },
+  {
+    "id": "gh-generalmatter-5514346008",
+    "title": "Senior Observability Engineer",
+    "company": "General Matter",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About the Company At General Matter, we’re strengthening America’s capacity in nuclear energy to create a new set of possibilities, from generating clean energy at scale to forging energy security. With nuclear energy powering the next wave of American progress, we’re ensuring our country has the…",
+    "requirements": [
+      "Basic Qualifications Evidence of exceptional ability (prior projects, portfolio of work, completed products, etc.).",
+      "Ability to perform trade studies and make clear recommendations using first principles and engineering fundamentals even with partial…",
+      "6+ years of experience in SRE, platform, or observability engineering, with ownership of a production monitoring stack.",
+      "Deep hands-on experience with Prometheus and Grafana, including PromQL and alerting design.",
+      "Experience with centralized logging and distributed tracing, and with OpenTelemetry or comparable instrumentation."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5514346008",
+    "posted_at": "2026-12-19T20:29:33Z"
+  },
+  {
+    "id": "gh-generalmatter-5514075008",
+    "title": "Senior Infrastructure Engineer, Compute & Virtualization",
+    "company": "General Matter",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About the Company At General Matter, we’re strengthening America’s capacity in nuclear energy to create a new set of possibilities, from generating clean energy at scale to forging energy security. With nuclear energy powering the next wave of American progress, we’re ensuring our country has the…",
+    "requirements": [
+      "Basic Qualifications Evidence of exceptional ability (prior projects, portfolio of work, completed products, etc.).",
+      "Ability to perform trade studies and make clear recommendations using first principles and engineering fundamentals even with partial…",
+      "7+ years of experience operating production compute infrastructure at scale.",
+      "Hands-on experience with virtualization (e.g., VMware, Verge) and with Kubernetes beyond managed-cloud defaults.",
+      "Experience automating bare-metal or VM provisioning and configuration (e.g., MAAS, Ironic, Packer, Ansible, Terraform, PXE)."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5514075008",
+    "posted_at": "2026-12-19T20:29:29Z"
+  },
+  {
     "id": "gh-generalmatter-5223997008",
     "title": "Security Engineer",
     "company": "General Matter",
@@ -502,6 +603,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5223997008",
     "posted_at": "2026-12-19T20:29:25Z"
+  },
+  {
+    "id": "gh-generalmatter-5512047008",
+    "title": "Safety Basis Program Integration Engineer",
+    "company": "General Matter",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About the Company General Matter enriches uranium. We are designing, building, and operating the world’s lowest-cost enrichment services, here in the US.",
+    "requirements": [
+      "In the process, we are restoring America’s ability to produce nuclear fuel to power AI, advanced manufacturing, and critical industries our…",
+      "Serve as Safety Basis’s point of contact as the company builds its integrated performance monitoring processes and tools: corrective…",
+      "Basic Qualifications Bachelor’s degree in nuclear, chemical, or mechanical engineering, or a related engineering or physical science field.",
+      "An MS, MBA, or PhD may substitute for 2–3 years of experience.",
+      "3+ years of experience in nuclear safety basis, criticality safety, or regulatory programs at an NRC-licensed or DOE nuclear facility."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5512047008",
+    "posted_at": "2026-12-19T20:29:20Z"
   },
   {
     "id": "gh-generalmatter-5400302008",
@@ -790,6 +908,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5387660008",
     "posted_at": "2026-12-19T20:16:45Z"
+  },
+  {
+    "id": "gh-generalmatter-5514339008",
+    "title": "Manufacturing Systems Integration Engineer",
+    "company": "General Matter",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About the Company General Matter is enriching uranium in America. Our goal is to design, build, and operate the world’s lowest-cost enrichment services in the United States.",
+    "requirements": [
+      "Our mission is to restore America’s ability to produce nuclear fuel—fuel that will power AI, advanced manufacturing, critical industries…",
+      "Basic Qualifications Experience with systems integration, software development, DevOps, or enterprise or manufacturing systems engineering.",
+      "Hands-on experience building and supporting production integrations using REST APIs, SDKs, and custom services.",
+      "Strong software development experience in C#/.NET, or strong proficiency in a comparable language such as Python, Java, or C++ with the…",
+      "Experience with source control and CI/CD, including modern pipelines, and disciplined release practices."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/generalmatter/jobs/5514339008",
+    "posted_at": "2026-12-19T20:16:39Z"
   },
   {
     "id": "gh-generalmatter-5309830008",
@@ -1317,6 +1452,23 @@
     "posted_at": "2026-12-19T01:07:05Z"
   },
   {
+    "id": "gh-flexport-8502642",
+    "title": "Global Operations Specialist - Weekend Shift",
+    "company": "Flexport",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
+    "requirements": [
+      "If you're interested in a fast-paced career with the potential for international experience, this opportunity could offer you unmatched…",
+      "You should have: Bachelor's/Associate's degree OR 1+ year of relevant experience preferred.",
+      "Strong written and verbal communication skills.",
+      "Proficient in Google Suite/Microsoft Suite (Sheets/Excel).",
+      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8502642",
+    "posted_at": "2026-12-19T00:56:26Z"
+  },
+  {
     "id": "gh-crunchyroll-8171662",
     "title": "Senior CX Analytics Manager",
     "company": "Crunchyroll, LLC",
@@ -1396,6 +1548,23 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/cantina/6101a390-ff8f-4515-b05e-86ec039f1845",
     "posted_at": "2026-12-19T00:07:13Z"
+  },
+  {
+    "id": "gh-buzzfeed-8502476",
+    "title": "Director, Technical Accounting & SEC Reporting",
+    "company": "Employment Opportunities at BuzzFeed, Inc.",
+    "city": "Los Angeles, CA",
+    "job_type": "Internship",
+    "summary": "(Nasdaq: BZFD) is home to the best of the internet with a mission to spread joy and truth. Across entertainment, news, food, pop culture, and commerce, our brands drive conversation and inspire what audiences watch, read, and buy now — and into the future.",
+    "requirements": [
+      "We reserve the ability to adjust the final compensation for this role based on the final candidate's experience, skillset, certifications…",
+      "The ideal candidate brings deep technical accounting expertise, significant public-company SEC reporting experience, strong leadership…",
+      "You Have Bachelor's degree in Accounting, Finance, or a related field.",
+      "Active CPA license required.",
+      "10+ years of progressive accounting experience, including a combination of public accounting and public-company accounting experience."
+    ],
+    "apply_url": "https://boards.greenhouse.io/buzzfeed/jobs/8502476?gh_jid=8502476",
+    "posted_at": "2026-12-18T23:33:02Z"
   },
   {
     "id": "ashby-shepherd-8e345455-737a-4e1f-acf1-626191312f4c",
@@ -1962,6 +2131,23 @@
     "posted_at": "2026-12-18T21:23:20Z"
   },
   {
+    "id": "gh-la28careers-8233180003",
+    "title": "Senior Manager, Micromobility",
+    "company": "LA28 (Web)",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
+    "requirements": [
+      "Required Competencies 7+ years of experience managing complex, cross-functional projects or programs from initial concept through live…",
+      "Demonstrated ability to manage cross-functional project schedules, including critical-path tracking, vendor management and operational…",
+      "Ability to thrive in demanding, fast-moving live environments, making real-time operational and staffing adjustments based on site needs.",
+      "Strong organizational and communication skills, with the judgment to escalate operational bottlenecks and keep multiple stakeholders…",
+      "Valued Experience Direct experience managing accessible transportation or accessibility programs."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8233180003",
+    "posted_at": "2026-12-18T21:18:46Z"
+  },
+  {
     "id": "gh-twitch-8993649002",
     "title": "Senior Corporate Accountant",
     "company": "Twitch",
@@ -2124,6 +2310,23 @@
     "posted_at": "2026-12-18T20:39:25Z"
   },
   {
+    "id": "gh-la28careers-8232171003",
+    "title": "Counsel",
+    "company": "LA28 (Web)",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
+    "requirements": [
+      "You will turn complex and sometimes contradictory information into practical solutions and proactively anticipate legal exposure across…",
+      "Work with individual departments to anticipate, identify and manage legal exposure and risk, engaging outside counsel where representation…",
+      "Required Competencies 5+ years of transactional experience at a law firm and/or in-house, with a concrete understanding of contract and…",
+      "Juris Doctor degree from an ABA-accredited law school and a license to practice law in California, in good standing with the California…",
+      "Bachelor's degree from a four-year accredited university; or 5 years of equivalent experience in legal practice and business transactions."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8232171003",
+    "posted_at": "2026-12-18T20:34:17Z"
+  },
+  {
     "id": "gh-la28careers-8238225003",
     "title": "Associate, Venue Infrastructure Delivery",
     "company": "LA28 (Web)",
@@ -2173,6 +2376,36 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/gitai/jobs/5512258008",
     "posted_at": "2026-12-18T20:27:38Z"
+  },
+  {
+    "id": "gh-buzzfeed-8499544",
+    "title": "Account Manager",
+    "company": "Employment Opportunities at BuzzFeed, Inc.",
+    "city": "Los Angeles, CA",
+    "job_type": "Internship",
+    "summary": "(Nasdaq: BZFD) is home to the best of the internet with a mission to spread joy and truth. Across entertainment, news, food, pop culture, and commerce, our brands drive conversation and inspire what audiences watch, read, and buy now — and into the future.",
+    "requirements": [
+      "We reserve the ability to adjust the final compensation for this role based on the final candidate's experience, skillset, certifications…",
+      "You Will Partner with Sales in building successful client and agency relationships, growing the partnership and in selling through BuzzFeed…",
+      "Opportunities for personal and professional growth through work experience, offerings from our in-house Learning Team, our Employee…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/buzzfeed/jobs/8499544?gh_jid=8499544",
+    "posted_at": "2026-12-18T20:27:13Z"
+  },
+  {
+    "id": "gh-buzzfeed-8501872",
+    "title": "Senior Account Manager",
+    "company": "Employment Opportunities at BuzzFeed, Inc.",
+    "city": "Los Angeles, CA",
+    "job_type": "Internship",
+    "summary": "(Nasdaq: BZFD) is home to the best of the internet with a mission to spread joy and truth. Across entertainment, news, food, pop culture, and commerce, our brands drive conversation and inspire what audiences watch, read, and buy now — and into the future.",
+    "requirements": [
+      "We reserve the ability to adjust the final compensation for this role based on the final candidate's experience, skillset, certifications…",
+      "You Will Partner with Sales and internal teams to develop tailored campaign strategies and proposal materials for client opportunities…",
+      "Opportunities for personal and professional growth through work experience, offerings from our in-house Learning Team, our Employee…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/buzzfeed/jobs/8501872?gh_jid=8501872",
+    "posted_at": "2026-12-18T20:26:40Z"
   },
   {
     "id": "lever-cgsfederal-d67af3ea-ac06-4bc3-8bc3-b44a35769c5d",
@@ -2341,6 +2574,22 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/marksman/jobs/4558313009",
     "posted_at": "2026-12-18T19:27:40Z"
+  },
+  {
+    "id": "gh-riotgames-8488312",
+    "title": "Senior Manager, Program Management - Global Event & Broadcast Production",
+    "company": "Riot Games",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "At Riot Games, everything we do is grounded in our purpose: \"Make it better to be a player.\" The Global Event & Broadcast Production team serves players by crafting live experiences worthy of their time, passion, and investment. Whether it’s esports championships, community fan fests, or white…",
+    "requirements": [
+      "They focus on longer term planning, people resource modeling and alignment, cross-event programs, process hardening, and knowledge…",
+      "Responsibilities: Lead and develop the Planning & Operations team Own and maintain GEBP’s 3 year event roadmap Own new event request intake…",
+      "Own GEBP’s knowledge-management approach that captures best practices and other repeatable elements of event delivery Improve and…",
+      "Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of…"
+    ],
+    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8488312?gh_jid=8488312",
+    "posted_at": "2026-12-18T19:22:34Z"
   },
   {
     "id": "gh-monks-6254540004",
@@ -2667,6 +2916,23 @@
     "posted_at": "2026-12-18T17:30:42Z"
   },
   {
+    "id": "gh-newrelic-5513890008",
+    "title": "Director, Marketing Operations",
+    "company": "New Relic",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
+    "requirements": [
+      "You are great at collaborating with stakeholders both inside and outside of marketing to achieve an excellent prospect and customer…",
+      "Demonstrated successful experience in leading technical implementations and driving organizational change is essential.",
+      "Cross-Functional Collaboration: Partner with stakeholders across the company to ensure a seamless and excellent experience for both…",
+      "This Role Requires 10+ years of experience in marketing technology and marketing operations.",
+      "B2B Experience: Proven track record in a B2B enterprise technology or SaaS environment."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5513890008",
+    "posted_at": "2026-12-18T17:30:13Z"
+  },
+  {
     "id": "gh-beam-4760733005",
     "title": "Guidance Counselor, BEAM Discovery",
     "company": "Bridge to Enter Advanced Mathematics (BEAM)",
@@ -2682,6 +2948,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/beam/jobs/4760733005",
     "posted_at": "2026-12-18T17:09:01Z"
+  },
+  {
+    "id": "gh-flyzipline-8234607003",
+    "title": "Site Acquisition Manager",
+    "company": "Zipline",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "About Zipline Zipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere.",
+    "requirements": [
+      "Ability to build strong internal working relationships What You'll Bring 5-10+ years of site acquisition / real estate dealmaking…",
+      "Proven ability to source and close deals end-to-end (not just support).",
+      "Experience driving contracting workflows (LOI → definitive agreement) and managing multiple concurrent redlines with Legal.",
+      "Working knowledge of conducting due diligence for feasibility (survey, zoning/land-use, access, utilities) to qualify sites early.",
+      "Strong organizational rigor and CRM discipline; proficiency with a CRM system (e.g., Salesforce or equivalent) for pipeline management and…"
+    ],
+    "apply_url": "https://www.zipline.com/open-roles/8234607003?gh_jid=8234607003",
+    "posted_at": "2026-12-18T17:05:22Z"
   },
   {
     "id": "gh-usenourish-5464088008",
@@ -2884,6 +3167,23 @@
     "posted_at": "2026-12-18T15:41:12Z"
   },
   {
+    "id": "gh-orchestra-8990414002",
+    "title": "Senior Vice President, People Strategy & Business Operations",
+    "company": "Orchestra",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "ABOUT ORCHESTRA Orchestra is a strategic communications and marketing company built for today’s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence.",
+    "requirements": [
+      "Orchestra brings together 700+ people with experience across consumer and lifestyle, technology, nonprofit and philanthropy, real estate…",
+      "A traditional HR background is not required.",
+      "Identify opportunities to leverage technology, AI and automation to improve operational efficiency, strengthen the employee experience and…",
+      "Essential skills: 12+ years of experience in business operations, strategic finance, management consulting, organizational strategy, people…",
+      "Experience in a professional services, agency or client services environment, with a strong understanding of utilization, resource…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/orchestra/jobs/8990414002",
+    "posted_at": "2026-12-18T15:31:41Z"
+  },
+  {
     "id": "gh-mongodb-8173399",
     "title": "Senior Network Engineer",
     "company": "MongoDB",
@@ -2976,6 +3276,23 @@
     "posted_at": "2026-12-18T14:10:26Z"
   },
   {
+    "id": "gh-riotgames-8488316",
+    "title": "Senior IT Endpoint Engineer",
+    "company": "Riot Games",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "As a Senior IT Endpoint Engineer on Riot’s Enterprise Technology team, you’ll help build and improve the systems that manage more than 13,000 Windows, macOS, Android, and iOS devices globally. Your work will keep devices secure, reliable, and ready for use so Rioters can spend less time dealing…",
+    "requirements": [
+      "This is a hands-on engineering role focused on Microsoft Intune and digital employee experience (DEX) platforms.",
+      "Required Qualifications: Experience engineering and operating endpoint management solutions in a large, complex environment, with strong…",
+      "Strong hands-on experience with Microsoft Intune, including enrollment, configuration, compliance, and application management, and…",
+      "Proficiency in PowerShell and macOS shell scripting, such as Bash or zsh, with experience building maintainable automation, using version…",
+      "Practical experience with application packaging, software deployment, operating system updates, and testing changes before broad deployment."
+    ],
+    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8488316?gh_jid=8488316",
+    "posted_at": "2026-12-18T10:53:50Z"
+  },
+  {
     "id": "gh-riotgames-8491331",
     "title": "Staff Software Engineer, Social Systems - Unpublished R&D Product",
     "company": "Riot Games",
@@ -2990,309 +3307,5 @@
     ],
     "apply_url": "https://www.riotgames.com/en/work-with-us/job/8491331?gh_jid=8491331",
     "posted_at": "2026-12-18T10:52:10Z"
-  },
-  {
-    "id": "gh-riotgames-8368573",
-    "title": "Senior 3D Environment Artist - VALORANT, Maps",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "As part of the Environment Art team, you will channel your knowledge of concepting, modeling, and texturing to help tell stories through visually compelling environments. Working within both design and technical constraints you will build optimized environments that elevate the purpose and mood of…",
-    "requirements": [
-      "As part of the Environment Art team, you will channel your knowledge of concepting, modeling, and texturing to help tell stories through…",
-      "Responsibilities: Adapt to the look and feel of stylized environments from VALORANT Create 3D assets ranging from modular building kits…",
-      "We will be looking at your past studies, experience, and your personal relationship with games.",
-      "Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of…"
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8368573?gh_jid=8368573",
-    "posted_at": "2026-12-18T10:36:33Z"
-  },
-  {
-    "id": "gh-riotgames-8234677",
-    "title": "Technical Producer II, Infrastructure - Central Technology",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "As Technical Producers at Riot, we lead passionate technical teams to create products and experiences that want to achieve maximum developer and player value. We guide development, smash through obstacles, and push projects across the finish line while making sure that our teams are sustainable and…",
-    "requirements": [
-      "Monitor product and service health, including user experience, cost, usage, performance, and operational effort, and help turn signals into…",
-      "Improve team practices and product feedback loops so decisions are clearer, delivery is more predictable, and customer experience is more…",
-      "Required Qualifications: 4+ years of experience as a technical producer, product manager, or project manager, or in a comparable role…",
-      "Bachelor's degree in computer science or a related field, or equivalent experience.",
-      "Ability to understand technical requirements and how technical choices affect reliability, operations, and developer and player experience."
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8234677?gh_jid=8234677",
-    "posted_at": "2026-12-18T10:35:13Z"
-  },
-  {
-    "id": "gh-riotgames-8464630",
-    "title": "Esports Product Manager III - VCT Americas",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "The Esports team is focused on creating meaningful competitive experiences that inspire players and build lasting fandom. VALORANT Champions Tour brings together professional teams, players, and fans through regional competition and global events around the world.",
-    "requirements": [
-      "As the VCT Americas Product Manager , you will lead product planning and experience development for our highest-profile VCT Americas…",
-      "Responsibilities: Lead VCT Americas core product development: Define product direction, experience standards, and success outcomes for…",
-      "We will be looking at your past studies, experience, and your personal relationship with games.",
-      "Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of…"
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8464630?gh_jid=8464630",
-    "posted_at": "2026-12-18T10:33:00Z"
-  },
-  {
-    "id": "gh-riotgames-8461106",
-    "title": "Recruiter II - R&D & Tech Talent Acquisition (Games)",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "A Recruiter at Riot is conversant with the craft of Recruiting and responsible for partnering with their business to champion, change, and guide the entire hiring process. We develop a deep understanding of teams and roles, manage partners, effectively pitch multiple roles, and serve as brand…",
-    "requirements": [
-      "Provide consistent, high-quality stakeholder management for assigned client teams Required Qualifications: 3-5+ years of professional…",
-      "Ability to build meaningful relationships with both clients and candidates Strong communication skills with the ability to influence and…",
-      "Deep familiarity with the games industry and related talent markets, either through prior work experience or strong personal interest…",
-      "Knowledge of complex visa scenarios For this role, you'll find success through craft expertise, a collaborative spirit, and decision-making…",
-      "We will be looking at your past studies, experience, and your personal relationship with games."
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8461106?gh_jid=8461106",
-    "posted_at": "2026-12-18T10:31:36Z"
-  },
-  {
-    "id": "gh-riotgames-8163299",
-    "title": "Staff Software Engineer, Build Services - Teamfight Tactics",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As Software Engineers, we work with both new and current technology, creating innovative solutions to overcome high-volume obstacles and to deliver player value.",
-    "requirements": [
-      "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains.",
-      "Required Qualifications: 6+ years experience in professional software development 4+ years of professional experience in C++/Java 3+ years…",
-      "We will be looking at your past studies, experience, and your personal relationship with games.",
-      "Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of…"
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8163299?gh_jid=8163299",
-    "posted_at": "2026-12-18T10:19:08Z"
-  },
-  {
-    "id": "gh-riotgames-8356815",
-    "title": "Motion Graphics Art Intern - Summer 2027",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Internship",
-    "summary": "As a Motion Graphics Artist Intern at Riot, you'll take the player experience to the next level by creating high-quality motion graphics for our gameplay and systems. Your technical skill for motion and compositing will breathe life into the game, transforming static scenes into powerful moments…",
-    "requirements": [
-      "As a Motion Graphics Artist Intern at Riot, you'll take the player experience to the next level by creating high-quality motion graphics…",
-      "Your technical skill for motion and compositing will breathe life into the game, transforming static scenes into powerful moments for…",
-      "Responsibilities: Create UI animatics out of static visual designs, following the Teamfight Tactics and League of Legends quality, style…",
-      "Required Qualifications: Currently enrolled in an art, design or related degree program Graduating during the 2028 calendar year Available…",
-      "Animation experience in After Effects with plugins like Trapcode, Element, and Lottie Experienced with Photoshop Knowledge of best…"
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815",
-    "posted_at": "2026-12-18T10:09:55Z"
-  },
-  {
-    "id": "gh-doordashusa-8491494",
-    "title": "Senior Associate, Sales Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About the Team Our sales and partner management teams are the heart and soul of DoorDash, helping us partner with top merchants (think restaurants, grocers, convenience stores, retailers) across the country to grow their revenue and help them operate even better. As DoorDash grows both in scale and…",
-    "requirements": [
-      "As DoorDash grows both in scale and scope of offering, the strength of our sales engine and organizational structure must grow with it.",
-      "An ideal candidate should have experience in launching new processes, demonstrate a track record of strong operational success, and be able…",
-      "You’re excited about this opportunity because you will… Build – Develop and drive adoption of new sales products at DoorDash Strategize –…",
-      "We expect this position to be filled by 02-16-2027 Compensation The successful candidate’s starting pay will fall within the pay range…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491494",
-    "posted_at": "2026-12-18T08:59:52Z"
-  },
-  {
-    "id": "gh-doordashusa-8500201",
-    "title": "Manager, Retail Partnerships",
-    "company": "DoorDash USA",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About the Team The New Verticals Business Development team is a small, fast-paced, high-performing group responsible for establishing, managing and scaling new lines of business at DoorDash in the retail and logistics space. About the Role As Manager, Retail Partnerships you will report into the…",
-    "requirements": [
-      "You’re excited about this opportunity because you will… Manage and cultivate enterprise relationships with leading retailers and ecommerce…",
-      "Your role will be focused on managing and scaling enterprise level partnerships in the retail and logistics space that will get you in at…",
-      "Base salary is localized according to an employee’s work location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500201",
-    "posted_at": "2026-12-18T07:55:36Z"
-  },
-  {
-    "id": "gh-databricks-8929498002",
-    "title": "Strategic Core Account Executive",
-    "company": "Databricks",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "SLSQ128R66 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Candidates in the listed location(s) are encouraged for this role Remote - Los Angeles Remote - San Francisco As a Enterprise Account Executive at Databricks, you…",
-    "requirements": [
-      "Build a plan for success internally at Databricks and externally with your account What we look for: You have previously excelled in an…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002",
-    "posted_at": "2026-12-18T05:35:39Z"
-  },
-  {
-    "id": "gh-k2spacecorporation-5514539008",
-    "title": "Senior Crypto Architect (TS/SCI)",
-    "company": "K2 Space",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "K2 is building the largest and highest-power satellites ever flown, unlocking performance levels previously out of reach across every orbit. Backed by over $1 billion in total funding from leading investors including Altimeter Capital, ICONIQ, Kleiner Perkins, Lightspeed Venture Partners, Redpoint…",
-    "requirements": [
-      "You’ll hold the design to that architecture through implementation, certification, integration, and test, and make sure it fits a…",
-      "Responsibilities Own the end-to-end cryptographic architecture across the spacecraft, payload, and ground segment, including all Type-1…",
-      "The person hired for this role must therefore either be a “U.S.",
-      "§ 120.62 or otherwise eligible for a federally issued export control license."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5514539008",
-    "posted_at": "2026-12-18T03:44:12Z"
-  },
-  {
-    "id": "gh-k2spacecorporation-5514535008",
-    "title": "Senior Crypto Engineer (TS/SCI)",
-    "company": "K2 Space",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "K2 is building the largest and highest-power satellites ever flown, unlocking performance levels previously out of reach across every orbit. Backed by over $1 billion in total funding from leading investors including Altimeter Capital, ICONIQ, Kleiner Perkins, Lightspeed Venture Partners, Redpoint…",
-    "requirements": [
-      "You'll work hand-in-hand with our COMSEC Certification Lead on the National Security team, who owns the path to NSA approval.",
-      "Responsibilities Own the end-to-end technical architecture of Type-1 cryptographic integrations across the spacecraft, payload, and ground…",
-      "The person hired for this role must therefore either be a “U.S.",
-      "§ 120.62 or otherwise eligible for a federally issued export control license."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5514535008",
-    "posted_at": "2026-12-18T03:43:40Z"
-  },
-  {
-    "id": "ashby-embedding-vc-9ed3ef8f-1db5-48c2-a924-8a18e68827cb",
-    "title": "Sales Account Director",
-    "company": "Embedding Vc",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "SALES ACCOUNT DIRECTOR About OpenArt OpenArt is an AI creative platform used by millions worldwide. Our enterprise platform helps marketing, creative, and studio teams at brands, agencies, and entertainment companies supercharge their image and video production.",
-    "requirements": [
-      "What you'll need 8+ years of enterprise s",
-      "About the role As Sales Account Director, you will open and grow strategic relationships with large organizations.",
-      "You will build a focused target-account strategy, create opportunities through proactive outreach and relationships, and personally lead…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/embedding-vc/9ed3ef8f-1db5-48c2-a924-8a18e68827cb",
-    "posted_at": "2026-12-18T03:39:16Z"
-  },
-  {
-    "id": "gh-la28careers-7749167003",
-    "title": "Senior Manager, Oklahoma City Security Planning and Liaison",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Senior Manager, Oklahoma City Security Planning and Liaison LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to…",
-    "requirements": [
-      "Required Competencies Minimum 10 years of experience in security planning and operations in a demanding venue safety or security position.",
-      "Experience in cross-functional security planning and collaboration with law enforcement, emergency services, transportation authorities…",
-      "Excellent organizational and time management skills, with the ability to manage multiple priorities and meet deadlines.",
-      "Proficiency in Microsoft Office Suite, including Word, Excel, PowerPoint, Outlook, Teams, and SharePoint, with strong written and verbal…",
-      "Valued Experience Games security experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/7749167003",
-    "posted_at": "2026-12-18T03:36:30Z"
-  },
-  {
-    "id": "ashby-embedding-vc-4132488a-53b8-4260-9337-9415483484f2",
-    "title": "Sales Account Executive",
-    "company": "Embedding Vc",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE Open to candidates in the Los Angles or San Francisco Bay Area. You will own a large book of growth and emerging accounts, running a true high-velocity, full-cycle motion.",
-    "requirements": [
-      "WHAT YOU'LL DO - Run a high-velocity, full-cycle sales motion across inbound and outbound — closing 30–50 deals per year - Qualify hard and…",
-      "Our deals typically land between $10,000 and $50,000, which means volume, speed, and disciplined qualification matter more than long…",
-      "You'll close a high number of deals per year while building the expansion plays that grow initial purchases into larger, repeatable revenue."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/embedding-vc/4132488a-53b8-4260-9337-9415483484f2",
-    "posted_at": "2026-12-18T03:28:18Z"
-  },
-  {
-    "id": "ashby-embedding-vc-b73d35b1-59aa-4ad6-8624-543fd2568ff0",
-    "title": "Regional Director, Enterprise Sales",
-    "company": "Embedding Vc",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE COMPANY OpenArt AI is one of the largest AI creative platforms in the world, with millions of monthly active users. Our enterprise platform helps marketing, creative, and studio teams at the world's largest brands, agencies, and entertainment companies supercharge their image and video…",
-    "requirements": [
-      "REQUIREMENTS - 8+ years of enterprise sales - Sales leadership experience - Strong executive presence - Strong ownership and initiative…",
-      "ABOUT THE ROLE As a Regional Director, Enterprise Sales, you are OpenArt's senior enterprise seller and market leader in one of our key…",
-      "You will personally own our most important relationships with Fortune 500 brands, studios, agencies, and consumer companies, leading…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/embedding-vc/b73d35b1-59aa-4ad6-8624-543fd2568ff0",
-    "posted_at": "2026-12-18T03:24:37Z"
-  },
-  {
-    "id": "ashby-antares-18a88554-f7e5-483a-a846-92c4c11d0e0e",
-    "title": "R&D Machinist III-IV",
-    "company": "Antares",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "About Us At Antares, our long-term mission is to make clean energy abundant from Earth to the Asteroid Belt. We’re fueled by the belief that advanced nuclear energy can strengthen our military, solve the climate crisis, elevate global living standards, and expand humanity's presence in outer space.",
-    "requirements": [
-      "Roles and Responsibilities: - Set up, operate, and troubleshoot multi-axis CNC mills (3, 4, 5-axis) and/or live tooling lathes for…",
-      "To achieve our mission, we’re building mass-producible, inherently safe, deployable microreactors that can be used terrestrially…",
-      "The Antares team hails from SpaceX, the White House, the Pentagon, the Department of Energy, MIT, Rigetti Computing, General Atomics…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Antares/18a88554-f7e5-483a-a846-92c4c11d0e0e",
-    "posted_at": "2026-12-18T02:29:51Z"
-  },
-  {
-    "id": "gh-la28careers-8232040003",
-    "title": "Manager, Ceremonies Contract Administration",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Contract",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "Required Competencies 5+ years of contract administration, legal operations, paralegal or legal experience in entertainment, media…",
-      "Proven ability to create and customize template agreements, generate redlines and blacklines, and explain nuances to attorneys and…",
-      "Proficiency with DocuSign, SharePoint and Microsoft Office, including Word, Excel and PowerPoint.",
-      "Ability to manage a high volume of concurrent contracts under tight production deadlines with sound discretion over confidential…",
-      "Valued Experience Experience supporting large-scale live entertainment or global sports properties."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8232040003",
-    "posted_at": "2026-12-18T01:16:07Z"
-  },
-  {
-    "id": "gh-verkada-5027198007",
-    "title": "Account Executive, Territory (Mid-Market)",
-    "company": "Verkada",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in…",
-    "requirements": [
-      "What You'll Do Source and close new business to consistently meet or exceed quarterly sales quotas Build an intimate understanding of…",
-      "Our benefits and perks programs include, but are not limited to: Healthcare programs that can be tailored to meet the personal health and…",
-      "With that in mind, we carefully consider a number of factors to determine the appropriate starting pay for an employee, including their…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5027198007",
-    "posted_at": "2026-12-18T01:05:09Z"
-  },
-  {
-    "id": "gh-gitai-5258639008",
-    "title": "Mechanical Engineer",
-    "company": "GITAI",
-    "city": "Los Angeles, CA",
-    "job_type": "Contract",
-    "summary": "Who We Are GITAI is a vertically integrated U.S. defense space company delivering scalable LEO satellite constellation platforms for missile defense, maneuverable space combat power, and observation missions.",
-    "requirements": [
-      "Prior space or defense experience is not required.",
-      "Required Qualifications Bachelor’s degree or higher in Mechanical Engineering, Aerospace Engineering, or a closely related engineering…",
-      "At least one year of experience designing, analyzing, and building mechanical or electromechanical hardware.",
-      "Ability to draw a free-body diagram, estimate loads and deflections, and explain how those estimates informed a design decision.",
-      "Proficiency in 3D CAD and experience creating and revising fabrication drawings."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/gitai/jobs/5258639008",
-    "posted_at": "2026-12-18T00:43:45Z"
   }
 ]
