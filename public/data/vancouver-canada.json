@@ -1,5 +1,98 @@
 [
   {
+    "id": "gh-databricks-8176503002",
+    "title": "Manager, Engineering - AI/BI",
+    "company": "Databricks",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "RDQ226R533 At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure…",
+    "requirements": [
+      "Databricks One offers users a simplified experience tailored for non technical users to find and consume data insights.",
+      "What we look for: Great at hiring and developing talent Great at creating efficient processes that increase velocity and quality 2+ years…",
+      "BS or higher in Computer Science, or a related field Strong track record of attracting, hiring, and retaining top engineering talent…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8176503002",
+    "posted_at": "2026-12-21T08:45:45Z"
+  },
+  {
+    "id": "ashby-xero-2e7bdf12-afc8-4047-8f67-023e2cd78211",
+    "title": "Engineer - Payments",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "SOFTWARE ENGINEER, PAYMENTS Payments | Xero | Vancouver, BC (Hybrid) The role / impact You will deliver high-quality, impactful software that aligns with team and business goals, always keeping customer needs and outcomes front of mind. By identifying and solving complex, ambiguous problems…",
+    "requirements": [
+      "Who you'll work with: Lili Kan https://www.linkedin.com/in/lilixkan/ is a payments engineering leader with experience scaling teams and…",
+      "Your daily work will focus on systems, scalability, and engineering quality while collaborating across teams to drive technical excellence…",
+      "Through clear and thoughtful communication, you will ensure stakeholders are well-informed and aligned."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/2e7bdf12-afc8-4047-8f67-023e2cd78211",
+    "posted_at": "2026-12-21T02:15:01Z"
+  },
+  {
+    "id": "ashby-xero-79bec5e3-63fa-4ee6-9a0d-78fb9d0fc611",
+    "title": "Sr. Software Engineer - Payments",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "SOFTWARE ENGINEER - PAYMENTS PAYMENTS | XERO | VANCOUVER, BC (HYBRID) THE ROLE / IMPACT You will deliver high-quality, impactful software that aligns with team and business goals, always keeping customer needs and outcomes front of mind. By identifying and solving complex, ambiguous problems…",
+    "requirements": [
+      "Who you'll work with: Lili Kan https://www.linkedin.com/in/lilixkan/ is a payments engineering leader with experience scaling teams and…",
+      "Your daily work will focus on systems, scalability, and engineering quality while collaborating across teams to drive technical excellence…",
+      "As a Senior Engineer, you'll own significant end-to-end initiatives from technical design through to production, shaping how money movement…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/79bec5e3-63fa-4ee6-9a0d-78fb9d0fc611",
+    "posted_at": "2026-12-21T02:14:47Z"
+  },
+  {
+    "id": "ashby-xero-fb5d78f5-cc53-4dcd-b1d9-12f5dff8c14e",
+    "title": "Engineer - Accounting Core",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "SOFTWARE ENGINEER, ACCOUNTING CORE Accounting Core | Xero | Vancouver, BC (Hybrid) The role / impact You will deliver high-quality, impactful software that aligns with team and business goals, always keeping customer needs and outcomes front of mind. By identifying and solving complex, ambiguous…",
+    "requirements": [
+      "He has over 10 years of SaaS software experience, including six years building platforms and growing teams at Samsara.",
+      "What you'll bring - You bring proficient backend development experience with one or more programming languages such as C#, .NET, Java, or…",
+      "- Your background features practical experience working with relational databases where transactional data integrity and ACID principles…",
+      "- Having a familiar working knowledge of modern DevOps practices, automated testing, and continuous integration pipelines will help you…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/fb5d78f5-cc53-4dcd-b1d9-12f5dff8c14e",
+    "posted_at": "2026-12-21T02:13:43Z"
+  },
+  {
+    "id": "ashby-xero-ae5a0c96-cf11-400d-a8a3-98a6522c936b",
+    "title": "Sr. Engineer - Data In",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "SOFTWARE ENGINEER, DATA-IN Data-In | Xero | Vancouver, BC (Hybrid) Every number a small business sees in Xero starts with data getting in: bank transactions, imported files and information from connected sources. Data-In is where that data enters Xero, and where its quality, timeliness and…",
+    "requirements": [
+      "You'll help shape the product direction and the team culture, including how we share knowledge, review work and develop engineers.",
+      "That foundation is what makes Reporting and Insights trustworthy, and it supports teams across Xero.",
+      "As a Senior Engineer, you'll own significant end-to-end initiatives from technical design through to production, helping decide how…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/ae5a0c96-cf11-400d-a8a3-98a6522c936b",
+    "posted_at": "2026-12-21T02:07:17Z"
+  },
+  {
+    "id": "ashby-xero-e174032e-c7ff-4085-8ad1-d11894bf7d5a",
+    "title": "Engineer Data-In",
+    "company": "Xero",
+    "city": "Vancouver, Canada",
+    "job_type": "Full-time",
+    "summary": "SOFTWARE ENGINEER, DATA-IN Data-In | Xero | Vancouver, BC (Hybrid) Every number a small business sees in Xero starts with data getting in: bank transactions, imported files and information from connected sources. Data-In is where that data enters Xero, and where its quality, timeliness and…",
+    "requirements": [
+      "You'll help shape the product direction and the team culture, including how we share knowledge, review work and develop engineers.",
+      "WHAT YOU'LL BRING - Professional experience building and operating production backend software - We are open to engineers strong in…",
+      "That foundation is what makes Reporting and Insights trustworthy, and it supports teams across Xero."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/xero/e174032e-c7ff-4085-8ad1-d11894bf7d5a",
+    "posted_at": "2026-12-21T01:44:12Z"
+  },
+  {
     "id": "ashby-xero-7b49fac5-12e0-4b6d-b73c-dea326ed0a08",
     "title": "Sr. Engineer - Accounting Core",
     "company": "Xero",
@@ -2850,91 +2943,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/later/jobs/8358045002",
     "posted_at": "2026-12-11T18:49:05Z"
-  },
-  {
-    "id": "gh-brex-8983403002",
-    "title": "Commissions Analyst",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to…",
-    "requirements": [
-      "Responsibilities Own monthly commissions calculations and processing across our GTM org, ensuring 100% accuracy and timeliness Partner with…",
-      "CaptivateIQ, Xactly, or similar) Detail-oriented with a commitment to accuracy and confidentiality Experience working cross-functionally…",
-      "However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands…"
-    ],
-    "apply_url": "https://www.brex.com/careers/8983403002?gh_jid=8983403002",
-    "posted_at": "2026-12-11T17:44:17Z"
-  },
-  {
-    "id": "ashby-directive-24854f9a-ec68-4710-801c-1e7412318681",
-    "title": "Account Director, Client Strategy (Remote Canada) - Future Opening",
-    "company": "Directive",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT DIRECTIVE Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes.",
-    "requirements": [
-      "This role sits at the intersection of strategy, growth, and execution, serving as the primary point of accountability for retention…",
-      "We run through 3 divisions: Performance, Communications, and Commerce, all wired to share intelligence and answer to revenue.",
-      "That system spans everything from Paid Media and Content Marketing, to PR and Paid Social, to Marketplace and Lifecycle Marketing."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/directive/24854f9a-ec68-4710-801c-1e7412318681",
-    "posted_at": "2026-12-11T17:33:46Z"
-  },
-  {
-    "id": "gh-2k-8201826003",
-    "title": "Senior Gameplay AI Audio Software Engineer",
-    "company": "2K",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "WHO WE ARE Founded in 2023, Small Axe Studios is 2K’s newest stand-alone studio, built to push the boundaries of game development and bring 2K’s next groundbreaking sports franchise to life. Headquartered in Burnaby, we are assembling a world-class team of visionaries, builders, and passionate…",
-    "requirements": [
-      "At Small Axe Studios, we believe big things start with sharp focus—and we’re crafting an exceptional, player-first experience from the…",
-      "WHAT YOU’LL DO Implement and debug core C++ game logic for audio features, such as dynamic crowd reactions, player-specific commentary, and…",
-      "However, base pay offered is based on market location, and may vary further depending on individualized factors for job candidates, such as…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8201826003",
-    "posted_at": "2026-12-11T17:19:45Z"
-  },
-  {
-    "id": "ashby-jobber-17b5f86d-acee-4779-97de-dd2d825e56ce",
-    "title": "Account Executive, Outbound - Future Opportunities",
-    "company": "Jobber",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "ARE YOU A PERSON THAT WANTS TO EMPOWER SMALL BUSINESSES? Then Jobber might be the place for you!",
-    "requirements": [
-      "With Jobber they can quote, schedule, invoice, and collect payments from their customers, while providing an easy and professional customer…",
-      "With an Executive team that has over thirty years of industry experience of leading the way, we’ve come a long way from our first customer…",
-      "We’re looking for an Account Executive, Outbound to be part of our Sales department."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/jobber/17b5f86d-acee-4779-97de-dd2d825e56ce",
-    "posted_at": "2026-12-11T16:38:34Z"
-  },
-  {
-    "id": "lever-zeneducate-ea8204ba-80d9-452a-8d11-3ea785084a96",
-    "title": "Talent Acquisition Specialist",
-    "company": "Zeneducate",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Talent Acquisition Specialist position at Zeneducate in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jobs.lever.co/zeneducate/ea8204ba-80d9-452a-8d11-3ea785084a96",
-    "posted_at": "2026-12-11T15:30:10Z"
-  },
-  {
-    "id": "lever-zeneducate-05dd8a2c-7fc3-454a-a18d-bda32148d42a",
-    "title": "Educator Recruitment Associate",
-    "company": "Zeneducate",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Educator Recruitment Associate position at Zeneducate in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jobs.lever.co/zeneducate/05dd8a2c-7fc3-454a-a18d-bda32148d42a",
-    "posted_at": "2026-12-11T15:29:02Z"
   }
 ]

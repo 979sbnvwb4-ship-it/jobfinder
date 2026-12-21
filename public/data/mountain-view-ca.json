@@ -1,5 +1,553 @@
 [
   {
+    "id": "ashby-normalcomputing-c1974eda-ca4c-4b59-b04d-dd493385cce7",
+    "title": "Solutions Engineer, AI Infrastructure",
+    "company": "Normalcomputing",
+    "city": "Mountain View, CA",
+    "job_type": "Full-time",
+    "summary": "NORMAL COMPUTING | BUILD WITH US Normal Computing is building a new paradigm of AI hardware to power human progress. We build inference servers and rack-scale systems designed to increase efficiency and interactivity.",
+    "requirements": [
+      "You will combine deep technical understanding of AI inference infrastructure and hardware systems with the communication skills, commercial…",
+      "We use AI to accelerate silicon co-design and product development.",
+      "Our primary offices are in New York City, London, and Mountain View."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7",
+    "posted_at": "2026-12-21T09:08:16Z"
+  },
+  {
+    "id": "gh-databricks-8679972002",
+    "title": "SAP Technical Lead",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "SAP Technical Lead position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679972002",
+    "posted_at": "2026-12-21T09:01:57Z"
+  },
+  {
+    "id": "gh-databricks-8679970002",
+    "title": "Sr Business Systems Analyst, Finance Systems",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr Business Systems Analyst, Finance Systems position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679970002",
+    "posted_at": "2026-12-21T09:01:54Z"
+  },
+  {
+    "id": "gh-databricks-8570009002",
+    "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr. Counsel, Commercial (Healthcare & Life Sciences) position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002",
+    "posted_at": "2026-12-21T08:55:19Z"
+  },
+  {
+    "id": "gh-databricks-8560772002",
+    "title": "Staff Product Manager, Agentic AI Applications",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Staff Product Manager, Agentic AI Applications position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002",
+    "posted_at": "2026-12-21T08:52:26Z"
+  },
+  {
+    "id": "gh-databricks-8510921002",
+    "title": "Sr. Engineering Manager - Agentic Service Platform",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr. Engineering Manager - Agentic Service Platform position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8510921002",
+    "posted_at": "2026-12-21T08:51:15Z"
+  },
+  {
+    "id": "gh-databricks-8472398002",
+    "title": "Engineering Manager - Databricks SQL Control Plane",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Engineering Manager - Databricks SQL Control Plane position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8472398002",
+    "posted_at": "2026-12-21T08:50:06Z"
+  },
+  {
+    "id": "gh-databricks-8203285002",
+    "title": "Sr Product Manager, Employee Experience",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr Product Manager, Employee Experience position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8203285002",
+    "posted_at": "2026-12-21T08:46:08Z"
+  },
+  {
+    "id": "gh-databricks-7987657002",
+    "title": "Senior Engineering Manager for Self-Serve (Learning)",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Engineering Manager for Self-Serve (Learning) position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7987657002",
+    "posted_at": "2026-12-21T08:44:01Z"
+  },
+  {
+    "id": "gh-databricks-7959180002",
+    "title": "Sr. Manager, Engineering - Search",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr. Manager, Engineering - Search position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7959180002",
+    "posted_at": "2026-12-21T08:43:53Z"
+  },
+  {
+    "id": "gh-databricks-8575248002",
+    "title": "Sr. Staff Software Engineer — Observability, Insights & Governance",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr. Staff Software Engineer — Observability, Insights & Governance position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
+    "posted_at": "2026-12-21T08:43:24Z"
+  },
+  {
+    "id": "gh-databricks-7641390002",
+    "title": "Senior Manager, Infrastructure Data Science",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Manager, Infrastructure Data Science position at Databricks in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002",
+    "posted_at": "2026-12-21T08:42:49Z"
+  },
+  {
+    "id": "gh-gleanwork-4695585005",
+    "title": "Enterprise Account Executive",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Enterprise Account Executive position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4695585005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4651990005",
+    "title": "Founding Forward Deployed Engineer",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Founding Forward Deployed Engineer position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651990005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4506459005",
+    "title": "Head of Product Design",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Head of Product Design position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4506459005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4744818005",
+    "title": "Machine Learning Engineer, Enterprise Brain",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Machine Learning Engineer, Enterprise Brain position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4744818005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4006735005",
+    "title": "Machine Learning Engineer, Search Quality",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Machine Learning Engineer, Search Quality position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006735005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4736348005",
+    "title": "Principal Product Marketing Manager, Enterprise Context",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Principal Product Marketing Manager, Enterprise Context position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4736348005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4731850005",
+    "title": "Principal Product Marketing Manager, Glean Agents",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Principal Product Marketing Manager, Glean Agents position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4731850005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4729392005",
+    "title": "Principal Product Marketing Manager, Glean Intelligence",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Principal Product Marketing Manager, Glean Intelligence position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4729392005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4559476005",
+    "title": "Product Management Lead",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Product Management Lead position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4559476005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4579657005",
+    "title": "Product Manager, Agent Security & Governance",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Product Manager, Agent Security & Governance position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4579657005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4694764005",
+    "title": "Product Manager, AI",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Product Manager, AI position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694764005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4702367005",
+    "title": "Product Manager, Growth",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Product Manager, Growth position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4723427005",
+    "title": "Senior Data Scientist, Growth",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Data Scientist, Growth position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4723427005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4747393005",
+    "title": "Senior Site Reliability Engineer",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Site Reliability Engineer position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747393005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4740088005",
+    "title": "Senior/Staff Applied Scientist",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior/Staff Applied Scientist position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4740088005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4628879005",
+    "title": "Senior Technical Program Manager",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Technical Program Manager position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4628879005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4628714005",
+    "title": "Senior Technical Program Manager, Infrastructure",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Technical Program Manager, Infrastructure position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4628714005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4742953005",
+    "title": "Software Engineer, Agentic Runtime",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Agentic Runtime position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4742953005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4605446005",
+    "title": "Software Engineer, AI & Security",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, AI & Security position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4605446005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4696752005",
+    "title": "Software Engineer, APIs & Context Platform",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, APIs & Context Platform position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4696752005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4637208005",
+    "title": "Software Engineer, Data Foundations",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Data Foundations position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4637208005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4614706005",
+    "title": "Software Engineer, Developer Productivity",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Developer Productivity position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4614706005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4006733005",
+    "title": "Software Engineer, Frontend",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Frontend position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006733005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4006734005",
+    "title": "Software Engineer, Fullstack",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Fullstack position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006734005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4428090005",
+    "title": "Software Engineer, Product Backend",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Product Backend position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4428090005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4610281005",
+    "title": "Software Engineer, Storage",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Storage position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4610281005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4757440005",
+    "title": "Strategic Solutions Engineer, West",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Strategic Solutions Engineer, West position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4742957005",
+    "title": "Tech Lead Manager, AI Evaluations",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Tech Lead Manager, AI Evaluations position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4742957005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4749623005",
+    "title": "Tech Lead Manager, Product Growth",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Tech Lead Manager, Product Growth position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4749623005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4757997005",
+    "title": "Technical Program Manager, LLM Infrastructure",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Technical Program Manager, LLM Infrastructure position at Glean in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757997005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
     "id": "gh-newsbreak-4736022006",
     "title": "Staff AI Agent Product Manager",
     "company": "NewsBreak",
@@ -2302,619 +2850,5 @@
     ],
     "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8495382",
     "posted_at": "2026-12-16T18:35:15Z"
-  },
-  {
-    "id": "gh-databricks-8635182002",
-    "title": "Sr. Staff Software Engineer, Agentic Applications",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Internship",
-    "summary": "P-1578 About Us: The Enterprise Platform Group (EPG) builds the agents and apps that internal functions such as marketing, go-to-market, finance and legal run on, using Databricks' own platform. Its teams are customer zero for Databricks products at enterprise scale.",
-    "requirements": [
-      "The impact you’ll have : Build the agentic applications marketers use to plan, create, publish and measure their work Lead self-serve…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
-      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002",
-    "posted_at": "2026-12-16T18:20:53Z"
-  },
-  {
-    "id": "gh-databricks-8407875002",
-    "title": "Staff Production Engineer - Realtime Products",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Staff Production Engineer - Realtime Products position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407875002",
-    "posted_at": "2026-12-16T15:52:22Z"
-  },
-  {
-    "id": "gh-doordashusa-8240747",
-    "title": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations position at DoorDash USA in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8240747",
-    "posted_at": "2026-12-16T13:19:30Z"
-  },
-  {
-    "id": "gh-gleanwork-4656281005",
-    "title": "Staff Software Engineer, Billing & Revenue Platform",
-    "company": "Glean",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer, Billing & Revenue Platform position at Glean in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4656281005",
-    "posted_at": "2026-12-16T07:10:10Z"
-  },
-  {
-    "id": "gh-nuro-8360671",
-    "title": "Technical Recruiter",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Technical Recruiter position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8360671",
-    "posted_at": "2026-12-16T04:48:16Z"
-  },
-  {
-    "id": "gh-newsbreak-4719104006",
-    "title": "Agency Partner Manager, Scaled Growth",
-    "company": "NewsBreak",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Agency Partner Manager, Scaled Growth position at NewsBreak in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4719104006",
-    "posted_at": "2026-12-16T04:37:13Z"
-  },
-  {
-    "id": "gh-altentechnologyusa-5328215007",
-    "title": "Regulatory and Certification Engineer",
-    "company": "ALTEN Technology USA",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Regulatory and Certification Engineer position at ALTEN Technology USA in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328215007",
-    "posted_at": "2026-12-16T04:15:33Z"
-  },
-  {
-    "id": "ashby-inworld-ai-0d8d82c7-ad98-4301-8727-85fe143058f2",
-    "title": "Sales Development Representative",
-    "company": "Inworld Ai",
-    "city": "Mountain View, CA",
-    "job_type": "Full-time",
-    "summary": "About Inworld Inworld is a research lab and inference provider focused on realtime AI for consumer-facing applications. We build first-party speech models, serve LLMs, and run the inference behind modular APIs designed for high-volume, realtime workloads.",
-    "requirements": [
-      "Hundreds of millions of users interact with Inworld powered apps every day and we serve over 10 trillion LLM tokens per month.",
-      "Our models and infrastructure support consumer applications across companions, healthcare, fitness, education, media, and more.",
-      "Our work spans model research, realtime inference, large-scale serving infrastructure, and the APIs developers use to bring these…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/inworld-ai/0d8d82c7-ad98-4301-8727-85fe143058f2",
-    "posted_at": "2026-12-16T04:08:14Z"
-  },
-  {
-    "id": "gh-earnin-4905240",
-    "title": "Future Opportunities at EarnIn",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Future Opportunities at EarnIn position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/4905240",
-    "posted_at": "2026-12-16T02:43:48Z"
-  },
-  {
-    "id": "gh-earnin-8261642",
-    "title": "Senior Product Manager (Risk)",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Product Manager (Risk) position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8261642",
-    "posted_at": "2026-12-16T02:35:59Z"
-  },
-  {
-    "id": "gh-earnin-8458863",
-    "title": "Business Development Representative",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Business Development Representative position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8458863",
-    "posted_at": "2026-12-16T02:34:03Z"
-  },
-  {
-    "id": "gh-earnin-8337123",
-    "title": "Engineering Manager",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Engineering Manager position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8337123",
-    "posted_at": "2026-12-16T02:33:51Z"
-  },
-  {
-    "id": "gh-earnin-8318884",
-    "title": "Senior Product Designer (Growth)",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Product Designer (Growth) position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8318884",
-    "posted_at": "2026-12-16T02:33:31Z"
-  },
-  {
-    "id": "gh-earnin-7587509",
-    "title": "Senior Marketing Strategist, Product",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Marketing Strategist, Product position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/7587509",
-    "posted_at": "2026-12-16T02:33:08Z"
-  },
-  {
-    "id": "gh-earnin-8131333",
-    "title": "Senior Staff Software Engineer",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Staff Software Engineer position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8131333",
-    "posted_at": "2026-12-16T02:32:56Z"
-  },
-  {
-    "id": "gh-earnin-8261686",
-    "title": "Senior Product Builder",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Product Builder position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8261686",
-    "posted_at": "2026-12-16T02:30:55Z"
-  },
-  {
-    "id": "gh-earnin-8261714",
-    "title": "Senior Strategy & Operations Manager",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Strategy & Operations Manager position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8261714",
-    "posted_at": "2026-12-16T02:30:45Z"
-  },
-  {
-    "id": "gh-earnin-8316061",
-    "title": "Assistant Treasurer",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Assistant Treasurer position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8316061",
-    "posted_at": "2026-12-16T02:28:35Z"
-  },
-  {
-    "id": "gh-earnin-8329516",
-    "title": "Head of Communications",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Head of Communications position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8329516",
-    "posted_at": "2026-12-16T02:28:22Z"
-  },
-  {
-    "id": "gh-earnin-8243783",
-    "title": "M&A Analyst",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "M&A Analyst position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8243783",
-    "posted_at": "2026-12-16T02:28:07Z"
-  },
-  {
-    "id": "gh-earnin-8430726",
-    "title": "Chief Compliance Officer",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
-    "requirements": [
-      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
-      "banking, regulatory, and third party due diligence reviews) and all internal and external audits and certification programs, and oversee…",
-      "Our team is diverse not only in background and experience but also in perspective."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8430726",
-    "posted_at": "2026-12-16T02:25:28Z"
-  },
-  {
-    "id": "gh-databricks-8984921002",
-    "title": "Forward Deployed Engineer",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Forward Deployed Engineer position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
-    "posted_at": "2026-12-16T01:37:45Z"
-  },
-  {
-    "id": "gh-nuro-8097555",
-    "title": "Senior/Staff Software Engineer, AI Agent Infrastructure",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior/Staff Software Engineer, AI Agent Infrastructure position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8097555",
-    "posted_at": "2026-12-16T01:34:48Z"
-  },
-  {
-    "id": "gh-databricks-8936978002",
-    "title": "Corporate FP&A Manager",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Corporate FP&A Manager position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936978002",
-    "posted_at": "2026-12-16T01:19:56Z"
-  },
-  {
-    "id": "gh-databricks-8927749002",
-    "title": "Sr. Staff Software Engineer, Agentic Applications",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr. Staff Software Engineer, Agentic Applications position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002",
-    "posted_at": "2026-12-16T01:13:54Z"
-  },
-  {
-    "id": "gh-databricks-8922120002",
-    "title": "Sr. Counsel, Employment",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr. Counsel, Employment position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922120002",
-    "posted_at": "2026-12-16T01:12:10Z"
-  },
-  {
-    "id": "gh-databricks-8922726002",
-    "title": "Senior Sales Compensation Manager - Systems",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Sales Compensation Manager - Systems position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922726002",
-    "posted_at": "2026-12-16T01:11:56Z"
-  },
-  {
-    "id": "gh-databricks-8922118002",
-    "title": "Sr. Counsel, Product",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "GAQ128R84 Databricks is seeking a Senior Product Counsel to help the Databricks legal team provide cutting-edge, practical legal advice to Databricks’ engineering and product management teams as we navigate rapidly evolving global laws and regulations in big data, including data privacy, data…",
-    "requirements": [
-      "The impact you will have: Demonstrate expertise in product counseling, data protection laws, marketing, and technology transactions, as…",
-      "What we look for: 8+ years of relevant legal experience at a top law firm and/or in-house (a combination of both is a plus), with a minimum…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922118002",
-    "posted_at": "2026-12-16T01:11:46Z"
-  },
-  {
-    "id": "gh-databricks-8922115002",
-    "title": "Lead Counsel, Strategic Alliances",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "GAQ128R4 Location : We're hiring for this role locally to our offices based in Seattle or Bellevue, San Francisco, or Mountain View. This will be a hybrid role with in-office expectations.",
-    "requirements": [
-      "A successful candidate will have deep proven experience navigating and negotiating complex, highly operational agreements with technology…",
-      "You must be an agile, resourceful self-starter, comfortable working in a fast-paced and dynamic environment, and excellent at building…",
-      "The impact you will have: Lead and manage all legal aspects of selected Strategic Alliance technology transactions, including term sheet…",
-      "from a top-tier law school, and are a Member of a state bar in good standing You understand AI/foundation model platform technology and…",
-      "You have a programmatic mindset, experience managing multi-faceted projects, and an understanding of how to develop and simplify processes."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922115002",
-    "posted_at": "2026-12-16T01:11:24Z"
-  },
-  {
-    "id": "gh-databricks-8862144002",
-    "title": "Sr. Engineering Manager - AI/BI",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "RDQ427R365 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
-    "requirements": [
-      "The Impact You Will Have Lead multiple engineering teams building and operating the AI/BI Dashboard product and service platform at scale…",
-      "or higher in Computer Science, Engineering, or a related field, or equivalent practical experience Adaptability and resilience in a…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8862144002",
-    "posted_at": "2026-12-16T00:57:19Z"
-  },
-  {
-    "id": "gh-databricks-8854693002",
-    "title": "Staff Product Designer, Agentic Coding",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "RDQ427R613 About Databricks Databricks is the Data and AI company. More than 10,000 organizations worldwide rely on the Databricks Data Intelligence Platform to unify and democratize data, analytics, and AI.",
-    "requirements": [
-      "What you'll do Own the desktop and mobile experience for live agent sessions end to end - from strategy and interaction models to visual…",
-      "Nice to have Experience designing coding tools, IDEs, agent frameworks, or developer platforms.",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
-      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
-      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8854693002",
-    "posted_at": "2026-12-16T00:54:25Z"
-  },
-  {
-    "id": "gh-databricks-8829047002",
-    "title": "Sr. Automation Engineer - IT Asset Management",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Automation Engineer - IT Asset Management Req ID: GAQ427R222 About the Role As a Senior Automation Engineer on the IT Asset Management team at Databricks, you will be the technical engine behind transforming how we manage ~$XXM/yr in asset spend across SaaS licenses and hardware. Your primary…",
-    "requirements": [
-      "Your initial focus will be on IT asset management workflows: automating new hire laptop provisioning, SaaS license lifecycle management…",
-      "This role requires a strong automation-first mindset, the ability to learn new domains quickly, and comfort building with AI/LLM tools.",
-      "SaaS license lifecycle: Automate license consumption monitoring, inactivity-based seat clawbacks, renewal alerting, and cost optimization…",
-      "What We Are Looking For Core Qualifications 5+ years of experience in IT systems engineering, automation engineering, or a related…",
-      "Ability to operate with minimal guidance, take ownership of ambiguous problems, and deliver consistently high-quality work in a fast-paced…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829047002",
-    "posted_at": "2026-12-16T00:53:03Z"
-  },
-  {
-    "id": "gh-databricks-8829039002",
-    "title": "Software Engineer, Infrastructure",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "GAQ327R264 At Databricks Information Technology, we are a product-led organization transforming the way we work, from how easy it is to use our IT services to the applications we develop to help us scale seamlessly amid incredible growth. As a Software Engineer, Infrastructure , you will be a core…",
-    "requirements": [
-      "This role requires a strong software engineering mindset, deep technical breadth across SRE and infrastructure worlds, and the ability to…",
-      "Document & Knowledge Share: Participate in peer code reviews, maintain operational playbooks/failure triage guides, and help onboard team…",
-      "What We Look For Software Engineering Expertise: 3+ years of hands-on software engineering experience, with strong proficiency in Python…",
-      "Infrastructure as Code (IaC): Solid working knowledge of Terraform (modules, state management) or Pulumi (preferred).",
-      "Cloud & Containerization: Hands-on experience building and supporting production workloads in AWS (or Azure/GCP), along with Kubernetes and…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002",
-    "posted_at": "2026-12-16T00:52:22Z"
-  },
-  {
-    "id": "gh-databricks-8823193002",
-    "title": "Product Finance Director, R&D Capital Allocation & Engineering Operations",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "(GAQ427R231) About the role As Databricks scales at unprecedented velocity, how we invest our R&D capital—both human and compute—is critical to our scale. We are looking for a Product Finance leader to own R&D capital allocation and engineering operations.",
-    "requirements": [
-      "What we look for Required 10+ years of experience in Strategic/Product Finance or R&D FP&A.",
-      "Deep experience managing large-scale R&D OpEx, headcount capacity modeling, and multi-site workforce planning within a high-growth…",
-      "Systems-level thinker with a demonstrated ability to re-engineer financial processes from scratch—spanning headcount tracking, procurement…",
-      "Experience building, leading, and developing high-output finance teams in fast-moving environments.",
-      "Preferred Direct experience analyzing cloud dev/test infrastructure and AI tooling/token costs."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823193002",
-    "posted_at": "2026-12-16T00:43:12Z"
-  },
-  {
-    "id": "gh-databricks-8823191002",
-    "title": "Product Finance Senior Manager, Cloud Platform Costs & Operations",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "(GAQ427R230) About the role As customers build their mission-critical data and AI workloads on Databricks, our shared cloud platform infrastructure is scaling at unprecedented speed. We are looking for a Product Finance Senior Manager to own the economics and financial operations of our multi-cloud…",
-    "requirements": [
-      "What we look for Required 8+ years of experience in Strategic/Product Finance, Cloud FP&A, or FinOps, complemented by foundational training…",
-      "Systems-level thinker with a demonstrated ability to build scalable financial processes, driver-based models, and auditable allocation…",
-      "Experience attributing shared platform or foundational infrastructure costs across a multi-product SaaS or PaaS portfolio.",
-      "Hands-on proficiency with SQL, Python, or notebook environments (especially Databricks) to self-serve insights from massive cloud billing…",
-      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823191002",
-    "posted_at": "2026-12-16T00:43:09Z"
-  },
-  {
-    "id": "gh-databricks-8823189002",
-    "title": "Product Finance Director, AI Products & GPU Investment Strategy",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "(GAQ427R229) About the role AI is the defining platform shift of our generation, and Databricks is right at the center of it. We are looking for a Product Finance leader to scale the fastest growing part of our business with both speed and financial rigor.",
-    "requirements": [
-      "You will be the primary finance partner to our AI Engineering and Product leaders, with a mandate that spans the full arc of the AI…",
-      "Build, mentor, and scale a high-performing team of product finance analysts capable of operating at the intersection of deep technical…",
-      "Demonstrated ability to build scalable financial systems from scratch and distill massive, complex telemetry data into models and…",
-      "Experience building, leading, and developing high-output finance teams in fast-moving environments.",
-      "Preferred Direct experience operating in the AI and GPU economy, including familiarity with training/inference workloads, hyperscaler…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002",
-    "posted_at": "2026-12-16T00:43:03Z"
-  },
-  {
-    "id": "gh-databricks-8802708002",
-    "title": "Lead Counsel, Channel & Partners",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Internship",
-    "summary": "GAQ128R2 Location: We're looking to hire for this role locally to our offices based in Seattle, Bellevue, San Francisco, Mountain View, or New York. This will be a hybrid role with in-office expectations.",
-    "requirements": [
-      "Databricks seeks an experienced attorney with significant experience in international partner and channel programs to join our go-to-market…",
-      "The ideal candidate is a proactive legal professional with substantial in-house experience in partner program development.",
-      "You have over 10 years of relevant legal experience, with a focus on partner and channel programs supporting complex technology…",
-      "You have meaningful experience negotiating commercial agreements and related knowledge of legal issues related to compliance, data privacy…",
-      "What we look for: Juris Doctor (J.D.) degree from an accredited law school and admission to practice law in at least one U.S."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802708002",
-    "posted_at": "2026-12-16T00:36:40Z"
-  },
-  {
-    "id": "gh-databricks-8762400002",
-    "title": "Strategy & Execution Manager - Deal Desk Transformation",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "SLSQ327R892 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. At Databricks, we are passionate about helping data teams solve the world's most challenging problems — from making the next mode of transportation a reality to…",
-    "requirements": [
-      "Your ability to manage resistance to change, lead cross-functional conversations, and influence stakeholders sets you apart.",
-      "What we look for: 6+ years of experience in a business analyst, operations strategy, tech quote-to-cash, or corporate strategy role (with a…",
-      "Experience in the enterprise software, SaaS, and B2B industry preferred.",
-      "Ability to effectively deliver enablement materials to both internal stakeholders and field organizations.",
-      "Advanced research and analysis skills that you can flex to define, prioritize, and break down complex problems."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762400002",
-    "posted_at": "2026-12-16T00:32:45Z"
-  },
-  {
-    "id": "gh-databricks-8692516002",
-    "title": "Staff Software Engineer – Genie One Mobile & Desktop",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "RDQ427R463 At Databricks, we are passionate about enabling data teams to solve the world’s toughest problems—from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world’s best data and AI infrastructure…",
-    "requirements": [
-      "Our team brings that experience to users wherever they are—across the web, mobile, and desktop applications—so a field employee, executive…",
-      "As a Staff Software Engineer on the Genie One Mobile & Desktop team, you will define and deliver the technical foundations for this…",
-      "What we look for 8+ years of software engineering experience and a track record of shipping and operating customer-facing products at scale.",
-      "A hybrid product background spanning web UI, mobile, desktop, or shared frontend platforms—with the ability to drive across all of them.",
-      "Strong experience with JavaScript or TypeScript and modern web frameworks such as React, plus hands-on experience with mobile or desktop…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002",
-    "posted_at": "2026-12-16T00:28:14Z"
-  },
-  {
-    "id": "gh-databricks-8688861002",
-    "title": "Accounting Data & Technology Manager",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "GAQ327R291 Accounting Data & Technology Manager About the Role We are building a finance function that stays ahead of the curve — leveraging AI, automation, and modern tooling to operate at the pace Databricks demands. We are seeking an Accounting Data & Technology Manager to join our Global…",
-    "requirements": [
-      "What We're Looking For Required Qualifications 8+ years of progressive experience in accounting systems, ERP administration, or finance…",
-      "Experience participating in or leading at least one full-cycle SAP S/4HANA implementation — ideally on the business/functional side rather…",
-      "Experience with SAP master data governance, chart of accounts design, and configuration documentation.",
-      "SOX experience — understanding how system controls, access management, and segregation of duties operate within SAP.",
-      "Ability to translate between accounting business requirements and SAP technical configuration — comfortable working with both accountants…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002",
-    "posted_at": "2026-12-16T00:28:06Z"
-  },
-  {
-    "id": "gh-databricks-8679974002",
-    "title": "Staff Product Manager, SAP",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "GAQ126R40 We're looking for a Product Manager to lead the strategy, implementation, and evolution of our SAP platform. In this role, you'll define the product vision for SAP as the foundation of Finance operations while building the intelligent automation layer that transforms manual…",
-    "requirements": [
-      "Working closely with Finance and Engineering, you'll shape the future of finance operations by combining the strength of SAP with agentic…",
-      "Your mission is to combine the strength of SAP with the power of the Databricks AI to create a modern, highly automated finance experience…",
-      "What we look for: 7+ years of product management or product ownership experience , with a proven track record leading enterprise ERP…",
-      "Specialist Domain Expertise: Deep functional background in SAP and the business processes it runs, with concrete experience in one or more…",
-      "Agentic Automation & Advanced AI: Hands-on experience or a strong technical understanding of agentic automation , LLM orchestration…"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679974002",
-    "posted_at": "2026-12-16T00:26:46Z"
-  },
-  {
-    "id": "gh-kodiak-4555602009",
-    "title": "Director of Equity Administration",
-    "company": "Kodiak",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
-    "requirements": [
-      "Perform and document SOX controls, provide audit evidence and resolve questions from internal and external auditors What you’ll bring: 7+…",
-      "Experience preparing Form 4 filings and managing Section 16 deadlines independently.",
-      "Strong knowledge of equity-related payroll, tax withholding and reporting requirements.",
-      "Experience supporting financial close, SEC disclosures, SOX controls and audits, plus a working knowledge of ASC 718.",
-      "Proficiency with an equity administration platform and strong Excel and reconciliation skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4555602009",
-    "posted_at": "2026-12-16T00:26:41Z"
   }
 ]
