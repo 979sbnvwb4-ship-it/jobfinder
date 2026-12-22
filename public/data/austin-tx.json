@@ -1,5 +1,841 @@
 [
   {
+    "id": "ashby-ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "title": "Data Engineer",
+    "company": "Ashby",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT THIS ROLE 👋 Hi, I’m Kevin https://www.linkedin.com/in/adamantine/. I manage the Data team and our analytics products at Ashby.",
+    "requirements": [
+      "Ideally, deep experience and familiarity with dbt, Snowflake and AWS or similar cloud providers - Proficiency with data orchestration and…",
+      "Fivetran, Polytomic) - Expert proficiency in SQL, strong proficiency in Python - Experience with custom ETL and “reverse ETL” development…",
+      "REST APIs and webhooks - Experience modeling and working with product analytics events - Strong analytical thinking and familiarity with…",
+      "product or go-to-market teammates, to identify and plan related data efforts YOU COULD BE A GREAT FIT IF - You have working experience in…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "posted_at": "2026-12-21T23:58:26Z"
+  },
+  {
+    "id": "gh-saatva-4562509009",
+    "title": "Art Director - Austin, TX (Full-Time, Fixed-Term (6 Months))",
+    "company": "Saatva",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Art Director - Austin, TX (Full-Time, Fixed-Term (6 Months)) position at Saatva in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saatva/jobs/4562509009",
+    "posted_at": "2026-12-21T23:37:27Z"
+  },
+  {
+    "id": "lever-zoox-a601c13b-d69c-4ff6-8ccb-d4d0f2557e1f",
+    "title": "Team Lead, Ground Operations (2nd Shift)",
+    "company": "Zoox",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "As the Team Lead for Ground Operations, you will drive operational excellence by leading fleet maintenance, rework, and mission readiness activities. Service efficiency and comprehensive fleet preparedness are key drivers of our success, making this role critical to ensuring that vehicle…",
+    "requirements": [
+      "You will be responsible for the holistic readiness of our vehicle fleet, ensuring maximum fleet uptime and vehicle availability for daytime…",
+      "In this technical leadership role, you will ensure vehicles are configured, maintained, and prepared for service, while shaping a positive…",
+      "You will lead a team of skilled vehicle technicians and readiness and response associates on the shift."
+    ],
+    "apply_url": "https://jobs.lever.co/zoox/a601c13b-d69c-4ff6-8ccb-d4d0f2557e1f",
+    "posted_at": "2026-12-21T23:16:20Z"
+  },
+  {
+    "id": "lever-zoox-76e7136d-0296-446b-9f23-be80fbfd03b9",
+    "title": "Team Lead, Vehicle Operations (3rd Shift)",
+    "company": "Zoox",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "Zoox has embarked on a highly ambitious journey to develop an autonomous mobility solution, built from the ground up. As our Vehicle Operations team develops and scales, so does the challenge to understand operations data, ensure effective communication between development and operations, and…",
+    "requirements": [
+      "In this role as the Team Lead for Vehicle Operations, you will lead a team of Zoox Vehicle Operators who are field experts in tools…",
+      "You will coordinate and streamline processes to ensure your team executes both short-term and long-term targets, maintaining Zoox's high…",
+      "As a hands-on leader, you will work daily alongside your team, setting an example of discipline and safety to accomplish the mission."
+    ],
+    "apply_url": "https://jobs.lever.co/zoox/76e7136d-0296-446b-9f23-be80fbfd03b9",
+    "posted_at": "2026-12-21T23:09:27Z"
+  },
+  {
+    "id": "ashby-hopper-01542fac-7e6c-4148-82b7-797bfd0e6e41",
+    "title": "Senior Machine Learning Engineer, Pricing & Customization",
+    "company": "Hopper",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE As a Senior Machine Learning Engineer, you will own the models that decide how Hopper prices and surfaces travel inventory, tackling data and engineering challenges to improve product discoverability, optimize pricing accuracy and refine how we surface relevant content. You will be…",
+    "requirements": [
+      "WHAT WOULD YOUR DAY-TO-DAY LOOK LIKE - Ensure we are priced correctly as demand and external conditions change - Identify segments where we…",
+      "This is a high-impact role where you will balance hands-on modeling and engineering with a strong business mindset, turning data into…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/hopper/01542fac-7e6c-4148-82b7-797bfd0e6e41",
+    "posted_at": "2026-12-21T22:50:09Z"
+  },
+  {
+    "id": "ashby-gallatin-a86f4209-784e-468d-b658-c6c7b63ead94",
+    "title": "Office Manager",
+    "company": "Gallatin",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT GALLATIN At Gallatin, we are rebuilding logistics infrastructure for the national security missions of the United States and allied partners. We take an AI-first approach to improve defense readiness through software that streamlines and modernizes logistics operations from factory to…",
+    "requirements": [
+      "ABOUT THE ROLE We’re looking for an Office Manager to stand up, run, and grow Gallatin’s Austin office.",
+      "Today the Austin team is about 14 people across two locations, the Domain and East Downtown.",
+      "We are consolidating into a single new office that we expect to grow to 50–70 employees, including core engineering, our Field Engineering…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/gallatin/a86f4209-784e-468d-b658-c6c7b63ead94",
+    "posted_at": "2026-12-21T22:42:25Z"
+  },
+  {
+    "id": "gh-hudl-8444974",
+    "title": "Order Management System Administrator",
+    "company": "Hudl",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Order Management System Administrator position at Hudl in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hudl/jobs/8444974",
+    "posted_at": "2026-12-21T22:25:49Z"
+  },
+  {
+    "id": "gh-thatch-5503560008",
+    "title": "Commercial Counsel",
+    "company": "Thatch",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Commercial Counsel position at Thatch in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://thatch.com/jobs/5503560008?gh_jid=5503560008",
+    "posted_at": "2026-12-21T21:48:00Z"
+  },
+  {
+    "id": "gh-thatch-5510284008",
+    "title": "Design Engineer",
+    "company": "Thatch",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Design Engineer position at Thatch in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://thatch.com/jobs/5510284008?gh_jid=5510284008",
+    "posted_at": "2026-12-21T21:48:00Z"
+  },
+  {
+    "id": "gh-thatch-5462155008",
+    "title": "Partner Engineer",
+    "company": "Thatch",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Partner Engineer position at Thatch in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://thatch.com/jobs/5462155008?gh_jid=5462155008",
+    "posted_at": "2026-12-21T21:47:59Z"
+  },
+  {
+    "id": "gh-thatch-5378215008",
+    "title": "Product Marketing Manager",
+    "company": "Thatch",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Product Marketing Manager position at Thatch in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://thatch.com/jobs/5378215008?gh_jid=5378215008",
+    "posted_at": "2026-12-21T21:47:59Z"
+  },
+  {
+    "id": "gh-sambanovasystems-6298540004",
+    "title": "Senior Security Operations Engineer",
+    "company": "SambaNova",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Senior Security Operations Engineer position at SambaNova in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6298540004",
+    "posted_at": "2026-12-21T21:01:29Z"
+  },
+  {
+    "id": "gh-anthropic-5499958008",
+    "title": "Strategic Account Executive, Industrials",
+    "company": "Anthropic",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Strategic Account Executive, Industrials position at Anthropic in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499958008",
+    "posted_at": "2026-12-21T20:55:41Z"
+  },
+  {
+    "id": "gh-anthropic-5499957008",
+    "title": "Strategic Account Executive, Energy & Resources",
+    "company": "Anthropic",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Strategic Account Executive, Energy & Resources position at Anthropic in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499957008",
+    "posted_at": "2026-12-21T20:50:43Z"
+  },
+  {
+    "id": "gh-tripactions-8489859",
+    "title": "Sourcing Manager",
+    "company": "Navan",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Sourcing Manager position at Navan in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://navan.com/careers/openings?gh_jid=8489859",
+    "posted_at": "2026-12-21T20:50:27Z"
+  },
+  {
+    "id": "gh-setpoint-5333619007",
+    "title": "Senior Capital Solutions Manager",
+    "company": "Setpoint",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Senior Capital Solutions Manager position at Setpoint in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/setpoint/jobs/5333619007",
+    "posted_at": "2026-12-21T20:30:13Z"
+  },
+  {
+    "id": "ashby-flaglerhealth-a5b02ef5-83ba-42c9-ad90-8565a30c692c",
+    "title": "Onsite - Medical Assistant (MA) / Licensed Practical Nurse (LPN) / Licensed Vocational Nurse (LVN)",
+    "company": "Flaglerhealth",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "FLAGLER HEALTH IS BUILDING THE CLINICAL OPERATING SYSTEM FOR MODERN MUSCULOSKELETAL CARE. We partner with MSK provider groups and specialty clinics to help them grow, operate more efficiently, and deliver better longitudinal care across patient acquisition, clinical workflows, and ongoing patient…",
+    "requirements": [
+      "Our platform sits at the intersection of care delivery and clinic operations, helping providers capture more value across the full patient…",
+      "We’ve recently raised our Series B…",
+      "ROLE OVERVIEW We are seeking a dedicated and clinically grounded MA, LPN or LVN to serve in a dual-function role at our WI facility."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/flaglerhealth/a5b02ef5-83ba-42c9-ad90-8565a30c692c",
+    "posted_at": "2026-12-21T20:05:06Z"
+  },
+  {
+    "id": "ashby-numeral-c898e657-ee5b-4469-9cda-92b40b580742",
+    "title": "Sales Development Representative",
+    "company": "Numeral",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT NUMERAL: At Numeral, we're building the future of tax by bringing together AI agents, human expertise, and global compliance. We’re the largest and fastest-growing AI-native tax solution.",
+    "requirements": [
+      "This is a foundational role on a 14-person (and growing) team — no prior sales experience required, just a track record of hustle and a…",
+      "Run a channel mix of roughly 40% call / 40% email / 20% LinkedIn - Book qualified meetings against a quarterly quota - Partner closely with…",
+      "Today, we serve more than 4,000 global businesses, including companies like Supabase, Eight Sleep, and Graza."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/numeral/c898e657-ee5b-4469-9cda-92b40b580742",
+    "posted_at": "2026-12-21T19:48:20Z"
+  },
+  {
+    "id": "gh-setpoint-4228547007",
+    "title": "Capital Solutions Manager",
+    "company": "Setpoint",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Capital Solutions Manager position at Setpoint in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/setpoint/jobs/4228547007",
+    "posted_at": "2026-12-21T19:38:24Z"
+  },
+  {
+    "id": "gh-nexhealth-6219638004",
+    "title": "Senior Software Engineer, Fullstack, Practice Eng",
+    "company": "NexHealth",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Fullstack, Practice Eng position at NexHealth in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.nexhealth.com/careers/open-positions?gh_jid=6219638004",
+    "posted_at": "2026-12-21T19:24:25Z"
+  },
+  {
+    "id": "ashby-fluidstack-aaeb3684-1a78-4afe-a6b0-12627429b51d",
+    "title": "Energy Policy Lead, Multistate",
+    "company": "Fluidstack",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT FLUIDSTACK We exist to make humanity more free. For most of human history, you farmed or you starved.",
+    "requirements": [
+      "Own things end to end, take on scope without being asked, no permission required to operate outside your core role.",
+      "Technology gave people more time for the things they wanted to do, instead of things they had to do.",
+      "Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/fluidstack/aaeb3684-1a78-4afe-a6b0-12627429b51d",
+    "posted_at": "2026-12-21T19:19:46Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8438379",
+    "title": "Diesel Fleet Technician",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Diesel Fleet Technician position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8438379",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8477625",
+    "title": "Heavy Equipment Field Technician (Mechanic)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Field Technician (Mechanic) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8477625",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8469510",
+    "title": "Heavy Equipment Field Technician (Mechanic)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Field Technician (Mechanic) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8469510",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8392896",
+    "title": "Heavy Equipment Field Technician (Mechanic)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Field Technician (Mechanic) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8392896",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8473755",
+    "title": "Heavy Equipment Field Technician (Mechanic)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Field Technician (Mechanic) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8473755",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8488030",
+    "title": "Heavy Equipment Mechanic",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Mechanic position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8488030",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8496194",
+    "title": "Heavy Equipment Shop Technician (Mechanic)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Shop Technician (Mechanic) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8496194",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8473801",
+    "title": "Heavy Equipment Shop Technician (Mechanic)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Shop Technician (Mechanic) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8473801",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8438612",
+    "title": "Heavy Equipment Shop Technician (Mechanic)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Heavy Equipment Shop Technician (Mechanic) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8438612",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8485509",
+    "title": "Low Voltage Technician",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Low Voltage Technician position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8485509",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8402304",
+    "title": "Parts Assistant",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Parts Assistant position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8402304",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8433644",
+    "title": "Telematics Installer",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Telematics Installer position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8433644",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-7964934",
+    "title": "Territory Account Manager",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Territory Account Manager position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=7964934",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-7913638",
+    "title": "Territory Account Manager (Pump, Power & HVAC)",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Territory Account Manager (Pump, Power & HVAC) position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=7913638",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8473774",
+    "title": "Yard Technician",
+    "company": "EquipmentShare",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Yard Technician position at EquipmentShare in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8473774",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-samsara-8053880",
+    "title": "Sales Operations Manager",
+    "company": "Samsara",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Sales Operations Manager position at Samsara in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8053880?gh_jid=8053880",
+    "posted_at": "2026-12-21T19:02:06Z"
+  },
+  {
+    "id": "gh-formlabs-8506843",
+    "title": "Production Support Engineer - Austin, TX",
+    "company": "Formlabs",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Production Support Engineer - Austin, TX position at Formlabs in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.formlabs.com/job/8506843/apply/?gh_jid=8506843",
+    "posted_at": "2026-12-21T18:58:56Z"
+  },
+  {
+    "id": "gh-spsnorthamerica-5517430008",
+    "title": "Lead Concierge Associate",
+    "company": "SPS North America",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Lead Concierge Associate position at SPS North America in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/spsnorthamerica/jobs/5517430008",
+    "posted_at": "2026-12-21T18:56:44Z"
+  },
+  {
+    "id": "gh-formlabs-8506562",
+    "title": "Field Service Technician - Austin, TX",
+    "company": "Formlabs",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Field Service Technician - Austin, TX position at Formlabs in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.formlabs.com/job/8506562/apply/?gh_jid=8506562",
+    "posted_at": "2026-12-21T18:56:14Z"
+  },
+  {
+    "id": "gh-formlabs-8506842",
+    "title": "Field Service Engineer - Austin, TX",
+    "company": "Formlabs",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Field Service Engineer - Austin, TX position at Formlabs in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.formlabs.com/job/8506842/apply/?gh_jid=8506842",
+    "posted_at": "2026-12-21T18:54:04Z"
+  },
+  {
+    "id": "ashby-base-power-10772e1c-dfad-4161-9e9e-5f34728c4745",
+    "title": "Software Engineer, Infrastructure",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "What We're Looking For: - Experience working on complex or failure-prone systems, with clear opinions on why they broke down and how to…",
+      "- Strong experience in backend or infrastructure engineering within cloud-base",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/10772e1c-dfad-4161-9e9e-5f34728c4745",
+    "posted_at": "2026-12-21T18:50:14Z"
+  },
+  {
+    "id": "ashby-base-power-f7f3523e-70c0-4c4f-bf5d-6f8e39f68d1a",
+    "title": "Full Stack Software Engineer, Core Experience",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "Our goal is one platform where launching a new market is mostly configuration, so we can scale efficiently and give every member a…",
+      "The Core Experience team owns that journey in software, from the first website visit to the app that shows backup and savings in real time.",
+      "What You’ll Do - Own the member journey end to end, from the first website visit to the moment a member checks the app during an outage…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/f7f3523e-70c0-4c4f-bf5d-6f8e39f68d1a",
+    "posted_at": "2026-12-21T18:50:07Z"
+  },
+  {
+    "id": "gh-atwellgroup-5263131007",
+    "title": "Project Engineer - Land Development",
+    "company": "Atwell, LLC",
+    "city": "Austin, TX",
+    "job_type": "Other",
+    "summary": "Project Engineer - Land Development position at Atwell, LLC in Austin, TX. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/atwellgroup/jobs/5263131007",
+    "posted_at": "2026-12-21T18:49:59Z"
+  },
+  {
+    "id": "ashby-base-power-f0f024b0-2c68-44fe-a6dd-3095bfbbccb6",
+    "title": "Forward Deployed Engineer",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "What you learn goes back to our Core Experience and Platform teams, so every launch makes the system better.",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE Base works in the physical world."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/f0f024b0-2c68-44fe-a6dd-3095bfbbccb6",
+    "posted_at": "2026-12-21T18:49:58Z"
+  },
+  {
+    "id": "ashby-base-power-ab473247-85f9-4be7-8cd8-da909e7cc9ef",
+    "title": "Full Stack Software Engineer, Growth",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "What You’ll Do - Turn ideas into shipped tests across the member journey, from redesigned sign-up flows to paid ads campaigns and referral…",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE Base is a power company that installs a battery at your home."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/ab473247-85f9-4be7-8cd8-da909e7cc9ef",
+    "posted_at": "2026-12-21T18:49:51Z"
+  },
+  {
+    "id": "ashby-base-power-8526b173-27e7-4dac-a96f-c71214906758",
+    "title": "Software Engineer, Core Experience",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "Our goal is one platform where launching a new market is mostly configuration, so we can scale efficiently and give every member a…",
+      "The Core Experience team owns that journey in software, from the first website visit to the app that shows backup and savings in real time.",
+      "What You’ll Do - Own the member journey end to end, from the first website visit to the moment a member checks the app during an outage…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/8526b173-27e7-4dac-a96f-c71214906758",
+    "posted_at": "2026-12-21T18:49:44Z"
+  },
+  {
+    "id": "ashby-base-power-3bc0ab1f-fac8-4390-9c89-471c942725c3",
+    "title": "Software Engineer, Growth",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "What You’ll Do - Turn ideas into shipped tests across the member journey, from redesigned sign-up flows to paid ads campaigns and referral…",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE Base is a power company that installs a battery at your home."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/3bc0ab1f-fac8-4390-9c89-471c942725c3",
+    "posted_at": "2026-12-21T18:49:38Z"
+  },
+  {
+    "id": "ashby-base-power-2fd9d020-3f75-4ea1-bdd7-1fb5d7723ebc",
+    "title": "Embedded Software Engineer, Platform",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "WHAT YOU’LL BRING - Hands-on embedded, Linux, or OS-level software experience with a hardware product across its full lifecycle (prototype…",
+      "- Strong systems programming skills in Go, C++/C, or Rust: data structures, memory and resource management, concurrency, and threading.",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/2fd9d020-3f75-4ea1-bdd7-1fb5d7723ebc",
+    "posted_at": "2026-12-21T18:49:28Z"
+  },
+  {
+    "id": "ashby-base-power-f1faeca1-0545-44d2-87e3-aa74dc88b083",
+    "title": "Software Engineer, Backend - Base Power Platform",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "WHAT YOU'LL BRING - 5+ years building production backend systems.",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE You will build the services and APIs behind the Base Power Platform: the software that lets Base and our utility partners…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/f1faeca1-0545-44d2-87e3-aa74dc88b083",
+    "posted_at": "2026-12-21T18:49:23Z"
+  },
+  {
+    "id": "ashby-base-power-9ed279a2-a39d-4b75-bbee-bff898b448c3",
+    "title": "Software Engineer, Backend - Deployments",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "WHAT YOU'LL BRING - Strong backend engineering experience in Go, Java, TypeScript, or similar languages.",
+      "- Experience designing and operating production services, APIs, and data models.",
+      "- Good engineering judgment, with an ability to balance simplicity, extensibility, and technical rigor."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/9ed279a2-a39d-4b75-bbee-bff898b448c3",
+    "posted_at": "2026-12-21T18:49:18Z"
+  },
+  {
+    "id": "ashby-base-power-71c01bd2-a940-43b1-9522-218204c201be",
+    "title": "Software Engineer, Product - Deployments",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "We're looking for engineers who care about the user experience, enjoy solving ambiguous problems, and take ownership of the products they…",
+      "WHAT YOU’LL DO - Build web and mobile applications using Typescript, React, and React Native that supports Base deployments - Implement…",
+      "WHAT YOU'LL BRING - Strong experience building production applications with TypeScript, React, or React Native or similar frontend…",
+      "- Experience building complex, interactive applications with sophisticated client-side state and asynchronous data.",
+      "- Strong product and UX judgment, with an ability to t"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/71c01bd2-a940-43b1-9522-218204c201be",
+    "posted_at": "2026-12-21T18:49:11Z"
+  },
+  {
+    "id": "ashby-base-power-396ea381-f4ef-4dc7-b79a-9c6ce8783897",
+    "title": "Head of Firmware",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "What You'll Bring - 10+ years writing production firmware for high-reliability embedded systems — ideally in power electronics, energy…",
+      "- Deep experience with C/C++ on MCUs and embedded Linux, real-time cont",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/396ea381-f4ef-4dc7-b79a-9c6ce8783897",
+    "posted_at": "2026-12-21T18:49:00Z"
+  },
+  {
+    "id": "ashby-base-power-d5149c86-5649-48bd-8d30-7708c3e36233",
+    "title": "Senior Software Engineer, Backend",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE We're building BaseOS — the operating system that runs the modern power company.",
+      "It coordinates thousands of distributed batteries, powers our internal operations, and enables us to deliver reliable, low-cost electricity…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/d5149c86-5649-48bd-8d30-7708c3e36233",
+    "posted_at": "2026-12-21T18:48:54Z"
+  },
+  {
+    "id": "ashby-base-power-23bc4e94-d63c-4933-926b-edcb69138410",
+    "title": "Software Engineer, Backend",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "WHAT YOU'LL DO - Build and ship: Write, test, and deploy backend services in Golang and Python that power core parts of BaseOS - Own your…",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE We're building BaseOS — the operating system that runs the modern power company."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410",
+    "posted_at": "2026-12-21T18:48:47Z"
+  },
+  {
+    "id": "ashby-base-power-77b3a098-6728-4e3b-a2ea-a99249e30ef0",
+    "title": "Embedded Software Engineer, Microcontrollers",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE As an Embedded Software Engineer on the Embedded MCU team, you'll own the microcontroller firmware that directly controls…",
+      "You'll write the bare-metal and RTOS software from control logic, state machines, and fault handling down through drivers, BSP/HAL, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/77b3a098-6728-4e3b-a2ea-a99249e30ef0",
+    "posted_at": "2026-12-21T18:48:42Z"
+  },
+  {
+    "id": "ashby-base-power-85775865-f676-47b5-85e4-a7b4237f837c",
+    "title": "Embedded Software Engineer",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "The embedded platform you help define must operate safely and reliably across thousands of systems deployed in homes.",
+      "This role requires deep technical judgment, strong systems thinking, and the ability to guide complex engineering decisions that affect the…",
+      "What You'll Bring - 5+ years of experience developing embedded software or firmware.",
+      "- Strong experience designing embedded systems that interact directly with hardware.",
+      "- Experience working with microcontrollers, embedded Linux, or real-time systems."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/85775865-f676-47b5-85e4-a7b4237f837c",
+    "posted_at": "2026-12-21T18:48:32Z"
+  },
+  {
+    "id": "ashby-base-power-3fea4f0f-4ff4-434a-8df7-53dc247a61b4",
+    "title": "Software Engineer, Backend - Security",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE We are seeking Software Engineers to build the Identity Provider and Authorization platform that decides who — and what —…",
+      "Base runs on a growing mix of internal apps, cloud infrastructure, and machines that all need to authenticate and authorize safely…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/3fea4f0f-4ff4-434a-8df7-53dc247a61b4",
+    "posted_at": "2026-12-21T18:48:27Z"
+  },
+  {
+    "id": "ashby-base-power-0ccc74f5-3330-4379-9faa-6ca1b39d4593",
+    "title": "Software Engineer, Algorithms & Infrastructure",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "WHAT YOU'LL BRING - Strong ability to systematize requirements, define success for ambiguous problems with multiple objectives, and propose…",
+      "- Hands-on experience with AI/ML and",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/0ccc74f5-3330-4379-9faa-6ca1b39d4593",
+    "posted_at": "2026-12-21T18:48:20Z"
+  },
+  {
+    "id": "ashby-base-power-5ea771cb-099f-40e7-a73f-a813494dc037",
+    "title": "Software Engineer, Backend - Distributed Compute",
+    "company": "Base Power",
+    "city": "Austin, TX",
+    "job_type": "Full-time",
+    "summary": "ABOUT BASE Base is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system.",
+    "requirements": [
+      "- Kubernetes and cloud infrastructure: you operate production EKS services confidently, with a working knowledge of informers, CRDs…",
+      "We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.",
+      "ABOUT THE ROLE Base's Distributed Compute effort turns our residential power network into a distributed computing platform"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/base-power/5ea771cb-099f-40e7-a73f-a813494dc037",
+    "posted_at": "2026-12-21T18:48:13Z"
+  },
+  {
     "id": "gh-databricks-8969148002",
     "title": "Solutions Architect - Public Sector (SLED)",
     "company": "Databricks",
@@ -2303,968 +3139,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/filescom/jobs/4471911005",
     "posted_at": "2026-12-18T17:03:59Z"
-  },
-  {
-    "id": "gh-iconcareers-6300736004",
-    "title": "Manufacturing Test Engineer II",
-    "company": "ICON",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "ICON is seeking a Manufacturing Test Engineer to lead the development, implementation, and continuous improvement of testing processes for finished sub-assemblies and final products in support of our next-generation construction technologies, including the Titan system. This role is central to…",
-    "requirements": [
-      "This role is central to validating critical product performance, supporting compliance and certification processes, and enabling…",
-      "The ideal candidate will bring a strong foundation in embedded software, electrical engineering, and mechanical systems, combined with…",
-      "Support Titan system performance verification, including hardware/software integration testing, certification readiness, and data analysis.",
-      "Collaborate on the development and execution of NRTL and CE certification processes, ensuring all test protocols align with regulatory…",
-      "MINIMUM QUALIFICATIONS: Bachelor’s degree in Electrical Engineering, Computer Engineering, Mechanical Engineering, or a related field."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/iconcareers/jobs/6300736004",
-    "posted_at": "2026-12-18T16:57:18Z"
-  },
-  {
-    "id": "gh-avride-4399026009",
-    "title": "AV Assembly Technician - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "This role is onsite Monday–Friday, 9:00 AM–5:00 PM , at our advanced, air-conditioned, state-of-the-art automotive and engineering facility located in North Austin. About Avride Avride is a U.S.-based autonomous vehicle startup headquartered in Austin, TX, with additional R&D hubs around the world.",
-    "requirements": [
-      "Ideal candidates have strong mechanical and electrical backgrounds, experience working with advanced vehicle technology, and the ability to…",
-      "What You'll Do Install and integrate sensors, compute modules, wiring harnesses, and custom AV hardware Execute vehicle retrofits and…",
-      "Candidates are required to be authorized to work in the U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4399026009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4502926009",
-    "title": "AV Quality Control Technician - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "About Avride Avride is a U.S.-based autonomous vehicle startup headquartered in Austin, TX, with additional R&D hubs around the world. Our company develops and operates both autonomous cars and delivery robots that share technologies and mutually benefit from each other’s advancements—a unique…",
-    "requirements": [
-      "Ideal candidates have experience in automotive, electric vehicle, manufacturing, or quality inspection environments and are comfortable…",
-      "What You'll Need Experience in automotive, manufacturing, quality control, vehicle inspection, or a related technical field.",
-      "Ability to read and follow technical instructions, specifications, and inspection checklists.",
-      "Strong attention to detail and ability to identify workmanship or installation issues.",
-      "Good communication and documentation skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4502926009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4013017009",
-    "title": "C++ Software Engineer – Motion Planning",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Our team develops the core software and data processing systems that power motion planning and decision-making in autonomous vehicles. We work at the intersection of machine learning, large-scale data infrastructure, and real-time vehicle control, collaborating across engineering…",
-    "requirements": [
-      "What you'll do Design, implement, and optimize cutting-edge motion planning algorithms in modern C++ (C++17/20) Develop robust solutions…",
-      "About the role We are seeking a highly skilled C++ Software Engineer to join our core Motion Planning team.",
-      "You will be at the forefront of developing the decision-making logic that enables our autonomous vehicles to navigate the complexities of…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4013017009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4536841009",
-    "title": "Data Quality Analyst- Autonomous Vehicles",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Avride builds and operates self-driving cars and sidewalk delivery robots. Every ride produces lidar, camera, and log data that trains and evaluates our models.",
-    "requirements": [
-      "What you'll need A degree in Computer Science, Data Analytics, Engineering, Mathematics, or another technical field, or equivalent…",
-      "Ability to work on-site in Austin, TX.",
-      "Nice to have Hands-on experience with lidar point clouds or 3D annotation.",
-      "Experience writing annotation or labeling guidelines, or working with labeling vendors.",
-      "Experience with ClickHouse, dataset versioning, or semi-automated / active-learning labeling tools."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4536841009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4012771009",
-    "title": "Data Scientist – AV Metrics & Evaluation Analytics",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Our team is dedicated to advancing the future of autonomous driving technology by developing the metrics and evaluation frameworks that ensure the safety, performance, and readiness of self-driving systems. We work closely with engineering teams to analyze real-world and simulated…",
-    "requirements": [
-      "Does it provide a passenger-safe experience during maneuvers?",
-      "What you'll need 2+ years of experience in data science, applied statistics, or metrics development.",
-      "Proficiency in Python and SQL for data analysis.",
-      "Experience designing metrics to evaluate complex systems (e.g., robotics, autonomous systems, or large-scale software).",
-      "Ability to communicate technical findings to cross-functional stakeholders."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4012771009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4049513009",
-    "title": "Electrical Design Engineer",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team At Avride, we design and build cutting-edge hardware for self-driving cars and autonomous delivery robots. Our mission is to create reliable, intelligent systems that connect seamlessly with our autonomous platforms — ensuring safety, scalability, and innovation on every level.",
-    "requirements": [
-      "What You'll Need Bachelor’s or Master’s degree in Electrical Engineering or a related field.",
-      "3–6 years of experience in automotive, robotics, or industrial automation.",
-      "Working knowledge of automotive and industrial communication protocols.",
-      "Proficiency with EPLAN, SolidWorks Electrical, or similar ECAD tools.",
-      "Experience creating production-ready documentation and collaborating with suppliers or contract manufacturers."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4049513009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4461135009",
-    "title": "Electronics Technician",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Avride is a leading developer in the autonomous vehicle and delivery robot industry. Our dynamic team, composed of a few hundred engineers develops and operates autonomous cars and delivery robots across the globe, shaping the future of mobility and logistics.",
-    "requirements": [
-      "What you'll do Diagnose and test electronic units on robotaxis and delivery robots, following written test procedures and using electrical…",
-      "At Avride, we are committed to making the roads safer and more accessible for everyone.",
-      "At the core of our philosophy is the belief in the transformative power of technology."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4461135009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4200614009",
-    "title": "Embedded Tools Engineer",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team The Embedded Tools Team develops and supports infrastructure for embedded software development. Our responsibilities include developing and supporting continuous integration/continuous delivery (CI/CD) pipelines for in-house electronic hardware devices, developing software for…",
-    "requirements": [
-      "This hands-on position allows you to apply your technical skills and creativity to solve problems and contribute directly to our products.",
-      "What you'll need CI/CD & Automation: Practical experience designing and maintaining workflows in GitHub Actions",
-      "Python (High Proficiency) : Most of the tooling, diagnostic servers, and firmware update logic are written in Python.",
-      "should have deep experience with both Asyncio and Hardware Interaction including proven experience using pyserial , python-can , and smbus2.",
-      "Modern Build Systems: Hands-on experience with Bazel and Nix for reproducible builds and package management."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4200614009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4404432009",
-    "title": "Facilities Technician - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "This role is Monday-Friday, 10:00am-7:00pm. About Avride Avride is a U.S.-based autonomous vehicle company headquartered in Austin, TX, with additional R&D hubs around the world.",
-    "requirements": [
-      "One location is a modern, upscale office environment designed around collaboration and employee experience, including contemporary…",
-      "Travel between Avride’s Austin locations as required.",
-      "What You'll Need Experience performing general maintenance across multiple trades, including plumbing, electrical, HVAC, and carpentry.",
-      "Ability to safely operate maintenance tools and equipment.",
-      "Basic computer skills for logging maintenance activities and work orders."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4404432009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4398877009",
-    "title": "Fleet Maintenance & Detailing Associate - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "About Avride Avride is a U.S.-based autonomous vehicle startup headquartered in Austin, TX, with additional R&D hubs around the world. Our company develops and operates both autonomous cars and delivery robots that share technologies and mutually benefit from each other’s advancements—a unique…",
-    "requirements": [
-      "What You'll Need High school diploma or equivalent preferred Valid driver’s license with a clean driving record Previous experience in…",
-      "Candidates are required to be authorized to work in the U.S.",
-      "Since 2017, Avride has been building expertise in autonomous technologies to create solutions that address current needs and anticipate…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4398877009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4035727009",
-    "title": "IT Operations Specialist",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "About the role We’re looking for an IT Operations Specialist to support day-to-day internal IT processes and help keep employees productive, equipped, and supported throughout their time at the company. This role is primarily focused on IT Operations, with additional opportunities to support…",
-    "requirements": [
-      "This role is primarily focused on IT Operations, with additional opportunities to support internal IT systems and automation depending on…",
-      "What you'll do Support onboarding and offboarding processes, including device preparation, equipment return, and coordination of required…",
-      "What you'll need Experience in IT Operations, IT support, workplace support, or a similar internal IT role.",
-      "Hands-on experience supporting employees with day-to-day IT requests in macOS, Windows and Linux environments.",
-      "Experience with onboarding and offboarding, equipment provisioning, software and license distribution, and access-related processes."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4035727009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4458584009",
-    "title": "Labeling Backend Software Engineer",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team Avride is at the forefront of autonomous mobility, developing and deploying self-driving cars and delivery robots that are shaping the future of transportation and logistics. Our Labeling Backend team builds the data infrastructure behind the massive sensor datasets that power our…",
-    "requirements": [
-      "What You’ll Need 4+ years of professional software engineering experience building and operating backend services in production…",
-      "Strong proficiency in Python, including backend frameworks and asynchronous stacks (asyncio, aiohttp, FastAPI).",
-      "Production experience with relational databases (preferably PostgreSQL): schema design, query optimization, ORMs (e.g., SQLAlchemy, Django…",
-      "Hands-on production experience with cloud platforms, containerization (Docker, Kubernetes), and cloud object storage (AWS S3, GCS, etc.).",
-      "Nice to Have Experience with workflow orchestration (Argo, Airflow, etc.) Experience with large-scale distributed systems or products Big…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4458584009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4423943009",
-    "title": "Lead AI Infrastructure Engineer",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team Our team is at the core of Avride's self-driving stack. We build the base infrastructure layer that powers all autopilot code.",
-    "requirements": [
-      "About the role We’re looking for a software engineer with a leadership mindset and deep ML infrastructure experience.",
-      "What you'll do At first, you will take on the GPU inference framework, focusing on performance Later, the role assumes responsibility and…",
-      "It includes a C++ framework for implementing autonomy components, execution graph building and optimization systems, as well as runtimes…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4423943009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4061854009",
-    "title": "Lead Data Scientist – Autonomous Driving",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Our team is responsible for understanding how our technology performs and turning that understanding into confident decisions. We bring together simulation data, real-world driving data, structured test results, and human-labeled data to evaluate the stack end to end.",
-    "requirements": [
-      "About the role We are building the analytics function and looking for people with a leadership mindset and deep analytics experience.",
-      "What you’ll need Experience: 4+ years in analytics for a large-scale or complex technology product.",
-      "Leadership: proven technical leadership, mentoring, and hiring experience in analytics.",
-      "Familiarity with the modern data stack and experience in data engineering.",
-      "#LS-MS1 Candidates are required to be authorized to work in the U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4061854009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4376079009",
-    "title": "Lead Evaluation Engineer – Scenario Coverage & Datasets (Autonomous Driving)",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Lead Evaluation Engineer Scenario Coverage & Datasets (Autonomous Driving) About the team Avride builds autonomous driving technology for vehicles and delivery robots. Our QA organization measures how well that technology drives, largely in simulation — and an evaluation is only as good as the data…",
-    "requirements": [
-      "You own the whole: what our evaluation dataset must contain for a release decision to be trustworthy, where the gaps are that nobody…",
-      "You don't need autonomous vehicle experience The AV domain is learnable in a couple of quarters.",
-      "What you’ll need 8+ years in software testing, test engineering, validation, or evaluation, including 2+ years owning the test or…",
-      "Ability to reason precisely about US road rules and real-world driver behavior — or to get there quickly.",
-      "Nice to have Experience hiring QA engineers — screening, interview loops, and hire/no-hire calls you stand behind, whether into your own…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4376079009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4304839009",
-    "title": "Lead Software Engineer – Control",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the role We are seeking a Lead Software Engineer to drive the technical evolution of Avride's core Control System. This role is roughly 80% hands-on engineering and 20% technical leadership — you'll spend most of your time architecting and shipping Model Predictive Control (MPC) systems and…",
-    "requirements": [
-      "What you'll need 6+ years of professional software engineering experience, with a track record of owning significant technical systems…",
-      "Direct experience with optimization, MPC, and system dynamics.",
-      "Hands-on experience with data analysis and statistical methods applied to real-world sensor/vehicle data.",
-      "Demonstrated ability to guide the technical direction of a small team while remaining a strong individual contributor.",
-      "Exceptional communication and collaboration skills, with a focus on delivering results and driving cross-team alignment."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4304839009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4396869009",
-    "title": "Lead Test Engineer AV Safety Assurance",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Avride builds autonomous driving technology for vehicles and delivery robots, and tests it on public roads in Austin. Before anything reaches those roads it goes through our QA team: checks on every pull request, a daily validation of main, and release-candidate qualification over a…",
-    "requirements": [
-      "What you'll need 7+ years in testing, verification or validation, including ownership of something that outlived your involvement — a gate…",
-      "Experience where being wrong had physical consequences.",
-      "Nice to have Working knowledge of the standards that govern this work — ISO 21448 (SOTIF), ISO/TS 5083, UL 4600, ISO 26262, ISO 34501–34505…",
-      "Experience defining on-road testing safety protocols and safety-driver procedures.",
-      "Experience hiring engineers."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4396869009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4013230009",
-    "title": "Machine Learning Engineer",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the role We're hiring an experienced ML engineer to work on the models that see. You'll own problems end to end: deciding what data you need, getting it, training on it, proving the result is actually better, and getting it running inside the vehicle's constraints.",
-    "requirements": [
-      "Transformers and multimodal models opened up approaches that weren't available two years ago.",
-      "At least three years taking models from data collection through training to something that ran in production or on real hardware, and…",
-      "#LI-MS1 Candidates are required to be authorized to work in the U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4013230009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4013016009",
-    "title": "Machine Learning Engineer – Motion Planning & Prediction",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team We build the software that decides how our autonomous vehicles move through the world. Our systems predict the behavior of pedestrians, cyclists, and other vehicles, then plan trajectories that are safe, comfortable, and legible to the people around them.",
-    "requirements": [
-      "Before you apply: This role requires hands-on experience building systems that predict how other agents will move and deciding how a…",
-      "If your machine learning experience is primarily in NLP, recommendations, tabular data, or academic research without deployed systems, this…",
-      "What You’ll Do Design, train, and deploy models for behavioral prediction and motion planning that run on vehicles in real traffic Model…",
-      "Simulation-only or offline-only experience does not meet this bar.",
-      "Engineering (required): Strong Python and production experience with a modern deep learning framework (PyTorch, TensorFlow, or JAX)…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4013016009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4511316009",
-    "title": "Payroll & Compliance Specialist",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team Avride is a leading developer in the autonomous vehicle and delivery robot industry. Our dynamic team, composed of a few hundred engineers develops and operates autonomous cars and delivery robots across the globe, shaping the future of mobility and logistics.",
-    "requirements": [
-      "Track employee eligibility, medical certifications, entitlement balances, and leave statuses, issuing required notices within statutory…",
-      "Support ongoing benefits compliance, including COBRA administration, ACA reporting, and required plan notices.",
-      "What You'll Need 5+ years of experience in HR operations including payroll administration or HR compliance, 5+ years experience in HR…",
-      "Strong working knowledge of federal, state, and local employment laws, including FLSA, wage-and-hour regulations, payroll taxes, FMLA/leave…",
-      "Hands-on experience managing benefits enrollment, COBRA, ACA reporting, and 401(k) plans, including reconciling discrepancies across…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4511316009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4483162009",
-    "title": "Procurement Specialist",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team Avride is a leading developer in the autonomous vehicle and delivery robot industry. Our dynamic team, consisting of several hundred engineers, develops and operates autonomous cars and delivery robots across the globe, shaping the future of mobility and logistics.",
-    "requirements": [
-      "Procure-to-Pay (P2P) Execution: Process purchase requisitions, verify that required approvals are in place, prepare and issue Purchase…",
-      "Ensure orders follow internal purchasing procedures and that POs are issued before orders are placed where required.",
-      "Subscription & Renewal Management: Maintain visibility into software and service subscriptions, license quantities, renewal and expiration…",
-      "Coordinate renewals, upgrades, downgrades, license changes, and cancellations to help prevent unwanted auto-renewals and unnecessary spend.",
-      "What You’ll Need Experience: 3+ years of experience in procurement, purchasing, vendor management, or related operational functions."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4483162009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4288562009",
-    "title": "Remote Assistance Operator (AM and PM Shift Options) - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "About Avride Avride is a U.S.-based autonomous vehicle startup headquartered in Austin, TX, with additional R&D hubs around the world. Our company develops and operates both autonomous cars and delivery robots that share technologies and mutually benefit from each other’s advancements—a unique…",
-    "requirements": [
-      "Participate in Root Cause Analysis (RCA) sessions and contribute to the edge-case knowledge base.",
-      "What You'll Need 1+ year of experience in a live operations environment, such as autonomous vehicle fleet operations, teleoperations…",
-      "traffic laws and right-of-way rules Clean driving record Strong written communication, organizational skills, and attention to detail Nice…",
-      "Candidates are required to be authorized to work in the U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4288562009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4516788009",
-    "title": "Research Engineer, Computer Vision",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Job Description: Develop, train, and evaluate computer-vision models for autonomous-driving perception tasks, applying both classical computer-vision methods and deep-learning approaches. Design and conduct controlled machine-learning experiments, develop quantitative evaluation metrics, and…",
-    "requirements": [
-      "Requirements: Master’s degree in Computer Science, Computer Engineering, Electrical Engineering, Applied Mathematics, Mathematics…",
-      "A foreign equivalent degree is accepted.",
-      "Position requires 36 months of experience as a research engineer, machine-learning engineer, or position in a related field of computer…",
-      "The position further requires the following: At least one year of that experience must have involved developing camera-based perception…",
-      "Two years of the required professional experience must have involved developing and evaluating deep-learning-based computer-vision models."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4516788009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4295102009",
-    "title": "Safety Case Lead",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Our team owns the safety assurance argument for our autonomous vehicles — the structured case that says, with evidence, that our vehicles are safe to operate in their intended environment. We translate the work of engineering, safety, and operations teams into a coherent argument…",
-    "requirements": [
-      "You will architect the top-level safety argument, decompose it into claims and the evidence required to support them, and drive those…",
-      "What you'll need 8+ years in systems, functional safety, or safety assurance engineering, including direct ownership of or substantial…",
-      "Working knowledge of UL 4600 and/or functional safety standards (ISO 26262, ISO 21448/SOTIF, or aerospace equivalents such as ARP4754A and…",
-      "Strong systems thinking — the ability to decompose a top-level safety claim into the specific evidence that would convince a skeptic.",
-      "Experience with requirements or ALM tooling (Jama, YouTrack, DOORS, or similar) and an instinct for traceability."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4295102009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4162760009",
-    "title": "Safety Driver (AM and PM Shift Options) - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "About Avride Avride is a U.S.-based autonomous vehicle company headquartered in Austin, TX, with additional R&D hubs around the world. Our company develops and operates both autonomous cars and delivery robots that share technologies and continuously learn from one another—a unique approach that…",
-    "requirements": [
-      "What you'll need A valid US driving license for the last 3+ years.",
-      "• No DUI, DWI, or OUI offenses within the last 10 years.",
-      "• Have a thorough knowledge of local traffic regulations.",
-      "• Excellent communication skills and a strong attention to detail.",
-      "• Must pass a background check, Motor Vehicle Record (MVR) check, and drug test prior to start."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4162760009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4259245009",
-    "title": "Senior Brand Designer",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About us Avride is autonomous driving technology. We're building two products simultaneously: a robotaxi for passenger transportation and delivery robots for last-mile logistics.",
-    "requirements": [
-      "What you'll do Develop and maintain Avride's visual identity — from brand guidelines to specific applications Design materials for…",
-      "Both are already operating on city streets — not in test mode, but in real-world deployment.",
-      "We're a small, focused team — no unnecessary approval layers or diffused ownership."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4259245009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4300720009",
-    "title": "Senior Frontend Engineer – Engineering Productivity Systems",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "About the team Our team is responsible for building the internal systems for the whole engineering team. Our goal is to help engineers navigate across all produced data, investigate problems, and create ad hoc analytics.",
-    "requirements": [
-      "What you'll need 3+ years of experience developing in production environments.",
-      "Strong React and TypeScript skills — proven track record building fast, maintainable apps.",
-      "Nice to have Familiarity with telemetry, maps, or robotics/vehicle systems Basic Python or Go skills for debugging backend issues #LI-MS1…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4300720009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4512109009",
-    "title": "Senior HR Generalist",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team Avride is a leading developer in the autonomous vehicle and delivery robot industry. Our dynamic team, composed of a few hundred engineers develops and operates autonomous cars and delivery robots across the globe, shaping the future of mobility and logistics.",
-    "requirements": [
-      "In this role, you will advise managers, run impartial investigations, lead engagement and recognition programs, and deliver a strong…",
-      "What You'll Do Employee relations Serve as the HR partner for managers and employees, advising on performance, conduct, policy and…",
-      "At Avride, we are committed to making the roads safer and more accessible for everyone."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4512109009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4532100009",
-    "title": "Senior QA Engineer – AV Behavior Simulation Testing",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Our Simulation Testing team ensures reliability and safety of autonomous driving systems through comprehensive virtual scenario testing. We collaborate closely with the Motion Planning, Prediction, Perception, and Control teams to build effective offline testing environments…",
-    "requirements": [
-      "What you'll need 6+ years of experience in software testing Strong analytical abilities and structured thinking A Proactive, inquisitive…",
-      "Good understanding of traffic rules and driving regulations Basic knowledge of at least one programming language, preferably Python- enough…",
-      "Nice to have Experience with autonomous vehicle testing Basic understanding of vehicle dynamics or sensor technology (LiDAR, Radar…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4532100009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4013235009",
-    "title": "Senior/Staff Software Engineer – Localization & Mapping",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Avride is a rapidly developing company in the autonomous vehicle and delivery robot industry. We develop autonomous vehicle technology from scratch, leveraging the strong technical background of our core team and over seven years of experience in autonomous vehicle development.",
-    "requirements": [
-      "We develop autonomous vehicle technology from scratch, leveraging the strong technical background of our core team and over seven years of…",
-      "We calculate the position and the orientation of the rover with centimeter and fraction-of-a-degree accuracy, dozens of times per second…",
-      "Our most valuable asset is people, each with many years of experience in robotics, EKF, ICP, SLAM algorithms, distributed data processing…",
-      "Develop the Sensor Fusion Localization subsystem, which combines the measurements of multiple sensors (LiDAR, IMU, GNSS, etc.) to calculate…",
-      "What you'll need 3+ years of professional software engineering experience Strong C++ programming skills Solid understanding of algorithms…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4013235009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4320571009",
-    "title": "Sensor Integration Software Engineer – Autonomous Vehicles",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team: The Sensors and System Software team is crucial to autonomous driving, developing the core software that allows our vehicles to perceive and understand the world around them. Join our team and directly contribute to groundbreaking autonomous driving technology, revolutionizing…",
-    "requirements": [
-      "Required Qualifications: Bachelor's or Master's degree in Computer Science, Robotics, Electrical Engineering, Math, Physics or related STEM…",
-      "Minimum of 5 years of experience in production software development.",
-      "Strong proficiency in C++ and Python programming.",
-      "Experience with Linux networking and debugging network-related issues.",
-      "Strong problem-solving and debugging skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4320571009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4399031009",
-    "title": "Service Technician - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "About Avride Avride is a U.S.-based autonomous vehicle startup headquartered in Austin, TX, with additional R&D hubs around the world. Our company develops and operates both autonomous cars and delivery robots that share technologies and mutually benefit from each other’s advancements—a unique…",
-    "requirements": [
-      "In this role, you'll apply your automotive skills in a fast-growing industry at the forefront of mobility technology.",
-      "Ideal candidates have strong mechanical backgrounds, experience with electric vehicles, and thrive in a fast-paced, hands-on environment.",
-      "What You'll Need Prior experience as an automotive technician or in a similar mechanical role Strong understanding of vehicle systems…",
-      "Candidates are required to be authorized to work in the U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4399031009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4205615009",
-    "title": "Software Engineer – ML Platform",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team The ML Platform team at Avride builds the infrastructure that powers large-scale ML training and data processing for autonomous driving. We sit between Cloud Platform and ML engineers, turning low-level compute, storage, and networking primitives into an ML platform that teams…",
-    "requirements": [
-      "You will build the abstractions and services that make training workloads reliable, cost-efficient, and fast, helping ML teams run at scale…",
-      "What you will do Build and scale our ML compute platform on Kubernetes, using Argo Workflows for training, evaluation, and data processing…",
-      "About the role As an ML Platform Engineer at Avride, you'll own critical pieces of the ML stack: workflow orchestration, distributed…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4205615009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4354179009",
-    "title": "Software Engineer, Networking & Linux Systems",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team We build the foundational system software and embedded Linux platform that run our autonomous vehicles and delivery robots. Modern autonomous platforms are essentially rolling, edge data centers: high-throughput cameras, LiDARs, compute nodes, and managed switches must communicate…",
-    "requirements": [
-      "Modern autonomous platforms are essentially rolling, edge data centers: high-throughput cameras, LiDARs, compute nodes, and managed…",
-      "Simultaneously, the vehicle must maintain robust, high-availability connectivity to the cloud via cellular and Wi-Fi networks while moving…",
-      "Advanced Networking Expertise: Hands-on experience with IP routing, VLANs, firewalling ( nftables / iptables ), and expert-level packet…",
-      "Language Proficiency: Solid experience programming in Go and Python , with a willingness to work interchangeably between them.",
-      "Nice to have Automotive / Edge Networking: Prior experience with Automotive Ethernet (100/1000BASE-T1) and TSN (Time-Sensitive Networking)."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4354179009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4483495009",
-    "title": "Software Engineer, Sensors and System Software (C++, Linux)",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Software Engineer, Sensors and System Software (C++, Linux) About the team The Sensors and System Software team is crucial to autonomous driving, developing the core software that allows our vehicles to perceive and understand the world around them. Join our team and directly contribute to…",
-    "requirements": [
-      "Required Qualifications: Bachelor's or Master's degree in Computer Science, Robotics, Electrical Engineering, Math, Physics or related STEM…",
-      "Minimum of 2 years of experience in production software development.",
-      "Proficiency in modern C++ and Python programming.",
-      "Experience with software running on real hardware: robots, vehicles, drones or embedded devices.",
-      "Strong problem-solving and debugging skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4483495009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4013074009",
-    "title": "Software Engineer – Simulation Backend",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the team Our Simulation team is responsible for building the foundational infrastructure that powers large-scale simulations critical to autonomous system development. We work at the intersection of cloud computing, distributed systems, and core simulation.",
-    "requirements": [
-      "What you'll need 3+ years of experience building backend services in production environments.",
-      "Proficiency in at least one of the following languages: Python (preferred), Java, or Go.",
-      "Hands-on experience with key technologies such as AWS (S3, EKS), Redis, Kafka, Postgres, and Terraform.",
-      "Experience with containerization and orchestration (e.g., Docker, Kubernetes).",
-      "Candidates are required to be authorized to work in the U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4013074009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-avride-4399048009",
-    "title": "Support Specialist - Contract",
-    "company": "Avride",
-    "city": "Austin, TX",
-    "job_type": "Contract",
-    "summary": "About Avride Avride is a U.S.-based autonomous vehicle startup headquartered in Austin, TX, with additional R&D hubs around the world. Our company develops and operates both autonomous cars and delivery robots that share technologies and mutually benefit from each other’s advancements—a unique…",
-    "requirements": [
-      "Move vehicles around the garage as needed and be prepared to drive on-road occasionally if required in the future.",
-      "Help document updates to workflows, procedures, and support practices so knowledge can be shared across the team.",
-      "At least 1 year of experience in technical support, operations support, or a similar support-focused role Hands-on experience using Slack…",
-      "Candidates are required to be authorized to work in the U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4399048009",
-    "posted_at": "2026-12-18T16:49:57Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4426010009",
-    "title": "Engineering Manager, Client Platform (iOS, Android, and Web) REMOTE",
-    "company": "Fanatics Collectibles",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Qualifications Required 8+ years of professional software engineering experience 2+ years of experience managing and developing engineers…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4426010009",
-    "posted_at": "2026-12-18T16:34:01Z"
-  },
-  {
-    "id": "gh-inkind-5515122008",
-    "title": "Account Manager",
-    "company": "inKind",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Role Summary: Our Account Manager is a proactive, collaborative post-Sales role who thrives on and will be responsible for building and maintaining strong, long-lasting partner relationships, ensuring customer satisfaction through retention, hold periodic business reviews, and identifying new…",
-    "requirements": [
-      "This role requires a blend of sales acumen, customer service skills, and strategic thinking.",
-      "Accurately track and update communications in Salesforce in real time Minimum Qualifications: 3+ years in a client-facing relationship…",
-      "We believe that diversity is vital to inKind's ability to provide our clients with the best recommendations and are committed to fostering…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/inkind/jobs/5515122008",
-    "posted_at": "2026-12-18T16:29:46Z"
-  },
-  {
-    "id": "gh-efficientcomputer-4407244009",
-    "title": "Director of Finance",
-    "company": "Efficient Computer",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Efficient Computer is rethinking computing from the ground up to solve one of AI's biggest challenges: energy. Our Fabric architecture delivers a 10–100x improvement in energy efficiency for general-purpose computation, including AI, while supporting familiar programming languages and software…",
-    "requirements": [
-      "What we are looking for 10+ years in finance and accounting, including ownership of both a close and a forecast Experience doing this in a…",
-      "For a while you will be doing the work, not directing it Bonus points for a CPA, semiconductor or hardware experience, having run a…",
-      "Semiconductor experience is a plus rather than a requirement: what matters is that you have built and run this function somewhere capital…",
-      "Final compensation will depend on experience, level, and location, with flexibility for the right candidate.",
-      "We back you with competitive pay, equity, a 401(k) match, company-paid benefits, paid parental leave, and flexibility—plus opportunities to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/efficientcomputer/jobs/4407244009",
-    "posted_at": "2026-12-18T16:19:30Z"
-  },
-  {
-    "id": "gh-vscfiresecurityinc-5515073008",
-    "title": "Fire Sprinkler Fitter Trainee",
-    "company": "VSC Fire & Security",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "VSC Fire & Security delivers integrated, cutting-edge fire protection, life safety and security solutions, including fire suppression and detection systems, fire sprinklers, alarms and security systems. The company was founded in 1958 on quality craftsmanship and exceptional customer service, with…",
-    "requirements": [
-      "What we offer: Excellent pay $20.00 - $30.00 and up based on experience Overtime eligible Paid vacation and company holidays Medical…",
-      "Exceptional attention to detail and communication skills.",
-      "Ability to pass various background checks.",
-      "Reliable transportation, valid State Driver's License with acceptable driving record for use of company vehicle.",
-      "Desirable (but not required): Experience in the construction, plumbing, or fire protection industry."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5515073008",
-    "posted_at": "2026-12-18T16:17:13Z"
-  },
-  {
-    "id": "lever-torchdental-ddc1a886-a62b-425f-b43d-8605fb0a693b",
-    "title": "Marketing Coordinator",
-    "company": "Torchdental",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "Marketing Coordinator Location: Austin, TX (In Office Monday - Thursday) About Torch Dental Torch Dental is a high-growth startup on a mission to empower healthcare providers starting with the $100B+ dental market. Our core product is a dental supply Marketplace that modernizes dental supply…",
-    "requirements": [
-      "Our core product is a dental supply Marketplace that modernizes dental supply procurement with transparent pricing and a seamless online…",
-      "We’re now building an AI Revenue Cycle Management solution to transform how dental practices get paid.",
-      "Insurance claims today involve significant manual work across follow up, payment posting, and reconciliation."
-    ],
-    "apply_url": "https://jobs.lever.co/torchdental/ddc1a886-a62b-425f-b43d-8605fb0a693b",
-    "posted_at": "2026-12-18T15:58:26Z"
-  },
-  {
-    "id": "ashby-lawhive-2cd65dea-9307-4b8e-99ca-ff4ac433a6f0",
-    "title": "M&A Integration Lead",
-    "company": "Lawhive",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "Salary: $150k-$250k + a performance-based bonus & share options Location: Austin, TX + regular travel across the US ABOUT LAWHIVE Lawhive is a global, AI-native law firm. Operating in the US and UK, we’ve built our own agentic operating system for legal services.",
-    "requirements": [
-      "In the last few years we've hit milestone after milestone, raising over $110M in funding.",
-      "We partner with leading Main Street law firms to give lawyers and back-office teams the AI platform, marketing, and operational support to…",
-      "Our specialized AI agent for legal work, Lawrence, works alongside lawyers, putting human legal judgment right where it belongs: at the…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lawhive/2cd65dea-9307-4b8e-99ca-ff4ac433a6f0",
-    "posted_at": "2026-12-18T15:33:06Z"
-  },
-  {
-    "id": "lever-sonarsource-0d8d2156-5831-4230-9931-93b5a3ecc0db",
-    "title": "Enterprise Territory Manager - South Central",
-    "company": "Sonarsource",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce.",
-    "requirements": [
-      "At Sonar, we’re enabling enterprises to build agentic software factories that can move quickly while maintaining the control, consistency…",
-      "Utilize your proven sales skills to highlight product value, drive adoptions, and significantly expand our customer base.",
-      "Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all…"
-    ],
-    "apply_url": "https://jobs.lever.co/sonarsource/0d8d2156-5831-4230-9931-93b5a3ecc0db",
-    "posted_at": "2026-12-18T15:22:43Z"
-  },
-  {
-    "id": "gh-dlrgroup-5367897008",
-    "title": "Senior Civil Engineer – Renewable Energy & Power Delivery Infrastructure",
-    "company": "DLR Group",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "DLR Group is an integrated design firm with a promise to elevate the human experience through design. This fuels the work we do around the world and inspires our mission to improve the lives of our clients, our communities, and our planet.",
-    "requirements": [
-      "DLR Group is an integrated design firm with a promise to elevate the human experience through design.",
-      "Senior Civil Engineer – Renewable Energy & Power Delivery Infrastructure DLR Group is an integrated design firm with a promise to elevate…",
-      "Required Qualifications Bachelor's degree in Civil Engineering.",
-      "Professional Engineer (PE) license.",
-      "8+ years of civil engineering experience with emphasis on site development related to energy projects, buildings, utility infrastructure…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5367897008",
-    "posted_at": "2026-12-18T15:20:49Z"
-  },
-  {
-    "id": "gh-mongodb-7782383",
-    "title": "Senior Manager, Recruiting Operations",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Role MongoDB is looking for a technical people-first, and execution-obsessed leader to lead the Recruiting Operations team. As the operational backbone of Talent Acquisition, the RecOps team establishes and maintains the foundational infrastructure that makes scalable, high-velocity…",
-    "requirements": [
-      "This leadership role demands an exceptional individual with strong technical aptitude, deep data and insights experience, and a proven…",
-      "While you will oversee long-term data integrity and self-service reporting, you must also be highly hands-on—using Google Sheets and…",
-      "You will define and oversee official guidelines, standards, and oversight (e.g., Global Recruiting Policy, Approval Hierarchies, Data…",
-      "You will foster the professional development of a relatively junior team while ensuring deliverables are aligned with the overarching TA…",
-      "You are highly experienced at redesigning complex processes and collaborating deeply with People Team partners to ensure seamless system…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7782383",
-    "posted_at": "2026-12-18T15:13:07Z"
-  },
-  {
-    "id": "gh-mongodb-7991447",
-    "title": "Senior Salesforce Engineer",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "The IT SaaS Engineering Team plays a critical role in optimizing MongoDB sales processes, streamlining customer interactions, and maximizing the efficiency of our sales efforts. By leveraging Salesforce, the team ensures that business users have the tools, automation, security, and governance…",
-    "requirements": [
-      "New York City, San Francisco, Austin, Palo Alto) What you’ll do Design, build, and maintain scalable Salesforce solutions across the core…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "With deep expertise in Salesforce development, platform governance, automation, and system operations, the team continuously enhances the…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7991447",
-    "posted_at": "2026-12-18T15:12:48Z"
-  },
-  {
-    "id": "gh-mongodb-8140620",
-    "title": "Senior Software Engineer, Identity & Access Management (FedRamp)",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "The MongoDB Atlas team is a diverse group of contributors working together to help our users manage MongoDB at global scale. We are responsible for MongoDB Atlas: our database as a service offering and fastest growing product which allows users to deploy fault-tolerant, globally distributed MongoDB…",
-    "requirements": [
-      "The IAM team’s mission is to enable customers to securely build their applications with Atlas through our best in class user experience.",
-      "Role Responsibilities Design, architect, build, and deliver core pieces of IAM Lead projects from specification to delivery Mentor and grow…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
-    "posted_at": "2026-12-18T15:12:19Z"
-  },
-  {
-    "id": "gh-mongodb-7975695",
-    "title": "Senior Product Manager, Technical Services Engineering",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "The CIO’s Post Sales organization builds and operates many of the technology platforms that enable the end-to-end customer lifecycle, spanning Revenue Operations, Technical Support, Customer Success, and Professional Services. As a Senior Product Manager within the Post Sales organization, you will…",
-    "requirements": [
-      "Responsibilities Domain Expertise Proven experience modernizing Technical Support platforms including developer tooling, including but not…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "These platforms and tools are used by customer facing developers and engineers , and they directly affect how effectively these teams solve…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7975695",
-    "posted_at": "2026-12-18T15:11:50Z"
-  },
-  {
-    "id": "gh-mongodb-6982487",
-    "title": "Staff Site Reliability Engineer, Infrastructure Security",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "InfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so…",
-    "requirements": [
-      "What You’ll Do Harden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "This role can be based out of our office or remotely in the United States."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=6982487",
-    "posted_at": "2026-12-18T15:07:31Z"
-  },
-  {
-    "id": "gh-doordashusa-8465402",
-    "title": "Sales Engineer, SMB Ads Sales",
-    "company": "DoorDash USA",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "About the Team The SMB Ads Sales team is part of DoorDash's Account Development organization. We help small and mid-sized restaurants use DoorDash advertising, including Sponsored Listings and Promotions, to reach new customers and grow their business profitably.",
-    "requirements": [
-      "You have 2-3 years of experience with SQL, web development languages (HTML, CSS, JavaScript), and APIs You have worked closely with sales…",
-      "We are a new, specialized team focused entirely on advertising, and we work closely with Account Management, Business Development, and…",
-      "About the Role As a Sales Engineer on the SMB Ads Sales team, you will be the technical and analytical partner for a team of advertising…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465402",
-    "posted_at": "2026-12-18T15:04:46Z"
-  },
-  {
-    "id": "gh-mongodb-8229636",
-    "title": "Legal Counsel, Procurement",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Internship",
-    "summary": "We are seeking a driven, experienced commercial attorney who thrives in a fast-paced environment to fill the position of Legal Counsel - Procurement. You will work closely with internal business resources, procurement stakeholders, legal and other stakeholders across the enterprise to lead high…",
-    "requirements": [
-      "Responsibilities Serve as the primary legal partner to global Procurement and advise cross-functional stakeholders on third-party…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "You work both independently and as part of a team that values quality, fun and collaboration."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8229636",
-    "posted_at": "2026-12-18T15:03:49Z"
-  },
-  {
-    "id": "gh-mongodb-7915330",
-    "title": "Staff Engineer, Query Execution",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Join the MongoDB Server Query Execution team, and help us build a world-class distributed open-source database. Our team plays a crucial role in the performance and efficiency of MongoDB's data processing.",
-    "requirements": [
-      "Candidate Profile 10+ years of hands-on, professional experience in query engine development or database internals Experience with building…",
-      "You'll need to trace down defects, estimate work complexity, and design evolution and integration strategies as we rewrite different…",
-      "You have expanded the team's horizons by presenting a favorite paper or system architecture related to query systems In twelve months, on…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7915330",
-    "posted_at": "2026-12-18T15:02:00Z"
-  },
-  {
-    "id": "ashby-cohere-2dc422bb-6759-4867-afb6-dc074af9ae58",
-    "title": "Senior Accountant",
-    "company": "Cohere",
-    "city": "Austin, TX",
-    "job_type": "Full-time",
-    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
-    "requirements": [
-      "We’re training and deploying frontier models for enterprises who are building AI systems.",
-      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.",
-      "We obsess over what we build."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58",
-    "posted_at": "2026-12-18T14:58:17Z"
-  },
-  {
-    "id": "gh-mongodb-8381864",
-    "title": "Senior Financial Analyst",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "Senior Financial Analyst, Financial Planning & Analysis The worldwide data management software market is massive (According to IDC, the data management software market is forecast to be $94 billion in 2023 growing to approximately $153 billion in 2027, representing a 13% compound annual growth…",
-    "requirements": [
-      "We are the leading developer data platform and the first database provider to IPO in over 20 years.",
-      "What You'll Need: Bachelor’s Degree; finance, business or economics preferred.",
-      "3-5 years experience in FP&A, and/or analytical, critical thinking, and quantitative skills Proficiency in financial modeling, Google…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8381864",
-    "posted_at": "2026-12-18T14:57:36Z"
-  },
-  {
-    "id": "gh-mongodb-8346181",
-    "title": "Staff Technical Program Manager, IT Audit & Governance",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "We're looking for a senior, hands-on leader to own IT audit and governance across all of our applications, infrastructure, and systems. You'll be accountable for keeping IT audit-ready every day: SOX ITGCs and ITACs, plus the broader audit and governance obligations that touch the technology stack…",
-    "requirements": [
-      "What You'll Do Own audit and governance across all IT Own the audit and governance program across all IT applications, infrastructure…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "This role is about accountability and execution."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8346181",
-    "posted_at": "2026-12-18T14:57:11Z"
-  },
-  {
-    "id": "gh-mongodb-8200824",
-    "title": "Senior Leadership Development Manager",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "The role of Senior Leadership Development Manager has a critical role to play in the next phase of MongoDB's growth. You will help identify critical skills of the future, design innovative learning experiences and ensure that our People Managers, with special attention to our director-population…",
-    "requirements": [
-      "You will help identify critical skills of the future, design innovative learning experiences and ensure that our People Managers, with…",
-      "JOB RESPONSIBILITIES include but are not limited to: Design, deliver, and evaluate scalable leadership development experiences, tools, and…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8200824",
-    "posted_at": "2026-12-18T14:57:01Z"
-  },
-  {
-    "id": "gh-mongodb-8464412",
-    "title": "Solutions Architect",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs of our customers. MongoDB Pre-Sales Solution Architects are responsible for guiding our customers and users…",
-    "requirements": [
-      "As an ideal candidate, you will have: 5+ years of related industry experience, ideally 2 years of experience in a customer facing role…",
-      "C/C++, Java, C#) in a professional capacity Experience implementing scalable and highly available distributed systems in the cloud and…",
-      "by relaying field feedback to the product team), as well as proactively mentor other Solutions Consulting team members Personal Training…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8464412",
-    "posted_at": "2026-12-18T14:56:06Z"
-  },
-  {
-    "id": "gh-mongodb-8304146",
-    "title": "Senior Forward Deployment Engineer",
-    "company": "MongoDB",
-    "city": "Austin, TX",
-    "job_type": "Other",
-    "summary": "As a Senior Forward Deployed AI Engineer, you’ll work directly with enterprise customers on high-impact projects that leverage Generative AI, LLMs, and modern application development. You’ll be hands-on in helping organizations migrate legacy databases, modernize their architecture, and integrate…",
-    "requirements": [
-      "What You’ll Do Work with enterprise customers to refactor applications, migrate legacy databases, and optimize performance using MongoDB…",
-      "microservices architectures, including database migration and refactoring Strong problem-solving skills and a passion for tackling complex…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8304146",
-    "posted_at": "2026-12-18T14:55:56Z"
   }
 ]

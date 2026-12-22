@@ -1,5 +1,810 @@
 [
   {
+    "id": "ashby-quindar-a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e",
+    "title": "Sr Backend Software Engineer, Command & Control (Python)",
+    "company": "Quindar",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Quindar Quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. Our platform replaces fragmented, legacy ground systems with an integrated, automation-driven approach that brings modern software velocity to space…",
+    "requirements": [
+      "Aerospace experience isn’t required.",
+      "We’re a small, fast-moving team with deep aerospace and software roots, energized by big challenges and motivated by the impact we have on…",
+      "If you want to work with sharp, ambitious people who push boundaries, move quickly, and are excited to take space operations to the next…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/quindar/a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e",
+    "posted_at": "2026-12-22T00:52:29Z"
+  },
+  {
+    "id": "gh-pitchbookdata-4735660006",
+    "title": "Account Manager, Renewals",
+    "company": "PitchBook Data",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Account Manager, Renewals position at PitchBook Data in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4735660006",
+    "posted_at": "2026-12-22T00:44:18Z"
+  },
+  {
+    "id": "gh-coupanginternal-8274426",
+    "title": "Principal HR Business Partner",
+    "company": "Coupang Internal",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Principal HR Business Partner position at Coupang Internal in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8274426?gh_jid=8274426",
+    "posted_at": "2026-12-22T00:39:07Z"
+  },
+  {
+    "id": "ashby-braintrust-0dd5a2cc-ad52-491a-a77a-777454ad12da",
+    "title": "Software Engineer, Managed Agents",
+    "company": "Braintrust",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE COMPANY Braintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them.",
+    "requirements": [
+      "WHAT YOU'LL DO Core responsibilities: - Own the services and orchestration layer that powers agents at Braintrust, including the agent…",
+      "Teams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to build and improve their agents.",
+      "ABOUT THE ROLE We're looking for a software engineer to build the systems that power agents at Braintrust."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+    "posted_at": "2026-12-22T00:34:55Z"
+  },
+  {
+    "id": "ashby-quindar-dc2a6404-1b39-4477-885a-0ce2efce69f5",
+    "title": "Senior Ground System Integration Engineer",
+    "company": "Quindar",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Quindar Quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. Our platform replaces fragmented, legacy ground systems with an integrated, automation-driven approach that brings modern software velocity to space…",
+    "requirements": [
+      "We’re a small, fast-moving team with deep aerospace and software roots, energized by big challenges and motivated by the impact we have on…",
+      "If you want to work with sharp, ambitious people who push boundaries, move quickly, and are excited to take space operations to the next…",
+      "What You’ll Be Doing 💻 📡 🛰️ Quindar’s Control team owns the microservices between the Quindar platform and our customers’ spacecraft."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/quindar/dc2a6404-1b39-4477-885a-0ce2efce69f5",
+    "posted_at": "2026-12-22T00:33:25Z"
+  },
+  {
+    "id": "gh-pinterest-8470510",
+    "title": "Distinguished Engineer, Pinner Journeys",
+    "company": "Pinterest",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Distinguished Engineer, Pinner Journeys position at Pinterest in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470510",
+    "posted_at": "2026-12-22T00:24:15Z"
+  },
+  {
+    "id": "ashby-hiya-61a72ef1-c3a7-4963-8678-7221ab3849ec",
+    "title": "Legal Counsel",
+    "company": "Hiya",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT HIYA At Hiya, we’re making business calls more trusted, useful, and effective. Voice remains one of the most important ways businesses communicate with their customers, but the value of a call depends on trust.",
+    "requirements": [
+      "This role would suit a curious self-starter with experience as a commercial legal generalist who can step in and contribute straight away.",
+      "We are an entrepreneurial and fast-moving technology company: prior legal experience with tech, either in a firm or in-house, is a plus.",
+      "WHAT YOU'LL DO - Negotiate and manage high-velocity commercial agreements, including operator and OEM partnerships, vendor relationships…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/hiya/61a72ef1-c3a7-4963-8678-7221ab3849ec",
+    "posted_at": "2026-12-22T00:23:50Z"
+  },
+  {
+    "id": "ashby-ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "title": "Data Engineer",
+    "company": "Ashby",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT THIS ROLE 👋 Hi, I’m Kevin https://www.linkedin.com/in/adamantine/. I manage the Data team and our analytics products at Ashby.",
+    "requirements": [
+      "Ideally, deep experience and familiarity with dbt, Snowflake and AWS or similar cloud providers - Proficiency with data orchestration and…",
+      "Fivetran, Polytomic) - Expert proficiency in SQL, strong proficiency in Python - Experience with custom ETL and “reverse ETL” development…",
+      "REST APIs and webhooks - Experience modeling and working with product analytics events - Strong analytical thinking and familiarity with…",
+      "product or go-to-market teammates, to identify and plan related data efforts YOU COULD BE A GREAT FIT IF - You have working experience in…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "posted_at": "2026-12-21T23:58:26Z"
+  },
+  {
+    "id": "ashby-finvari-48a2eca6-1647-4225-97e1-28fdf2e9da5c",
+    "title": "Marketing Manager, Growth",
+    "company": "Finvari",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Finvari is a fast-growing SaaS startup transforming the way construction companies handle payments. Our mission is to eliminate manual, repetitive payment tasks, empowering construction leaders to focus on building the infrastructure of tomorrow.",
+    "requirements": [
+      "From field employees to the C-Suite, our customer-centric software streamlines processes, improves efficiency, and drives innovation across…",
+      "We're a close-knit, experienced team with a track record of building and scaling successful software companies—some of which have even gone…",
+      "At Finvari, innovation, creativity, and customer focus are at the heart of what we do."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/finvari/48a2eca6-1647-4225-97e1-28fdf2e9da5c",
+    "posted_at": "2026-12-21T23:02:42Z"
+  },
+  {
+    "id": "gh-digitalocean98-8193108",
+    "title": "Engineering Manager, Backups",
+    "company": "DigitalOcean",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Engineering Manager, Backups position at DigitalOcean in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8193108",
+    "posted_at": "2026-12-21T23:01:32Z"
+  },
+  {
+    "id": "gh-stripe-8279867",
+    "title": "Program Manager, Commercial Solutions (Product Integration)",
+    "company": "Stripe",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Program Manager, Commercial Solutions (Product Integration) position at Stripe in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8279867",
+    "posted_at": "2026-12-21T22:26:34Z"
+  },
+  {
+    "id": "gh-apexcompanies-5517578008",
+    "title": "Senior Environmental Growth Principal Consultant",
+    "company": "Apex Companies",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Senior Environmental Growth Principal Consultant position at Apex Companies in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5517578008",
+    "posted_at": "2026-12-21T22:06:04Z"
+  },
+  {
+    "id": "gh-apexcompanies-5517577008",
+    "title": "Senior Environmental Growth Principal Consultant",
+    "company": "Apex Companies",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Senior Environmental Growth Principal Consultant position at Apex Companies in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5517577008",
+    "posted_at": "2026-12-21T22:06:01Z"
+  },
+  {
+    "id": "gh-digitalocean98-7987690",
+    "title": "Senior Software Engineer II, Agentic AI",
+    "company": "DigitalOcean",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer II, Agentic AI position at DigitalOcean in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=7987690",
+    "posted_at": "2026-12-21T22:01:34Z"
+  },
+  {
+    "id": "gh-brex-8996095002",
+    "title": "Senior Revenue Operations Analyst- Strategy & Planning",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Senior Revenue Operations Analyst- Strategy & Planning position at Brex in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.brex.com/careers/8996095002?gh_jid=8996095002",
+    "posted_at": "2026-12-21T21:56:28Z"
+  },
+  {
+    "id": "gh-nexhealth-6261765004",
+    "title": "Software Engineer - API",
+    "company": "NexHealth",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Software Engineer - API position at NexHealth in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.nexhealth.com/careers/open-positions?gh_jid=6261765004",
+    "posted_at": "2026-12-21T21:55:01Z"
+  },
+  {
+    "id": "gh-lendingtree-8318915",
+    "title": "Senior Director, Content",
+    "company": "LendingTree",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Senior Director, Content position at LendingTree in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lendingtree/jobs/8318915",
+    "posted_at": "2026-12-21T21:40:28Z"
+  },
+  {
+    "id": "ashby-socure-095be3e2-8fbc-49c6-84cb-1d765d0a8576",
+    "title": "Data Scientist II, Client Analysis",
+    "company": "Socure",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
+    "requirements": [
+      "In this unique role as Data Scientist, you will leverage your experience developing algorithms and analyzing massive data sets to tell…",
+      "Responsibilities: - Analyze massive customer data sets, come up with actionable insights, and explain how our models perform and how we can…",
+      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576",
+    "posted_at": "2026-12-21T21:28:16Z"
+  },
+  {
+    "id": "gh-brex-8996112002",
+    "title": "Product Counsel, Spend Software",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Product Counsel, Spend Software position at Brex in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.brex.com/careers/8996112002?gh_jid=8996112002",
+    "posted_at": "2026-12-21T21:18:30Z"
+  },
+  {
+    "id": "gh-anthropic-5345085008",
+    "title": "Applied AI Architect, Healthcare & Life Sciences",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Applied AI Architect, Healthcare & Life Sciences position at Anthropic in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+    "posted_at": "2026-12-21T21:10:49Z"
+  },
+  {
+    "id": "gh-anthropic-5499958008",
+    "title": "Strategic Account Executive, Industrials",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Strategic Account Executive, Industrials position at Anthropic in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499958008",
+    "posted_at": "2026-12-21T20:55:41Z"
+  },
+  {
+    "id": "gh-anthropic-5499955008",
+    "title": "Strategic Account Executive, Semiconductors & High Tech",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Strategic Account Executive, Semiconductors & High Tech position at Anthropic in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008",
+    "posted_at": "2026-12-21T20:51:16Z"
+  },
+  {
+    "id": "gh-cleerlyhealth-6274692004",
+    "title": "Strategic Sales Director- West",
+    "company": "Cleerly",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Strategic Sales Director- West position at Cleerly in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://cleerly.com/careers-board?gh_jid=6274692004",
+    "posted_at": "2026-12-21T20:50:24Z"
+  },
+  {
+    "id": "gh-newrelic-5517239008",
+    "title": "Technical Success Manager I - Onboarding & Value Realization (West)",
+    "company": "New Relic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Technical Success Manager I - Onboarding & Value Realization (West) position at New Relic in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5517239008",
+    "posted_at": "2026-12-21T20:45:43Z"
+  },
+  {
+    "id": "ashby-found-49b6e7eb-c605-4950-9814-4acb28a32b79",
+    "title": "Compliance Analyst - BSA/AML",
+    "company": "Found",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT FOUND Small business owners are the backbone of the American economy. But running a small business comes with a challenges: taxes, accounting, bookkeeping, and banking are just a few.",
+    "requirements": [
+      "That's where we come in.",
+      "Found is building tools that give small business owners the security and peace of mind that has historically only been available at large…",
+      "We automate taxes and expense tracking because small business owners should spend more time doing what they love, and less time buried in…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/found/49b6e7eb-c605-4950-9814-4acb28a32b79",
+    "posted_at": "2026-12-21T20:44:10Z"
+  },
+  {
+    "id": "gh-anthropic-5513317008",
+    "title": "Program Manager, Security GRC",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Program Manager, Security GRC position at Anthropic in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
+    "posted_at": "2026-12-21T19:57:33Z"
+  },
+  {
+    "id": "gh-nexhealth-6220067004",
+    "title": "Senior Software Engineer, Fullstack, Practice Eng",
+    "company": "NexHealth",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer, Fullstack, Practice Eng position at NexHealth in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.nexhealth.com/careers/open-positions?gh_jid=6220067004",
+    "posted_at": "2026-12-21T19:24:35Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8331183",
+    "title": "District CDL Delivery Driver",
+    "company": "EquipmentShare",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "District CDL Delivery Driver position at EquipmentShare in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8331183",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8415738",
+    "title": "District CDL Delivery Driver",
+    "company": "EquipmentShare",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "District CDL Delivery Driver position at EquipmentShare in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8415738",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-equipmentsharecom-8065724",
+    "title": "Territory Account Manager",
+    "company": "EquipmentShare",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Territory Account Manager position at EquipmentShare in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8065724",
+    "posted_at": "2026-12-21T19:19:24Z"
+  },
+  {
+    "id": "gh-carta-8001549003",
+    "title": "Lead Strategist, Storytelling, Experiences and Events",
+    "company": "Carta",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Lead Strategist, Storytelling, Experiences and Events position at Carta in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/8001549003",
+    "posted_at": "2026-12-21T19:13:39Z"
+  },
+  {
+    "id": "gh-andurilindustries-5332871007",
+    "title": "Director, Software Engineering (Carbon)",
+    "company": "Anduril Industries",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Director, Software Engineering (Carbon) position at Anduril Industries in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5332871007?gh_jid=5332871007",
+    "posted_at": "2026-12-21T18:55:16Z"
+  },
+  {
+    "id": "ashby-handshake-3d928aaf-7344-4d02-a0ad-b1b6ed5ce664",
+    "title": "Strategic Project Lead, Model Policy",
+    "company": "Handshake",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT HANDSHAKE Handshake was founded on a simple belief that everyone deserves a path to a great career, regardless of where they went to school or who they know. Today, we power 25 million job seekers, 1 million+ employers, and 1,600 educational institutions.",
+    "requirements": [
+      "We believe that data spend for AI training will increase by 3-5x in the next few years and continue for much longer as models take on new…",
+      "In 2025, we started Handshake AI and built the fastest-growing AI data business in history.",
+      "We work directly with frontier AI lab researchers to create evaluations, publish benchmarks, and push the boundary of data."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/handshake/3d928aaf-7344-4d02-a0ad-b1b6ed5ce664",
+    "posted_at": "2026-12-21T18:42:53Z"
+  },
+  {
+    "id": "gh-anthropic-5515594008",
+    "title": "Applied AI Architect, Public Sector (National Laboratories)",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Applied AI Architect, Public Sector (National Laboratories) position at Anthropic in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+    "posted_at": "2026-12-21T18:31:28Z"
+  },
+  {
+    "id": "ashby-overview-c3da6f7d-c27a-4af0-8ca8-2762ac60d12b",
+    "title": "Vision Sales Engineer, Seattle",
+    "company": "Overview",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT OVERVIEW.AI http://OVERVIEW.AI Overview.ai http://Overview.ai is bringing the cutting edge of AI computer vision to manufacturing, solving inspection problems that were previously not solvable with traditional machine vision. We're a full-stack company: we deploy GPU-powered cameras on…",
+    "requirements": [
+      "Our customers love the product because it works: high accuracy, fast deployment, and an operator-friendly experience that makes real…",
+      "WHO YOU ARE Required - You've personally deployed, commissioned, or debugged automation, vision, or industrial h",
+      "We're growing extremely fast."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/overview/c3da6f7d-c27a-4af0-8ca8-2762ac60d12b",
+    "posted_at": "2026-12-21T18:25:02Z"
+  },
+  {
+    "id": "gh-natera-6119610004",
+    "title": "Clinical Oncology Specialist, Head & Neck",
+    "company": "Natera",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Clinical Oncology Specialist, Head & Neck position at Natera in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/natera/jobs/6119610004",
+    "posted_at": "2026-12-21T17:59:23Z"
+  },
+  {
+    "id": "gh-stripe-6042172",
+    "title": "Backend Engineer, Core Technology",
+    "company": "Stripe",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Backend Engineer, Core Technology position at Stripe in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=6042172",
+    "posted_at": "2026-12-21T17:41:52Z"
+  },
+  {
+    "id": "ashby-aerovect-1ac68f32-16e2-4aed-b807-210b1dca3211",
+    "title": "Director of Autonomy",
+    "company": "Aerovect",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "WHO WE ARE AeroVect is transforming ground handling with autonomy, redefining how airlines and ground service providers around the globe run day-to-day operations. We are a Series A company backed by top-tier venture capital investors in aviation and autonomous driving.",
+    "requirements": [
+      "YOU HAVE - 15+ years of hands-on experience building production autonomy systems, with strong technical depth across multiple modules…",
+      "- Direct management experience of an autono",
+      "Our customers include some of the world’s largest airlines and ground handling providers."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/AeroVect/1ac68f32-16e2-4aed-b807-210b1dca3211",
+    "posted_at": "2026-12-21T17:40:17Z"
+  },
+  {
+    "id": "gh-anthropic-5082455008",
+    "title": "AI Outcomes Manager, Strategic Tech",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "AI Outcomes Manager, Strategic Tech position at Anthropic in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5082455008",
+    "posted_at": "2026-12-21T17:30:03Z"
+  },
+  {
+    "id": "gh-brex-8966312002",
+    "title": "Staff Design Engineer, Design Infrastructure",
+    "company": "Brex",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Staff Design Engineer, Design Infrastructure position at Brex in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.brex.com/careers/8966312002?gh_jid=8966312002",
+    "posted_at": "2026-12-21T17:01:25Z"
+  },
+  {
+    "id": "ashby-socure-10afe7ac-fe43-4a1c-afd5-2a031be575e3",
+    "title": "Senior Platform Solution Consultant, Pre-Sales",
+    "company": "Socure",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
+    "requirements": [
+      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.",
+      "We hire people who want high ownership and real impact.",
+      "You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/10afe7ac-fe43-4a1c-afd5-2a031be575e3",
+    "posted_at": "2026-12-21T17:00:37Z"
+  },
+  {
+    "id": "gh-onemedical-8250203",
+    "title": "Early Career - Family Medicine Physician - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Early Career - Family Medicine Physician - 4 days in clinic, 1 day remote position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8250203?gh_jid=8250203",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8250187",
+    "title": "Early Career - Primary Care Physician - 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Early Career - Primary Care Physician - 4 days in clinic, 1 day remote position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8250187?gh_jid=8250187",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8240175",
+    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8240175?gh_jid=8240175",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8312584",
+    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote - Ballard position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8312584?gh_jid=8312584",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8314139",
+    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Fremont",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Fremont position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8314139?gh_jid=8314139",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8240655",
+    "title": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Fremont",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Fremont position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8240655?gh_jid=8240655",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8319880",
+    "title": "Nurse Practitioner or Physician Assistant - Capitol Hill - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Nurse Practitioner or Physician Assistant - Capitol Hill - Sign-On Bonus Available, 4 days in clinic, 1 day remote position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8319880?gh_jid=8319880",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8324757",
+    "title": "Nurse Practitioner or Physician Assistant - Downtown Seattle - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Nurse Practitioner or Physician Assistant - Downtown Seattle - Sign-On Bonus Available, 4 days in clinic, 1 day remote position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8324757?gh_jid=8324757",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241457",
+    "title": "Per Diem Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Ballard",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Family Nurse Practitioner or Physician Assistant - Sign-On Bonus Available, 4 days in clinic, 1 day remote- Ballard position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241457?gh_jid=8241457",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241462",
+    "title": "Per Diem Family Physician - Ballard",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Family Physician - Ballard position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241462?gh_jid=8241462",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241474",
+    "title": "Per Diem Nurse Practitioner or Physician Assistant - Capitol Hill",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Nurse Practitioner or Physician Assistant - Capitol Hill position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241474?gh_jid=8241474",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241478",
+    "title": "Per Diem Nurse Practitioner or Physician Assistant - Downtown Seattle",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Nurse Practitioner or Physician Assistant - Downtown Seattle position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241478?gh_jid=8241478",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241479",
+    "title": "Per Diem Nurse Practitioner or Physician Assistant - South Lake Union",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Nurse Practitioner or Physician Assistant - South Lake Union position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241479?gh_jid=8241479",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241491",
+    "title": "Per Diem Physician - Capitol Hill",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Physician - Capitol Hill position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241491?gh_jid=8241491",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241494",
+    "title": "Per Diem Physician - Downtown Seattle",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Physician - Downtown Seattle position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241494?gh_jid=8241494",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8241496",
+    "title": "Per Diem Physician - South Lake Union",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Physician - South Lake Union position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8241496?gh_jid=8241496",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8312067",
+    "title": "Per Diem Primary Care Physician (Adult Only) - Capitol Hill",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Per Diem Primary Care Physician (Adult Only) - Capitol Hill position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8312067?gh_jid=8312067",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8430529",
+    "title": "Phlebotomist (Ballard)",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Phlebotomist (Ballard) position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8430529?gh_jid=8430529",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8393684",
+    "title": "Phlebotomist (Capitol Hill)",
+    "company": "One Medical",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "Phlebotomist (Capitol Hill) position at One Medical in Seattle, WA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8393684?gh_jid=8393684",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
     "id": "gh-databricks-8969901002",
     "title": "Sr. Solutions Engineer",
     "company": "Databricks",
@@ -2183,969 +2988,5 @@
     ],
     "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
     "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8227344",
-    "title": "Software Engineer II, EPD Ads",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "Even better, because we covet the kind of courageous thinking that’s required in order for big bets and smart risks to pay off, you’ll be…",
-      "What you’ll do: Build out full-stack Pinner-facing features to power the future of inspiration on Pinterest Contribute to and lead each…",
-      "Javascript, React, API, storage, caching and data processing Experience in following best practices in writing reliable and maintainable…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8226882",
-    "title": "Sr. Industry Manager, Fashion",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "We’re looking for a high-performing candidate with experience building advertising/media sales teams, working closely with technical…",
-      "Partner with internal stakeholders to develop a sales strategy that enables Pinterest to win the market by meeting partner marketing…",
-      "Knowledge of brand and performance advertising (e.g.Search/Shopping/Display/Social advertising) and measurement solutions Experience…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8226882",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8231071",
-    "title": "Sr Software Engineer, EPD Ads",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "Even better, because we covet the kind of courageous thinking that’s required in order for big bets and smart risks to pay off, you’ll be…",
-      "What you’ll do: Build out full-stack Pinner-facing features to power the future of inspiration on Pinterest Contribute to and lead each…",
-      "Javascript, React, API, storage, caching and data processing Experience in following best practices in writing reliable and maintainable…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8231071",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8230775",
-    "title": "Staff Security Software Engineer, Detection & Response",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What you’ll do: Act as senior technical resource for the Detection & Response Team Identify capability gaps and help define the strategy…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.",
-      "By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230775",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8262940",
-    "title": "Staff Software Engineer",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What we’re looking for: Experience leading architecture and delivery for complex software systems spanning product surfaces, backend…",
-      "Experience designing agent enabled systems and MCP based integrations, with strong judgment around reliability, security, data quality and…",
-      "Experience partnering with Product to shape roadmaps, prototype new ideas and make technical tradeoffs that support growth goals.",
-      "Experience in experimentation, measurement and causal thinking, with the ability to connect product and technical decisions to business…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8131793",
-    "title": "Staff Software Engineer, App Promotion",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "In this role, you will own the engineering roadmap to take Pinterest’s App Install Optimization product from beta to GA, hardening the…",
-      "Partner with Product, Design, and PMM to define and refine the advertiser experience for App Promotion in Ads Manager, including campaign…",
-      "What we’re looking for Bachelor's or higher degree in Computer Science or a related technical field, or equivalent practical experience.",
-      "Several years of engineering management experience leading full stack and/or mobile teams shipping production systems."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8131793",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8140217",
-    "title": "UX Quantitative Research Intern (USA)",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "Experience with survey methodology, including experience developing surveys and analyzing survey data Demonstrated experience in…",
-      "Experience using Python, R, or SQL.",
-      "Excellent communication skills and the ability to tell a complete narrative using data.",
-      "Ability to connect data analysis to real business problems, in order to impact business performance."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-6121543",
-    "title": "Machine Learning Engineer, EPD Ads",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "At Pinterest, you’ll experience hands-on access to an incredible vault of data and contribute large-scale recommendation systems in ways…",
-      "What you’ll do: Build cutting edge technology using the latest advances in deep learning and machine learning to personalize Pinterest…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.",
-      "By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-6121551",
-    "title": "Sr. Machine Learning Engineer, EPD Ads",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "At Pinterest, you’ll experience hands-on access to an incredible vault of data and contribute large-scale recommendation systems in ways…",
-      "What you’ll do: Build cutting edge technology using the latest advances in deep learning and machine learning to personalize Pinterest…",
-      "or PhD in Machine Learning or related areas Publications at top ML conferences Experience using Cursor, Copilot, Codex, or similar AI…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121551",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-7770970",
-    "title": "Sr. Product Manager, Ads Quality Delivery",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "The ideal candidate has a passion for delighting our Pinners and strong intuition about what matters most to their experience.",
-      "In addition, they must possess a deep understanding of the back-end systems, have worked cross functionally with engineering, data teams…",
-      "Build features within our ads bidding and optimization solutions that help advertisers clearly express objectives and align budgets to…",
-      "What we’re looking for: Minimum 4 years of experience working as a Product Manager, Engineering Manager, Data Scientist, or related role."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770970",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-8238679",
-    "title": "Staff Machine Learning Engineer, Ads Bidding & Pacing",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "We’re looking for an ML engineer with experience in ads delivery, machine learning, bid landscapes, and automatic bidding / ads pacing to…",
-      "What we’re looking for: Bachelor's degree in Computer Science, Statistics, a related field, or equivalent experience.",
-      "6+ years of industry experience in ads delivery, automatic bidding / pacing, target ROAS bidding, ads marketplace / utility, or machine…",
-      "Demonstrated ability to use AI to improve speed and quality of your workflow, with a strong track record of validating and stress-testing…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238679",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-7985302",
-    "title": "Staff Product Manager, Ads Quality Ranking",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "The ideal candidate has a passion for delighting our Pinners and strong intuition about what matters most to their experience.",
-      "In addition, they must possess a deep understanding of the back-end systems, have worked cross functionally with engineering, data teams…",
-      "Build features within our ads bidding and optimization solutions that help advertisers clearly express objectives and align budgets to…",
-      "What we’re looking for: 6+ years of experience working as a Product Manager, Engineering Manager, Data Scientist, or related role."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-7832348",
-    "title": "Staff Software Engineer, Batch Processing Platform",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What we’re looking for: Minimum 6 years of experience building and supporting large scalable big data infrastructure/platforms Extensive…",
-      "Proven skills in designing and maintaining scalable data infrastructure.",
-      "Proficiency in programming languages like Java, Scala, or Python.",
-      "Excellent communication skills and the ability to collaborate across teams."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7832348",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-6121450",
-    "title": "Machine Learning Engineer, Core Engineering",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "At Pinterest, you’ll experience hands-on access to an incredible vault of data and contribute large-scale recommendation systems in ways…",
-      "What you’ll do: Build cutting edge technology using the latest advances in deep learning and machine learning to personalize Pinterest…",
-      "or PhD in Machine Learning or related areas Publications at top ML conferences Experience using Cursor, Copilot, Codex, or similar AI…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450",
-    "posted_at": "2026-12-18T16:18:50Z"
-  },
-  {
-    "id": "gh-pinterest-6121464",
-    "title": "Sr. Machine Learning Engineer, Core Engineering",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "At Pinterest, you’ll experience hands-on access to an incredible vault of data and contribute large-scale recommendation systems in ways…",
-      "What you’ll do: Build cutting edge technology using the latest advances in deep learning and machine learning to personalize Pinterest…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.",
-      "By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121464",
-    "posted_at": "2026-12-18T16:18:50Z"
-  },
-  {
-    "id": "gh-altentechnologyusa-5331164007",
-    "title": "Test and Commissioning Engineer",
-    "company": "ALTEN Technology USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "We’re ALTEN Technology USA, an engineering company helping clients bring groundbreaking ideas to life—from advancing space exploration and life-saving medical devices to building autonomous electric vehicles. With 3,000+ experts across North America, we partner with leading companies in aerospace…",
-    "requirements": [
-      "Qualifications: Bachelor's degree in Engineering, Engineering Technology, Electronics, Computer Systems, Automation, or a related technical…",
-      "Minimum 5 years of experience in installation, testing, commissioning, or Verification & Validation (V&V) of railway, transit, APM, CBTC…",
-      "Demonstrated hands-on field testing experience with train control and railway signaling systems.",
-      "Experience executing static, dynamic, integration, and commissioning tests, including PICO, SAT, and SIT.",
-      "Strong troubleshooting skills involving hardware, software, communications networks, and signaling equipment."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5331164007",
-    "posted_at": "2026-12-18T16:18:21Z"
-  },
-  {
-    "id": "gh-pinterest-7986197",
-    "title": "Sr. Staff Product Manager, Ads Quality Ranking",
-    "company": "Pinterest",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "The ideal candidate has a passion for delighting our Pinners and strong intuition about what matters most to their experience.",
-      "In addition, they must possess a deep understanding of the back-end systems, have worked cross functionally with engineering, data teams…",
-      "Build features within our ads bidding and optimization solutions that help advertisers clearly express objectives and align budgets to…",
-      "What we’re looking for: Minimum 8 years of experience working as a Product Manager, Engineering Manager, Data Scientist, or related role."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7986197",
-    "posted_at": "2026-12-18T16:15:02Z"
-  },
-  {
-    "id": "ashby-standinsurance-379f32f7-8849-4a51-a383-84a5c47a62c0",
-    "title": "Senior Actuary",
-    "company": "Standinsurance",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Why Join Stand https://www.standinsurance.com/careers/why-stand/: At Stand, you’ll help build a new class of global property protection. We use advanced physics and AI to model catastrophic risk at the asset level, then automate underwriting and mitigation before loss occurs.",
-    "requirements": [
-      "Insurance is simply the current delivery mechanism.",
-      "We stay when traditional insurers exit.",
-      "We model what others approximate."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/StandInsurance/379f32f7-8849-4a51-a383-84a5c47a62c0",
-    "posted_at": "2026-12-18T16:06:34Z"
-  },
-  {
-    "id": "gh-morsecorp-8238709003",
-    "title": "Deputy Chief Engineer - Mission Systems",
-    "company": "MORSE Corp",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "MORSE Corp is an employee owned, small business based in Cambridge, MA, Arlington, VA, and Seattle, WA with a history of fielding cutting-edge technology. MORSE boasts a specially selected team of scientists, engineers, and software developers to deliver best-in-class technical solutions that solve…",
-    "requirements": [
-      "Requirements: US Citizenship and ability to obtain and maintain a Security Clearance Bachelor’s or Master’s degree in Computer Science…",
-      "Job Summary: We are seeking a Deputy Chief Engineer to lead our technical efforts, system architecture, and horizontal subcontractor…",
-      "In this role, you will serve as the primary technical authority coordinating a multi-million-dollar external partner portfolio, while…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/morsecorp/jobs/8238709003?gh_jid=8238709003",
-    "posted_at": "2026-12-18T15:59:42Z"
-  },
-  {
-    "id": "gh-anthropic-5497327008",
-    "title": "Product Manager, GTM Agents",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Across every channel, the customer should experience one team that knows them.",
-      "You'll be accountable for seller productivity and customer experience.",
-      "Key responsibilities Set the vision, strategy and roadmap for how customers, sellers and Claude work together Reimagine how a company sells…",
-      "Annual Salary: $305,000 — $385,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
-    "posted_at": "2026-12-18T15:57:39Z"
-  },
-  {
-    "id": "ashby-openai-60b4b0f0-c5f1-48af-ad9b-716f2b5ce040",
-    "title": "Construction Manager, Compute",
-    "company": "Openai",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "About the Team OpenAI’s Compute organization is building the physical infrastructure required to support the next generation of AI systems. We are developing and scaling large, complex data center campuses that integrate high-density compute, power, cooling, networking, and supporting…",
-    "requirements": [
-      "About the Team OpenAI’s Compute organization is building the physical infrastructure required to support the next generation of AI systems.",
-      "You will be responsible for coordinating multidisciplinary construction activities, driving schedule performance, resolving field issues…",
-      "The Construction organization is responsible for translating these designs into operating facilities."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/60b4b0f0-c5f1-48af-ad9b-716f2b5ce040",
-    "posted_at": "2026-12-18T15:34:23Z"
-  },
-  {
-    "id": "gh-orchestra-8990414002",
-    "title": "Senior Vice President, People Strategy & Business Operations",
-    "company": "Orchestra",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "ABOUT ORCHESTRA Orchestra is a strategic communications and marketing company built for today’s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence.",
-    "requirements": [
-      "Orchestra brings together 700+ people with experience across consumer and lifestyle, technology, nonprofit and philanthropy, real estate…",
-      "A traditional HR background is not required.",
-      "Identify opportunities to leverage technology, AI and automation to improve operational efficiency, strengthen the employee experience and…",
-      "Essential skills: 12+ years of experience in business operations, strategic finance, management consulting, organizational strategy, people…",
-      "Experience in a professional services, agency or client services environment, with a strong understanding of utilization, resource…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/orchestra/jobs/8990414002",
-    "posted_at": "2026-12-18T15:31:41Z"
-  },
-  {
-    "id": "gh-urpt-5314381007",
-    "title": "Certified Occupational Therapist Assistant",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Peoples Injury Network Northwest, a brand partner of Upstream Rehabilitation, is looking for a Certified Occupational Therapist Assistant to join our team in Seattle, Washington Who we are… A network of over 1200 clinics from coast to coast, 26 brand partners, that leads the outpatient…",
-    "requirements": [
-      "Peoples Injury Network Northwest, a brand partner of Upstream Rehabilitation, is looking for a Certified Occupational Therapist Assistant…",
-      "The Upstream family offers something for every clinician- continue your educational training through our mentorship or residency programs…",
-      "CLICK HERE TO LEARN MORE ABOUT UPSTREAM This annual salary ranges within the specified amounts depending on experience, credentials…"
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5314381007/?gh_jid=5314381007",
-    "posted_at": "2026-12-18T15:19:25Z"
-  },
-  {
-    "id": "gh-urpt-5294109007",
-    "title": "Licensed Massage Therapist",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
-    "requirements": [
-      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
-      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
-      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
-      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
-      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5294109007/?gh_jid=5294109007",
-    "posted_at": "2026-12-18T15:19:25Z"
-  },
-  {
-    "id": "gh-urpt-5246603007",
-    "title": "Licensed Massage Therapist",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Peoples Injury Network Northwest – Industrial Rehabilitation Grow Your Career with Us! Seattle, WA People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team!",
-    "requirements": [
-      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
-      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
-      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
-      "Company Benefits: Learn from Industry Leading Therapists Competitive wages $25.00-$45.00 Generous PTO Medical, dental, vision and 401K with…",
-      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5246603007/?gh_jid=5246603007",
-    "posted_at": "2026-12-18T15:19:25Z"
-  },
-  {
-    "id": "gh-urpt-5261527007",
-    "title": "Licensed Massage Therapist",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "People’s Injury Network Northwest has an exciting opportunity for a Licensed Massage Therapist to join our Seattle Team! In this role, you will perform massage therapy techniques to control pain, reduce stress, and promote systemic wellness.",
-    "requirements": [
-      "You'll be performing 40 minutes of Hands-On then 20 minutes for notes and flipping the room, in a collaborative team environment with…",
-      "We're looking for someone who exhibits a strong desire to grow and share in WKE (Wisdom Knowledge and Experience), help others.",
-      "Someone who understands that pain is not purely the physical experience, a but a combination of biopsychosocial stimulus.",
-      "Company Benefits: Learn from Industry Leading Therapists Competitive compensation package Generous PTO Medical, dental, vision and 401K…",
-      "One or more years’ experience as a licensed massage therapist strongly preferred, but willing to hire the right recent graduates."
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5261527007/?gh_jid=5261527007",
-    "posted_at": "2026-12-18T15:19:25Z"
-  },
-  {
-    "id": "gh-urpt-5321581007",
-    "title": "Physical Therapist - National Traveler",
-    "company": "Upstream Rehabilitation",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Physical Therapist – National Traveler (Journey by Upstream) Range: $120k - $145K Nationwide - Competitive salary + housing stipend & bonuses - Adventure + Stability Take Your PT Career on the Road — with the Security of Upstream Rehabilitation Tired of choosing between travel freedom and career…",
-    "requirements": [
-      "With over 1,200 outpatient clinics across 28 states, and 26+ respected regional brands like BenchMark, Results, and Drayer, Upstream offers…",
-      "Why PTs Choose Journey by Upstream Exceptional total compensation package: Competitive compensation + monthly non-taxed housing stipend &…",
-      "Estimated pay ranges listed above are based on several factors including but not limited to your pay class, experience, background, and…"
-    ],
-    "apply_url": "https://yourfuture.urpt.com/job/5321581007/?gh_jid=5321581007",
-    "posted_at": "2026-12-18T15:19:25Z"
-  },
-  {
-    "id": "gh-mongodb-8457355",
-    "title": "Senior Solutions Architect",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs of our customers. MongoDB Pre-Sales Solution Architects are responsible for guiding our customers and users…",
-    "requirements": [
-      "As an ideal candidate, you will have: Ideally 8+ years of related experience in a customer facing role, with 5+ years of experience in…",
-      "C/C++, Java, C#) in a professional capacity Experience designing with scalable and highly available distributed systems in the cloud and…",
-      "by relaying field feedback to the product team), as well as proactively mentor other Solutions Consulting team members Personal Training…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8457355",
-    "posted_at": "2026-12-18T15:18:05Z"
-  },
-  {
-    "id": "gh-mongodb-8462703",
-    "title": "Manager, Marketing",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Role This role blends two disciplines into one seat: the ecosystem-building, community-first instincts of a marketer who lives inside the AI-native world, and the pipeline rigor of a regional field marketer. You'll be MongoDB's face across Seattle's AI-native accounts — AI infrastructure…",
-    "requirements": [
-      "Position Expectations Build, own, and execute an integrated AI-Native marketing plan for the Seattle region — spanning digital, webinars…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "This is a hands-on, builder role, and it requires someone equally comfortable shaping strategy and executing programs on the ground, fluent…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462703",
-    "posted_at": "2026-12-18T15:17:07Z"
-  },
-  {
-    "id": "gh-mongodb-8173399",
-    "title": "Senior Network Engineer",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "We are looking for a Senior Network Engineer to take ownership of key areas of MongoDB's global network infrastructure. You'll design, deploy, and troubleshoot network and VPN solutions, including Palo Alto Prisma Access at global scale, partner with InfoSec to harden network security, and mentor…",
-    "requirements": [
-      "What You’ll Do Own the design, deployment, and operation of MongoDB's global network infrastructure Cisco Meraki, including routers…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "This role combines deep hands-on networking expertise with the judgment to prioritize and communicate risk and strategy to stakeholders."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8173399",
-    "posted_at": "2026-12-18T15:16:56Z"
-  },
-  {
-    "id": "gh-mongodb-7975695",
-    "title": "Senior Product Manager, Technical Services Engineering",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "The CIO’s Post Sales organization builds and operates many of the technology platforms that enable the end-to-end customer lifecycle, spanning Revenue Operations, Technical Support, Customer Success, and Professional Services. As a Senior Product Manager within the Post Sales organization, you will…",
-    "requirements": [
-      "Responsibilities Domain Expertise Proven experience modernizing Technical Support platforms including developer tooling, including but not…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "These platforms and tools are used by customer facing developers and engineers , and they directly affect how effectively these teams solve…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7975695",
-    "posted_at": "2026-12-18T15:11:50Z"
-  },
-  {
-    "id": "gh-mongodb-8274032",
-    "title": "Principal Software Engineer, Security",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "MongoDB's Global Security Organization (GSO) is looking for a Principal Engineer. The GSO secures MongoDB's products, infrastructure, and the trust our customers place in us — spanning product security, corporate security, and risk, and working across engineering, go-to-market, and corporate…",
-    "requirements": [
-      "What we need here is depth, judgment, and the ability to build up the bench of senior technical talent around you.",
-      "Seed and grow a working community of senior ICs embedded in security operations, product security, and enterprise security — connecting…",
-      "Draw on your own expertise where it applies, and quickly figure out how to close knowledge gaps elsewhere — staying accountable for the…",
-      "Requirements 12+ years of experience in security engineering, software engineering, or a related discipline, including senior…",
-      "Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8274032",
-    "posted_at": "2026-12-18T15:08:48Z"
-  },
-  {
-    "id": "gh-mongodb-8384766",
-    "title": "Manager, Client Platform Engineering",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "We are looking for a Manager, Client Platform Engineering to own MongoDB's endpoint platform worldwide. You'll lead a globally distributed team responsible for macOS, Windows, and Linux endpoints, mobile device and application management, zero-touch provisioning, on-time operating system and patch…",
-    "requirements": [
-      "What You'll Do Own the worldwide endpoint architecture and roadmap for macOS, Windows, Linux, and mobile, including management platform…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "You'll partner with InfoSec to harden the endpoint estate, and build and grow a team of passionate, curious experts in this space."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8384766",
-    "posted_at": "2026-12-18T15:08:21Z"
-  },
-  {
-    "id": "gh-mongodb-6982487",
-    "title": "Staff Site Reliability Engineer, Infrastructure Security",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "InfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so…",
-    "requirements": [
-      "What You’ll Do Harden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "This role can be based out of our office or remotely in the United States."
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=6982487",
-    "posted_at": "2026-12-18T15:07:31Z"
-  },
-  {
-    "id": "gh-mongodb-8440513",
-    "title": "Senior Product Security Engineer, Assessments",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Who You Are You are a seasoned security professional with a deep passion for uncovering vulnerabilities and improving product security through technical assessments and hands-on penetration testing. You pride yourself on being able to execute sophisticated security tests, identify issues, and…",
-    "requirements": [
-      "You pride yourself on being able to execute sophisticated security tests, identify issues, and implement pragmatic solutions, all while…",
-      "You enjoy working collaboratively across teams and have the ability to communicate complex technical concepts in a clear, approachable…",
-      "Role Responsibilities As a Product Security Engineer specializing in security assessments, your responsibilities will include: Leading the…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8440513",
-    "posted_at": "2026-12-18T15:07:08Z"
-  },
-  {
-    "id": "gh-anthropic-5510700008",
-    "title": "Infrastructure Supply Chain Accounting",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Apply technical accounting expertise under ASC 360 (capitalization, useful lives, impairment, disposals, and asset retirement obligations)…",
-      "actual, and obsolescence or NRV analysis Have built or maintained end-to-end transaction flows, process maps, or subledger designs that…",
-      "Annual Salary: $190,000 — $230,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5510700008",
-    "posted_at": "2026-12-18T15:03:06Z"
-  },
-  {
-    "id": "gh-mongodb-7915330",
-    "title": "Staff Engineer, Query Execution",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Join the MongoDB Server Query Execution team, and help us build a world-class distributed open-source database. Our team plays a crucial role in the performance and efficiency of MongoDB's data processing.",
-    "requirements": [
-      "Candidate Profile 10+ years of hands-on, professional experience in query engine development or database internals Experience with building…",
-      "You'll need to trace down defects, estimate work complexity, and design evolution and integration strategies as we rewrite different…",
-      "You have expanded the team's horizons by presenting a favorite paper or system architecture related to query systems In twelve months, on…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7915330",
-    "posted_at": "2026-12-18T15:02:00Z"
-  },
-  {
-    "id": "gh-anthropic-5510545008",
-    "title": "Infrastructure Capex Accounting",
-    "company": "Anthropic",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-    "requirements": [
-      "Responsibilities Own end-to-end accounting for Anthropic's AI infrastructure capex and fixed asset portfolio, including monthly close…",
-      "Annual Salary: $160,000 — $190,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
-      "As such, we greatly value communication skills."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5510545008",
-    "posted_at": "2026-12-18T15:01:58Z"
-  },
-  {
-    "id": "gh-mongodb-8336793",
-    "title": "Manager, Product Management, Atlas Clusters",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "The Manager of Product Management is a trusted business partner and player-coach responsible for product strategy, team execution, and business delivery to support Atlas Clusters, drive operational excellence, and deliver business results at MongoDB. You have a deep knowledge of cloud platform/…",
-    "requirements": [
-      "You have a deep knowledge of cloud platform/ infrastructure and database domains, as well as product technology and architecture.",
-      "Facilitate discussions with partner teams across Engineering, Design, Product Marketing, and GTM, ensuring aligned priorities and clear…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8336793",
-    "posted_at": "2026-12-18T15:01:37Z"
-  },
-  {
-    "id": "ashby-cohere-2dc422bb-6759-4867-afb6-dc074af9ae58",
-    "title": "Senior Accountant",
-    "company": "Cohere",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
-    "requirements": [
-      "We’re training and deploying frontier models for enterprises who are building AI systems.",
-      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.",
-      "We obsess over what we build."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58",
-    "posted_at": "2026-12-18T14:58:17Z"
-  },
-  {
-    "id": "gh-mongodb-8474780",
-    "title": "Manager, Solutions Architecture",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "We are looking for an experienced and driven leader, with great energy, passion and initiative to manage a highly motivated Pre-Sales Solutions Architecture team. MongoDB Pre-Sales Solution Architects partner with the rest of the go to market team to help our customers craft and build solutions to…",
-    "requirements": [
-      "You will be integral to driving the business forward, by developing both our pre-sales and sales practices and by bringing the voice of…",
-      "Candidate Profile 4+ years of pre-sales experience, with strong commercial skills 3+ years Management experience, ideally in pre-sales…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8474780",
-    "posted_at": "2026-12-18T14:57:55Z"
-  },
-  {
-    "id": "gh-mongodb-8304146",
-    "title": "Senior Forward Deployment Engineer",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "As a Senior Forward Deployed AI Engineer, you’ll work directly with enterprise customers on high-impact projects that leverage Generative AI, LLMs, and modern application development. You’ll be hands-on in helping organizations migrate legacy databases, modernize their architecture, and integrate…",
-    "requirements": [
-      "What You’ll Do Work with enterprise customers to refactor applications, migrate legacy databases, and optimize performance using MongoDB…",
-      "microservices architectures, including database migration and refactoring Strong problem-solving skills and a passion for tackling complex…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8304146",
-    "posted_at": "2026-12-18T14:55:56Z"
-  },
-  {
-    "id": "gh-mongodb-8397699",
-    "title": "Senior Software Engineer, Cloud Payments",
-    "company": "MongoDB",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "MongoDB’s mission is to empower innovators to create, transform and disrupt industries by unleashing the power of software and data. Cloud Payments helps make that possible by ensuring that usage of MongoDB Atlas and our growing suite of products becomes accurate, reliable revenue every day.",
-    "requirements": [
-      "What you’ll do Lead the technical design and delivery of substantial backend capabilities, from problem definition and requirements through…",
-      "Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience…",
-      "Our systems support the financial foundation of MongoDB’s cloud business, processing large volumes of usage and billing data where…"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
-    "posted_at": "2026-12-18T14:43:23Z"
-  },
-  {
-    "id": "ashby-socure-e7f57399-7955-49e2-aef5-b355202a3a8f",
-    "title": "Account Executive Director",
-    "company": "Socure",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
-    "requirements": [
-      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.",
-      "We hire people who want high ownership and real impact.",
-      "You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/socure/e7f57399-7955-49e2-aef5-b355202a3a8f",
-    "posted_at": "2026-12-18T14:18:16Z"
-  },
-  {
-    "id": "gh-qualtrics-8448295",
-    "title": "Software Engineer II - Persist & Connect",
-    "company": "Qualtrics",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients…",
-    "requirements": [
-      "But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally.",
-      "If you have a Bachelor’s degree, have 2+ years of software engineering experience, and want to work at a fast-growing tech company…",
-      "How You’ll Find Success Ability to create trust in customers and teams through thorough communication Strong level of curiosity Takes…",
-      "XM Directory is where that knowledge lives.",
-      "That experience context helps close the Experience Gap, the distance between what people expect and what companies deliver, and it lets AI…"
-    ],
-    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8448295?gh_jid=8448295",
-    "posted_at": "2026-12-18T14:11:31Z"
-  },
-  {
-    "id": "ashby-socure-270785c5-e75c-4761-87ac-5e14b146ddb1",
-    "title": "GTM Lead",
-    "company": "Socure",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
-    "requirements": [
-      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.",
-      "We hire people who want high ownership and real impact.",
-      "You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/socure/270785c5-e75c-4761-87ac-5e14b146ddb1",
-    "posted_at": "2026-12-18T14:10:37Z"
-  },
-  {
-    "id": "gh-doordashusa-8393356",
-    "title": "Director, Product Design (IC), Merchant",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the role Restaurants are the heart of every neighborhood, yet most run on a patchwork of disconnected tools. We’re building DashOS, the operating system for the restaurant of the future.",
-    "requirements": [
-      "Experience leading and mentoring senior designers and raising the bar across design teams.",
-      "Experience with multi-surface, hardware-adjacent, or B2B operator products, and a strong point of view on AI-native design.",
-      "We expect this position to be filled by 01-16-2027 Compensation The successful candidate’s starting pay will fall within the pay range…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8393356",
-    "posted_at": "2026-12-18T12:11:08Z"
-  },
-  {
-    "id": "gh-doordashusa-8209943",
-    "title": "Design Program Manager, Logistics",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Team Design Program Managers make DoorDash's Design Studio run better. As owner of the Logistics pillar within Design Operations, you're accountable for one of our most important operating outcomes: maximizing the bandwidth of the team.",
-    "requirements": [
-      "We're excited about you because you have… 5+ years in operations, program management, or business operations, building systems and tools…",
-      "Design/product/creative org experience is a plus; EA or Chief of Staff backgrounds are welcome if you've built beyond pure execution.",
-      "The ability to own an outcome independently at L4/L5 scope — you don't need the problem pre-scoped for you.",
-      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8209943",
-    "posted_at": "2026-12-18T12:07:36Z"
-  },
-  {
-    "id": "gh-doordashusa-8230773",
-    "title": "Staff Product Designer, New Bets",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Role At DoorDash we are redefining what it means to be a designer. We are building towards a team of makers, builders, and doers.",
-    "requirements": [
-      "You have a portfolio that shows projects that demonstrate craft excellence, systems thinking, and leadership through influence You reach…",
-      "Between 2005 and 2015, \"web designer\" became \"product designer\" and the scope widened.",
-      "The same shift is happening now — LLMs are expanding the T again, toward strategy on one end and direct execution on the other."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8230773",
-    "posted_at": "2026-12-18T12:01:41Z"
-  },
-  {
-    "id": "gh-doordashusa-8155051",
-    "title": "Staff Product Designer, Merchant Marketing",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Role A neighborhood bakery doesn't have a marketing team. It has an owner who closes at 8pm and still has to figure out why Tuesdays are slow.",
-    "requirements": [
-      "You'll own the design vision for two connected areas: Agentic marketing: the ML- and LLM-powered experience that helps merchants set goals…",
-      "This role reports to the Design director for Ads & Promotions (Restaurant Experience Team) and can be based in New York City, San…",
-      "You're excited about this opportunity because you will… Set the vision and define projects with a clear point of view, writing briefs that…",
-      "Compensation The successful candidate's starting pay will fall within the pay range listed below and is determined based on job-related…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155051",
-    "posted_at": "2026-12-18T12:00:23Z"
-  },
-  {
-    "id": "gh-doordashusa-8491494",
-    "title": "Senior Associate, Sales Strategy & Operations",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Team Our sales and partner management teams are the heart and soul of DoorDash, helping us partner with top merchants (think restaurants, grocers, convenience stores, retailers) across the country to grow their revenue and help them operate even better. As DoorDash grows both in scale and…",
-    "requirements": [
-      "As DoorDash grows both in scale and scope of offering, the strength of our sales engine and organizational structure must grow with it.",
-      "An ideal candidate should have experience in launching new processes, demonstrate a track record of strong operational success, and be able…",
-      "You’re excited about this opportunity because you will… Build – Develop and drive adoption of new sales products at DoorDash Strategize –…",
-      "We expect this position to be filled by 02-16-2027 Compensation The successful candidate’s starting pay will fall within the pay range…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491494",
-    "posted_at": "2026-12-18T08:59:52Z"
-  },
-  {
-    "id": "gh-doordashusa-8500201",
-    "title": "Manager, Retail Partnerships",
-    "company": "DoorDash USA",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About the Team The New Verticals Business Development team is a small, fast-paced, high-performing group responsible for establishing, managing and scaling new lines of business at DoorDash in the retail and logistics space. About the Role As Manager, Retail Partnerships you will report into the…",
-    "requirements": [
-      "You’re excited about this opportunity because you will… Manage and cultivate enterprise relationships with leading retailers and ecommerce…",
-      "Your role will be focused on managing and scaling enterprise level partnerships in the retail and logistics space that will get you in at…",
-      "Base salary is localized according to an employee’s work location."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500201",
-    "posted_at": "2026-12-18T07:55:36Z"
-  },
-  {
-    "id": "gh-samsara-8053880",
-    "title": "Sales Operations Manager",
-    "company": "Samsara",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping…",
-    "requirements": [
-      "The ideal candidate has exceptional customer service skills, proficient in maintaining customer records and compiling and analyzing…",
-      "You build genuine relationships with your customers: The industries we serve have relied on pen-and-paper solutions for years and haven’t…",
-      "Champion, role model, and embed Samsara’s cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset…",
-      "Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and…",
-      "All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in…"
-    ],
-    "apply_url": "https://www.samsara.com/company/careers/roles/8053880?gh_jid=8053880",
-    "posted_at": "2026-12-18T07:44:29Z"
-  },
-  {
-    "id": "ashby-rox-data-corp-b172a527-eb87-4d9c-a74f-99529c1792fd",
-    "title": "Strategic Account Executive (Seattle)",
-    "company": "Rox Data Corp",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "ABOUT US At Rox https://rox.com/, we believe in empowering people to do their best work. Our platform supercharges sellers with autonomous revenue agents to do the manual work so they can focus on what they do best: selling.",
-    "requirements": [
-      "Just as coding agents 10x’d engineering, revenue agents 10x customer work.",
-      "We are reimagining the revenue stack by building the world’s first revenue operating system, from the application layer to the system of…",
-      "With Rox, humans are evolving to orchestrators while agents manage the end-to-end customer lifecycle."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Rox-Data-Corp/b172a527-eb87-4d9c-a74f-99529c1792fd",
-    "posted_at": "2026-12-18T05:53:42Z"
-  },
-  {
-    "id": "gh-jobsatphamily-5514552008",
-    "title": "Corporate Recruiter Contractor",
-    "company": "Phamily",
-    "city": "Seattle, WA",
-    "job_type": "Contract",
-    "summary": "Corporate Recruiter Contractor Location: Chicago, NYC, or Seattle Job Type: 1099 Independent Contractor (3-Month Contract) Work Environment: 5 days in the office Travel: Up to 10% Job Reports To: Vice President, Talent Management Consulting Range: $40.00–$60.00/hour About Jaan Health/Phamily Jaan…",
-    "requirements": [
-      "The ideal candidate has experience recruiting across all levels of sales, technical engineering, and corporate functions, thrives in a…",
-      "The Recruiter must understand the business beyond filling the job, recognizing how hiring decisions impact patient care, client…",
-      "Candidate Experience: Deliver a professional, responsive, and engaging candidate experience that strengthens our employer brand.",
-      "Requirements 8+ years of full-cycle recruiting experience, preferably within healthcare technology (highly preferred) or tech industries in…",
-      "Successful experience recruiting technical, sales, and corporate talent, including Engineering, Product, Project Management, and Sales."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/jobsatphamily/jobs/5514552008",
-    "posted_at": "2026-12-18T04:49:12Z"
-  },
-  {
-    "id": "gh-jobsatphamily-5514554008",
-    "title": "Clinical Recruiter Contractor",
-    "company": "Phamily",
-    "city": "Seattle, WA",
-    "job_type": "Contract",
-    "summary": "Clinical Recruiter Contractor Location: Chicago, NYC, or Seattle Job Type: 1099 Independent Contractor (3-Month Contract) Work Environment: 5 days in the office Travel: Up to 10% Job Reports To: Vice President, Talent Management Consulting Range: $50.00–$60.00/hour About Jaan Health/Phamily Jaan…",
-    "requirements": [
-      "The ideal candidate has experience recruiting across clinical, medical, and corporate functions, thrives in a fast-paced, high-growth…",
-      "The Recruiter must understand the business beyond filling the job, recognizing how hiring decisions impact patient care, client…",
-      "Clinical Credentialing & Compliance: Verify preliminary licensing, certification, and experience requirements and partner with HR and…",
-      "Candidate Experience: Deliver a professional, responsive, and engaging candidate experience that strengthens our employer brand.",
-      "Requirements 5+ years of full-cycle recruiting experience, preferably within healthcare or healthcare technology in high-growth start-up…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/jobsatphamily/jobs/5514554008",
-    "posted_at": "2026-12-18T04:47:44Z"
-  },
-  {
-    "id": "ashby-pearlhealth-abfe0a53-e157-4ff0-905b-7b5f5398715f",
-    "title": "Chief Medical Officer",
-    "company": "Pearlhealth",
-    "city": "Seattle, WA",
-    "job_type": "Full-time",
-    "summary": "The Opportunity Value-based care only delivers when care actually changes: a chronic condition caught earlier, a readmission avoided, or a patient who stays healthier at home. Pearl Health is building a team of physician leaders working side by side with some of the country's most respected health…",
-    "requirements": [
-      "As Chief Medical Officer, you will develop this team, set the standard for how it delivers, and guide our clients to insight into better…",
-      "You will build this team from the ground up, and you will measure its success in patients who get the right care sooner and stay healthier…",
-      "Who We Are Pearl Health is dedicated to empowering primary care providers, health systems, and physician-led networks to succeed in the…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/pearlhealth/abfe0a53-e157-4ff0-905b-7b5f5398715f",
-    "posted_at": "2026-12-18T03:26:26Z"
-  },
-  {
-    "id": "gh-blueskytelepsych-5330822007",
-    "title": "Psychiatric Mental Health Nurse Practitioner (PMHNP)",
-    "company": "BlueSky Telepsych",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "About BlueSky We are a clinician-led, patient-centered, collaborative behavioral health company of mental health professionals committed to improving access to high-quality mental health care . Each clinician is dedicated to evidence-based care.",
-    "requirements": [
-      "Attendance is required at least once per week during the first 90 days of employment and once per month thereafter",
-      "Job Requirements Must hold an active, unrestricted PMHNP license in at least one of the states we serve: AZ, CO, IA, IL, MA, MD, MN, MS…",
-      "Must be willing to obtain additional state licenses as needed to support patient access and BlueSky's growing service areas.",
-      "Prior experience working as a Psychiatric Mental Health Nurse Practitioner (PMHNP) is preferred but not required",
-      "Must not own or operate a private practice"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/blueskytelepsych/jobs/5330822007",
-    "posted_at": "2026-12-18T02:55:29Z"
-  },
-  {
-    "id": "gh-blueskytelepsych-5330808007",
-    "title": "Psychiatrist (MD)",
-    "company": "BlueSky Telepsych",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "*** Psychiatrist with interest in APN supervision at 500/APN Company Overview: BlueSky Telepsych, LLC is a clinician-led, patient-centered behavioral health company dedicated to delivering high-quality mental health care through evidence-based practices. We strive to enhance access to care by…",
-    "requirements": [
-      "Licensure is required or must be obtained in one or more of the following states: Alaska, Arizona, Colorado, Illinois, Iowa, Maryland…",
-      "Clinical Responsibilities: Provide psychiatric care through telehealth for adolescent and adult patients Diagnose and treat a range of…",
-      "Benefits: 401(k) Dental insurance Flexible schedule Health insurance Schedule: Choose your own hours Day shift Evening shift…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/blueskytelepsych/jobs/5330808007",
-    "posted_at": "2026-12-18T02:45:48Z"
-  },
-  {
-    "id": "gh-coupanginternal-8275830",
-    "title": "Sr. Staff Backend Engineer",
-    "company": "Coupang Internal",
-    "city": "Seattle, WA",
-    "job_type": "Internship",
-    "summary": "Please complete the attached Internal Transfer Request Form and submit. Please make sure to apply with your Coupang e-mail address",
-    "requirements": [
-      "We create the tools, services, and data platforms that form the backbone of the seller experience, from intuitive user interfaces to…",
-      "The ideal candidate is a backend engineering expert with extensive experience in building scalable data systems, excellent problem-solving…",
-      "This role offers the opportunity to make a significant impact on Coupang’s seller ecosystem, delivering solutions that scale with our…",
-      "Basic Qualifications Bachelor's degree in computer science, Electrical Engineering, Math, or a closely related field 8 years of experience…",
-      "5+ years of experience building data-related products with proficiency in Spark, Flink, Spring, and Java."
-    ],
-    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8275830?gh_jid=8275830",
-    "posted_at": "2026-12-18T01:09:38Z"
   }
 ]

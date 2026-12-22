@@ -1,5 +1,855 @@
 [
   {
+    "id": "ashby-braintrust-0dd5a2cc-ad52-491a-a77a-777454ad12da",
+    "title": "Software Engineer, Managed Agents",
+    "company": "Braintrust",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE COMPANY Braintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them.",
+    "requirements": [
+      "WHAT YOU'LL DO Core responsibilities: - Own the services and orchestration layer that powers agents at Braintrust, including the agent…",
+      "Teams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to build and improve their agents.",
+      "ABOUT THE ROLE We're looking for a software engineer to build the systems that power agents at Braintrust."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+    "posted_at": "2026-12-22T00:34:55Z"
+  },
+  {
+    "id": "ashby-uipath-9058b875-c71b-4283-8779-66f70592260d",
+    "title": "Senior Principal Deployment Strategist",
+    "company": "Uipath",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "LIFE AT UIPATH The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power.",
+    "requirements": [
+      "Donor experience lifecycle redesigned to drive plasma throughput and quality, increasing top-line revenue, with the ability for center…",
+      "To make that happen, we need people who are curious, self-propelled, generous, and genuine.",
+      "People who love being part of a fast-moving, fast-thinking growth company."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/uipath/9058b875-c71b-4283-8779-66f70592260d",
+    "posted_at": "2026-12-22T00:28:16Z"
+  },
+  {
+    "id": "ashby-january-bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+    "title": "Software Engineer",
+    "company": "January",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Collections today works like an emergency room. The doctors carry too many patients, everyone arrives at their worst moment, and nobody has their chart.",
+    "requirements": [
+      "We're making it primary care.",
+      "January personalizes interactions and optimizes decisions across every stage of consumer credit.",
+      "We started in the hardest, most broken stage, because if it works there it works anywhere."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+    "posted_at": "2026-12-22T00:18:00Z"
+  },
+  {
+    "id": "ashby-ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "title": "Data Engineer",
+    "company": "Ashby",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT THIS ROLE 👋 Hi, I’m Kevin https://www.linkedin.com/in/adamantine/. I manage the Data team and our analytics products at Ashby.",
+    "requirements": [
+      "Ideally, deep experience and familiarity with dbt, Snowflake and AWS or similar cloud providers - Proficiency with data orchestration and…",
+      "Fivetran, Polytomic) - Expert proficiency in SQL, strong proficiency in Python - Experience with custom ETL and “reverse ETL” development…",
+      "REST APIs and webhooks - Experience modeling and working with product analytics events - Strong analytical thinking and familiarity with…",
+      "product or go-to-market teammates, to identify and plan related data efforts YOU COULD BE A GREAT FIT IF - You have working experience in…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "posted_at": "2026-12-21T23:58:26Z"
+  },
+  {
+    "id": "ashby-openai-071802bc-4af9-467b-8c64-b111db58eb12",
+    "title": "GTM Strategy & Operations, Commercial",
+    "company": "Openai",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "About the Team Scaled Operations is part of OpenAI’s Sales Strategy & Operations team. OpenAI’s Commercial business is growing across all three global teams we support: Mid-Market Sales, Small and Medium Business (SMB) Sales, and Sales Development (SDR).",
+    "requirements": [
+      "You don’t need experience in both areas.",
+      "We help Commercial leadership decide where to invest, how to organize teams around customers, and what to change when results fall short of…",
+      "About the Role You’ll partner closely with the Commercial Sales leader and the Scaled Operations lead to shape the strategy for your…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12",
+    "posted_at": "2026-12-21T23:54:28Z"
+  },
+  {
+    "id": "ashby-hopper-01542fac-7e6c-4148-82b7-797bfd0e6e41",
+    "title": "Senior Machine Learning Engineer, Pricing & Customization",
+    "company": "Hopper",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE As a Senior Machine Learning Engineer, you will own the models that decide how Hopper prices and surfaces travel inventory, tackling data and engineering challenges to improve product discoverability, optimize pricing accuracy and refine how we surface relevant content. You will be…",
+    "requirements": [
+      "WHAT WOULD YOUR DAY-TO-DAY LOOK LIKE - Ensure we are priced correctly as demand and external conditions change - Identify segments where we…",
+      "This is a high-impact role where you will balance hands-on modeling and engineering with a strong business mindset, turning data into…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/hopper/01542fac-7e6c-4148-82b7-797bfd0e6e41",
+    "posted_at": "2026-12-21T22:50:09Z"
+  },
+  {
+    "id": "gh-studsinc-6301313004",
+    "title": "Manager, Retail Recruiting",
+    "company": "STUDS",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Manager, Retail Recruiting position at STUDS in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/studsinc/jobs/6301313004",
+    "posted_at": "2026-12-21T22:42:53Z"
+  },
+  {
+    "id": "gh-keplergroup-8280003",
+    "title": "Director, Strategy (B2B)",
+    "company": "Kepler Group",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Director, Strategy (B2B) position at Kepler Group in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/keplergroup/jobs/8280003",
+    "posted_at": "2026-12-21T21:59:55Z"
+  },
+  {
+    "id": "ashby-omnea-fd893654-c58b-43e2-8b73-f8b07a14d6a9",
+    "title": "Founding Enterprise GTM Associate, Tech",
+    "company": "Omnea",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "OUR MISSION: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes.",
+    "requirements": [
+      "Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal…",
+      "Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual…",
+      "Companies like Spotify, PayPal, T."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Omnea/fd893654-c58b-43e2-8b73-f8b07a14d6a9",
+    "posted_at": "2026-12-21T21:58:08Z"
+  },
+  {
+    "id": "gh-broadsign-8240955003",
+    "title": "Manager, Client Success, US",
+    "company": "Broadsign Careers",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Manager, Client Success, US position at Broadsign Careers in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/broadsign/jobs/8240955003",
+    "posted_at": "2026-12-21T21:56:37Z"
+  },
+  {
+    "id": "gh-broadsign-8240930003",
+    "title": "Associate Client Success Manager, US",
+    "company": "Broadsign Careers",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Associate Client Success Manager, US position at Broadsign Careers in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/broadsign/jobs/8240930003",
+    "posted_at": "2026-12-21T21:56:34Z"
+  },
+  {
+    "id": "gh-broadsign-8240901003",
+    "title": "Client Success Manager, US",
+    "company": "Broadsign Careers",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Client Success Manager, US position at Broadsign Careers in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/broadsign/jobs/8240901003",
+    "posted_at": "2026-12-21T21:56:31Z"
+  },
+  {
+    "id": "gh-discord-8966200002",
+    "title": "Director, Global Legal Response Operations",
+    "company": "Discord",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Director, Global Legal Response Operations position at Discord in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8966200002",
+    "posted_at": "2026-12-21T21:56:02Z"
+  },
+  {
+    "id": "ashby-omnea-6e6902e3-26a1-4d54-b562-639d8c0ef490",
+    "title": "Founding Enterprise GTM Associate, Retail",
+    "company": "Omnea",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "OUR MISSION: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes.",
+    "requirements": [
+      "Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal…",
+      "Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual…",
+      "Companies like Spotify, PayPal, T."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Omnea/6e6902e3-26a1-4d54-b562-639d8c0ef490",
+    "posted_at": "2026-12-21T21:55:25Z"
+  },
+  {
+    "id": "ashby-omnea-2d858657-b82d-4c54-a067-023ed1b76326",
+    "title": "Founding Enterprise GTM Associate, Financial Services",
+    "company": "Omnea",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "OUR MISSION: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes.",
+    "requirements": [
+      "Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal…",
+      "Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual…",
+      "Companies like Spotify, PayPal, T."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Omnea/2d858657-b82d-4c54-a067-023ed1b76326",
+    "posted_at": "2026-12-21T21:54:55Z"
+  },
+  {
+    "id": "ashby-omnea-4ee9ca22-26ac-4374-a9dc-6eb81f6781ed",
+    "title": "Founding Enterprise GTM Associate, Healthcare",
+    "company": "Omnea",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "OUR MISSION: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes.",
+    "requirements": [
+      "Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal…",
+      "Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual…",
+      "Companies like Spotify, PayPal, T."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Omnea/4ee9ca22-26ac-4374-a9dc-6eb81f6781ed",
+    "posted_at": "2026-12-21T21:53:35Z"
+  },
+  {
+    "id": "ashby-omnea-91e8807d-0cb1-4e5f-b9a0-576393af913c",
+    "title": "Founding Enterprise GTM Associate",
+    "company": "Omnea",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "OUR MISSION: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes.",
+    "requirements": [
+      "Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal…",
+      "Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual…",
+      "Companies like Spotify, PayPal, T."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Omnea/91e8807d-0cb1-4e5f-b9a0-576393af913c",
+    "posted_at": "2026-12-21T21:52:48Z"
+  },
+  {
+    "id": "gh-keplergroup-8280027",
+    "title": "Director, Activation (B2B)",
+    "company": "Kepler Group",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Director, Activation (B2B) position at Kepler Group in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/keplergroup/jobs/8280027",
+    "posted_at": "2026-12-21T21:44:51Z"
+  },
+  {
+    "id": "gh-adyen-8470396",
+    "title": "Senior Compliance Officer - Brand Integrity",
+    "company": "Adyen",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Senior Compliance Officer - Brand Integrity position at Adyen in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8470396",
+    "posted_at": "2026-12-21T21:36:38Z"
+  },
+  {
+    "id": "ashby-socure-095be3e2-8fbc-49c6-84cb-1d765d0a8576",
+    "title": "Data Scientist II, Client Analysis",
+    "company": "Socure",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
+    "requirements": [
+      "In this unique role as Data Scientist, you will leverage your experience developing algorithms and analyzing massive data sets to tell…",
+      "Responsibilities: - Analyze massive customer data sets, come up with actionable insights, and explain how our models perform and how we can…",
+      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576",
+    "posted_at": "2026-12-21T21:28:16Z"
+  },
+  {
+    "id": "ashby-sailorhealth-d36e871f-48f6-4c0c-a68b-0be343318315",
+    "title": "Compliance Operations Lead",
+    "company": "Sailorhealth",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "🌊 ABOUT SAILOR HEALTH Healthcare for older adults is stuck in the past. Today, 93% of Americans aged 65+ live with at least one chronic health condition, yet the care they receive is overwhelmingly reactive instead of preventive and shaped by the misplaced belief that the average 70-year-old can’t…",
+    "requirements": [
+      "- AI powered, deeply human care: We harness the power of AI while keeping human connection at the center of care, creating an experience…",
+      "We're hiring for slope over years of experience: someone with a strong foundation who wants to grow into a compliance leader, fast.",
+      "Sailor Health is defining what modern, AI-native care looks like for older adults."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/sailorhealth/d36e871f-48f6-4c0c-a68b-0be343318315",
+    "posted_at": "2026-12-21T21:20:44Z"
+  },
+  {
+    "id": "ashby-versemedical-759e012d-08f6-42c8-8ec4-0f802c7ac9e5",
+    "title": "Salesforce Administrator",
+    "company": "Versemedical",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "OUR MISSION: HOSPITAL-QUALITY CARE, EVERYWHERE. The healthcare industry still relies on faxes and phone tags to coordinate critical care for patients at home.",
+    "requirements": [
+      "We think patients and the clinicians who serve them deserve better than a system stuck in 1995.",
+      "Verse Medical is building the modern software infrastructure to make it happen.",
+      "We're a well-funded Series C company (backed by General Catalyst, SignalFire, and Sapphire Ventures) on a mission to heal a fragmented…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/versemedical/759e012d-08f6-42c8-8ec4-0f802c7ac9e5",
+    "posted_at": "2026-12-21T21:17:54Z"
+  },
+  {
+    "id": "gh-keplergroup-8457751",
+    "title": "Associate Director, Retail Media Strategy & Activation",
+    "company": "Kepler Group",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Associate Director, Retail Media Strategy & Activation position at Kepler Group in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/keplergroup/jobs/8457751",
+    "posted_at": "2026-12-21T21:16:55Z"
+  },
+  {
+    "id": "lever-pentagrp-0948fb55-f65f-45a7-a99d-02672f430615",
+    "title": "Commercial Contracts Manager",
+    "company": "Pentagrp",
+    "city": "York, UK",
+    "job_type": "Contract",
+    "summary": "Penta is a leading corporate affairs advisory firm that helps organizations predict what matters and shape outcomes. By combining proprietary intelligence, stakeholder insights, and strategic counsel, we help CEOs and leadership teams navigate the increasingly complex intersection of business…",
+    "requirements": [
+      "Penta’s global team brings decades of experience in business, government, communications, research, data science, and media.",
+      "Our clients turn to us when the stakes are high, the signals are difficult to interpret, and the consequences of getting it wrong are…",
+      "We are building a new model for corporate affairs advisory and are seeking leaders who want to help define the future of the industry."
+    ],
+    "apply_url": "https://jobs.lever.co/pentagrp/0948fb55-f65f-45a7-a99d-02672f430615",
+    "posted_at": "2026-12-21T21:12:23Z"
+  },
+  {
+    "id": "ashby-harvey-161de0e8-7def-4650-8205-7c8566489453",
+    "title": "Customer Success Manager, Enterprise Public Sector",
+    "company": "Harvey",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "Harvey is FedRAMP certified, and you will be a key voice back into product and operations on how these clients use Harvey, what they need…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/161de0e8-7def-4650-8205-7c8566489453",
+    "posted_at": "2026-12-21T21:09:45Z"
+  },
+  {
+    "id": "ashby-stuut-ai-af4f733b-5dfa-43dc-a926-940ef0b2faaa",
+    "title": "Forward Deployed Engineer",
+    "company": "Stuut Ai",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
+    "requirements": [
+      "WHAT WE'RE LOOKING FOR - 5+ years as a software engineer who has shipped and owned production systems.",
+      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…",
+      "More than $3 billion has moved through the platform to date."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/af4f733b-5dfa-43dc-a926-940ef0b2faaa",
+    "posted_at": "2026-12-21T20:58:43Z"
+  },
+  {
+    "id": "ashby-found-49b6e7eb-c605-4950-9814-4acb28a32b79",
+    "title": "Compliance Analyst - BSA/AML",
+    "company": "Found",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT FOUND Small business owners are the backbone of the American economy. But running a small business comes with a challenges: taxes, accounting, bookkeeping, and banking are just a few.",
+    "requirements": [
+      "That's where we come in.",
+      "Found is building tools that give small business owners the security and peace of mind that has historically only been available at large…",
+      "We automate taxes and expense tracking because small business owners should spend more time doing what they love, and less time buried in…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/found/49b6e7eb-c605-4950-9814-4acb28a32b79",
+    "posted_at": "2026-12-21T20:44:10Z"
+  },
+  {
+    "id": "gh-setpoint-5333619007",
+    "title": "Senior Capital Solutions Manager",
+    "company": "Setpoint",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Senior Capital Solutions Manager position at Setpoint in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/setpoint/jobs/5333619007",
+    "posted_at": "2026-12-21T20:30:13Z"
+  },
+  {
+    "id": "gh-thetradedesk-5330015007",
+    "title": "Sr Manager, Digital Experience",
+    "company": "The Trade Desk",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Sr Manager, Digital Experience position at The Trade Desk in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5330015007",
+    "posted_at": "2026-12-21T20:24:51Z"
+  },
+  {
+    "id": "lever-finch-4135901d-873f-4bb1-8321-e1254c525440",
+    "title": "Manager, Account Management",
+    "company": "Finch",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "About Finch We are on a mission to revolutionize employment by building the infrastructure that powers every facet of work. To do this, we're looking for individuals who think about problems holistically and in-depth, who are relentlessly curious, self-starters, and determined to drive ideas from…",
+    "requirements": [
+      "We come from a diverse set of backgrounds and each member brings different skills to the group.",
+      "You're encouraged to apply even if your experience doesn't precisely match the job description.",
+      "Your skills and potential will stand out—and set you apart—especially if your career has taken some extraordinary twists and turns."
+    ],
+    "apply_url": "https://jobs.lever.co/finch/4135901d-873f-4bb1-8321-e1254c525440",
+    "posted_at": "2026-12-21T20:16:09Z"
+  },
+  {
+    "id": "gh-workwize-5057126101",
+    "title": "Mid-Market Account Executive | New York",
+    "company": "Workwize",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Mid-Market Account Executive | New York position at Workwize in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/workwize/jobs/5057126101",
+    "posted_at": "2026-12-21T20:13:18Z"
+  },
+  {
+    "id": "ashby-creatoriq-c8a6060e-cc1f-4831-bf9e-d32ed9d63c24",
+    "title": "Customer Success Partner - Enterprise (New York)",
+    "company": "Creatoriq",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "CUSTOMER SUCCESS PARTNER As a Customer Success Partner at CreatorIQ, you will serve as a strategic advisor to a portfolio of Enterprise customers, helping them achieve meaningful business outcomes through their creator marketing programs. You’ll work closely with customers to understand their goals…",
+    "requirements": [
+      "- Partner cross-functionally with Sales, Implementation, Services, Support, and Product to deliver a cohesive customer experience and…",
+      "- 3+ years of experience in a strategic customer-facing role, ideally within influencer marketing, an agency, brand, SaaS, or marketing…",
+      "You’ll build trusted, multi-threaded relationships with key stakeholders—both virtually and in person—and serve as a proactive partner…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/creatoriq/c8a6060e-cc1f-4831-bf9e-d32ed9d63c24",
+    "posted_at": "2026-12-21T19:54:44Z"
+  },
+  {
+    "id": "ashby-creatoriq-a25e09f7-f2ea-4089-b8a6-729c5f5e2cdc",
+    "title": "Customer Success Partner - Agency (New York)",
+    "company": "Creatoriq",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "CUSTOMER SUCCESS PARTNER As a Customer Success Partner at CreatorIQ, you will serve as the strategic advisor to a portfolio of complex, high-value agency partners, including global and multi-brand organizations, helping them unlock business outcomes through influencer marketing. You’ll align…",
+    "requirements": [
+      "- Collaborate cross-functionally with teams including Implementation, Product Education, Support, Sales, and Insights to ensure a seamless…",
+      "- 2+ years in a strategic, cus",
+      "You’ll lead with insight—not activity—building trust-based, multi-threaded relationships with key stakeholders and translating customer…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/creatoriq/a25e09f7-f2ea-4089-b8a6-729c5f5e2cdc",
+    "posted_at": "2026-12-21T19:52:15Z"
+  },
+  {
+    "id": "gh-pmc-4766348005",
+    "title": "PMC: Director, Legal, PMX Global, LLC",
+    "company": "Penske Media Corp.",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "PMC: Director, Legal, PMX Global, LLC position at Penske Media Corp. in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.pmc.com/join-our-team/?gh_jid=4766348005#/jobs/4766348005",
+    "posted_at": "2026-12-21T19:49:10Z"
+  },
+  {
+    "id": "ashby-cohere-d3d72156-4d65-4c78-932b-534edb7bee2e",
+    "title": "Performance Marketing Manager, PLG",
+    "company": "Cohere",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.",
+    "requirements": [
+      "The right candidate should have experience running a product-led growth (PLG) motion designed to drive signups, activation, and…",
+      "We’re training and deploying frontier models for enterprises who are building AI systems.",
+      "We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cohere/d3d72156-4d65-4c78-932b-534edb7bee2e",
+    "posted_at": "2026-12-21T19:39:07Z"
+  },
+  {
+    "id": "gh-setpoint-4228547007",
+    "title": "Capital Solutions Manager",
+    "company": "Setpoint",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Capital Solutions Manager position at Setpoint in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/setpoint/jobs/4228547007",
+    "posted_at": "2026-12-21T19:38:24Z"
+  },
+  {
+    "id": "ashby-harvey-8930ecee-89c6-4089-9d07-1d6289ec5bfc",
+    "title": "Director, Legal Engineering AMER",
+    "company": "Harvey",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "Success in this role requires exceptional people leadership, strong business judgment, and the ability to build systems and processes that…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/8930ecee-89c6-4089-9d07-1d6289ec5bfc",
+    "posted_at": "2026-12-21T19:31:33Z"
+  },
+  {
+    "id": "ashby-harvey-adda0930-2164-4d2b-96bd-edf8d04d8e12",
+    "title": "Head of Legal Engineer, Product Specialist In-House, AMER East",
+    "company": "Harvey",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "This is a rare chance to help build a generational company at a true inflection point.",
+      "We have strong product-market fit and world-class investor support."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/adda0930-2164-4d2b-96bd-edf8d04d8e12",
+    "posted_at": "2026-12-21T19:31:22Z"
+  },
+  {
+    "id": "ashby-harvey-8dad26e3-60ec-42ee-8d28-a22777462601",
+    "title": "Head of Legal Engineer, Custom Solutions, AMER",
+    "company": "Harvey",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "This is a rare chance to help build a generational company at a true inflection point.",
+      "We have strong product-market fit and world-class investor support."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/8dad26e3-60ec-42ee-8d28-a22777462601",
+    "posted_at": "2026-12-21T19:31:17Z"
+  },
+  {
+    "id": "ashby-harvey-a1a3df86-a657-4526-917e-92022d6333a3",
+    "title": "Director, Legal Engineer, Product Specialist, AMER",
+    "company": "Harvey",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
+    "requirements": [
+      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
+      "Success in this role requires exceptional people leadership, strong business judgment, and the ability to build systems and processes that…",
+      "This is a rare chance to help build a generational company at a true inflection point."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/harvey/a1a3df86-a657-4526-917e-92022d6333a3",
+    "posted_at": "2026-12-21T19:31:01Z"
+  },
+  {
+    "id": "ashby-socure-e7f57399-7955-49e2-aef5-b355202a3a8f",
+    "title": "Account Executive Director",
+    "company": "Socure",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
+    "requirements": [
+      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.",
+      "We hire people who want high ownership and real impact.",
+      "You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/socure/e7f57399-7955-49e2-aef5-b355202a3a8f",
+    "posted_at": "2026-12-21T19:19:05Z"
+  },
+  {
+    "id": "gh-lift-8995849002",
+    "title": "Development Coordinator-New York",
+    "company": "LIFT",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Development Coordinator-New York position at LIFT in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lift/jobs/8995849002",
+    "posted_at": "2026-12-21T19:16:00Z"
+  },
+  {
+    "id": "gh-forafinancial-4560459009",
+    "title": "Junior Litigation Counsel",
+    "company": "Fora Financial",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Junior Litigation Counsel position at Fora Financial in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/forafinancial/jobs/4560459009",
+    "posted_at": "2026-12-21T19:14:35Z"
+  },
+  {
+    "id": "gh-stashinvest-8488963",
+    "title": "Senior Data Engineer",
+    "company": "Stash",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Senior Data Engineer position at Stash in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ats.comparably.com/api/v2/stash/post/8488963:?gh_jid=8488963",
+    "posted_at": "2026-12-21T19:11:27Z"
+  },
+  {
+    "id": "ashby-tempo-xyz-2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a",
+    "title": "Legal & Compliance Operations",
+    "company": "Tempo Xyz",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Tempo is a layer-1 blockchain purpose-built for stablecoins and real-world payments, born from Stripe’s experience in global payments and Paradigm’s expertise in crypto tech. Tempo’s payment-first design provides a scalable, low-cost predictable backbone that meets the needs of high-volume payment…",
+    "requirements": [
+      "Tempo is a layer-1 blockchain purpose-built for stablecoins and real-world payments, born from Stripe’s experience in global payments and…",
+      "- Identify and implement opportunities to streamline, automate, and improve legal, compliance and people operations QUALIFICATIONS…",
+      "Our goal is to move money reliably, cheaply, and at scale."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/tempo-xyz/2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a",
+    "posted_at": "2026-12-21T18:58:00Z"
+  },
+  {
+    "id": "gh-accordion-8379919",
+    "title": "Corporate Development Associate",
+    "company": "Accordion",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Corporate Development Associate position at Accordion in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/accordion/jobs/8379919",
+    "posted_at": "2026-12-21T18:46:57Z"
+  },
+  {
+    "id": "ashby-9fin-176c938f-a4de-43ef-8009-af7b6e95f853",
+    "title": "Account-Based Marketing Senior Manager",
+    "company": "9Fin",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT 9FIN Debt is the world’s largest asset class, at $145 trillion, and it still runs on information scattered across PDFs, emails and data rooms. 9fin is fixing that with AI.",
+    "requirements": [
+      "More than 350 banks, asset managers, law firms and advisory firms rely on us.",
+      "Our customer retention is industry-leading, and we’re growing especially quickly in the US.",
+      "In March 2026, we raised a $170M Series C at a $1.3B valuation, led by HarbourVest."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/9fin/176c938f-a4de-43ef-8009-af7b6e95f853",
+    "posted_at": "2026-12-21T18:43:45Z"
+  },
+  {
+    "id": "gh-lolablankets-4517758009",
+    "title": "Senior Manager, Data & Analytics",
+    "company": "Lola Blankets",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Senior Manager, Data & Analytics position at Lola Blankets in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lolablankets/jobs/4517758009",
+    "posted_at": "2026-12-21T18:27:52Z"
+  },
+  {
+    "id": "ashby-neuralconcept-735cb0b7-c9e9-4138-8ead-60375a70addc",
+    "title": "Senior PR & Content Manager (Contractor)",
+    "company": "Neuralconcept",
+    "city": "York, UK",
+    "job_type": "Contract",
+    "summary": "ABOUT THE ROLE We are looking for a Senior PR & Content Manager to join the Brand & Communication team as a full-time contractor. You will take part in team meetings and rituals like any other team member.",
+    "requirements": [
+      "WHO YOU ARE Experience & skills - 8+ years in PR and communications for B2B tech.",
+      "- Experience ghostwriting for executives.",
+      "From January, you will cover both PR and editorial, working alongside a team member before and during their leave."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/neuralconcept/735cb0b7-c9e9-4138-8ead-60375a70addc",
+    "posted_at": "2026-12-21T18:24:11Z"
+  },
+  {
+    "id": "gh-mark43-8506945",
+    "title": "Manager, Technical Revenue Accounting",
+    "company": "Mark43",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Manager, Technical Revenue Accounting position at Mark43 in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://mark43.com/list-job/8506945?gh_jid=8506945",
+    "posted_at": "2026-12-21T18:21:47Z"
+  },
+  {
+    "id": "ashby-pylon-labs-0aaf0a08-c08b-44d6-a86f-05036dfe20fd",
+    "title": "Account Executive",
+    "company": "Pylon Labs",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Pylon is the only agentic support platform, purpose-built for B2B companies. For leaders scaling AI-native support teams, Pylon lets humans and agents collaborate on customer work – investigating, resolving, and acting on every signal across every channel that matters.",
+    "requirements": [
+      "THE ROLE - Own full-cycle sales for inbound and outbound opportunities - Source a portion of your own pipeline via outbound - Sell to B2B…",
+      "Unlike platforms built before the AI era, Pylon enriches every interaction with deep account-level context, automates the low impact…",
+      "The result: faster responses, happier customers, and a system that continuously improves itself."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/pylon-labs/0aaf0a08-c08b-44d6-a86f-05036dfe20fd",
+    "posted_at": "2026-12-21T18:07:39Z"
+  },
+  {
+    "id": "gh-adyen-6762031",
+    "title": "Enterprise Account Manager, Adyen for Platforms",
+    "company": "Adyen",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Enterprise Account Manager, Adyen for Platforms position at Adyen in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/6762031",
+    "posted_at": "2026-12-21T17:51:12Z"
+  },
+  {
+    "id": "ashby-aerovect-1ac68f32-16e2-4aed-b807-210b1dca3211",
+    "title": "Director of Autonomy",
+    "company": "Aerovect",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WHO WE ARE AeroVect is transforming ground handling with autonomy, redefining how airlines and ground service providers around the globe run day-to-day operations. We are a Series A company backed by top-tier venture capital investors in aviation and autonomous driving.",
+    "requirements": [
+      "YOU HAVE - 15+ years of hands-on experience building production autonomy systems, with strong technical depth across multiple modules…",
+      "- Direct management experience of an autono",
+      "Our customers include some of the world’s largest airlines and ground handling providers."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/AeroVect/1ac68f32-16e2-4aed-b807-210b1dca3211",
+    "posted_at": "2026-12-21T17:40:17Z"
+  },
+  {
+    "id": "gh-vercel-6147956004",
+    "title": "Product Manager, Agentic Observability",
+    "company": "Vercel",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Product Manager, Agentic Observability position at Vercel in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6147956004",
+    "posted_at": "2026-12-21T17:39:05Z"
+  },
+  {
+    "id": "ashby-conveo-dfc30f1e-fc7f-49d5-ab38-c3ee1b1b288c",
+    "title": "Forward Deployed Engineer - New York",
+    "company": "Conveo",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "WHAT WE ARE BUILDING AT CONVEO Conveo is building the system of record for how enterprises understand their customers. Our AI moderator runs ten or a thousand video interviews in parallel, in 50+ languages, with the rigor of a trained researcher and the speed of a query.",
+    "requirements": [
+      "More than 50 Fortune 500 companies, including Google, Unilever, AB InBev, Canva and Orange, use Conveo.",
+      "In September 2026 we raised a $50M Series A led by DST Global, with Balderton, Visionaries and Y Combinator.",
+      "THE PROBLEM WE SOLVE Most companies still learn what customers think through research that is slow, expensive and ends as a deck that dies…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/conveo/dfc30f1e-fc7f-49d5-ab38-c3ee1b1b288c",
+    "posted_at": "2026-12-21T17:29:11Z"
+  },
+  {
+    "id": "ashby-vibe-68184dcf-c418-4ebd-9ec0-fc4f31384723",
+    "title": "Growth Operations Manager",
+    "company": "Vibe",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Streaming TV is no longer just a brand awareness channel. It’s becoming a core part of the performance marketing mix, alongside search and social.",
+    "requirements": [
+      "Vibe.co http://Vibe.co is building the platform that makes TV work like the rest of the acquisition stack: targeted, measurable, and…",
+      "Vibe.co http://Vibe.co is an Audience First Streaming TV Advertising platform that gives marketers the tools to reach the right audiences…",
+      "With hyper-targeted segmentation, AI-powered recommendations, real-time optimization, and incrementality measurement, Vibe brings the…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/vibe/68184dcf-c418-4ebd-9ec0-fc4f31384723",
+    "posted_at": "2026-12-21T17:22:00Z"
+  },
+  {
+    "id": "gh-acumen-8995491002",
+    "title": "Senior Associate, IT & Data Systems",
+    "company": "Acumen",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Senior Associate, IT & Data Systems position at Acumen in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/acumen/jobs/8995491002",
+    "posted_at": "2026-12-21T17:14:25Z"
+  },
+  {
+    "id": "gh-acumen-8978909002",
+    "title": "Legal Counsel",
+    "company": "Acumen",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Legal Counsel position at Acumen in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/acumen/jobs/8978909002",
+    "posted_at": "2026-12-21T17:14:03Z"
+  },
+  {
+    "id": "ashby-astronomer-99293f20-397f-4be8-981b-169fcecd0cca",
+    "title": "Senior Technical Program Manager",
+    "company": "Astronomer",
+    "city": "York, UK",
+    "job_type": "Full-time",
+    "summary": "Astronomer empowers data teams to bring mission-critical software, analytics, and AI to life and is the company behind Astro, the industry-leading unified DataOps platform powered by Apache Airflow®. Astro accelerates building reliable data products that unlock insights, unleash AI value, and power…",
+    "requirements": [
+      "Trusted by more than 900 of the world’s leading enterprises, including Datadog, American Express, Expedia, Adobe, Autodesk, Together AI…",
+      "To learn more, visit www.astronomer.io http://www.astronomer.io.",
+      "ABOUT THE ROLE The Astronomer Platform Engineering team works as a force multiplier across R&D — technically engaged engineers who set…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/astronomer/99293f20-397f-4be8-981b-169fcecd0cca",
+    "posted_at": "2026-12-21T17:13:43Z"
+  },
+  {
+    "id": "gh-acumen-8995505002",
+    "title": "Associate Director, IT & Data Systems",
+    "company": "Acumen",
+    "city": "York, UK",
+    "job_type": "Other",
+    "summary": "Associate Director, IT & Data Systems position at Acumen in York, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/acumen/jobs/8995505002",
+    "posted_at": "2026-12-21T17:13:29Z"
+  },
+  {
     "id": "gh-riskified-8939842002",
     "title": "Account Manager",
     "company": "Riskified",
@@ -2078,815 +2928,5 @@
     ],
     "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8230362",
     "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8349863",
-    "title": "Product Manager",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Product Manager position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8349863",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8160810",
-    "title": "Product Manager (All Levels)",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Product Manager (All Levels) position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8160810",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8258621",
-    "title": "Product Manager, Games Discovery",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Product Manager, Games Discovery position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8258621",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8139716",
-    "title": "Product Manager, Search & AI",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Product Manager, Search & AI position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8139716",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8112758",
-    "title": "Product Manager, Sportsbook Social",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Product Manager, Sportsbook Social position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8112758",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8406609",
-    "title": "Product Senior Director",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Product Senior Director position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8406609",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8406615",
-    "title": "Regulatory Manager",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Regulatory Manager position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8406615",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8233797",
-    "title": "Senior Analytics Manager, Generosity Experimentation",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Analytics Manager, Generosity Experimentation position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8233797",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8283232",
-    "title": "Senior Data Product Manager",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Data Product Manager position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8283232",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8471122",
-    "title": "Senior Financial Analyst, Corporate Functions and Headcount",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Financial Analyst, Corporate Functions and Headcount position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8471122",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8333936",
-    "title": "Senior Media Analyst, Integrated Channels",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Media Analyst, Integrated Channels position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8333936",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8368188",
-    "title": "Senior Media Analyst, Predicts",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Media Analyst, Predicts position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8368188",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8352031",
-    "title": "Senior Product Designer",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Product Designer position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8352031",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8356782",
-    "title": "Senior Security Engineer",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Security Engineer position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8356782",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8417721",
-    "title": "Senior Site Reliability Engineer",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Site Reliability Engineer position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8417721",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8301034",
-    "title": "Senior Software Engineer",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8301034",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8407303",
-    "title": "Senior Staff Security Engineer",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Staff Security Engineer position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8407303",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8463655",
-    "title": "Senior Staff Software Engineer-Native",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Staff Software Engineer-Native position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8463655",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8160790",
-    "title": "Senior UX Researcher",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior UX Researcher position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8160790",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8333930",
-    "title": "SEO Marketing Associate",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "SEO Marketing Associate position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8333930",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8334276",
-    "title": "Software Engineer - Salesforce Tester",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Software Engineer - Salesforce Tester position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8334276",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8412180",
-    "title": "Staff Experimentation Platform Manager",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Staff Experimentation Platform Manager position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8412180",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-7611198",
-    "title": "Staff Machine Learning Engineer - Search",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Staff Machine Learning Engineer - Search position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=7611198",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8446994",
-    "title": "Staff Software Engineer- Native",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer- Native position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8446994",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8447097",
-    "title": "Staff Workplace AI Solutions Engineer",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Staff Workplace AI Solutions Engineer position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8447097",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8356786",
-    "title": "Tax Manager",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Tax Manager position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8356786",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8319289",
-    "title": "Technical Program Manager",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Technical Program Manager position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8319289",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "gh-fanduel-8249241",
-    "title": "Technical Release Specialist",
-    "company": "FanDuel",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Technical Release Specialist position at FanDuel in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8249241",
-    "posted_at": "2026-12-18T20:39:25Z"
-  },
-  {
-    "id": "ashby-openai-7e83adcc-3816-4ba2-8a9a-80f954b408c1",
-    "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
-    "company": "Openai",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE OpenAI’s largest and most strategic customers are turning AI ambition into deployments that change how their organizations work. As a Delivery Lead, you’ll work directly with customers to deliver their highest-priority AI initiatives, leading complex, high-impact deployments from…",
-    "requirements": [
-      "You bring technical fluency, sound judgment, and the ability to create clarity and drive action in complex, evolving environments.",
-      "Turn customer experience into repeatable playbooks, practical tools, and actionable feedback for product and delivery teams.",
-      "You’ll establish an integrated delivery plan, drive execution against launch commitments, resolve blockers, and lead progress toward…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
-    "posted_at": "2026-12-18T20:35:33Z"
-  },
-  {
-    "id": "gh-asana-8317270",
-    "title": "Enterprise Account Executive, Healthcare",
-    "company": "Asana",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Enterprise Account Executive, Healthcare position at Asana in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.asana.com/jobs/apply/8317270?gh_jid=8317270",
-    "posted_at": "2026-12-18T20:32:02Z"
-  },
-  {
-    "id": "gh-impact-8863955002",
-    "title": "Senior Revenue Operations Analyst",
-    "company": "impact.com",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Revenue Operations Analyst position at impact.com in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/impact/jobs/8863955002",
-    "posted_at": "2026-12-18T20:28:44Z"
-  },
-  {
-    "id": "gh-chicory-6299155004",
-    "title": "Client Success Manager",
-    "company": "Chicory",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "About the Company Chicory is the leading contextual advertising platform for CPG & grocery, transforming food content into dynamic commerce experiences that take consumers from inspiration to checkout. Our platform reaches 150 million grocery shoppers each month across a network of 7,000+ websites…",
-    "requirements": [
-      "What You’ll Do: Manage the full post-sale campaign process, serving as the main point of contact for CPG, retail, and shopper marketing…",
-      "By combining engaging media with contextually relevant, brand-safe content, we help CPG brands and retailers connect with consumers in an…",
-      "From curiosity to conversion, Chicory enables brands to show up in the moments that matter most, delivering full-funnel outcomes with ease."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/chicory/jobs/6299155004",
-    "posted_at": "2026-12-18T20:26:00Z"
-  },
-  {
-    "id": "gh-impact-8326068002",
-    "title": "Strategic Projects Manager",
-    "company": "impact.com",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Strategic Projects Manager position at impact.com in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/impact/jobs/8326068002",
-    "posted_at": "2026-12-18T20:25:42Z"
-  },
-  {
-    "id": "gh-buzzfeed-8499546",
-    "title": "Account Manager",
-    "company": "Employment Opportunities at BuzzFeed, Inc.",
-    "city": "York, UK",
-    "job_type": "Internship",
-    "summary": "(Nasdaq: BZFD) is home to the best of the internet with a mission to spread joy and truth. Across entertainment, news, food, pop culture, and commerce, our brands drive conversation and inspire what audiences watch, read, and buy now — and into the future.",
-    "requirements": [
-      "We reserve the ability to adjust the final compensation for this role based on the final candidate's experience, skillset, certifications…",
-      "You Will Partner with Sales in building successful client and agency relationships, growing the partnership and in selling through BuzzFeed…",
-      "Opportunities for personal and professional growth through work experience, offerings from our in-house Learning Team, our Employee…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/buzzfeed/jobs/8499546?gh_jid=8499546",
-    "posted_at": "2026-12-18T20:24:44Z"
-  },
-  {
-    "id": "gh-virtu-6440066002",
-    "title": "Internship – Site Reliability Engineer",
-    "company": "Virtu Financial",
-    "city": "York, UK",
-    "job_type": "Internship",
-    "summary": "Internship – Site Reliability Engineer position at Virtu Financial in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
-    "posted_at": "2026-12-18T20:23:11Z"
-  },
-  {
-    "id": "gh-braze-8402433",
-    "title": "Partner Sales Director, Industry",
-    "company": "Braze",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Partner Sales Director, Industry position at Braze in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8402433",
-    "posted_at": "2026-12-18T20:23:00Z"
-  },
-  {
-    "id": "gh-mongodb-8352433",
-    "title": "Senior Software Engineer, Database Integration & Observability",
-    "company": "MongoDB",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer, Database Integration & Observability position at MongoDB in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
-    "posted_at": "2026-12-18T20:10:37Z"
-  },
-  {
-    "id": "ashby-highbeam-228de6af-bed2-4bd9-a713-df831c2cf888",
-    "title": "Growth Marketing Manager",
-    "company": "Highbeam",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Highbeam is building the future of business banking and cash management. Our platform combines AI agents, automated financial workflows, and integrated financial products that save brands time and money.",
-    "requirements": [
-      "WHO YOU ARE 3–5 years of hands-on paid media experience, ideally at a fintech, B2B SaaS, or DTC/ecommerce brand.",
-      "Customers have generated billions in sales and include well-known brands such as Cuts https://www.cutsclothing.com/, Tushy…",
-      "Our team includes alumni of Shopify, Square, Toast, Rippling, and McKinsey."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/highbeam/228de6af-bed2-4bd9-a713-df831c2cf888",
-    "posted_at": "2026-12-18T20:09:29Z"
-  },
-  {
-    "id": "ashby-percepta-bd66ae98-e175-481c-bb65-5c90cc8d3206",
-    "title": "People Partner",
-    "company": "Percepta",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "WHO WE ARE Percepta’s mission is to transform critical institutions with applied AI. We care that industries that power the world (e.g.",
-    "requirements": [
-      "healthcare, manufacturing, energy) benefit from frontier technology.",
-      "To make that happen, we embed with industry-leading customers to drive AI transformation.",
-      "We bring together: - Forward-deployed expertise in engineering, product, and research - Mosaic, our in-house toolkit for rapidly deploying…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/percepta/bd66ae98-e175-481c-bb65-5c90cc8d3206",
-    "posted_at": "2026-12-18T20:03:05Z"
-  },
-  {
-    "id": "ashby-percepta-41e6dfff-a220-45a1-9baf-3c9b78de9d4a",
-    "title": "People Operations Specialist",
-    "company": "Percepta",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "WHO WE ARE Percepta’s mission is to transform critical institutions with applied AI. We care that industries that power the world (e.g.",
-    "requirements": [
-      "healthcare, manufacturing, energy) benefit from frontier technology.",
-      "To make that happen, we embed with industry-leading customers to drive AI transformation.",
-      "We bring together: - Forward-deployed expertise in engineering, product, and research - Mosaic, our in-house toolkit for rapidly deploying…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/percepta/41e6dfff-a220-45a1-9baf-3c9b78de9d4a",
-    "posted_at": "2026-12-18T20:00:02Z"
-  },
-  {
-    "id": "gh-invisibletech-4987597101",
-    "title": "Senior Solutions Architect - Data Labs",
-    "company": "Invisible Technologies",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Solutions Architect - Data Labs position at Invisible Technologies in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4987597101",
-    "posted_at": "2026-12-18T19:59:43Z"
-  },
-  {
-    "id": "gh-invisibletech-5072762101",
-    "title": "VP of Engineering, Data Labs",
-    "company": "Invisible Technologies",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "VP of Engineering, Data Labs position at Invisible Technologies in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/5072762101",
-    "posted_at": "2026-12-18T19:59:43Z"
-  },
-  {
-    "id": "ashby-allarahealth-08d43adb-3213-42aa-aea7-f82893e0d224",
-    "title": "Senior Creator Partnerships Manager, Women's Health",
-    "company": "Allarahealth",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Allara https://www.allarahealth.com is a comprehensive women’s health provider that specializes in expert, longitudinal care that supports women through every life stage. Trusted by thousands of women nationwide, Allara makes expert healthcare accessible by connecting patients with…",
-    "requirements": [
-      "Required Qualifications - 6+ years in influencer or creator marketing, including 2+ years owning an influencer program end",
-      "Allara provides ongoing support for hormonal conditions like PMOS, chronic conditions like insulin resistance, and life stages like…",
-      "As one of the fastest-growing women’s health platforms in the U.S., Allara is bridging long-overlooked gaps in healthcare for women."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/allarahealth/08d43adb-3213-42aa-aea7-f82893e0d224",
-    "posted_at": "2026-12-18T19:53:44Z"
-  },
-  {
-    "id": "gh-forter-8935945002",
-    "title": "Senior Solutions Consultant",
-    "company": "Forter",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Solutions Consultant position at Forter in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/forter/jobs/8935945002",
-    "posted_at": "2026-12-18T19:50:46Z"
-  },
-  {
-    "id": "gh-soldejaneiro-5149841007",
-    "title": "Project Manager, Commercialization",
-    "company": "Sol de Janeiro",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Project Manager, Commercialization position at Sol de Janeiro in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/soldejaneiro/jobs/5149841007",
-    "posted_at": "2026-12-18T19:44:18Z"
-  },
-  {
-    "id": "gh-saatva-4560097009",
-    "title": "Manager, HRIS, Compliance & People Analytics",
-    "company": "Saatva",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Manager, HRIS, Compliance & People Analytics position at Saatva in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/saatva/jobs/4560097009",
-    "posted_at": "2026-12-18T19:43:28Z"
-  },
-  {
-    "id": "gh-invisibletech-4981967101",
-    "title": "Research Engineer",
-    "company": "Invisible Technologies",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Research Engineer position at Invisible Technologies in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4981967101",
-    "posted_at": "2026-12-18T19:36:18Z"
-  },
-  {
-    "id": "gh-beam-4760865005",
-    "title": "Site Director, BEAM Discovery NYC Downtown",
-    "company": "Bridge to Enter Advanced Mathematics (BEAM)",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Site Director, BEAM Discovery NYC Downtown position at Bridge to Enter Advanced Mathematics (BEAM) in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/beam/jobs/4760865005",
-    "posted_at": "2026-12-18T19:22:13Z"
-  },
-  {
-    "id": "ashby-stuut-ai-4ce03759-da39-4d4f-b4f3-3312a18047cb",
-    "title": "Implementation Manager",
-    "company": "Stuut Ai",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
-    "requirements": [
-      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…",
-      "More than $3 billion has moved through the platform to date.",
-      "Founded in New York by Tarek Alaruri and Ben Winter, Stuut has raised $93 million from Insight Partners, Andreessen Horowitz, M12…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/4ce03759-da39-4d4f-b4f3-3312a18047cb",
-    "posted_at": "2026-12-18T19:13:46Z"
-  },
-  {
-    "id": "ashby-rox-data-corp-4a085731-ec25-496c-85d3-0849490df56f",
-    "title": "Enterprise Account Executive (NY)",
-    "company": "Rox Data Corp",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT US At Rox https://rox.com/, we believe in empowering people to do their best work. Our platform supercharges sellers with autonomous revenue agents to do the manual work so they can focus on what they do best: selling.",
-    "requirements": [
-      "Just as coding agents 10x’d engineering, revenue agents 10x customer work.",
-      "We are reimagining the revenue stack by building the world’s first revenue operating system, from the application layer to the system of…",
-      "With Rox, humans are evolving to orchestrators while agents manage the end-to-end customer lifecycle."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Rox-Data-Corp/4a085731-ec25-496c-85d3-0849490df56f",
-    "posted_at": "2026-12-18T19:13:14Z"
-  },
-  {
-    "id": "gh-prophet-4765943005",
-    "title": "Designer",
-    "company": "Prophet",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Designer position at Prophet in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/prophet/jobs/4765943005",
-    "posted_at": "2026-12-18T19:12:40Z"
-  },
-  {
-    "id": "gh-prophet-4765212005",
-    "title": "Senior Copywriter",
-    "company": "Prophet",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Senior Copywriter position at Prophet in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/prophet/jobs/4765212005",
-    "posted_at": "2026-12-18T19:07:29Z"
-  },
-  {
-    "id": "gh-prophet-4765216005",
-    "title": "Producer",
-    "company": "Prophet",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Producer position at Prophet in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/prophet/jobs/4765216005",
-    "posted_at": "2026-12-18T19:07:26Z"
-  },
-  {
-    "id": "ashby-talentful-42c9e8ec-ffd7-4caf-a638-7fc373a73ddd",
-    "title": "Client Director, US",
-    "company": "Talentful",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who…",
-    "requirements": [
-      "Founded in 2015, Talentful brings together seasoned talent leaders who embed seamlessly alongside in-house teams.",
-      "Through a flexible, subscription-based model, we provide the strategic horsepower and operational execution needed to scale with…",
-      "Our focus is not simply filling roles, but enabling talent functions to deliver measurable business outcomes."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/talentful/42c9e8ec-ffd7-4caf-a638-7fc373a73ddd",
-    "posted_at": "2026-12-18T19:03:45Z"
-  },
-  {
-    "id": "gh-soldejaneiro-5312090007",
-    "title": "HR Coordinator",
-    "company": "Sol de Janeiro",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "HR Coordinator position at Sol de Janeiro in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/soldejaneiro/jobs/5312090007",
-    "posted_at": "2026-12-18T19:03:27Z"
-  },
-  {
-    "id": "ashby-chief-768dac5c-a5fd-4315-9eb1-4fcbec686ed4",
-    "title": "Product Manager",
-    "company": "Chief",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT US: Founded in 2019, Chief is the private network for senior women leaders: executives, multihyphenates, and founders whose ambition and impact reach beyond a single title. Chief's mission is to connect audacious leaders to activate the possibilities for women's power.",
-    "requirements": [
-      "You'll report to the VP of Product & Technology and work in a small pod with two product designers, partnering closely with Engineering…",
-      "Vetted members join small, facilitated peer groups, connect in person and online, and access programming on the issues defining leadership…",
-      "Through COACHING, Powered by Chief, leaders work one-on-one with an executive coach, with or without membership."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Chief/768dac5c-a5fd-4315-9eb1-4fcbec686ed4",
-    "posted_at": "2026-12-18T19:03:03Z"
-  },
-  {
-    "id": "gh-collectively-4748307005",
-    "title": "Sr. Manager, Client Strategy Influencer",
-    "company": "Collectively",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "Sr. Manager, Client Strategy Influencer position at Collectively in York, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/collectively/jobs/4748307005",
-    "posted_at": "2026-12-18T19:02:36Z"
-  },
-  {
-    "id": "ashby-riveron-b06bb972-bec7-4c47-b55f-f399a0037e52",
-    "title": "Capital Markets - Manager",
-    "company": "Riveron",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Riveron’s clients are navigating increasingly complex accounting, financial reporting and regulatory requirements, often while managing significant transactions, rapid growth and transformation. Our Capital Markets Services practice works alongside management teams to help them prepare for and…",
-    "requirements": [
-      "Directors are expected to bring strong technical judgment, practical execution experience and the ability to lead clients and teams through…",
-      "Who You Are Education and Professional Experience - Bachelor’s or Master’s degree in Accounting or a related field; CPA strongly preferred…",
-      "This Manager role sits within Capital Markets Services and is functionally aligned with our Accounting Advisory service line."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/riveron/b06bb972-bec7-4c47-b55f-f399a0037e52",
-    "posted_at": "2026-12-18T18:49:52Z"
-  },
-  {
-    "id": "ashby-riveron-1fd47650-8694-47c8-8e55-f597c8329f2b",
-    "title": "Capital Markets - Associate Director",
-    "company": "Riveron",
-    "city": "York, UK",
-    "job_type": "Full-time",
-    "summary": "Riveron’s clients are navigating increasingly complex accounting, financial reporting and regulatory requirements, often while managing significant transactions, rapid growth and transformation. Our Capital Markets Services practice works alongside management teams to help them prepare for and…",
-    "requirements": [
-      "Directors are expected to bring strong technical judgment, practical execution experience and the ability to lead clients and teams through…",
-      "Who You Are Education and Professional Experience - Bachelor’s or Master’s degree in Accounting or a related field; CPA strongly preferred…",
-      "This Associate Director role sits within Capital Markets Services and is functionally aligned with our Accounting Advisory service line."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/riveron/1fd47650-8694-47c8-8e55-f597c8329f2b",
-    "posted_at": "2026-12-18T18:49:32Z"
-  },
-  {
-    "id": "gh-mercury-6301339004",
-    "title": "Staff Product Manager - Benefits",
-    "company": "Mercury",
-    "city": "York, UK",
-    "job_type": "Other",
-    "summary": "In 1942, the US government froze wages to control wartime inflation. Employers still needed to compete for workers, and the War Labor Board ruled that health insurance did not count as a wage.",
-    "requirements": [
-      "Eighty years later, that workaround is still how a founder competes for talent.",
-      "What you'll do: Own Benefits at Mercury: health insurance enrollment, spending accounts, retirement, and how they connect to payroll Build…",
-      "You treat an enrollment deadline or a deduction amount as consequential, and you design so mistakes do not reach the employee Strong…",
-      "You can read a rule, find the product implication, and turn it into a clear requirement Very comfortable using AI tools to write code and…",
-      "You hustle, take ownership without being asked, and get things done A track record of turning ambiguity into a clear point of view…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6301339004",
-    "posted_at": "2026-12-18T18:49:13Z"
   }
 ]

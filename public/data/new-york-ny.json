@@ -1,5 +1,211 @@
 [
   {
+    "id": "gh-dealpath-8259316",
+    "title": "Customer Support Manager",
+    "company": "Dealpath",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Customer Support Manager position at Dealpath in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.dealpath.com/job-post/?gh_jid=8259316",
+    "posted_at": "2026-12-22T00:48:05Z"
+  },
+  {
+    "id": "gh-boxinc-8506341",
+    "title": "Senior Presales Solutions Architect, Security & Governance",
+    "company": "Box",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Senior Presales Solutions Architect, Security & Governance position at Box in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8506341",
+    "posted_at": "2026-12-22T00:35:37Z"
+  },
+  {
+    "id": "ashby-braintrust-0dd5a2cc-ad52-491a-a77a-777454ad12da",
+    "title": "Software Engineer, Managed Agents",
+    "company": "Braintrust",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE COMPANY Braintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them.",
+    "requirements": [
+      "WHAT YOU'LL DO Core responsibilities: - Own the services and orchestration layer that powers agents at Braintrust, including the agent…",
+      "Teams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to build and improve their agents.",
+      "ABOUT THE ROLE We're looking for a software engineer to build the systems that power agents at Braintrust."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+    "posted_at": "2026-12-22T00:34:55Z"
+  },
+  {
+    "id": "ashby-uipath-9058b875-c71b-4283-8779-66f70592260d",
+    "title": "Senior Principal Deployment Strategist",
+    "company": "Uipath",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "LIFE AT UIPATH The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power.",
+    "requirements": [
+      "Donor experience lifecycle redesigned to drive plasma throughput and quality, increasing top-line revenue, with the ability for center…",
+      "To make that happen, we need people who are curious, self-propelled, generous, and genuine.",
+      "People who love being part of a fast-moving, fast-thinking growth company."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/uipath/9058b875-c71b-4283-8779-66f70592260d",
+    "posted_at": "2026-12-22T00:28:16Z"
+  },
+  {
+    "id": "gh-spacex-8993158002",
+    "title": "Strategic Account Executive",
+    "company": "SpaceX",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Strategic Account Executive position at SpaceX in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8993158002?gh_jid=8993158002",
+    "posted_at": "2026-12-22T00:21:02Z"
+  },
+  {
+    "id": "ashby-january-bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+    "title": "Software Engineer",
+    "company": "January",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "Collections today works like an emergency room. The doctors carry too many patients, everyone arrives at their worst moment, and nobody has their chart.",
+    "requirements": [
+      "We're making it primary care.",
+      "January personalizes interactions and optimizes decisions across every stage of consumer credit.",
+      "We started in the hardest, most broken stage, because if it works there it works anywhere."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+    "posted_at": "2026-12-22T00:18:00Z"
+  },
+  {
+    "id": "gh-anthropic-5517700008",
+    "title": "Community Platform & Analytics Architect",
+    "company": "Anthropic",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Community Platform & Analytics Architect position at Anthropic in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008",
+    "posted_at": "2026-12-22T00:08:53Z"
+  },
+  {
+    "id": "gh-anthropic-5515849008",
+    "title": "Lead Privacy Counsel",
+    "company": "Anthropic",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Lead Privacy Counsel position at Anthropic in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
+    "posted_at": "2026-12-22T00:03:29Z"
+  },
+  {
+    "id": "ashby-ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "title": "Data Engineer",
+    "company": "Ashby",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "ABOUT THIS ROLE 👋 Hi, I’m Kevin https://www.linkedin.com/in/adamantine/. I manage the Data team and our analytics products at Ashby.",
+    "requirements": [
+      "Ideally, deep experience and familiarity with dbt, Snowflake and AWS or similar cloud providers - Proficiency with data orchestration and…",
+      "Fivetran, Polytomic) - Expert proficiency in SQL, strong proficiency in Python - Experience with custom ETL and “reverse ETL” development…",
+      "REST APIs and webhooks - Experience modeling and working with product analytics events - Strong analytical thinking and familiarity with…",
+      "product or go-to-market teammates, to identify and plan related data efforts YOU COULD BE A GREAT FIT IF - You have working experience in…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "posted_at": "2026-12-21T23:58:26Z"
+  },
+  {
+    "id": "ashby-openai-071802bc-4af9-467b-8c64-b111db58eb12",
+    "title": "GTM Strategy & Operations, Commercial",
+    "company": "Openai",
+    "city": "New York, NY",
+    "job_type": "Full-time",
+    "summary": "About the Team Scaled Operations is part of OpenAI’s Sales Strategy & Operations team. OpenAI’s Commercial business is growing across all three global teams we support: Mid-Market Sales, Small and Medium Business (SMB) Sales, and Sales Development (SDR).",
+    "requirements": [
+      "You don’t need experience in both areas.",
+      "We help Commercial leadership decide where to invest, how to organize teams around customers, and what to change when results fall short of…",
+      "About the Role You’ll partner closely with the Commercial Sales leader and the Scaled Operations lead to shape the strategy for your…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12",
+    "posted_at": "2026-12-21T23:54:28Z"
+  },
+  {
+    "id": "gh-inmobi-8421333",
+    "title": "Group Product Manager, CTV & Web",
+    "company": "InMobi",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Group Product Manager, CTV & Web position at InMobi in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8421333",
+    "posted_at": "2026-12-21T23:43:59Z"
+  },
+  {
+    "id": "gh-robinhood-8508235",
+    "title": "Crypto Compliance Lead, Marketing Communications",
+    "company": "Robinhood",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Crypto Compliance Lead, Marketing Communications position at Robinhood in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235",
+    "posted_at": "2026-12-21T23:33:31Z"
+  },
+  {
+    "id": "gh-anthropic-5513336008",
+    "title": "Product Operations Manager, Safeguards",
+    "company": "Anthropic",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Product Operations Manager, Safeguards position at Anthropic in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008",
+    "posted_at": "2026-12-21T23:29:22Z"
+  },
+  {
+    "id": "gh-anthropic-5515416008",
+    "title": "Product Support Specialist",
+    "company": "Anthropic",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Product Support Specialist position at Anthropic in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515416008",
+    "posted_at": "2026-12-21T23:28:09Z"
+  },
+  {
+    "id": "gh-purposemed-4732709005",
+    "title": "Registered Pharmacy Technician",
+    "company": "PurposeMed",
+    "city": "New York, NY",
+    "job_type": "Other",
+    "summary": "Registered Pharmacy Technician position at PurposeMed in New York, NY. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.purposemed.com/careers/open?gh_jid=4732709005",
+    "posted_at": "2026-12-21T23:18:58Z"
+  },
+  {
     "id": "gh-cais-8881269002",
     "title": "Senior Product Manager - Core Platform",
     "company": "CAIS",
@@ -3003,233 +3209,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/successacademycharterschool/jobs/5502323008",
     "posted_at": "2026-12-15T13:00:01Z"
-  },
-  {
-    "id": "gh-agoda-8477074",
-    "title": "Commercial Counsel (Booking Partner Division)",
-    "company": "Agoda",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world.",
-    "requirements": [
-      "Building on decades of experience across Booking Holdings, the world’s leading provider of online travel, it will combine proven…",
-      "Required Qualifications: Law degree, and excellent academic credentials.",
-      "Holds a practicing certification in good standing enabling the provision of legal services as described in this job description.",
-      "6+ years of relevant commercial experience at a law firm and/or in the in-house legal department of a global company.",
-      "A team player with the ability to work effectively, collaboratively and cross-functionally with a global team, as well as to think…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8477074",
-    "posted_at": "2026-12-15T12:57:30Z"
-  },
-  {
-    "id": "gh-rocketmiles-8477073",
-    "title": "Commercial Counsel (Booking Partner Division)",
-    "company": "Rocket Travel, Inc.",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Who We Are Booking Partner Division is Booking Holdings’ global B2B travel business, which will bring together Agoda and Booking.com ’s strategic partnerships divisions. Building on decades of experience across Booking Holdings, the world’s leading provider of online travel, it will combine proven…",
-    "requirements": [
-      "Building on decades of experience across Booking Holdings, the world’s leading provider of online travel, it will combine proven…",
-      "Required Qualifications: Law degree, and excellent academic credentials.",
-      "Holds a practicing certification in good standing enabling the provision of legal services as described in this job description.",
-      "6+ years of relevant commercial experience at a law firm and/or in the in-house legal department of a global company.",
-      "A team player with the ability to work effectively, collaboratively and cross-functionally with a global team, as well as to think…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/rocketmiles/jobs/8477073",
-    "posted_at": "2026-12-15T12:56:59Z"
-  },
-  {
-    "id": "gh-theeconomistgroup-5008732101",
-    "title": "Copy Editor",
-    "company": "The Economist Group",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Who we are Since 1843, The Economist Group has championed independence, excellence and openness, helping people understand and tackle the critical challenges shaping the world. Today, we are building on that legacy as a global media and information-services company powered by digital innovation…",
-    "requirements": [
-      "Working closely with the creative studio, marketing and editorial teams, the Copy Editor will help maintain the highest standards of copy…",
-      "Accountabilities Develop and refine messaging in collaboration with designers, marketers, and editorial teams, ensuring work answers the…",
-      "Rather, salary offers are based on a wide range of factors including relevant skills, training, experience, education, and, where…",
-      "#LI-Hybrid Working Arrangements The majority of our roles operate on a hybrid working pattern, with 3+ days office attendance required.",
-      "However, it is essential that all information you provide truthfully and accurately reflects your own experience, skills, and…"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/theeconomistgroup/jobs/5008732101",
-    "posted_at": "2026-12-15T12:41:23Z"
-  },
-  {
-    "id": "gh-staffbase-8950848002",
-    "title": "Senior Forward Deployed Engineer - Global Markets",
-    "company": "Staffbase",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "About Staffbase We inspire people to achieve great things together. Our mission is to help organizations unlock the power of inspirational communication with the first AI-native Employee Experience Platform",
-    "requirements": [
-      "Our mission is to help organizations unlock the power of inspirational communication with the first AI-native Employee Experience Platform",
-      "Paul, our diverse team of 550+ employees supports 1,500+ customers—reaching over 14 million employees—in transforming their employee…",
-      "Helping bring structure and engineering standards to the team, and mentor less experienced engineers What you need to be successful 5+…",
-      "Offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/staffbase/jobs/8950848002",
-    "posted_at": "2026-12-15T11:51:53Z"
-  },
-  {
-    "id": "gh-datadog-8471177",
-    "title": "Partner Marketing Manager - Technology Partnerships",
-    "company": "Datadog",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Datadog is seeking a Partner Marketing Manager, Technology Partnerships to lead co-marketing programs with our Independent Software Vendor (ISV) and frontier AI lab partners. In this role, you will be the primary marketing counterpart to our Technology Partnerships team, owning strategy and…",
-    "requirements": [
-      "What You'll Do: Own and execute joint marketing programs with priority ISV and frontier AI lab partners, driving pipeline generation…",
-      "If you’re passionate about technology and want to grow your skills, we encourage you to apply.",
-      "Actual compensation is based on factors such as the candidate's skills, qualifications, and experience."
-    ],
-    "apply_url": "https://careers.datadoghq.com/detail/8471177/?gh_jid=8471177",
-    "posted_at": "2026-12-15T11:42:47Z"
-  },
-  {
-    "id": "ashby-lio-0838cc7d-54b0-411a-894c-9d6bfcfb8e16",
-    "title": "Value Engineering",
-    "company": "Lio",
-    "city": "New York, NY",
-    "job_type": "Full-time",
-    "summary": "THE OPPORTUNITY AI is fundamentally changing how enterprises operate. As AI agents become capable of executing increasingly complex workflows, enterprise customers expect more than presentations—they want to see working solutions inside their own environments.",
-    "requirements": [
-      "- Bring strong technical fundamentals, whether through a degree in Computer Science, Software Engineering, or a related field, or through…",
-      "At Lio, we're building the AI workforce for procurement.",
-      "As a Value Engineer at Lio, you're much more than a technical expert supporting Sales."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/lio/0838cc7d-54b0-411a-894c-9d6bfcfb8e16",
-    "posted_at": "2026-12-15T11:16:20Z"
-  },
-  {
-    "id": "gh-quberesearchandtechnologies-8777855002",
-    "title": "2027 – Internship or Graduate, FPGA Engineering",
-    "company": "Qube Research & Technologies",
-    "city": "New York, NY",
-    "job_type": "Internship",
-    "summary": "2027 – Internship or Graduate, FPGA Engineering Programmes offered: Final-year internship, penultimate-year internship, some permanent opportunities Location: London Programme duration: 3–6 months, or full-time graduate, starting in 2027 Who qualifies: Penultimate or final-year students completing…",
-    "requirements": [
-      "2027 – Internship or Graduate, FPGA Engineering Programmes offered: Final-year internship, penultimate-year internship, some permanent…",
-      "Over the years, we have built a global research and execution platform spanning geographies, asset classes and trading horizons, from…",
-      "Our internships are designed to give students meaningful experience of that work.",
-      "Your future role at QRT Throughout the recruitment process, we’ll consider your skills and interests alongside the problems our teams are…",
-      "Work with modern FPGA technology – Gain hands-on experience with FPGA hardware, development tools and verification workflows used in…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002",
-    "posted_at": "2026-12-15T11:03:25Z"
-  },
-  {
-    "id": "gh-icapitalnetwork-8974895002",
-    "title": "Platform Implementation Specialist- Vice President",
-    "company": "iCapital",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "About the Role iCapital is seeking a Vice President to join its Implementation team as a senior team lead. The Implementation team sits within the Product organization and is responsible for managing platform integrations for both new and existing enterprise clients as well as managing the ongoing…",
-    "requirements": [
-      "The Implementation team sits within the Product organization and is responsible for managing platform integrations for both new and…",
-      "Manage the overall platform experience for existing clients including maximizing their consumption of the platform.",
-      "Qualifications 10+ years of experience in project management, client software implementations, relationship management within financial…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974895002",
-    "posted_at": "2026-12-15T11:02:34Z"
-  },
-  {
-    "id": "gh-ashfieldadvisory-8324232",
-    "title": "VP of Global Strategic Accounts, Inizio Ignite",
-    "company": "Inizio Ignite",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Vice President of Global Strategic Accounts Role Location: US East Coast – Boston, New York, Philadelphia areas preferred About Inizio Inizio is a global partner with over 10,500 experts operating in more than 50 countries. We support health and life science companies by turning science into…",
-    "requirements": [
-      "This role requires a deep understanding of the life sciences and healthcare landscape, strong client relationship development skills, and…",
-      "Here’s what you’ll need: Demonstrated experience in sales or business development within life sciences, healthcare consulting, or related…",
-      "Demonstrated experience with one or more sales methodologies that involve pipeline filling / prospecting, advancing existing deals, closing…",
-      "Knowledge and familiarity with Ignite services and solutions (may be limited to one Ignite business today).",
-      "Ability to tailor Ignite services and solutions in a way that delivers optimal client value, even if there is internal ambiguity or…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/ashfieldadvisory/jobs/8324232",
-    "posted_at": "2026-12-15T10:57:19Z"
-  },
-  {
-    "id": "gh-researchpartnership-8385836",
-    "title": "Director",
-    "company": "Inizio Ignite | Research Partnership",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "About us: We invite you to come grow with us. Inizio Ignite is the global advisory partner for health and life sciences, encompassing connected expertise across Research Partnership, Putnam, Vynamic, and STEM.",
-    "requirements": [
-      "Your primary role: Lead research projects and project teams with a high degree of autonomy, ensuring delivery of high-quality outputs Act…",
-      "This range may differ based on your experience and skill set, geographic location, and cost of living considerations.",
-      "If you're excited about this role, but your experience doesn't perfectly fit every qualification, we encourage you to apply anyway."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/researchpartnership/jobs/8385836",
-    "posted_at": "2026-12-15T10:57:16Z"
-  },
-  {
-    "id": "ashby-harvey-161de0e8-7def-4650-8205-7c8566489453",
-    "title": "Customer Success Manager, Enterprise Public Sector",
-    "company": "Harvey",
-    "city": "New York, NY",
-    "job_type": "Full-time",
-    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
-    "requirements": [
-      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
-      "Harvey is FedRAMP certified, and you will be a key voice back into product and operations on how these clients use Harvey, what they need…",
-      "This is a rare chance to help build a generational company at a true inflection point."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/harvey/161de0e8-7def-4650-8205-7c8566489453",
-    "posted_at": "2026-12-15T01:29:06Z"
-  },
-  {
-    "id": "gh-firstglobalmanagementservicesinc-5326858007",
-    "title": "Financial Reporting Analyst",
-    "company": "First Global Management Services, Inc.",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Financial Reporting Analyst position at First Global Management Services, Inc. in New York, NY. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://firstagency.com/position/?job=5326858007&gh_jid=5326858007",
-    "posted_at": "2026-12-15T00:54:58Z"
-  },
-  {
-    "id": "gh-assemblyai-4764412005",
-    "title": "Commercial Counsel",
-    "company": "AssemblyAI",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Commercial Counsel position at AssemblyAI in New York, NY. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/assemblyai/jobs/4764412005",
-    "posted_at": "2026-12-15T00:46:52Z"
-  },
-  {
-    "id": "gh-tripactions-8486315",
-    "title": "Enterprise Launch Manager",
-    "company": "Navan",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Enterprise Launch Manager position at Navan in New York, NY. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://navan.com/careers/openings?gh_jid=8486315",
-    "posted_at": "2026-12-15T00:35:31Z"
-  },
-  {
-    "id": "gh-survata-8789886002",
-    "title": "Sales Director",
-    "company": "Upwave",
-    "city": "New York, NY",
-    "job_type": "Other",
-    "summary": "Sales Director position at Upwave in New York, NY. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/survata/jobs/8789886002",
-    "posted_at": "2026-12-15T00:29:26Z"
   }
 ]

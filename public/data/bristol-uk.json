@@ -1,5 +1,37 @@
 [
   {
+    "id": "ashby-mimica-9fb373af-fcb0-42f0-8803-83fbf7bb961b",
+    "title": "Senior/Lead Python Engineer - Remote (UK)",
+    "company": "Mimica",
+    "city": "Bristol, UK",
+    "job_type": "Full-time",
+    "summary": "WHAT WE ARE BUILDING Mimica https://www.mimica.ai/careers is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity.",
+    "requirements": [
+      "You'll go through one shared interview process, and we'll match you with the team where your experience has the most impact.",
+      "Not because companies don’t want to become more efficient, but because they don’t know where to start.",
+      "Mimica automatically analyzes your team’s work, then generates the AI agents to execute it."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/mimica/9fb373af-fcb0-42f0-8803-83fbf7bb961b",
+    "posted_at": "2026-12-21T19:29:56Z"
+  },
+  {
+    "id": "ashby-halobraid-cc629132-8f9e-4d01-adce-47ee06eb9878",
+    "title": "Test & Development Engineer",
+    "company": "Halobraid",
+    "city": "Bristol, UK",
+    "job_type": "Full-time",
+    "summary": "Halo is a technology company building the future of haircare for all textures through exceptional engineering and human-centered design. We create category-defining products built for the complexities others overlook.",
+    "requirements": [
+      "Requirements - 4+ years of experience in test engineering, product validation, or a related engineering discipline.",
+      "- Demonstrated experience independently designing and building mechanical or electromechanical test rigs.",
+      "- Strong hands-on mechanical and electrical engineering skills, including sensors, actuators, instrumentation, and data acquisition.",
+      "- Experience developing test plans, defining acceptance criteria, and translating engineering requirements into measurable tests.",
+      "- Proficiency with Python or similar tools for test automation and data analysis."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/halobraid/cc629132-8f9e-4d01-adce-47ee06eb9878",
+    "posted_at": "2026-12-21T13:47:20Z"
+  },
+  {
     "id": "gh-graphcore-8458643002",
     "title": "Director, Silicon DFT",
     "company": "Graphcore",

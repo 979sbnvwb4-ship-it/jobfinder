@@ -1,5 +1,634 @@
 [
   {
+    "id": "ashby-quindar-a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e",
+    "title": "Sr Backend Software Engineer, Command & Control (Python)",
+    "company": "Quindar",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "Quindar Quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. Our platform replaces fragmented, legacy ground systems with an integrated, automation-driven approach that brings modern software velocity to space…",
+    "requirements": [
+      "Aerospace experience isn’t required.",
+      "We’re a small, fast-moving team with deep aerospace and software roots, energized by big challenges and motivated by the impact we have on…",
+      "If you want to work with sharp, ambitious people who push boundaries, move quickly, and are excited to take space operations to the next…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/quindar/a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e",
+    "posted_at": "2026-12-22T00:52:29Z"
+  },
+  {
+    "id": "gh-saatva-4562466009",
+    "title": "Senior Copywriter - Los Angeles, CA (Full-Time, Fixed-Term (6 Months))",
+    "company": "Saatva",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "Senior Copywriter - Los Angeles, CA (Full-Time, Fixed-Term (6 Months)) position at Saatva in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/saatva/jobs/4562466009",
+    "posted_at": "2026-12-22T00:20:21Z"
+  },
+  {
+    "id": "ashby-ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "title": "Data Engineer",
+    "company": "Ashby",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT THIS ROLE 👋 Hi, I’m Kevin https://www.linkedin.com/in/adamantine/. I manage the Data team and our analytics products at Ashby.",
+    "requirements": [
+      "Ideally, deep experience and familiarity with dbt, Snowflake and AWS or similar cloud providers - Proficiency with data orchestration and…",
+      "Fivetran, Polytomic) - Expert proficiency in SQL, strong proficiency in Python - Experience with custom ETL and “reverse ETL” development…",
+      "REST APIs and webhooks - Experience modeling and working with product analytics events - Strong analytical thinking and familiarity with…",
+      "product or go-to-market teammates, to identify and plan related data efforts YOU COULD BE A GREAT FIT IF - You have working experience in…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "posted_at": "2026-12-21T23:58:26Z"
+  },
+  {
+    "id": "gh-mediaalpha-8973404002",
+    "title": "Principal Data Scientist",
+    "company": "MediaAlpha",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Principal Data Scientist position at MediaAlpha in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mediaalpha/jobs/8973404002",
+    "posted_at": "2026-12-21T23:52:32Z"
+  },
+  {
+    "id": "gh-sweetgreen-8274951",
+    "title": "Executive Business Partner",
+    "company": "sweetgreen",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Executive Business Partner position at sweetgreen in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.sweetgreen.com/jobs/8274951?gh_jid=8274951",
+    "posted_at": "2026-12-21T23:33:03Z"
+  },
+  {
+    "id": "gh-cranialtechnologies-8995424002",
+    "title": "Regional Traveling Registered Nurse - California",
+    "company": "Cranial Technologies",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Regional Traveling Registered Nurse - California position at Cranial Technologies in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/cranialtechnologies/jobs/8995424002",
+    "posted_at": "2026-12-21T23:28:00Z"
+  },
+  {
+    "id": "gh-cranialtechnologies-8995421002",
+    "title": "Regional Traveling Physical Therapist - California",
+    "company": "Cranial Technologies",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Regional Traveling Physical Therapist - California position at Cranial Technologies in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/cranialtechnologies/jobs/8995421002",
+    "posted_at": "2026-12-21T23:26:27Z"
+  },
+  {
+    "id": "gh-cranialtechnologies-8995423002",
+    "title": "Regional Traveling Occupational Therapist - California",
+    "company": "Cranial Technologies",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Regional Traveling Occupational Therapist - California position at Cranial Technologies in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/cranialtechnologies/jobs/8995423002",
+    "posted_at": "2026-12-21T23:26:26Z"
+  },
+  {
+    "id": "gh-cranialtechnologies-8995422002",
+    "title": "Regional Traveling Orthotist - California",
+    "company": "Cranial Technologies",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Regional Traveling Orthotist - California position at Cranial Technologies in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/cranialtechnologies/jobs/8995422002",
+    "posted_at": "2026-12-21T23:26:24Z"
+  },
+  {
+    "id": "gh-cranialtechnologies-8995425002",
+    "title": "Regional Traveling Certified Prosthetist Orthotist - California",
+    "company": "Cranial Technologies",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Regional Traveling Certified Prosthetist Orthotist - California position at Cranial Technologies in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/cranialtechnologies/jobs/8995425002",
+    "posted_at": "2026-12-21T23:26:22Z"
+  },
+  {
+    "id": "gh-la28careers-8203594003",
+    "title": "Vice President, City Integration Group",
+    "company": "LA28 (Web)",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Vice President, City Integration Group position at LA28 (Web) in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8203594003",
+    "posted_at": "2026-12-21T23:04:00Z"
+  },
+  {
+    "id": "gh-lpc-5334059007",
+    "title": "Associate Project Manager, Construction and Development",
+    "company": "Lincoln Property Company",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Associate Project Manager, Construction and Development position at Lincoln Property Company in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lpc/jobs/5334059007",
+    "posted_at": "2026-12-21T22:47:16Z"
+  },
+  {
+    "id": "gh-lpc-5334046007",
+    "title": "Project Manager, Construction and Development",
+    "company": "Lincoln Property Company",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Project Manager, Construction and Development position at Lincoln Property Company in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lpc/jobs/5334046007",
+    "posted_at": "2026-12-21T22:43:28Z"
+  },
+  {
+    "id": "gh-prenuvo-4766384005",
+    "title": "MRI Technologist",
+    "company": "Prenuvo",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "MRI Technologist position at Prenuvo in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://app.careerpuck.com/job-board/prenuvo/job/4766384005?gh_jid=4766384005",
+    "posted_at": "2026-12-21T22:40:42Z"
+  },
+  {
+    "id": "gh-sweetgreen-8497724",
+    "title": "Sr. Director, Talent and Culture",
+    "company": "sweetgreen",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Sr. Director, Talent and Culture position at sweetgreen in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.sweetgreen.com/jobs/8497724?gh_jid=8497724",
+    "posted_at": "2026-12-21T22:06:10Z"
+  },
+  {
+    "id": "lever-xsolla-884fb237-d223-41d6-8edb-06c060016f69",
+    "title": "IT Support Specialist",
+    "company": "Xsolla",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT YOU We are looking for a hands-on Technical Support Specialist to join our Corporate IT team at our Los Angeles headquarters. You will be the go-to IT person on site.",
+    "requirements": [
+      "You will resolve escalated issues for employees, keep the LA office's network and meeting rooms running, and make sure every new hire…",
+      "You enjoy solving problems, explain technical topics clearly to non-technical colleagues, and like working with a global team across time…",
+      "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video…"
+    ],
+    "apply_url": "https://jobs.lever.co/xsolla/884fb237-d223-41d6-8edb-06c060016f69",
+    "posted_at": "2026-12-21T21:49:55Z"
+  },
+  {
+    "id": "gh-parallel-5230734007",
+    "title": "Senior Manufacturing Engineer",
+    "company": "Parallel Systems",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Senior Manufacturing Engineer position at Parallel Systems in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/parallel/jobs/5230734007?gh_jid=5230734007",
+    "posted_at": "2026-12-21T21:44:48Z"
+  },
+  {
+    "id": "gh-k2spacecorporation-5517388008",
+    "title": "Senior Avionics Test Engineer",
+    "company": "K2 Space",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Senior Avionics Test Engineer position at K2 Space in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5517388008",
+    "posted_at": "2026-12-21T21:41:44Z"
+  },
+  {
+    "id": "gh-tubitv-8265869",
+    "title": "Director, Creator Growth",
+    "company": "Tubi",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Director, Creator Growth position at Tubi in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8265869",
+    "posted_at": "2026-12-21T21:12:11Z"
+  },
+  {
+    "id": "gh-cleerlyhealth-6274692004",
+    "title": "Strategic Sales Director- West",
+    "company": "Cleerly",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Strategic Sales Director- West position at Cleerly in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://cleerly.com/careers-board?gh_jid=6274692004",
+    "posted_at": "2026-12-21T20:50:24Z"
+  },
+  {
+    "id": "gh-newrelic-5517239008",
+    "title": "Technical Success Manager I - Onboarding & Value Realization (West)",
+    "company": "New Relic",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Technical Success Manager I - Onboarding & Value Realization (West) position at New Relic in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5517239008",
+    "posted_at": "2026-12-21T20:45:43Z"
+  },
+  {
+    "id": "ashby-mariner-careers-efe75129-e75d-4e85-b5f6-b940c898dd97",
+    "title": "Director, Estate Planning",
+    "company": "Mariner Careers",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "JOB SUMMARY The Director, Estate Planning is responsible for delivering sophisticated estate planning strategies to ultra-high-net-worth (UHNW) clients. This role partners closely with wealth advisors and tax, investment, trust, and insurance teams to design and implement customized wealth…",
+    "requirements": [
+      "The Director serves as a subject matter expert and trusted resource while contributing to the firm’s planning capabilities and overall…",
+      "RESPONSIBILITIES - Develop and deliver advanced estate planning strategies for UHNW clients, including trusts, gifting strategies, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/mariner-careers/efe75129-e75d-4e85-b5f6-b940c898dd97",
+    "posted_at": "2026-12-21T20:38:47Z"
+  },
+  {
+    "id": "lever-harrisonst-278ad638-873a-4993-9123-5b6bb12ea6f8",
+    "title": "Credit Associate",
+    "company": "Harrisonst",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "Harrison Street Asset Management (\"HSAM\") is a leading global alternative investment management firm focused on real estate, infrastructure, and credit strategies across North America and Europe. Headquartered in Chicago, Toronto, and London with offices across North America, Europe, Asia and the…",
+    "requirements": [
+      "The ideal candidate will be motivated, detail-oriented, and demonstrate a combination of applicable work experience and a passion for real…",
+      "Founded on a culture of innovation, HSAM is an early mover in alternative real estate and mid-market infrastructure.",
+      "Today, the firm’s global team, consisting of more than 520 professionals, is committed to creating long-term value through deep sector…"
+    ],
+    "apply_url": "https://jobs.lever.co/harrisonst/278ad638-873a-4993-9123-5b6bb12ea6f8",
+    "posted_at": "2026-12-21T20:38:36Z"
+  },
+  {
+    "id": "gh-flexport-8432561",
+    "title": "Technical Recruiter",
+    "company": "Flexport",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Technical Recruiter position at Flexport in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8432561",
+    "posted_at": "2026-12-21T20:03:34Z"
+  },
+  {
+    "id": "gh-flexport-8432559",
+    "title": "Recruiter",
+    "company": "Flexport",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Recruiter position at Flexport in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8432559",
+    "posted_at": "2026-12-21T20:03:28Z"
+  },
+  {
+    "id": "ashby-creatoriq-8f54f3e8-f6fd-4eec-a0bf-36dd1d04201f",
+    "title": "Senior Manager of Customer Success",
+    "company": "Creatoriq",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "SENIOR MANAGER, CUSTOMER SUCCESS As Senior Manager of Customer Success, you will play a key leadership role within CreatorIQ’s Enterprise Customer Success organization, leading and developing a team of Customer Success Partners responsible for some of our most complex and high-value customers. You…",
+    "requirements": [
+      "This role requires a strong combination of people leadership, commercial acumen, Enterprise Customer Success experience, and meaningful…",
+      "You will also serve as an escalation point and strategic partner for selected Enterprise customers, working alongside senior CS leadership…",
+      "You will coach your team to move beyond reactive account management toward strategic, value-led customer partnerships, while building…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/creatoriq/8f54f3e8-f6fd-4eec-a0bf-36dd1d04201f",
+    "posted_at": "2026-12-21T20:00:10Z"
+  },
+  {
+    "id": "gh-mgac-4339538009",
+    "title": "Junior to Mid Construction Project Manager",
+    "company": "MGAC",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Junior to Mid Construction Project Manager position at MGAC in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mgac/jobs/4339538009",
+    "posted_at": "2026-12-21T19:59:53Z"
+  },
+  {
+    "id": "gh-pmc-4766348005",
+    "title": "PMC: Director, Legal, PMX Global, LLC",
+    "company": "Penske Media Corp.",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "PMC: Director, Legal, PMX Global, LLC position at Penske Media Corp. in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.pmc.com/join-our-team/?gh_jid=4766348005#/jobs/4766348005",
+    "posted_at": "2026-12-21T19:49:10Z"
+  },
+  {
+    "id": "ashby-suno-e3ba8b9c-b1a4-43af-bafb-bb0a6afaa5cc",
+    "title": "Senior/Staff Software Engineer, Songkick & Live Experiences",
+    "company": "Suno",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "ABOUT SUNO We're building the world's first creative entertainment platform, where the entire world can feel the joy and fulfillment of making music. Music is for everyone: Our users include everyone from grandmothers creating songs for their loved ones, to Grammy winners using Suno Studio, our…",
+    "requirements": [
+      "Building the future of entertainment requires ambition.",
+      "The pace is fast, the problems are hard, and the work demands ownership and intensity.",
+      "For the right people, it’s incredibly rewarding: a chance to shape a new medium, work with a small team that cares deeply about quality…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/suno/e3ba8b9c-b1a4-43af-bafb-bb0a6afaa5cc",
+    "posted_at": "2026-12-21T19:40:14Z"
+  },
+  {
+    "id": "gh-seenhealth-5517451008",
+    "title": "Nutrition Services Associate",
+    "company": "Seen Health",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Nutrition Services Associate position at Seen Health in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.seenhealth.org/careers?gh_jid=5517451008",
+    "posted_at": "2026-12-21T19:04:17Z"
+  },
+  {
+    "id": "gh-pearceservices-5472838008",
+    "title": "Generator Technician",
+    "company": "Pearce Services",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Generator Technician position at Pearce Services in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pearceservices/jobs/5472838008",
+    "posted_at": "2026-12-21T18:58:59Z"
+  },
+  {
+    "id": "gh-tubescience52-5333508007",
+    "title": "Visual Strategist",
+    "company": "TubeScience",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Visual Strategist position at TubeScience in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tubescience52/jobs/5333508007",
+    "posted_at": "2026-12-21T18:29:36Z"
+  },
+  {
+    "id": "gh-rexfordindustrial-6294276004",
+    "title": "Senior Manager, Pre-Construction & Estimating",
+    "company": "Rexford Industrial",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Senior Manager, Pre-Construction & Estimating position at Rexford Industrial in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/rexfordindustrial/jobs/6294276004",
+    "posted_at": "2026-12-21T18:20:29Z"
+  },
+  {
+    "id": "lever-zeneducate-1308ee11-d2f7-408f-bf1b-d2a082c2fc92",
+    "title": "SPED Programming Manager",
+    "company": "Zeneducate",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "SPED Programming Manager position at Zeneducate in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://jobs.lever.co/zeneducate/1308ee11-d2f7-408f-bf1b-d2a082c2fc92",
+    "posted_at": "2026-12-21T17:57:40Z"
+  },
+  {
+    "id": "gh-syskahennessy-6976314",
+    "title": "Senior Electrical Engineer/Designer",
+    "company": "Syska Hennessy Group",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Senior Electrical Engineer/Designer position at Syska Hennessy Group in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/syskahennessy/jobs/6976314",
+    "posted_at": "2026-12-21T17:41:48Z"
+  },
+  {
+    "id": "ashby-centerfield-05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
+    "title": "Software Engineer Intern (6-Month)",
+    "company": "Centerfield",
+    "city": "Los Angeles, CA",
+    "job_type": "Internship",
+    "summary": "Hi, We're Centerfield! Supercharged customer acquisition.",
+    "requirements": [
+      "Job Requirements - Hands-on experience writing, debugging, and testing code through cours",
+      "Centerfield delivers outcome-based digital marketing solutions and personalized omnichannel experiences for the world’s leading brands.",
+      "Powered by our proprietary Dugout platform, Centerfield acquires customers at scale for leading residential service, insurance, e-commerce…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
+    "posted_at": "2026-12-21T17:28:31Z"
+  },
+  {
+    "id": "ashby-jellyfishcareers-fba11dba-1f60-4d06-9f59-18955a9ed0b5",
+    "title": "Senior Social Content Manager",
+    "company": "Jellyfishcareers",
+    "city": "Los Angeles, CA",
+    "job_type": "Full-time",
+    "summary": "At Jellyfish we believe that our individual differences are our greatest assets. We are passionate about empowering every employee to reach their full potential and contribute their unique perspectives to our collaborative environment.",
+    "requirements": [
+      "We are an equal opportunity employer and firmly believe that a diverse and inclusive workforce drives innovation and leads to better…",
+      "All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender…",
+      "Jellyfish is a global digital marketing agency; a unique fusion of tech enthusiasts, creative minds, and media and data experts all united…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/jellyfishcareers/fba11dba-1f60-4d06-9f59-18955a9ed0b5",
+    "posted_at": "2026-12-21T17:14:23Z"
+  },
+  {
+    "id": "gh-blankstreet-8240712003",
+    "title": "Cafe Manager | West Hollywood",
+    "company": "Blank Street",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Cafe Manager | West Hollywood position at Blank Street in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/blankstreet/jobs/8240712003",
+    "posted_at": "2026-12-21T17:06:25Z"
+  },
+  {
+    "id": "gh-onemedical-8355901",
+    "title": "Early Career - Primary Care Physician - Internal Medicine (Adults) - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Los Angeles, CA",
+    "job_type": "Internship",
+    "summary": "Early Career - Primary Care Physician - Internal Medicine (Adults) - Sign-On Bonus Available, 4 days in clinic, 1 day remote position at One Medical in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8355901?gh_jid=8355901",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8499692",
+    "title": "Per Diem Primary Care Nurse Practitioner or Physician Assistant (Casual Employee)",
+    "company": "One Medical",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Per Diem Primary Care Nurse Practitioner or Physician Assistant (Casual Employee) position at One Medical in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8499692?gh_jid=8499692",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8499773",
+    "title": "Per Diem Primary Care Physician (Casual Employee)",
+    "company": "One Medical",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Per Diem Primary Care Physician (Casual Employee) position at One Medical in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8499773?gh_jid=8499773",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-onemedical-8457045",
+    "title": "Primary Care Physician (Adults 14+) - Sign-On Bonus Available, 4 days in clinic, 1 day remote",
+    "company": "One Medical",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Primary Care Physician (Adults 14+) - Sign-On Bonus Available, 4 days in clinic, 1 day remote position at One Medical in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "http://www.onemedical.com/careers/all-departments/8457045?gh_jid=8457045",
+    "posted_at": "2026-12-21T16:56:21Z"
+  },
+  {
+    "id": "gh-bombas-8476677",
+    "title": "Director, Wholesale Compliance & Fulfillment",
+    "company": "Bombas",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Director, Wholesale Compliance & Fulfillment position at Bombas in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/bombas/jobs/8476677",
+    "posted_at": "2026-12-21T16:49:48Z"
+  },
+  {
+    "id": "gh-veterinaryemergencygroupst-6301962004",
+    "title": "Emergency Veterinary Nursing Trainer - Beverly Grove, CA",
+    "company": "Veterinary Emergency Group (VEG)",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Emergency Veterinary Nursing Trainer - Beverly Grove, CA position at Veterinary Emergency Group (VEG) in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6301962004?gh_jid=6301962004",
+    "posted_at": "2026-12-21T16:23:35Z"
+  },
+  {
+    "id": "gh-mcmastercarr-4088030009",
+    "title": "Leadership, Strategy, & Operations - Customer Service, Fulfillment, & Automation",
+    "company": "McMaster-Carr",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Leadership, Strategy, & Operations - Customer Service, Fulfillment, & Automation position at McMaster-Carr in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mcmastercarr/jobs/4088030009",
+    "posted_at": "2026-12-21T16:18:52Z"
+  },
+  {
+    "id": "gh-avepoint-8356749",
+    "title": "Customer Success Manager",
+    "company": "AvePoint",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Customer Success Manager position at AvePoint in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8356749",
+    "posted_at": "2026-12-21T15:12:41Z"
+  },
+  {
+    "id": "gh-onetrust-8506220",
+    "title": "Enterprise Account Executive, New Logo",
+    "company": "OneTrust",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "Enterprise Account Executive, New Logo position at OneTrust in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8506220",
+    "posted_at": "2026-12-21T14:38:36Z"
+  },
+  {
     "id": "gh-databricks-8937973002",
     "title": "Named Core Account Executive- Media",
     "company": "Databricks",
@@ -46,6 +675,19 @@
     ],
     "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002",
     "posted_at": "2026-12-21T09:35:35Z"
+  },
+  {
+    "id": "gh-smcp-8367322002",
+    "title": "PT Keyholder, MAJE, Century City, California",
+    "company": "SMCP NORTH AMERICA (US, CANADA)",
+    "city": "Los Angeles, CA",
+    "job_type": "Other",
+    "summary": "PT Keyholder, MAJE, Century City, California position at SMCP NORTH AMERICA (US, CANADA) in Los Angeles, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/smcp/jobs/8367322002",
+    "posted_at": "2026-12-21T01:07:01Z"
   },
   {
     "id": "gh-communitymanager-5324490007",
@@ -2522,796 +3164,5 @@
     ],
     "apply_url": "https://boards.greenhouse.io/buzzfeed/jobs/8499544?gh_jid=8499544",
     "posted_at": "2026-12-18T20:27:13Z"
-  },
-  {
-    "id": "gh-buzzfeed-8501872",
-    "title": "Senior Account Manager",
-    "company": "Employment Opportunities at BuzzFeed, Inc.",
-    "city": "Los Angeles, CA",
-    "job_type": "Internship",
-    "summary": "(Nasdaq: BZFD) is home to the best of the internet with a mission to spread joy and truth. Across entertainment, news, food, pop culture, and commerce, our brands drive conversation and inspire what audiences watch, read, and buy now — and into the future.",
-    "requirements": [
-      "We reserve the ability to adjust the final compensation for this role based on the final candidate's experience, skillset, certifications…",
-      "You Will Partner with Sales and internal teams to develop tailored campaign strategies and proposal materials for client opportunities…",
-      "Opportunities for personal and professional growth through work experience, offerings from our in-house Learning Team, our Employee…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/buzzfeed/jobs/8501872?gh_jid=8501872",
-    "posted_at": "2026-12-18T20:26:40Z"
-  },
-  {
-    "id": "lever-cgsfederal-d67af3ea-ac06-4bc3-8bc3-b44a35769c5d",
-    "title": "Law Clerk I",
-    "company": "Cgsfederal",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "Law Clerk I Employment Type: Full Time, Mid-Level Department: Legal CGS is seeking a Law Clerk to join our team supporting the legal mission of a large federal agency. This position will allow candidates to demonstrate expertise in providing litigation support tasks like cite checking, document…",
-    "requirements": [
-      "Skills and attributes for success: - Works under the direction of a Project Supervisor or Project Manager.",
-      "Qualifications: - Requires Juris Doctor (JD) degree, or currently attending an ABA-accredited law school, having completed at least one…",
-      "- Requires sound working knowledge of federal and state court systems, legal research procedures, and legal research resources.",
-      "- Thorough knowledge of legal research tools such as LEXIS and Westlaw.",
-      "- Extensive experience with cite checking and blue book."
-    ],
-    "apply_url": "https://jobs.lever.co/cgsfederal/d67af3ea-ac06-4bc3-8bc3-b44a35769c5d",
-    "posted_at": "2026-12-18T20:09:30Z"
-  },
-  {
-    "id": "gh-la28careers-8237417003",
-    "title": "Sport - Services Lead",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "We are on a singular mission to create an Olympic and Paralympic Games that celebrate all that this city and country have to offer…",
-      "for the first time in 32 years and Los Angeles’ third time hosting an Olympic Games and first time welcoming the Paralympic Games.",
-      "Working closely with Sport Managers, Technical Operations leadership, and cross-functional teams, the Services Lead supports operational…",
-      "Required Qualifications 4+ years of experience in international sporting events, sport operations, event services, or major event delivery.",
-      "Experience collaborating with National and International Federations or other sport governing bodies on major competitions."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8237417003",
-    "posted_at": "2026-12-18T20:06:51Z"
-  },
-  {
-    "id": "gh-la28careers-8238189003",
-    "title": "Sport - Technical Operations Manager",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "We are on a singular mission to create an Olympic and Paralympic Games that celebrate all that this city and country have to offer…",
-      "for the first time in 32 years and Los Angeles’ third time hosting an Olympic Games and first time welcoming the Paralympic Games.",
-      "Required Qualifications Bachelor's degree in Sports Management, Event Management, Business Administration, or a related field, or…",
-      "5+ years of experience in technical operations, sport competition management, or major event delivery.",
-      "Experience planning and executing national or international sporting competitions."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8238189003",
-    "posted_at": "2026-12-18T20:05:59Z"
-  },
-  {
-    "id": "gh-la28careers-8237496003",
-    "title": "Senior Associate, Hospitality Marketing and Brand",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "Required Competencies 4+ years of professional experience in brand management, marketing operations, creative management or sponsorship…",
-      "Proven ability to build and run workback schedules, manage multi-layered project trackers and coordinate cross-functional handoffs across…",
-      "Experience liaising between internal creative teams, external agency partners and governing bodies to keep approvals on schedule.",
-      "Proficiency in InDesign, Illustrator, Figma and Microsoft Office products to review, annotate and route design files.",
-      "Valued Experience Experience navigating rights approvals across multiple brand and design systems."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8237496003",
-    "posted_at": "2026-12-18T19:55:54Z"
-  },
-  {
-    "id": "gh-crunchyroll-8463375",
-    "title": "Staff Software Engineer, Studio & Experimentation",
-    "company": "Crunchyroll, LLC",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Crunchyroll Founded by fans, Crunchyroll delivers the art and culture of anime to a passionate community. We super-serve over 100 million anime and manga fans across 200+ countries and territories, and help them connect with the stories and characters they crave.",
-    "requirements": [
-      "Whether that experience is online or in-person, streaming video, theatrical, games, merchandise, events and more, it’s powered by the anime…",
-      "What you’ll bring Minimum of 12+ years experience.",
-      "Significant professional software engineering experience, including experience operating production systems and leading technical work at…",
-      "Strong frontend application engineering experience, including React and TypeScript or closely transferable experience and a credible path…",
-      "Experience designing systems that span multiple services or teams, with clear contracts, explicit ownership, and reliable behavior under…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/crunchyroll/jobs/8463375?gh_jid=8463375",
-    "posted_at": "2026-12-18T19:50:44Z"
-  },
-  {
-    "id": "gh-crunchyroll-8447928",
-    "title": "Senior Software Engineer, Manga (Mobile)",
-    "company": "Crunchyroll, LLC",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Crunchyroll Founded by fans, Crunchyroll delivers the art and culture of anime to a passionate community. We super-serve over 100 million anime and manga fans across 200+ countries and territories, and help them connect with the stories and characters they crave.",
-    "requirements": [
-      "Whether that experience is online or in-person, streaming video, theatrical, games, merchandise, events and more, it’s powered by the anime…",
-      "Bring mobile engineering experience to Manga app integrations and cross-platform user journeys; collaborate with Link U’s iOS and Android…",
-      "What you’ll bring Minimum of 8+ years experience.",
-      "Senior-level experience shipping and operating user-facing software, with strong frontend engineering skills.",
-      "Experience building production web applications with modern JavaScript/TypeScript frameworks; React experience is valuable."
-    ],
-    "apply_url": "https://boards.greenhouse.io/crunchyroll/jobs/8447928?gh_jid=8447928",
-    "posted_at": "2026-12-18T19:47:58Z"
-  },
-  {
-    "id": "gh-marksman-4558236009",
-    "title": "Retail Security Officer – Los Angeles, CA",
-    "company": "Marksman Security LLC",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Marksman Security is built on serving our clients and building careers – just like yours. We are trusted by some of the most well-known companies and properties in the country while remaining dedicated to building personalized security solutions that solve the needs of every customer we support.",
-    "requirements": [
-      "If you are looking for a meaningful career, a culture of excellence, and the ability to make a difference, we want to talk to you!",
-      "Complete accurate shift logs, incident reports, and other required documentation.",
-      "Required Qualifications of Guards High school diploma or general education degree (GED).",
-      "Minimum of one to two years of customer service experience.",
-      "Valid driver’s license and acceptable driving record when driving is required for the assigned post."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/marksman/jobs/4558236009",
-    "posted_at": "2026-12-18T19:40:22Z"
-  },
-  {
-    "id": "gh-doordashusa-8500223",
-    "title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement",
-    "company": "DoorDash USA",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About the Team The Marketing Technology team builds the data, tools, and systems that help DoorDash acquire and retain customers and grow across Consumers, Dashers, and Merchants. We partner with Marketing, Ads, Product, Engineering, Analytics, and Data Science to turn complex data into trusted…",
-    "requirements": [
-      "We’re excited about you because you possess… 5+ years of experience building data pipelines and analytics models, or in a closely related…",
-      "Hands-on experience with Python or a comparable programming language for data pipelines, integrations, or automation.",
-      "Experience designing and maintaining ETL or ELT pipelines on a modern cloud data platform or warehouse, including orchestration, testing…",
-      "Experience working with large datasets and joining data across sources, including an understanding of keys, deduplication, data quality…",
-      "The ability to work with technical and non-technical partners, translate business questions into practical data solutions, and explain your…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500223",
-    "posted_at": "2026-12-18T19:39:48Z"
-  },
-  {
-    "id": "gh-doordashusa-8501052",
-    "title": "Associate Manager, Marketing Science, Organic Search & AI Discovery",
-    "company": "DoorDash USA",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About the Team The Marketing Technology team is responsible for delivering best-in-class tools, data, and processes so teams at DoorDash can effectively acquire new customers, drive retention, and grow new business lines across all our audiences. Our mission is to enable teams to deliver…",
-    "requirements": [
-      "You’re excited about this opportunity because you will… Lead measurement of agentic and AI search traffic: develop statistical models…",
-      "Background in NLP, LLM evaluation, prompt/citation tracking, or brand/sentiment measurement Experience measuring both B2C and B2B marketing…",
-      "We partner closely with Product, Engineering, Data Science, and Analytics teams to translate Marketing’s technology needs into measurable…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8501052",
-    "posted_at": "2026-12-18T19:28:32Z"
-  },
-  {
-    "id": "gh-marksman-4558313009",
-    "title": "Loss Prevention Agent – Los Angeles, CA",
-    "company": "Marksman Security LLC",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Marksman Security is built on serving our clients and building careers – just like yours. We are trusted by some of the most well-known companies and properties in the country while remaining dedicated to building personalized security solutions that solve the needs of every customer we support.",
-    "requirements": [
-      "If you are looking for a meaningful career, a culture of excellence, and the ability to make a difference, we want to talk to you!",
-      "Now Hiring: Loss Prevention Agent Location: Los Angeles, CA Pay: $27.50/hr Shift: All Shifts all days Site: Confidential Hiring Immediately…",
-      "Success requires patience, sound judgment, excellent documentation, and the confidence to act decisively only when all required elements…",
-      "Apply all required observation and evidence standards before initiating a detention or apprehension.",
-      "Testify in criminal or civil proceedings when required and maintain strict confidentiality throughout the investigative process."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/marksman/jobs/4558313009",
-    "posted_at": "2026-12-18T19:27:40Z"
-  },
-  {
-    "id": "gh-riotgames-8488312",
-    "title": "Senior Manager, Program Management - Global Event & Broadcast Production",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "At Riot Games, everything we do is grounded in our purpose: \"Make it better to be a player.\" The Global Event & Broadcast Production team serves players by crafting live experiences worthy of their time, passion, and investment. Whether it’s esports championships, community fan fests, or white…",
-    "requirements": [
-      "They focus on longer term planning, people resource modeling and alignment, cross-event programs, process hardening, and knowledge…",
-      "Responsibilities: Lead and develop the Planning & Operations team Own and maintain GEBP’s 3 year event roadmap Own new event request intake…",
-      "Own GEBP’s knowledge-management approach that captures best practices and other repeatable elements of event delivery Improve and…",
-      "Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of…"
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8488312?gh_jid=8488312",
-    "posted_at": "2026-12-18T19:22:34Z"
-  },
-  {
-    "id": "gh-monks-6254540004",
-    "title": "Office Manager",
-    "company": "Monks",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information.",
-    "requirements": [
-      "While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website (…",
-      "You will own office services, hospitality, facilities coordination, and employee experience, partnering with HR, IT, building management…",
-      "Employee Experience and Team Coordination Organize office lunches, team engagement activities, client hospitality, and event logistics…",
-      "About You The essentials: Experience in workplace management or coordination, including facilities, vendor relationships, hospitality, and…",
-      "Strong organizational skills and follow-through, with the ability to anticipate needs, manage competing requests, and shift priorities as…"
-    ],
-    "apply_url": "https://www.monks.com/careers/6254540004/job?gh_jid=6254540004",
-    "posted_at": "2026-12-18T19:07:11Z"
-  },
-  {
-    "id": "gh-parachutehome-8991943002",
-    "title": "Senior Manager, Social Media Strategy",
-    "company": "Parachute Home",
-    "city": "Los Angeles, CA",
-    "job_type": "Temporary",
-    "summary": "About This Role Parachute is looking for a Social Media Strategist to lead our social media strategy and strengthen social as a central pillar of our brand. This role will own our social strategy across Instagram, TikTok, Pinterest and YouTube, translating brand positioning, seasonal campaigns and…",
-    "requirements": [
-      "Who You Are 7+ years of experience in social media strategy, brand or content strategy, ideally within a consumer, lifestyle or design-led…",
-      "Demonstrated experience developing and owning multi-platform social strategies, supported by a portfolio of relevant work.",
-      "Deep working knowledge of Instagram, TikTok, Pinterest and YouTube, including platform-specific audiences, formats and best practices.",
-      "Strong creative instincts, with experience developing content concepts, writing creative briefs and contributing to campaign development.",
-      "Proficiency in social analytics, with the ability to connect channel performance to broader brand and business objectives."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/parachutehome/jobs/8991943002",
-    "posted_at": "2026-12-18T19:03:02Z"
-  },
-  {
-    "id": "gh-goodr-8977441002",
-    "title": "Global Merchandising Planner",
-    "company": "goodr",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "ABOUT GOODR We create and sell active eyewear for anyone. Interested in joining our team?",
-    "requirements": [
-      "HYBRID WORKING: This role is required to be in the Inglewood office every Tuesday and Thursday with the occasional third day thrown in.",
-      "PROFESSIONAL DEVELOPMENT: We have an all-company learning program so that we’re constantly leveling up our skills.",
-      "carryover, limited editions, discontinued models, and the revenue and margin each is expected to deliver Build gross margin plans and…",
-      "(Can you google a question?) WHAT YOU GET A role at a company that is going to the moon The opportunity to show up every day and have fun…",
-      "Salary range: $110K - $125K, final offer will be made within this range based on experience Medical, Dental, and Vision benefits 401(K)…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/goodr/jobs/8977441002",
-    "posted_at": "2026-12-18T18:50:06Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4537472009",
-    "title": "Senior Web Engineer (Remote)",
-    "company": "Fanatics Collectibles",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "As part of the broader Fanatics ecosystem, we’re reimagining the collectibles experience for fans, partners, and creators.",
-      "What We’re Looking For 6+ years of professional software engineering experience, including significant experience building and operating…",
-      "Strong experience with JavaScript or TypeScript and a modern web framework, such as React, Next.js, or a comparable technology."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4537472009",
-    "posted_at": "2026-12-18T18:44:24Z"
-  },
-  {
-    "id": "gh-beam-4765931005",
-    "title": "Site Director, BEAM Discovery LA",
-    "company": "Bridge to Enter Advanced Mathematics (BEAM)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About BEAM Bridge to Enter Advanced Mathematics (BEAM) creates pathways for students from low-income, low-access backgrounds to become scientists, mathematicians, engineers, and computer scientists. We provide BEAM students the same access to high-quality preparation in STEM as their more affluent…",
-    "requirements": [
-      "SITE DIRECTOR, BEAM DISCOVERY - LOS ANGELES and NEW YORK CITY Lead the leadership team, set the direction, and ensure the site delivers a…",
-      "BEAM Discovery is the first summer experience in BEAM's long-term pathway, introducing middle school students to deep mathematical thinking…",
-      "Reports to BEAM full-time program staff Directly supervises Director of Operations, Academic Director, Director of Student Life, and…",
-      "Oversee site-specific procedures and adaptations within BEAM guidance, ensuring required BEAM-wide protocols and nonnegotiable practices…",
-      "Maintain visibility across the program and monitor the overall student and staff experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/beam/jobs/4765931005",
-    "posted_at": "2026-12-18T18:40:44Z"
-  },
-  {
-    "id": "ashby-scribdinc-53bfecde-3738-4943-a45c-d3a58386d5d8",
-    "title": "Senior Content Operations Specialist",
-    "company": "Scribdinc",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "is on a mission to advance human understanding. Our four products — Scribd®, Slideshare®, Everand™, and Fable — help billions of people across the globe move beyond access and into insight, application, and expertise.",
-    "requirements": [
-      "Occasional in-person attendance is required for all Scribd, Inc.",
-      "CULTURE AT SCRIBD, INC.",
-      "We support a culture where our employees can be real and be bold; where we debate and commit as we embrace plot twists; and where every…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/ScribdInc/53bfecde-3738-4943-a45c-d3a58386d5d8",
-    "posted_at": "2026-12-18T18:39:36Z"
-  },
-  {
-    "id": "gh-la28careers-8197169003",
-    "title": "Manager, Games Delivery Services",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "Triage system-related user requests and coordinate with service providers to meet service-level agreements, maintain availability, and…",
-      "Experience with structured deployments, including user acceptance testing and release management for business-critical technology solutions.",
-      "Valued Experience Self-starter experience defining tasks, seeking feedback, and evolving work.",
-      "Ability to build strong relationships while setting expectations with diplomacy.",
-      "Experience implementing and managing organizational change effectively."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8197169003",
-    "posted_at": "2026-12-18T18:35:32Z"
-  },
-  {
-    "id": "gh-riotgames-8477899",
-    "title": "Senior Software Engineer, Core Services - VALORANT",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. As a Senior Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team objectives.",
-    "requirements": [
-      "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains.",
-      "You will also work with technical teams in Tencent to improve services delivery and operations in China, helping close divergences in…",
-      "Help other engineers grow through code reviews, knowledge sharing, and technical guidance.",
-      "Required Qualifications: 4+ years of experience as a software engineer.",
-      "BS degree or equivalent experience."
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8477899?gh_jid=8477899",
-    "posted_at": "2026-12-18T18:30:24Z"
-  },
-  {
-    "id": "gh-riotgames-8477901",
-    "title": "Staff Software Engineer, Core Services - VALORANT",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. As a Staff Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team objectives.",
-    "requirements": [
-      "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains.",
-      "You will work closely with technical teams in Tencent to improve services delivery and operations in China, closing divergences in…",
-      "Required Qualifications: 7+ years of experience as a software engineer.",
-      "BS degree or equivalent experience.",
-      "Professional experience building large-scale backend systems or game services."
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8477901?gh_jid=8477901",
-    "posted_at": "2026-12-18T18:29:30Z"
-  },
-  {
-    "id": "gh-riotgames-8434994",
-    "title": "Senior Software Engineer, Build Platforms - VALORANT",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in many broader domains. As a Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team goals.",
-    "requirements": [
-      "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in many broader domains.",
-      "Required Qualifications: 4+ years of experience as a software engineer.",
-      "BS degree or equivalent experience.",
-      "Experience architecting and maintaining developer-facing products and platforms, supporting complex workflows and emerging requirements.",
-      "Experience building automated build, test, and release pipelines."
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8434994?gh_jid=8434994",
-    "posted_at": "2026-12-18T18:28:52Z"
-  },
-  {
-    "id": "gh-doordashusa-8500235",
-    "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
-    "company": "DoorDash USA",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About the Team The Marketing Technology is responsible for delivering best-in-class tools, data, and processes so teams at DoorDash can effectively acquire new customers, drive retention, and grow new business lines across all our audiences, including Consumers, Dashers, and Merchants. Our mission…",
-    "requirements": [
-      "You’re excited about this opportunity because you will… Ship technical SEO/AEO improvements across DoorDash’s sites, including…",
-      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…",
-      "We partner closely with Product, Engineering, Data Science, and Analytics teams to translate Marketing’s technology needs into measurable…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
-    "posted_at": "2026-12-18T18:26:10Z"
-  },
-  {
-    "id": "gh-riotgames-8471175",
-    "title": "Staff Security Engineer, Product Security",
-    "company": "Riot Games",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Riot engineers bring deep knowledge of specific technical areas while valuing the opportunity to work across broader domains. As Security Engineers, we assess new and existing technology and build practical solutions that improve security maturity and protect Riot and our players.",
-    "requirements": [
-      "Riot engineers bring deep knowledge of specific technical areas while valuing the opportunity to work across broader domains.",
-      "You will combine hands-on application security expertise, including penetration testing and code review, with the ability to influence…",
-      "Required Qualifications: 7+ years of experience in application security, platform security, or a closely related security engineering role…",
-      "Strong understanding of the SDLC and practical experience integrating security activities into design, development, testing, release, and…",
-      "Hands-on experience conducting application or platform penetration tests, analyzing findings, explaining risk, and working with engineering…"
-    ],
-    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8471175?gh_jid=8471175",
-    "posted_at": "2026-12-18T18:25:55Z"
-  },
-  {
-    "id": "gh-fanaticsfbg-4533037009",
-    "title": "Software Engineer III - Backend/Kotlin (Remote)",
-    "company": "Fanatics Betting & Gaming",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Responsibilities Power consumer-facing mobile Sportsbook and Casino experiences Own backend-for-frontend (BFF) services that aggregate…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4533037009",
-    "posted_at": "2026-12-18T18:23:55Z"
-  },
-  {
-    "id": "lever-ableserve-0e07ba20-2042-4fe4-99f7-67948ab5c449",
-    "title": "Day Porter",
-    "company": "Ableserve",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "We are looking for a reliable and experienced Day Porter to perform a variety of cleaning duties to ensure a clean, safe, and orderly environment across assigned facilities. This role plays a critical part in maintaining the overall appearance and sanitation of the workplace, contributing to a…",
-    "requirements": [
-      "This role plays a critical part in maintaining the overall appearance and sanitation of the workplace, contributing to a positive…"
-    ],
-    "apply_url": "https://jobs.lever.co/ableserve/0e07ba20-2042-4fe4-99f7-67948ab5c449",
-    "posted_at": "2026-12-18T18:23:00Z"
-  },
-  {
-    "id": "gh-crunchyroll-8463425",
-    "title": "Staff Software Engineer, Emerging Experiences",
-    "company": "Crunchyroll, LLC",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Crunchyroll Founded by fans, Crunchyroll delivers the art and culture of anime to a passionate community. We super-serve over 100 million anime and manga fans across 200+ countries and territories, and help them connect with the stories and characters they crave.",
-    "requirements": [
-      "Whether that experience is online or in-person, streaming video, theatrical, games, merchandise, events and more, it’s powered by the anime…",
-      "Mentor engineers, raise the quality of design and code reviews, and distribute system knowledge so delivery does not depend on a single…",
-      "What you’ll bring Minimum of 12+ years experience.",
-      "Significant professional software engineering experience, including leading technical work at Staff scope or equivalent and operating…",
-      "Deep backend engineering experience designing and evolving APIs, services, data models, and integration patterns."
-    ],
-    "apply_url": "https://boards.greenhouse.io/crunchyroll/jobs/8463425?gh_jid=8463425",
-    "posted_at": "2026-12-18T18:15:37Z"
-  },
-  {
-    "id": "gh-la28careers-8238714003",
-    "title": "Senior Vice President, Games Logistics and Services Operations",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "Required Competencies 10+ years leading large-scale operations, including substantial experience at senior executive level across complex…",
-      "Experience running an operations center, command post or joint operations center for a complex, time-bound event or mission.",
-      "Working knowledge of city, county, state and federal government partners, including emergency management and National Special Security…",
-      "Demonstrated ability to represent an organization with public agencies, negotiate service agreements and coach senior leaders toward shared…",
-      "Valued Experience Olympic and Paralympic Games, World Cup or similar mega-event experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8238714003",
-    "posted_at": "2026-12-18T17:59:39Z"
-  },
-  {
-    "id": "gh-la28careers-8238724003",
-    "title": "Manager, Energy Design Engineering",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "Required Competencies Minimum 5 years of relevant experience with electrical infrastructure and/or temporary electrical infrastructure…",
-      "Direct experience managing electrical design development, from load studies and energy capacity analysis through design revisions, reviews…",
-      "Experience implementing sustainable energy solutions into electrical design, balancing sustainability goals with loading, reliability and…",
-      "Experience working with a diverse range of stakeholders and proven success at building excellent working relationships with internal teams…",
-      "Valued Experience Familiarity with AutoCAD, Revit and BIM360."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8238724003",
-    "posted_at": "2026-12-18T17:51:34Z"
-  },
-  {
-    "id": "gh-k2spacecorporation-5444719008",
-    "title": "Principal Ground Software Engineer",
-    "company": "K2 Space",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "K2 is building the largest and highest-power satellites ever flown, unlocking performance levels previously out of reach across every orbit. Backed by over $1 billion in total funding from leading investors including Altimeter Capital, ICONIQ, Kleiner Perkins, Lightspeed Venture Partners, Redpoint…",
-    "requirements": [
-      "Responsibilities Design and implement software that facilitates the build, test, and operations of K2's vehicles and our customers'…",
-      "The person hired for this role must therefore either be a “U.S.",
-      "§ 120.62 or otherwise eligible for a federally issued export control license."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5444719008",
-    "posted_at": "2026-12-18T17:51:33Z"
-  },
-  {
-    "id": "gh-philzcoffeecareers-5552458003",
-    "title": "DTLA Hope - Barista",
-    "company": "Philz Coffee",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "At Philz, we’re doing something bigger than coffee - we’re building culture and community. We believe that warmth, authenticity, kindness, positivity and passion can Better People’s Days — one cup and one customer at a time.",
-    "requirements": [
-      "ESSENTIAL PHYSICAL REQUIREMENTS Ability to: Operate a variety of machines, tools, and equipment Visual acuity to make general observations…",
-      "If this sounds like a place you’d embrace – keep reading!",
-      "WHAT YOU’LL DO You'll be active all day with many responsibilities, including making drinks, preparing food orders, working the register…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/philzcoffeecareers/jobs/5552458003",
-    "posted_at": "2026-12-18T17:36:49Z"
-  },
-  {
-    "id": "lever-amityfdn-72937f3b-dfdc-419c-902e-8a8db5251645",
-    "title": "Community Health Care Worker",
-    "company": "Amityfdn",
-    "city": "Los Angeles, CA",
-    "job_type": "Internship",
-    "summary": "Amity Foundation, an internationally acclaimed Teaching, and Therapeutic Community is seeking compassionate and enthusiastic individuals with a desire to teach, learn and join our community as a Community Health Care Worker. This groundbreaking opportunity will allow you to work with our prison and…",
-    "requirements": [
-      "This groundbreaking opportunity will allow you to work with our prison and re-entry programs helping the community and will also enhance…",
-      "About Amity: Amity Foundation is a safe place where people can change in an environment that fosters trust; where new values can be formed…",
-      "Amity is dedicated to the inclusion and habilitation of people marginalized by addiction, homelessness, trauma, criminality, incarceration…"
-    ],
-    "apply_url": "https://jobs.lever.co/amityfdn/72937f3b-dfdc-419c-902e-8a8db5251645",
-    "posted_at": "2026-12-18T17:30:42Z"
-  },
-  {
-    "id": "gh-newrelic-5513890008",
-    "title": "Director, Marketing Operations",
-    "company": "New Relic",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together.",
-    "requirements": [
-      "You are great at collaborating with stakeholders both inside and outside of marketing to achieve an excellent prospect and customer…",
-      "Demonstrated successful experience in leading technical implementations and driving organizational change is essential.",
-      "Cross-Functional Collaboration: Partner with stakeholders across the company to ensure a seamless and excellent experience for both…",
-      "This Role Requires 10+ years of experience in marketing technology and marketing operations.",
-      "B2B Experience: Proven track record in a B2B enterprise technology or SaaS environment."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5513890008",
-    "posted_at": "2026-12-18T17:30:13Z"
-  },
-  {
-    "id": "gh-beam-4760733005",
-    "title": "Guidance Counselor, BEAM Discovery",
-    "company": "Bridge to Enter Advanced Mathematics (BEAM)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About BEAM Bridge to Enter Advanced Mathematics (BEAM) creates pathways for students from low-income, low-access backgrounds to become scientists, mathematicians, engineers, and computer scientists. We provide BEAM students the same access to high-quality preparation in STEM as their more affluent…",
-    "requirements": [
-      "BEAM Discovery is the first summer experience in BEAM's long-term pathway, introducing middle school students to deep mathematical thinking…",
-      "Reports to Site Director Directly supervises None Primary ownership Individual student support; social-emotional needs; complex behavior…",
-      "Post-Camp Wrap-Up Complete required student-support documentation and ensure appropriate handoff of unresolved concerns to BEAM full-time…",
-      "Qualifications We recognize that strong candidates may build these skills through different professional and community experiences.",
-      "This may include an MSW/social work license, counseling degree or certification, or substantial relevant counseling experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/beam/jobs/4760733005",
-    "posted_at": "2026-12-18T17:09:01Z"
-  },
-  {
-    "id": "gh-flyzipline-8234607003",
-    "title": "Site Acquisition Manager",
-    "company": "Zipline",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Zipline Zipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere.",
-    "requirements": [
-      "Ability to build strong internal working relationships What You'll Bring 5-10+ years of site acquisition / real estate dealmaking…",
-      "Proven ability to source and close deals end-to-end (not just support).",
-      "Experience driving contracting workflows (LOI → definitive agreement) and managing multiple concurrent redlines with Legal.",
-      "Working knowledge of conducting due diligence for feasibility (survey, zoning/land-use, access, utilities) to qualify sites early.",
-      "Strong organizational rigor and CRM discipline; proficiency with a CRM system (e.g., Salesforce or equivalent) for pipeline management and…"
-    ],
-    "apply_url": "https://www.zipline.com/open-roles/8234607003?gh_jid=8234607003",
-    "posted_at": "2026-12-18T17:05:22Z"
-  },
-  {
-    "id": "gh-usenourish-5464088008",
-    "title": "Provider Partnerships Associate (Territory Sales)",
-    "company": "Nourish",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost, bad patient experience. We're building a new system from the ground up.",
-    "requirements": [
-      "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost…",
-      "Founded four years ago, we've completed millions of appointments, tripled year-over-year, and partnered with health plans covering 200M+…",
-      "Please note: This is a full-time field-based role and candidates must be located in Los Angeles, CA",
-      "Key Responsibilities Own and grow a provider referral territory within your local market Spend 5 days per week in the field meeting with…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/usenourish/jobs/5464088008",
-    "posted_at": "2026-12-18T16:54:21Z"
-  },
-  {
-    "id": "gh-usenourish-5506956008",
-    "title": "Staff Product Designer, Growth & Consumer",
-    "company": "Nourish",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost, bad patient experience. We're building a new system from the ground up.",
-    "requirements": [
-      "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost…",
-      "Founded four years ago, we've completed millions of appointments, tripled year-over-year, and partnered with health plans covering 200M+…",
-      "You'll help define the longer-term vision for our consumer experience while remaining deeply involved in the design work itself.",
-      "You'll partner closely with Product, Engineering, Research, and Analytics to drive alignment and deliver a cohesive, high-quality consumer…",
-      "Shape the growth experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/usenourish/jobs/5506956008",
-    "posted_at": "2026-12-18T16:54:21Z"
-  },
-  {
-    "id": "gh-usenourish-5507221008",
-    "title": "Staff Product Designer, Provider Experience",
-    "company": "Nourish",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost, bad patient experience. We're building a new system from the ground up.",
-    "requirements": [
-      "About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost…",
-      "Founded four years ago, we've completed millions of appointments, tripled year-over-year, and partnered with health plans covering 200M+…",
-      "You'll help define the longer-term vision for our provider experience while remaining deeply involved in the design work itself.",
-      "You'll partner closely with Product, Engineering, Research, Analytics, and clinical stakeholders to drive alignment and deliver a cohesive…",
-      "Shape the provider experience."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/usenourish/jobs/5507221008",
-    "posted_at": "2026-12-18T16:54:21Z"
-  },
-  {
-    "id": "gh-taboola-8418087",
-    "title": "Software Engineer – Frontend",
-    "company": "Taboola",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "seeks Software Engineer – Frontend (Multiple Openings) in Los Angeles, CA. The Software Engineer – Frontend is responsible for architecting and enhancing Taboola’s infrastructure within the R&D Team.",
-    "requirements": [
-      "REQUIREMENTS : Education: Bachelor’s in Computer Science, Software Engineering, or a closely related field.",
-      "Experience: 8 years of professional software development experience, including sustained ownership of complex frontend and backend systems…",
-      "Technical Proficiency in the following: End-to-end ownership of complex production systems and technical leadership across domains; Strong…",
-      "Agile & Technical Leadership, including Demonstrated experience collaborating with Product Management to shape requirements, identify…",
-      "The pay offered may vary depending on several factors such as location, job-related knowledge, skills, and experience."
-    ],
-    "apply_url": "https://www.taboola.com/careers/job/8418087?gh_jid=8418087",
-    "posted_at": "2026-12-18T16:47:29Z"
-  },
-  {
-    "id": "gh-fanaticscollectibles-4426010009",
-    "title": "Engineering Manager, Client Platform (iOS, Android, and Web) REMOTE",
-    "company": "Fanatics Collectibles",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios —…",
-    "requirements": [
-      "Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics…",
-      "Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.",
-      "Qualifications Required 8+ years of professional software engineering experience 2+ years of experience managing and developing engineers…",
-      "When determining base pay, as part of a final compensation package, we consider several factors such as location, experience…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4426010009",
-    "posted_at": "2026-12-18T16:34:01Z"
-  },
-  {
-    "id": "gh-pinterest-8457529",
-    "title": "Manager, Protective Services & Crisis Management",
-    "company": "Pinterest",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "Director, Global Security this role requires a strategic thinker to manage risks, strong operational security and the ability to balance…",
-      "What we're looking for Minimum of 7 years in corporate security, executive protection, law enforcement or military protective operations.",
-      "Minimum of 3 years in a corporate or multinational setting.",
-      "Bachelor’s/Master’s degree in a relevant field such as Corporate Security, Crisis/Risk Management, or equivalent experience."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8457529",
-    "posted_at": "2026-12-18T16:18:54Z"
-  },
-  {
-    "id": "gh-pinterest-8474621",
-    "title": "Sales Financial Analyst II",
-    "company": "Pinterest",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "Deliver ad hoc analyses using strong financial modeling skills and attention to detail.",
-      "What we’re looking for A Bachelor’s degree in a relevant field, such as Accounting, Finance, Economics, or Business, and at least 3 years…",
-      "Strong financial modeling and spreadsheet skills in Excel and/or Google Sheets, including experience building or maintaining financial…",
-      "Tableau experience is a plus."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474621",
-    "posted_at": "2026-12-18T16:18:54Z"
-  },
-  {
-    "id": "gh-pinterest-8280215",
-    "title": "Sr. Communications Lead, Product & Consumer Communications",
-    "company": "Pinterest",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "In this role, you’ll help shape how people understand and experience Pinterest through compelling consumer narratives, and build…",
-      "What we’re looking for Bachelor’s degree in a relevant field, such as communications, public relations or journalism, or equivalent…",
-      "Minimum of 10 years of experience in communications, public relations or media relations, either in-house or at an agency; experience in…",
-      "Established media relationships and experience pitching reporters, shaping coverage opportunities and working with creators or other…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280215",
-    "posted_at": "2026-12-18T16:18:53Z"
-  },
-  {
-    "id": "gh-pinterest-8226882",
-    "title": "Sr. Industry Manager, Fashion",
-    "company": "Pinterest",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "We’re looking for a high-performing candidate with experience building advertising/media sales teams, working closely with technical…",
-      "Partner with internal stakeholders to develop a sales strategy that enables Pinterest to win the market by meeting partner marketing…",
-      "Knowledge of brand and performance advertising (e.g.Search/Shopping/Display/Social advertising) and measurement solutions Experience…",
-      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise."
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8226882",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8262940",
-    "title": "Staff Software Engineer",
-    "company": "Pinterest",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What we’re looking for: Experience leading architecture and delivery for complex software systems spanning product surfaces, backend…",
-      "Experience designing agent enabled systems and MCP based integrations, with strong judgment around reliability, security, data quality and…",
-      "Experience partnering with Product to shape roadmaps, prototype new ideas and make technical tradeoffs that support growth goals.",
-      "Experience in experimentation, measurement and causal thinking, with the ability to connect product and technical decisions to business…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-collegetrack-8237985003",
-    "title": "Scholar Recruitment & Family Engagement Specialist",
-    "company": "College Track",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "Scholar Recruitment & Family Engagement Specialist As our Scholar Recruitment & Family Engagement Specialist, you will play a critical role in launching scholars’ College Track journeys. You’ll lead the recruitment, enrollment, and family engagement process for incoming 9th grade scholars, building…",
-    "requirements": [
-      "You’ll collaborate with the site team to create a welcoming, culturally affirming experience that connects scholars and families to College…",
-      "To thrive in this job, you must: Have 3–5 years of experience working with families and young people, particularly late middle school and…",
-      "Have strong verbal and written communication skills, with the ability to persuasively communicate College Track’s mission and program to…",
-      "Have experience creating culturally responsive onboarding and learning environments for youth and families.",
-      "Have a bachelor's degree or higher."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/collegetrack/jobs/8237985003",
-    "posted_at": "2026-12-18T15:58:35Z"
-  },
-  {
-    "id": "lever-bisnow-2cdcc179-40cd-4da5-b2bc-3b970aad1d39",
-    "title": "Entry Level Business Development Representative",
-    "company": "Bisnow",
-    "city": "Los Angeles, CA",
-    "job_type": "Full-time",
-    "summary": "Bisnow is looking for a hungry, high-potential entry-level Sales Representative to join our Commercial Real Estate Advertising and Event Sales team. In this role, you’ll partner with clients across the CRE industry to help them promote, market, and grow their brands through one of the most dynamic…",
-    "requirements": [
-      "We welcome candidates coming straight out of college or bringing experience from internships, coursework, or early professional roles.",
-      "This isn’t a dead-end entry role.",
-      "There’s a clear path to Business Manager and a genuine culture of developing and promoting from within."
-    ],
-    "apply_url": "https://jobs.lever.co/bisnow/2cdcc179-40cd-4da5-b2bc-3b970aad1d39",
-    "posted_at": "2026-12-18T15:49:12Z"
-  },
-  {
-    "id": "gh-la28careers-8236605003",
-    "title": "Manager, Arrivals and Departures Reports and Analytics",
-    "company": "LA28 (Web)",
-    "city": "Los Angeles, CA",
-    "job_type": "Other",
-    "summary": "LA28 does not provide relocation assistance for any positions. If you are based outside the Los Angeles area, we still welcome your application — we value talent from all geographic backgrounds and want to hear from you if you are able to work on-site in LA.",
-    "requirements": [
-      "Required Competencies 5+ years in data engineering, technical business intelligence, or software data analysis, including growth from…",
-      "Advanced experience with database structures, SQL, Tableau, Power BI, and Advanced Excel, including Power Query and macros.",
-      "Proven ability to translate software logs and database schemas into clear visual narratives, technical documentation, and executive…",
-      "Bachelor's degree in Computer Science, Data Science, Information Systems, Software Engineering, Statistics, or a related quantitative…",
-      "Valued Experience Tableau Certified Data Analyst or Power BI Data Analyst Associate certification."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8236605003",
-    "posted_at": "2026-12-18T15:41:12Z"
   }
 ]

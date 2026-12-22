@@ -1,5 +1,225 @@
 [
   {
+    "id": "gh-waymo-8504748",
+    "title": "Software Engineer, Motion Control",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "You have: A BS/MS in Computer Science, Computer Engineering, Robotics, Electrical/Mechanical Engineering, Physics, Math, or equivalent…",
+      "4+ years of professional experience developing production software in modern C++ (C++17/20+), with strong software design, testing, and…",
+      "Proficiency in Python (or similar) for data analysis, scripting, or simulation tooling.",
+      "Strong communication skills and a collaborative, humble approach to code reviews, design feedback, and cross-functional work."
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8504748",
+    "posted_at": "2026-12-21T23:59:36Z"
+  },
+  {
+    "id": "gh-waymo-8347361",
+    "title": "Senior Software Engineer, Fleet Optimization",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "You have: BS degree in Computer Science or related field.",
+      "5+ years of direct coding experience.",
+      "Experience with backend coding languages: C++, (secondary Python).",
+      "Professional experience building and analyzing quantitative software systems such as those involving algorithmic optimization, machine…"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8347361",
+    "posted_at": "2026-12-21T22:19:12Z"
+  },
+  {
+    "id": "gh-nuro-8470431",
+    "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+    "company": "Nuro",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
+    "requirements": [
+      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
+      "This is an exciting opportunity to gain hands-on experience at the intersection of 3D computer vision, generative world modeling, and…",
+      "Hands-on experience in 3D computer vision, multi-object tracking, SLAM, or generative video and 3D scene modeling (e.g., 3DGS, NeRFs…",
+      "Proficiency in Python and PyTorch, with demonstrated ability to build, profile, and evaluate end-to-end ML/CV pipelines on large video or…",
+      "Bonus Points Experience with autonomous driving simulation, world models (e.g., NVIDIA Cosmos, Waymax, NuRec), 4D dynamic human/pedestrian…"
+    ],
+    "apply_url": "https://nuro.ai/careersitem?gh_jid=8470431",
+    "posted_at": "2026-12-21T22:08:21Z"
+  },
+  {
+    "id": "gh-kodiak-4560035009",
+    "title": "Systems - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560035009",
+    "posted_at": "2026-12-21T21:00:48Z"
+  },
+  {
+    "id": "gh-kodiak-4560162009",
+    "title": "Software Internships - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
+    "posted_at": "2026-12-21T20:57:35Z"
+  },
+  {
+    "id": "gh-kodiak-4523224009",
+    "title": "Software - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4523224009",
+    "posted_at": "2026-12-21T20:55:28Z"
+  },
+  {
+    "id": "gh-kodiak-4560048009",
+    "title": "Operations - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560048009",
+    "posted_at": "2026-12-21T20:54:58Z"
+  },
+  {
+    "id": "gh-kodiak-4560110009",
+    "title": "Leadership - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560110009",
+    "posted_at": "2026-12-21T20:54:07Z"
+  },
+  {
+    "id": "gh-kodiak-4562504009",
+    "title": "Hardware Internships - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
+    "posted_at": "2026-12-21T20:52:53Z"
+  },
+  {
+    "id": "gh-kodiak-4560057009",
+    "title": "CDL Driver - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560057009",
+    "posted_at": "2026-12-21T20:50:50Z"
+  },
+  {
+    "id": "gh-kodiak-4560039009",
+    "title": "G&A - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560039009",
+    "posted_at": "2026-12-21T20:49:54Z"
+  },
+  {
+    "id": "gh-kodiak-4560023009",
+    "title": "Hardware - General Application",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…",
+      "Today it operates in long-haul trucking, industrial trucking, and defense.",
+      "In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560023009",
+    "posted_at": "2026-12-21T20:49:35Z"
+  },
+  {
+    "id": "gh-otterai-8240888003",
+    "title": "Group Product Manager (Team Growth & Collaboration)",
+    "company": "Otter.ai",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "The Opportunity Many people start using Otter for their own meetings. Your job is to give their colleagues a reason to use it with them every week.",
+    "requirements": [
+      "In this role you will Define the strategy and roadmap for your product area, built around network effects: sharing, invitations, shared…",
+      "Required 8+ years in product management, including experience owning a significant product area end to end at a Senior PM level or…",
+      "Prior people management is not required.",
+      "Experience building multi-user collaboration or team productivity products with real network effects.",
+      "Hands-on experience designing and running viral and team-expansion loops (invite, share, collaborate, convert), with fluency in growth and…"
+    ],
+    "apply_url": "https://otter.ai/careers?gh_jid=8240888003",
+    "posted_at": "2026-12-21T20:39:26Z"
+  },
+  {
+    "id": "gh-waymo-8464008",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set.",
+      "You have: Currently pursuing a Master's degree or PhD in Software engineering or similar degrees.",
+      "Software engineering experience.",
+      "Proficient in C++ and Python."
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+    "posted_at": "2026-12-21T19:00:53Z"
+  },
+  {
     "id": "ashby-normalcomputing-c1974eda-ca4c-4b59-b04d-dd493385cce7",
     "title": "Solutions Engineer, AI Infrastructure",
     "company": "Normalcomputing",
@@ -545,6 +765,23 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757997005",
+    "posted_at": "2026-12-21T05:14:07Z"
+  },
+  {
+    "id": "gh-gleanwork-4656281005",
+    "title": "Software Engineer, Billing & Revenue Platform",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform.",
+    "requirements": [
+      "At its core, Glean is redefining how enterprises find, use, and act on knowledge.",
+      "Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply…",
+      "You'll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI…",
+      "About you: 8+ years of industry software engineering experience Experience building platforms and web interfaces, including frontend, APIs…",
+      "Meaningful experience with billing, payments, pricing, or other revenue-critical systems (usage-based or subscription); or you have built…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4656281005",
     "posted_at": "2026-12-21T05:14:07Z"
   },
   {
@@ -1447,6 +1684,40 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://nuro.ai/careersitem?gh_jid=8376286",
+    "posted_at": "2026-12-18T01:08:06Z"
+  },
+  {
+    "id": "gh-nuro-8097555",
+    "title": "Senior/Staff Software Engineer, AI Agent Infrastructure",
+    "company": "Nuro",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
+    "requirements": [
+      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
+      "About the Role We already operate a substantial agent system in production — a fleet of agents with an extensive library of skills and…",
+      "The runtime that makes autonomous agents safe to run against real systems: orchestration, sandboxing and isolation, tool and skill…",
+      "Alongside this, the team builds agent-powered tooling across the engineering lifecycle — code generation, review, debugging, test and CI…",
+      "Take the autoresearch loop from assisted to unattended for a bounded class of experiments, including the eval and confidence machinery…"
+    ],
+    "apply_url": "https://nuro.ai/careersitem?gh_jid=8097555",
+    "posted_at": "2026-12-18T01:08:06Z"
+  },
+  {
+    "id": "gh-nuro-8360671",
+    "title": "Technical Recruiter",
+    "company": "Nuro",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
+    "requirements": [
+      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
+      "About You 2+ years of technical recruiting experience Prior experience recruiting for ML, robotics, or infrastructure engineering roles for…",
+      "Demonstrated experience building candidate pipelines through direct/outbound sourcing (not solely inbound or agency-sourced).",
+      "Experience partnering directly with engineering directors/VPs on hiring strategy and role definition.",
+      "Experience managing 10+ concurrent open searches."
+    ],
+    "apply_url": "https://nuro.ai/careersitem?gh_jid=8360671",
     "posted_at": "2026-12-18T01:08:06Z"
   },
   {
@@ -2606,249 +2877,5 @@
     ],
     "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
     "posted_at": "2026-12-17T18:46:32Z"
-  },
-  {
-    "id": "gh-waymo-8319171",
-    "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Internship",
-    "summary": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
-    "posted_at": "2026-12-17T18:45:25Z"
-  },
-  {
-    "id": "lever-aeva-26b29613-d914-4ac3-8f30-4b7db07345bb",
-    "title": "Opto Mechanical Design Engineer",
-    "company": "Aeva",
-    "city": "Mountain View, CA",
-    "job_type": "Full-time",
-    "summary": "About us: Aeva’s mission is to bring the next wave of perception to a broad range of applications from automated driving to industrial robotics, consumer electronics, consumer health, security, and beyond. Aeva is transforming autonomy with its groundbreaking sensing and perception technology that…",
-    "requirements": [
-      "Aeva 4D LiDAR sensors uniquely detect instant velocity in addition to 3D position, allowing autonomous devices like vehicles and robots to…",
-      "Role Overview: Aeva is looking for an Mechanical Design Engineer to join our growing team!",
-      "This individual will design our optoelectronic products and carry them through the entire product lifecycle."
-    ],
-    "apply_url": "https://jobs.lever.co/aeva/26b29613-d914-4ac3-8f30-4b7db07345bb",
-    "posted_at": "2026-12-17T18:27:50Z"
-  },
-  {
-    "id": "gh-waymo-7382506",
-    "title": "Senior Android Platform Engineer",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Android Platform Engineer position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=7382506",
-    "posted_at": "2026-12-17T17:18:53Z"
-  },
-  {
-    "id": "gh-databricks-8969901002",
-    "title": "Sr. Solutions Engineer",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr. Solutions Engineer position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
-    "posted_at": "2026-12-17T16:49:23Z"
-  },
-  {
-    "id": "gh-hackerrank-7729208",
-    "title": "Senior Backend Engineer",
-    "company": "HackerRank Careers",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Backend Engineer position at HackerRank Careers in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/hackerrank/jobs/7729208",
-    "posted_at": "2026-12-17T14:11:57Z"
-  },
-  {
-    "id": "gh-otter-8486303002",
-    "title": "Staff Software Engineer - Menu Platform",
-    "company": "Otter",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer - Menu Platform position at Otter in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/otter/jobs/8486303002",
-    "posted_at": "2026-12-17T05:44:12Z"
-  },
-  {
-    "id": "gh-try-picnic-8971640002",
-    "title": "Backend Engineer",
-    "company": "Picnic Delivery",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Backend Engineer position at Picnic Delivery in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8971640002",
-    "posted_at": "2026-12-17T05:44:12Z"
-  },
-  {
-    "id": "gh-andurilindustries-5326391007",
-    "title": "Electrical Engineer, Warfighter Systems",
-    "company": "Anduril Industries",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Electrical Engineer, Warfighter Systems position at Anduril Industries in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5326391007?gh_jid=5326391007",
-    "posted_at": "2026-12-17T00:14:18Z"
-  },
-  {
-    "id": "gh-databricks-8980040002",
-    "title": "Staff Business System Analyst, FP&A",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "GAQ128R109 Databricks is seeking a highly analytical, strategic, and experienced Staff Business System Analyst to join our Finance Business Systems Team. You will play a key role in engaging with our cross functional partners to deliver best in class Finance and Headcount planning systems.",
-    "requirements": [
-      "The ideal candidate possesses deep functional knowledge of financial forecasting and Headcount planning process paired with hands-on…",
-      "What we look for Bachelor’s degree in Finance, Business Administration, Information Systems, Computer Science, or a related field.",
-      "5 or more years of hands-on experience architecting, building and maintaining models in Anaplan.",
-      "Demonstrable experience in translating complex business requirements into scalable, enterprise-level Anaplan solutions in financial…",
-      "Hands-on experience with Anaplan Data Orchestrator (ADO), Workflows and polaris."
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002",
-    "posted_at": "2026-12-17T00:12:43Z"
-  },
-  {
-    "id": "gh-earnin-8001075",
-    "title": "Staff Analytics, Product Growth",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
-    "requirements": [
-      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
-      "WHAT WE'RE LOOKING FOR 7+ years in analytics, data science with deep hands‑on execution.",
-      "Strong technical skills in SQL, Python, experimentation, and statistical modeling",
-      "Experience building AI‑driven analytics workflows (LLMs, agents, automation, or similar).",
-      "Experience with causal inference, uplift modeling, and experimentation frameworks"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8001075",
-    "posted_at": "2026-12-16T22:43:16Z"
-  },
-  {
-    "id": "gh-kodiak-4557313009",
-    "title": "Senior Autonomy Software Engineer, Mapping",
-    "company": "Kodiak",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
-    "requirements": [
-      "Robotics Engineers with strong C++ skills to help build and refine our autonomy stack.",
-      "In this role, you will: Write modern C++ in production environment Design, implement, and improve mapping features Improve how the autonomy…",
-      "You have experience writing clear, concise design documentation to gather feedback from across the team to find the best solution.",
-      "Actual starting pay will be based on job-related factors including: work location, experience, relevant training, education, skill level…",
-      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4557313009",
-    "posted_at": "2026-12-16T22:10:31Z"
-  },
-  {
-    "id": "gh-waymo-8487535",
-    "title": "Staff Systems Engineer, Vehicle Controls (Autonomous Driving & Active Safety)",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
-    "requirements": [
-      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
-      "Work with onboard software, perception, product and actuator teams to align vehicle behavior, interface definitions and close requirement…",
-      "Has written requirements for vehicle functions beyond motion control, such as power modes and wake-up, vehicle access, body controls…",
-      "Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and…"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8487535",
-    "posted_at": "2026-12-16T21:48:08Z"
-  },
-  {
-    "id": "gh-intrinsicrobotics-5989863004",
-    "title": "Manager, Executive Business Partner",
-    "company": "Intrinsic",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Intrinsic is an AI robotics group at Google aiming to reimagine the potential of industrial robotics. Our team believes that advances in AI, perception and simulation will redefine what’s possible for industrial robotics in the near future – with software and data at the core.",
-    "requirements": [
-      "Skills you will need to be successful Executive support experience: Minimum of 5 years of direct executive or administrative business…",
-      "Team leadership and coaching: Demonstrated experience coaching peers or leading administrative workstreams, setting clear priorities…",
-      "Adaptability and feedback resilience: Proven ability to partner effectively with direct, fast-paced leadership styles, receive and act on…",
-      "Program execution and policy fluency: Strong working knowledge of corporate operations, procurement, expense management, budgets, and…",
-      "Google Workspace and AI fluency: Deep proficiency in Google Workspace and hands-on experience using AI productivity tools (such as Gemini)…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/intrinsicrobotics/jobs/5989863004?gh_jid=5989863004",
-    "posted_at": "2026-12-16T20:29:43Z"
-  },
-  {
-    "id": "gh-earnin-7926941",
-    "title": "Senior AI Builder",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior AI Builder position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/7926941",
-    "posted_at": "2026-12-16T18:43:30Z"
-  },
-  {
-    "id": "gh-earnin-7926939",
-    "title": "Senior AI Builder",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior AI Builder position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/7926939",
-    "posted_at": "2026-12-16T18:42:33Z"
-  },
-  {
-    "id": "gh-earnin-8348241",
-    "title": "Senior Staff Software Engineer",
-    "company": "EarnIn",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Staff Software Engineer position at EarnIn in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8348241",
-    "posted_at": "2026-12-16T18:39:23Z"
-  },
-  {
-    "id": "gh-waymo-8495382",
-    "title": "Staff Machine Learning Engineer, Special Vehicle Compliance",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
-    "requirements": [
-      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
-      "Build and scale data and closed-loop evaluation pipelines that mine rare fleet encounters, automate data curation and labeling, and prevent…",
-      "Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and…"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8495382",
-    "posted_at": "2026-12-16T18:35:15Z"
   }
 ]
