@@ -1,5 +1,22 @@
 [
   {
+    "id": "gh-geotab-5507755008",
+    "title": "Senior IT Application Specialist",
+    "company": "Geotab",
+    "city": "Waterloo, Canada",
+    "job_type": "Other",
+    "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is…",
+    "requirements": [
+      "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of…",
+      "What you’ll bring to this role: 5–8 years of experience with production platforms or applications, including hands-on cloud, Kubernetes…",
+      "Post-Secondary Diploma/Degree specialization in Computer Science, Engineering, or a related field.",
+      "Production Kubernetes experience, ideally with GKE, plus Docker/containerization and Helm.",
+      "Experience with Terraform modules, plans, and state management, and GitOps delivery with Argo CD."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/geotab/jobs/5507755008",
+    "posted_at": "2026-12-22T20:29:11Z"
+  },
+  {
     "id": "ashby-jobber-84f53746-1d8e-4411-a155-11c2dba5104b",
     "title": "Manager, Product Support (Customer Support)",
     "company": "Jobber",

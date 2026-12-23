@@ -1,5 +1,31 @@
 [
   {
+    "id": "gh-svetness-4153541007",
+    "title": "Personal Trainer",
+    "company": "Svetness Personal Training",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Personal Trainer position at Svetness Personal Training in San Jose, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/svetness/jobs/4153541007",
+    "posted_at": "2026-12-23T09:50:43Z"
+  },
+  {
+    "id": "gh-antora-6304478004",
+    "title": "Product Marketing Manager",
+    "company": "Antora Energy",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Product Marketing Manager position at Antora Energy in San Jose, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/antora/jobs/6304478004",
+    "posted_at": "2026-12-23T02:59:05Z"
+  },
+  {
     "id": "gh-samsungsemiconductor-8208662003",
     "title": "Intern, SSD Firmware Engineer",
     "company": "Samsung Semiconductor",
@@ -17,6 +43,19 @@
     "posted_at": "2026-12-22T22:50:38Z"
   },
   {
+    "id": "gh-veterinaryemergencygroupst-6304813004",
+    "title": "Veterinary Sonographer - San Jose, CA",
+    "company": "Veterinary Emergency Group (VEG)",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Veterinary Sonographer - San Jose, CA position at Veterinary Emergency Group (VEG) in San Jose, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6304813004?gh_jid=6304813004",
+    "posted_at": "2026-12-22T22:12:53Z"
+  },
+  {
     "id": "gh-samsungsemiconductor-8229040003",
     "title": "Product Marketing Analyst",
     "company": "Samsung Semiconductor",
@@ -32,6 +71,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8229040003",
     "posted_at": "2026-12-22T22:09:46Z"
+  },
+  {
+    "id": "gh-archer56-8077822003",
+    "title": "Equity Manager",
+    "company": "Archer",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Equity Manager position at Archer in San Jose, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8077822003",
+    "posted_at": "2026-12-22T19:37:31Z"
   },
   {
     "id": "ashby-lpadesignstudios-2f62f49d-ee73-4762-9035-8187f11e39a0",
@@ -360,6 +412,19 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4763340005",
+    "posted_at": "2026-12-21T22:43:35Z"
+  },
+  {
+    "id": "gh-asteralabs-4765123005",
+    "title": "Senior Principal Product Application Engineer",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Senior Principal Product Application Engineer position at Astera Labs in San Jose, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4765123005",
     "posted_at": "2026-12-21T22:43:35Z"
   },
   {
@@ -756,6 +821,19 @@
       "Ability to work effectively with minimal guidance, manage multiple priorities, and communicate clearly with customers and cross-functional…"
     ],
     "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4756339005",
+    "posted_at": "2026-12-21T22:43:33Z"
+  },
+  {
+    "id": "gh-asteralabs-4755798005",
+    "title": "Principal Applications Engineer- Ethernet",
+    "company": "Astera Labs",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Principal Applications Engineer- Ethernet position at Astera Labs in San Jose, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4755798005",
     "posted_at": "2026-12-21T22:43:33Z"
   },
   {
@@ -2333,6 +2411,19 @@
     "posted_at": "2026-12-17T23:29:27Z"
   },
   {
+    "id": "gh-skhynixamerica-5513154008",
+    "title": "Director, Government Affairs & Community Relations (GA/CR)",
+    "company": "SK hynix America",
+    "city": "San Jose, CA",
+    "job_type": "Other",
+    "summary": "Director, Government Affairs & Community Relations (GA/CR) position at SK hynix America in San Jose, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5513154008",
+    "posted_at": "2026-12-17T23:22:56Z"
+  },
+  {
     "id": "gh-samsungsemiconductor-8209383003",
     "title": "Senior Engineer, High Speed Analog Design",
     "company": "Samsung Semiconductor",
@@ -2823,122 +2914,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8237409003",
     "posted_at": "2026-12-16T22:20:11Z"
-  },
-  {
-    "id": "gh-okx-8237406003",
-    "title": "Manager, Global KYC Compliance",
-    "company": "OKX",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps).",
-    "requirements": [
-      "Operational Excellence & Business Enablement: Identify opportunities to streamline onboarding and customer lifecycle processes, eliminate…",
-      "What We Look For in You 8+ years of relevant experience in AML/KYC, CDD/EDD, financial crime compliance, or related risk management…",
-      "Strong knowledge of global AML/KYC regulatory frameworks and international standards, including FATF Recommendations, risk-based customer…",
-      "Demonstrated experience developing, implementing, or enhancing KYC controls, policies, procedures, and technology-enabled compliance…",
-      "Proven ability to work effectively with Product, Engineering, Data, Operations, and regional Compliance teams, including translating…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8237406003",
-    "posted_at": "2026-12-16T22:17:44Z"
-  },
-  {
-    "id": "gh-asteralabs-4740715005",
-    "title": "Principal Product Applications Engineer – Scorpio",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Basic Qualifications Bachelor’s degree in Electrical Engineering, Computer Engineering, Computer Science, or a related technical field.",
-      "8–12 years of experience in product applications, firmware development, systems engineering, platform validation, or a related…",
-      "Experience with firmware development or debug, including the ability to read code, interpret logs, and collaborate effectively with…",
-      "Hands-on experience with system bring-up, lab debug, protocol analysis, and root-cause investigation across complex hardware and software…",
-      "Strong written and verbal communication skills, with the ability to explain technical issues to both engineering teams and customers."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4740715005",
-    "posted_at": "2026-12-16T22:04:48Z"
-  },
-  {
-    "id": "gh-skhynixamerica-5513127008",
-    "title": "Sr. Manager, Corporate Development",
-    "company": "SK hynix America",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
-    "requirements": [
-      "Source opportunities through investment banks, private equity and venture capital firms, advisors, and target companies, and screen them…",
-      "Manage the transaction pipeline across the Americas and headquarters, so leadership can clearly see the status of each opportunity and the…",
-      "Qualifications: 13+ years of experience in corporate development, M&A, private equity, investment banking, strategic investments, or a…",
-      "Experience in semiconductors, memory and storage, AI infrastructure, or another complex hardware or deep-technology business is strongly…",
-      "Strong valuation, financial modeling, transaction structuring, and negotiation skills, with the judgment to recommend walking away when the…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5513127008",
-    "posted_at": "2026-12-16T21:59:53Z"
-  },
-  {
-    "id": "gh-skhynixamerica-5513107008",
-    "title": "Sr. Manager, Business Strategy & Planning",
-    "company": "SK hynix America",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
-    "requirements": [
-      "The SK hynix Americas Strategy & Planning team sets the strategy and governance for that organization: where it should go over the next…",
-      "Qualifications: 13+ years of experience, including substantial time in corporate or business strategy, strategic planning, business…",
-      "Direct experience leading multi-year planning and annual operating plan cycles in a matrixed organization, including resource trade-offs…",
-      "Exceptional executive communication, discretion in confidential matters, and experience working across a global headquarters and regional…",
-      "Bachelor's degree required; MBA or an advanced engineering, science, finance, or business degree preferred."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5513107008",
-    "posted_at": "2026-12-16T21:59:12Z"
-  },
-  {
-    "id": "gh-asteralabs-4765139005",
-    "title": "Senior Principal Product Application Engineer",
-    "company": "Astera Labs",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI.",
-    "requirements": [
-      "Key Responsibilities Customer Technical Engagement Support customer evaluation and deployment of Taurus Ethernet Signal Conditioners +…",
-      "Salary range is $220,000 to $275,000 depending on experience, level, and business need.",
-      "We know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/asteralabs/jobs/4765139005",
-    "posted_at": "2026-12-16T21:59:00Z"
-  },
-  {
-    "id": "gh-skhynixamerica-5513117008",
-    "title": "Director/ Sr. Director, Ecosystem Intelligence & Executive Insight",
-    "company": "SK hynix America",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
-    "requirements": [
-      "Qualifications: 15+ years of experience in corporate development, strategic investments, venture capital, business development, strategic…",
-      "Experience personally leading business development, investment execution, or strategic planning is strongly preferred.",
-      "Strong strategic and financial judgment, including business cases, market sizing, investment feasibility, and the ability to challenge an…",
-      "Exceptional executive communication, discretion in confidential matters, and experience working across a global headquarters and regional…",
-      "Bachelor's degree required; MBA or an advanced engineering, science, finance, or business degree preferred."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5513117008",
-    "posted_at": "2026-12-16T21:56:48Z"
-  },
-  {
-    "id": "gh-skhynixamerica-5513134008",
-    "title": "Director, IP Strategy Development (Technical IP/FTO)",
-    "company": "SK hynix America",
-    "city": "San Jose, CA",
-    "job_type": "Other",
-    "summary": "About SK hynix America: At SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers.",
-    "requirements": [
-      "Qualifications: 20+ years of experience in semiconductor architecture, design, or advanced packaging engineering, technical IP strategy…",
-      "Experience building or substantially scaling an IP function or an invention, FTO, or portfolio system is preferred.",
-      "Experience working through IP ownership and use rights in joint development, custom design, licensing, or standards is preferred.",
-      "Fluency with both engineers and attorneys, and the ability to turn complex technology and patent claims into choices leadership can decide.",
-      "Exceptional executive communication, discretion in confidential matters, and experience working across a global headquarters and regional…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5513134008",
-    "posted_at": "2026-12-16T21:55:13Z"
   }
 ]
