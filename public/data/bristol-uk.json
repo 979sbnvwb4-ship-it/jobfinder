@@ -1,5 +1,20 @@
 [
   {
+    "id": "ashby-mimica-e06f51d4-2054-4164-a010-62cbeeab9006",
+    "title": "Senior/Lead Platform Engineer - Remote (UK)",
+    "company": "Mimica",
+    "city": "Bristol, UK",
+    "job_type": "Full-time",
+    "summary": "WHAT WE ARE BUILDING Mimica https://www.mimica.ai/careers is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity.",
+    "requirements": [
+      "Not because companies don’t want to become more efficient, but because they don’t know where to start.",
+      "Mimica automatically analyzes your team’s work, then generates the AI agents to execute it.",
+      "Our software turns everyday work into data-backed decisions, helping companies remove process bottlenecks, automate the right tasks, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/mimica/e06f51d4-2054-4164-a010-62cbeeab9006",
+    "posted_at": "2026-12-22T17:44:00Z"
+  },
+  {
     "id": "ashby-m-kopa-7b2a18be-9e04-45e1-a2ec-e3082d6f9f1c",
     "title": "Commercial Analyst – Unit Economics & Pricing",
     "company": "M Kopa",
@@ -1368,20 +1383,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8934898002",
     "posted_at": "2026-12-11T09:44:12Z"
-  },
-  {
-    "id": "ashby-olix-6f94a5b3-106c-454e-9d3f-f01287fe3dd3",
-    "title": "Advanced Packaging Designer",
-    "company": "Olix",
-    "city": "Bristol, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT OLIX AI is growing faster than any technology in history and the explosion in demand has created a massive infrastructure gap; we can no longer build chips or power stations fast enough to keep up. The industry is still leaning on a ten-year-old hardware blueprint that has reached its limit.",
-    "requirements": [
-      "A new paradigm that is faster and more efficient will be the biggest economic opportunity of the next century and create the most important…",
-      "The OLIX Decode Accelerator 1 (DX-1) is the first accelerator architected specifically for decode.",
-      "Rack-scale co-design of logic, data movement, packaging, optics and interconnect enables a step change in system level performance."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/olix/6f94a5b3-106c-454e-9d3f-f01287fe3dd3",
-    "posted_at": "2026-12-08T16:18:34Z"
   }
 ]

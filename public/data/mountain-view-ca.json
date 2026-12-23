@@ -1,5 +1,539 @@
 [
   {
+    "id": "gh-databricks-8969901002",
+    "title": "Sr. Solutions Engineer",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Solutions Engineer About the role Req FEQ128R323 As a Senior Solutions Engineer, you will independently lead technical engagements that help customers solve data and AI challenges with the Databricks Data Intelligence Platform. You’ll combine hands-on engineering with customer-facing skills…",
+    "requirements": [
+      "You’ll combine hands-on engineering with customer-facing skills: discovering customer needs, designing solutions, building and presenting…",
+      "What we look for 4+ years of experience in data engineering, solutions architecture, technical pre-sales, or hands-on technical consulting.",
+      "Proficiency in Python and SQL, including the ability to debug, optimize, and write production-quality code.",
+      "Hands-on experience designing and implementing data solutions on at least one public cloud platform: AWS, Azure, or Google Cloud Platform.",
+      "Working knowledge of distributed data systems such as Apache Spark™, Delta Lake, Hadoop, Kafka, or Flink."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
+    "posted_at": "2026-12-23T00:53:25Z"
+  },
+  {
+    "id": "gh-databricks-8936978002",
+    "title": "Corporate FP&A Manager",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ128R98) Mission Databricks is seeking a Manager to join our Corporate FP&A team. In this role, you will report to the Director of Corporate FP&A and help empower the broader FP&A organization.",
+    "requirements": [
+      "What we look for Bachelor's degree in Finance, Accounting, Economics, or a related quantitative field 6-8+ years of experience in FP&A…",
+      "Experience with Databricks is preferred.",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936978002",
+    "posted_at": "2026-12-23T00:50:18Z"
+  },
+  {
+    "id": "gh-databricks-8927749002",
+    "title": "Sr. Staff Software Engineer, Agentic Applications",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Senior Staff Software Engineer, Agentic Applications Enterprise Platform Group · Commercialization (Quote-to-Cash) · Mountain View, CA As a Senior Staff Software Engineer on the Agentic Applications team, you will be the hands-on technical lead for how Databricks quotes, orders, bills and…",
+    "requirements": [
+      "What we look for 12+ years of software engineering experience, with a clear track record of technical leadership and ownership of…",
+      "3+ years of hands-on experience building and running LLM-powered or agentic applications in production, such as agents, RAG pipelines, tool…",
+      "Strong backend and distributed-systems skills: API and service design, data modeling, idempotency, consistency and transactional integrity…",
+      "Proven experience designing human-in-the-loop systems: approval workflows, review interfaces, audit trails, and guardrails for…",
+      "Experience leading technical architecture for complex business domains, ideally Quote-to-Cash, Order-to-Revenue, billing, pricing or other…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002",
+    "posted_at": "2026-12-23T00:47:10Z"
+  },
+  {
+    "id": "gh-andurilindustries-5256524007",
+    "title": "CAD Administrator",
+    "company": "Anduril Industries",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "Your expertise will directly contribute to our ability to design, iterate, and deliver cutting-edge defense solutions at speed and scale.",
+      "Create, organize, and maintain user-facing self-service documentation and internal IT knowledge base articles.",
+      "Required Qualifications Education: Associate degree or Bachelor’s degree in Information Technology, Computer Science, Engineering…",
+      "Experience: 2–4 years of experience in an IT helpdesk/technical support role."
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5256524007?gh_jid=5256524007",
+    "posted_at": "2026-12-23T00:46:20Z"
+  },
+  {
+    "id": "gh-andurilindustries-5256500007",
+    "title": "NX Developer",
+    "company": "Anduril Industries",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "The antiquated IT concept of “system availability” is abhorrent to the ideal candidate, they care about if the business actually got value…",
+      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5256500007?gh_jid=5256500007",
+    "posted_at": "2026-12-23T00:46:20Z"
+  },
+  {
+    "id": "gh-andurilindustries-5327002007",
+    "title": "Staff System Safety Engineer",
+    "company": "Anduril Industries",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "WHAT YOU'LL DO Define System Safety methodology org-wide and establish discipline philosophy across product lines Lead System Safety across…",
+      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Deep experience with…",
+      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience or familiarity…",
+      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327002007?gh_jid=5327002007",
+    "posted_at": "2026-12-23T00:46:20Z"
+  },
+  {
+    "id": "gh-andurilindustries-5327004007",
+    "title": "System Safety Engineer",
+    "company": "Anduril Industries",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "WHAT YOU'LL DO Execute System Safety program plans aligned with MIL-STD-882E and program-specific requirements Conduct safety analyses…",
+      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience with…",
+      "degree in Mechanical Engineering, Aerospace Engineering, Systems Engineering, or equivalent technical discipline Experience or familiarity…",
+      "Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
+    "posted_at": "2026-12-23T00:46:20Z"
+  },
+  {
+    "id": "gh-databricks-8922726002",
+    "title": "Senior Sales Compensation Manager - Systems",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ128R87) The Senior Sales Compensation Manager - Systems position is the senior systems expert for Databricks' commissions platform. You will co-own how commissions get calculated: how the Xactly Incent plans are built, and the data integrations and pipelines that feed every calculation.",
+    "requirements": [
+      "Turn undocumented rules and configuration knowledge into playbooks, wikis, and recorded walkthroughs so no one person is a single point of…",
+      "What we look for Bachelor's degree in Finance, Business, Economics, Information Systems, or a related field.",
+      "12+ years in sales compensation, commissions systems, or sales/finance operations, including deep hands-on administration and configuration…",
+      "Expert skills in Xactly Incent and Connect.",
+      "Experience with other SPM tools is a plus."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922726002",
+    "posted_at": "2026-12-23T00:46:04Z"
+  },
+  {
+    "id": "gh-databricks-8922118002",
+    "title": "Sr. Counsel, Product",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ128R84 Databricks is seeking a Senior Product Counsel to help the Databricks legal team provide cutting-edge, practical legal advice to Databricks’ engineering and product management teams as we navigate rapidly evolving global laws and regulations in big data, including data privacy, data…",
+    "requirements": [
+      "The impact you will have: Demonstrate expertise in product counseling, data protection laws, marketing, and technology transactions, as…",
+      "What we look for: 8+ years of relevant legal experience at a top law firm and/or in-house (a combination of both is a plus), with a minimum…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922118002",
+    "posted_at": "2026-12-23T00:45:53Z"
+  },
+  {
+    "id": "gh-databricks-8922115002",
+    "title": "Lead Counsel, Strategic Alliances",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ128R4 Location : We're hiring for this role locally to our offices based in Seattle or Bellevue, San Francisco, or Mountain View. This will be a hybrid role with in-office expectations.",
+    "requirements": [
+      "A successful candidate will have deep proven experience navigating and negotiating complex, highly operational agreements with technology…",
+      "You must be an agile, resourceful self-starter, comfortable working in a fast-paced and dynamic environment, and excellent at building…",
+      "The impact you will have: Lead and manage all legal aspects of selected Strategic Alliance technology transactions, including term sheet…",
+      "from a top-tier law school, and are a Member of a state bar in good standing You understand AI/foundation model platform technology and…",
+      "You have a programmatic mindset, experience managing multi-faceted projects, and an understanding of how to develop and simplify processes."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922115002",
+    "posted_at": "2026-12-23T00:45:34Z"
+  },
+  {
+    "id": "gh-databricks-8862144002",
+    "title": "Sr. Engineering Manager - AI/BI",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R365 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "The Impact You Will Have Lead multiple engineering teams building and operating the AI/BI Dashboard product and service platform at scale…",
+      "or higher in Computer Science, Engineering, or a related field, or equivalent practical experience Adaptability and resilience in a…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8862144002",
+    "posted_at": "2026-12-23T00:39:44Z"
+  },
+  {
+    "id": "gh-databricks-8854693002",
+    "title": "Staff Product Designer, Agentic Coding",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R613 About Databricks Databricks is the Data and AI company. More than 10,000 organizations worldwide rely on the Databricks Data Intelligence Platform to unify and democratize data, analytics, and AI.",
+    "requirements": [
+      "What you'll do Own the desktop and mobile experience for live agent sessions end to end - from strategy and interaction models to visual…",
+      "Nice to have Experience designing coding tools, IDEs, agent frameworks, or developer platforms.",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8854693002",
+    "posted_at": "2026-12-23T00:37:40Z"
+  },
+  {
+    "id": "gh-databricks-8829047002",
+    "title": "Sr. Automation Engineer - IT Asset Management",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Automation Engineer - IT Asset Management Req ID: GAQ427R222 About the Role As a Senior Automation Engineer on the IT Asset Management team at Databricks, you will be the technical engine behind transforming how we manage ~$XXM/yr in asset spend across SaaS licenses and hardware. Your primary…",
+    "requirements": [
+      "Your initial focus will be on IT asset management workflows: automating new hire laptop provisioning, SaaS license lifecycle management…",
+      "This role requires a strong automation-first mindset, the ability to learn new domains quickly, and comfort building with AI/LLM tools.",
+      "SaaS license lifecycle: Automate license consumption monitoring, inactivity-based seat clawbacks, renewal alerting, and cost optimization…",
+      "What We Are Looking For Core Qualifications 5+ years of experience in IT systems engineering, automation engineering, or a related…",
+      "Ability to operate with minimal guidance, take ownership of ambiguous problems, and deliver consistently high-quality work in a fast-paced…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829047002",
+    "posted_at": "2026-12-23T00:37:05Z"
+  },
+  {
+    "id": "gh-databricks-8829039002",
+    "title": "Software Engineer, Infrastructure",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ327R264 At Databricks Information Technology, we are a product-led organization transforming the way we work, from how easy it is to use our IT services to the applications we develop to help us scale seamlessly amid incredible growth. As a Software Engineer, Infrastructure , you will be a core…",
+    "requirements": [
+      "This role requires a strong software engineering mindset, deep technical breadth across SRE and infrastructure worlds, and the ability to…",
+      "Document & Knowledge Share: Participate in peer code reviews, maintain operational playbooks/failure triage guides, and help onboard team…",
+      "What We Look For Software Engineering Expertise: 3+ years of hands-on software engineering experience, with strong proficiency in Python…",
+      "Infrastructure as Code (IaC): Solid working knowledge of Terraform (modules, state management) or Pulumi (preferred).",
+      "Cloud & Containerization: Hands-on experience building and supporting production workloads in AWS (or Azure/GCP), along with Kubernetes and…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002",
+    "posted_at": "2026-12-23T00:36:53Z"
+  },
+  {
+    "id": "gh-databricks-8823193002",
+    "title": "Product Finance Director, R&D Capital Allocation & Engineering Operations",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ427R231) About the role As Databricks scales at unprecedented velocity, how we invest our R&D capital—both human and compute—is critical to our scale. We are looking for a Product Finance leader to own R&D capital allocation and engineering operations.",
+    "requirements": [
+      "What we look for Required 10+ years of experience in Strategic/Product Finance or R&D FP&A.",
+      "Deep experience managing large-scale R&D OpEx, headcount capacity modeling, and multi-site workforce planning within a high-growth…",
+      "Systems-level thinker with a demonstrated ability to re-engineer financial processes from scratch—spanning headcount tracking, procurement…",
+      "Experience building, leading, and developing high-output finance teams in fast-moving environments.",
+      "Preferred Direct experience analyzing cloud dev/test infrastructure and AI tooling/token costs."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823193002",
+    "posted_at": "2026-12-23T00:31:47Z"
+  },
+  {
+    "id": "gh-databricks-8823191002",
+    "title": "Product Finance Senior Manager, Cloud Platform Costs & Operations",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ427R230) About the role As customers build their mission-critical data and AI workloads on Databricks, our shared cloud platform infrastructure is scaling at unprecedented speed. We are looking for a Product Finance Senior Manager to own the economics and financial operations of our multi-cloud…",
+    "requirements": [
+      "What we look for Required 8+ years of experience in Strategic/Product Finance, Cloud FP&A, or FinOps, complemented by foundational training…",
+      "Systems-level thinker with a demonstrated ability to build scalable financial processes, driver-based models, and auditable allocation…",
+      "Experience attributing shared platform or foundational infrastructure costs across a multi-product SaaS or PaaS portfolio.",
+      "Hands-on proficiency with SQL, Python, or notebook environments (especially Databricks) to self-serve insights from massive cloud billing…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823191002",
+    "posted_at": "2026-12-23T00:31:44Z"
+  },
+  {
+    "id": "gh-databricks-8823189002",
+    "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(GAQ427R229) About the role AI is the defining platform shift of our generation, and Databricks is right at the center of it. We are looking for a Product Finance leader to scale the fastest growing part of our business with both speed and financial rigor.",
+    "requirements": [
+      "You will be the primary finance partner to our AI Engineering and Product leaders, with a mandate that spans the full arc of the AI…",
+      "Build, mentor, and scale a high-performing team of product finance analysts capable of operating at the intersection of deep technical…",
+      "Demonstrated ability to build scalable financial systems from scratch and distill massive, complex telemetry data into models and…",
+      "Experience building, leading, and developing high-output finance teams in fast-moving environments.",
+      "Preferred Direct experience operating in the AI and GPU economy, including familiarity with training/inference workloads, hyperscaler…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002",
+    "posted_at": "2026-12-23T00:31:39Z"
+  },
+  {
+    "id": "gh-databricks-8802708002",
+    "title": "Lead Counsel, Channel & Partners",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "GAQ128R2 Location: We're looking to hire for this role locally to our offices based in Seattle, Bellevue, San Francisco, Mountain View, or New York. This will be a hybrid role with in-office expectations.",
+    "requirements": [
+      "Databricks seeks an experienced attorney with significant experience in international partner and channel programs to join our go-to-market…",
+      "The ideal candidate is a proactive legal professional with substantial in-house experience in partner program development.",
+      "You have over 10 years of relevant legal experience, with a focus on partner and channel programs supporting complex technology…",
+      "You have meaningful experience negotiating commercial agreements and related knowledge of legal issues related to compliance, data privacy…",
+      "What we look for: Juris Doctor (J.D.) degree from an accredited law school and admission to practice law in at least one U.S."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802708002",
+    "posted_at": "2026-12-23T00:26:21Z"
+  },
+  {
+    "id": "gh-databricks-8762400002",
+    "title": "Strategy & Execution Manager - Deal Desk Transformation",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "SLSQ327R892 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. At Databricks, we are passionate about helping data teams solve the world's most challenging problems — from making the next mode of transportation a reality to…",
+    "requirements": [
+      "Your ability to manage resistance to change, lead cross-functional conversations, and influence stakeholders sets you apart.",
+      "What we look for: 6+ years of experience in a business analyst, operations strategy, tech quote-to-cash, or corporate strategy role (with a…",
+      "Experience in the enterprise software, SaaS, and B2B industry preferred.",
+      "Ability to effectively deliver enablement materials to both internal stakeholders and field organizations.",
+      "Advanced research and analysis skills that you can flex to define, prioritize, and break down complex problems."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762400002",
+    "posted_at": "2026-12-23T00:24:25Z"
+  },
+  {
+    "id": "gh-databricks-8692516002",
+    "title": "Staff Software Engineer – Genie One Mobile & Desktop",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R463 At Databricks, we are passionate about enabling data teams to solve the world’s toughest problems—from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world’s best data and AI infrastructure…",
+    "requirements": [
+      "Our team brings that experience to users wherever they are—across the web, mobile, and desktop applications—so a field employee, executive…",
+      "As a Staff Software Engineer on the Genie One Mobile & Desktop team, you will define and deliver the technical foundations for this…",
+      "What we look for 8+ years of software engineering experience and a track record of shipping and operating customer-facing products at scale.",
+      "A hybrid product background spanning web UI, mobile, desktop, or shared frontend platforms—with the ability to drive across all of them.",
+      "Strong experience with JavaScript or TypeScript and modern web frameworks such as React, plus hands-on experience with mobile or desktop…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002",
+    "posted_at": "2026-12-23T00:22:55Z"
+  },
+  {
+    "id": "gh-databricks-8688861002",
+    "title": "Accounting Data & Technology Manager",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ327R291 Accounting Data & Technology Manager About the Role We are building a finance function that stays ahead of the curve — leveraging AI, automation, and modern tooling to operate at the pace Databricks demands. We are seeking an Accounting Data & Technology Manager to join our Global…",
+    "requirements": [
+      "What We're Looking For Required Qualifications 8+ years of progressive experience in accounting systems, ERP administration, or finance…",
+      "Experience participating in or leading at least one full-cycle SAP S/4HANA implementation — ideally on the business/functional side rather…",
+      "Experience with SAP master data governance, chart of accounts design, and configuration documentation.",
+      "SOX experience — understanding how system controls, access management, and segregation of duties operate within SAP.",
+      "Ability to translate between accounting business requirements and SAP technical configuration — comfortable working with both accountants…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002",
+    "posted_at": "2026-12-23T00:22:51Z"
+  },
+  {
+    "id": "gh-databricks-8679974002",
+    "title": "Staff Product Manager, SAP",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ126R40 We're looking for a Product Manager to lead the strategy, implementation, and evolution of our SAP platform. In this role, you'll define the product vision for SAP as the foundation of Finance operations while building the intelligent automation layer that transforms manual…",
+    "requirements": [
+      "Working closely with Finance and Engineering, you'll shape the future of finance operations by combining the strength of SAP with agentic…",
+      "Your mission is to combine the strength of SAP with the power of the Databricks AI to create a modern, highly automated finance experience…",
+      "What we look for: 7+ years of product management or product ownership experience , with a proven track record leading enterprise ERP…",
+      "Specialist Domain Expertise: Deep functional background in SAP and the business processes it runs, with concrete experience in one or more…",
+      "Agentic Automation & Advanced AI: Hands-on experience or a strong technical understanding of agentic automation , LLM orchestration…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679974002",
+    "posted_at": "2026-12-23T00:22:16Z"
+  },
+  {
+    "id": "gh-databricks-8407875002",
+    "title": "Staff Production Engineer - Realtime Products",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "CSQ127R154 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "The Impact You Will Have Design and build observability and early-detection systems for stateful, distributed realtime products at scale…",
+      "in Computer Science, Engineering, or a related field, or equivalent practical experience Pay Range Transparency Databricks is committed to…",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407875002",
+    "posted_at": "2026-12-23T00:11:57Z"
+  },
+  {
+    "id": "gh-kodiak-4555619009",
+    "title": "Senior AI Infrastructure Engineer - Model Training",
+    "company": "Kodiak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "(Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware.",
+    "requirements": [
+      "In this role, you'll: Design high-throughput data loading and streaming systems for multimodal sensor data (camera, LiDAR, radar)…",
+      "Actual starting pay will be based on job-related factors including: work location, experience, relevant training, education, skill level…",
+      "person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4555619009",
+    "posted_at": "2026-12-22T21:43:27Z"
+  },
+  {
+    "id": "gh-waymo-8508232",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Internship",
+    "summary": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving…",
+    "requirements": [
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on…",
+      "We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set.",
+      "Hands-on experience training deep learning models for computer vision or video understanding.",
+      "Proficiency in Python and at least one ML framework (JAX, PyTorch or TensorFlow)."
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+    "posted_at": "2026-12-22T19:26:38Z"
+  },
+  {
+    "id": "gh-gleanwork-4734005005",
+    "title": "Designated Technical Support Engineer",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform.",
+    "requirements": [
+      "At its core, Glean is redefining how enterprises find, use, and act on knowledge.",
+      "Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply…",
+      "You'll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI…",
+      "We are building a modern knowledge assistant personalized to every employee in your organization, making all information within your…",
+      "By providing the highest level of service to our customers, you will ensure our customer experience is the best in the industry."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4734005005",
+    "posted_at": "2026-12-22T19:02:11Z"
+  },
+  {
+    "id": "gh-earnin-8430726",
+    "title": "Chief Compliance Officer",
+    "company": "EarnIn",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their…",
+    "requirements": [
+      "We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved.",
+      "WHAT YOU'LL DO Own the Corporate-wide Compliance Program, with independent authority over its design, execution, and effectiveness Lead and…",
+      "Our team is diverse not only in background and experience but also in perspective."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8430726",
+    "posted_at": "2026-12-22T18:29:52Z"
+  },
+  {
+    "id": "gh-unconventionalinc-4566004009",
+    "title": "Member of Technical Staff - Post-Training & RL Infrastructure",
+    "company": "Unconventional, Inc.",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About Unconventional Since 2022, AI has entered the mainstream, reshaping entire industries from education and software development to fundamental consumer behaviors. This revolution has created an unprecedented demand for computation - a demand that is now fundamentally limited by energy, not just…",
+    "requirements": [
+      "Experience: 4+ years of software engineering experience building distributed ML training frameworks, high-throughput LLM serving engines…",
+      "Systems & Serving Stack: Strong Python and C++ development skills, solid command of PyTorch distributed internals (DTensor, FSDP2…",
+      "Performance Debugging: Demonstrated ability to profile GPU memory fragmentation, continuous batching schedulers, KV-cache bottlenecks, and…",
+      "Preferred Qualifications Direct experience operating online RLHF or RLVR pipelines on sparse Mixture-of-Experts models or…",
+      "Experience with speculative or multi-token decoding, FP8 inference quantization, or custom Triton attention and MoE dispatch kernels."
+    ],
+    "apply_url": "https://unconv.ai/careers/?gh_jid=4566004009",
+    "posted_at": "2026-12-22T18:22:59Z"
+  },
+  {
+    "id": "gh-unconventionalinc-4566028009",
+    "title": "Member of Technical Staff - AI Data Platform & Distributed Pipelines",
+    "company": "Unconventional, Inc.",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About Unconventional Since 2022, AI has entered the mainstream, reshaping entire industries from education and software development to fundamental consumer behaviors. This revolution has created an unprecedented demand for computation - a demand that is now fundamentally limited by energy, not just…",
+    "requirements": [
+      "Experience: 4+ years architecting petabyte-scale distributed data pipelines, large-scale search indexing infrastructure, or high-throughput…",
+      "Preferred Qualifications Prior hands-on experience engineering multi-trillion-token LLM pre-training pipelines, Common Crawl extraction…",
+      "Experience orchestrating large spot or preemptible GPU pools for cost-efficient batch synthetic data generation and model-based quality…",
+      "The Mission: Redefine computing for the next 50 years by solving the fundamental energy limitation of AI at a global scale."
+    ],
+    "apply_url": "https://unconv.ai/careers/?gh_jid=4566028009",
+    "posted_at": "2026-12-22T18:22:55Z"
+  },
+  {
+    "id": "gh-atbayjobs-8241693003",
+    "title": "Growth Marketing Manager",
+    "company": "At-Bay",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About us At-Bay is a fast-growth InsurSec company (Insurance x Cybersecurity) on a mission to protect small and mid-sized businesses from digital risk. We combine insurance with security technology, threat intelligence and human expertise, closing the security gap that leaves SMBs exposed.",
+    "requirements": [
+      "What you bring 3–5 years in growth, lifecycle or demand generation marketing, ideally in B2B SaaS, cybersecurity or insurance.",
+      "Hands-on HubSpot (or similar) skill: segmentation, workflows, lead scoring and reporting.",
+      "Experience running webinars or customer events as a growth channel, with clear conversion goals.",
+      "Strong cross-functional skills and the confidence to bring a point of view to Sales, Product and leadership."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/atbayjobs/jobs/8241693003",
+    "posted_at": "2026-12-22T16:43:53Z"
+  },
+  {
+    "id": "gh-specialty1-4738122006",
+    "title": "Endodontist Opening",
+    "company": "Specialty1 Partners",
+    "city": "Mountain View, CA",
+    "job_type": "Part-time",
+    "summary": "Peninsula Endodontics Endodontist – Mountain View, California (Part-Time) Mondays & Fridays | Opportunity to expand to three days per week Join a thriving, high-volume endodontic practice in the heart of Silicon Valley! Peninsula Endodontics is seeking an experienced, currently practicing…",
+    "requirements": [
+      "A decisive, independent clinician with strong diagnostic and treatment-planning skills.",
+      "Qualifications DDS or DMD and completion of an accredited Endodontics residency program Current experience practicing as an Endodontist is…",
+      "This is an excellent opportunity for a confident, hands-on clinician who enjoys a productive schedule, values clinical autonomy, and is…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/specialty1/jobs/4738122006",
+    "posted_at": "2026-12-22T16:07:58Z"
+  },
+  {
+    "id": "gh-sagesure-4707236006",
+    "title": "Staff Software Engineer",
+    "company": "SageSure",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Overview: If you're looking for the stability of a profitable, growing company with the entrepreneurial spirit of a startup, we’re hiring. SageSure, a leader in catastrophe-exposed property insurance, is seeking a Staff Software Engineer to help design, build, and evolve the software platforms that…",
+    "requirements": [
+      "We’re looking for someone who has: Bachelor’s degree in computer science, software engineering, information systems, or a related technical…",
+      "5+ years of professional software engineering experience, including experience independently solving complex technical problems and…",
+      "Strong proficiency in at least one modern programming language, such as Java, TypeScript, Go, Python, C#, or a comparable language.",
+      "Experience designing, developing, integrating, and maintaining APIs, services, distributed systems, or modern software applications.",
+      "Experience working with databases and applying software design, architecture, testing, and development best practices."
+    ],
+    "apply_url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4707236006",
+    "posted_at": "2026-12-22T14:41:45Z"
+  },
+  {
     "id": "gh-newsbreak-4722007006",
     "title": "Senior Product Manager, Local Ads and Monetization",
     "company": "NewsBreak",
@@ -37,6 +571,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4557313009",
     "posted_at": "2026-12-22T05:16:09Z"
+  },
+  {
+    "id": "gh-newsbreak-4737254006",
+    "title": "Founding Product Director, L4M",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "This role demands a rare combination of AI product leadership, hands-on model fluency, range across consumer and business products, and the…",
+      "Build the APIs and developer experience that let partners build on L4M.",
+      "What We’re Looking For AI product leadership: 8+ years in product management, with proven success shipping LLM-powered products to real…",
+      "Hands-on model experience: Has personally built on LLM APIs and understands latency, cost, quality, and reliability trade-offs firsthand.",
+      "Model-to-product translation: Deep experience partnering with research teams to define evaluations and turn model capabilities into…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4737254006",
+    "posted_at": "2026-12-22T05:13:00Z"
   },
   {
     "id": "gh-kodiak-4563371009",
@@ -179,6 +730,21 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8333324?gh_jid=8333324",
+    "posted_at": "2026-12-22T05:00:47Z"
+  },
+  {
+    "id": "gh-coupang-8498785",
+    "title": "Search Product Analysis Specialist",
+    "company": "Coupang",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle.",
+    "requirements": [
+      "The ideal candidate is an experienced analyst proficient in both Korean and English, with strong executive communication skills.",
+      "What You Will Do Analyze search result to understand the customer intent, considering semantic and cultural context and suggest ways to…",
+      "Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience."
+    ],
+    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8498785",
     "posted_at": "2026-12-22T05:00:47Z"
   },
   {
@@ -416,6 +982,23 @@
     "posted_at": "2026-12-22T05:00:45Z"
   },
   {
+    "id": "gh-gleanwork-4530062005",
+    "title": "Technical Product Lead, AI Transformation (PDLC)",
+    "company": "Glean",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform.",
+    "requirements": [
+      "At its core, Glean is redefining how enterprises find, use, and act on knowledge.",
+      "Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply…",
+      "You'll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI…",
+      "Retire redundant steps once the automation meets the quality bar, then package what works as reusable skills and playbooks for other teams…",
+      "About you: 5+ years in Technical Product Management, TPM, Product Operations, or a related role within enterprise B2B or B2B2C software…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4530062005",
+    "posted_at": "2026-12-22T01:10:17Z"
+  },
+  {
     "id": "gh-waymo-8504748",
     "title": "Software Engineer, Motion Control",
     "company": "Waymo",
@@ -619,6 +1202,40 @@
     "posted_at": "2026-12-21T20:39:26Z"
   },
   {
+    "id": "gh-prometheusrealestategroup-8230050003",
+    "title": "Maintenance Technician II (Madera, 100 Moffet, & Hiro)",
+    "company": "Prometheus Real Estate Group",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "ABOUT PROMETHEUS Founded in 1965, Prometheus is the largest privately held owner of apartments in the San Francisco Bay Area, with a portfolio of over 13,000 apartments in the Silicon Valley, Portland, and Seattle regions. We invest in real estate long-term and the focus on enduring quality drives…",
+    "requirements": [
+      "We are proud to be a Certified B Corporation, part of a group of companies that meets the highest standards for using business as a force…",
+      "It also means supporting you in your career goals with the very best working experience, and that starts with us having fun in the work we…",
+      "HERE'S MORE OF THE NITTY-GRITTY The individual must possess the following knowledge, skills, and abilities and be able to explain and…",
+      "Availability - Must be available for on-call services.",
+      "Industry Experience - Minimum of two years' experience and/or training in apartment maintenance."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8230050003",
+    "posted_at": "2026-12-21T20:18:07Z"
+  },
+  {
+    "id": "gh-newsbreak-4736027006",
+    "title": "GTM / B2B Sales Director, L4M",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "What You’ll Bring Must-have Hands-on experience commercializing AI models, APIs or agentic products, with personal ownership from discovery…",
+      "Strong technical discovery, negotiation and closing skills; sound judgment about product limitations, inference economics and customer…",
+      "Ideal background / nice to have GTM or sales experience at top AI labs or hyperscalers, focused on AI products and services such as LLM…",
+      "Experience with consumption-based pricing, enterprise procurement, platform partnerships or developer/API adoption.",
+      "Customer relationships or workflow experience in home services, real estate, retail, security, insurance or municipal services."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4736027006",
+    "posted_at": "2026-12-21T19:23:17Z"
+  },
+  {
     "id": "gh-waymo-8464008",
     "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
     "company": "Waymo",
@@ -634,6 +1251,23 @@
     ],
     "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
     "posted_at": "2026-12-21T19:00:53Z"
+  },
+  {
+    "id": "gh-databricks-8980040002",
+    "title": "Staff Business System Analyst, FP&A",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "GAQ128R109 Databricks is seeking a highly analytical, strategic, and experienced Staff Business System Analyst to join our Finance Business Systems Team. You will play a key role in engaging with our cross functional partners to deliver best in class Finance and Headcount planning systems.",
+    "requirements": [
+      "The ideal candidate possesses deep functional knowledge of financial forecasting and Headcount planning process paired with hands-on…",
+      "What we look for Bachelor’s degree in Finance, Business Administration, Information Systems, Computer Science, or a related field.",
+      "5 or more years of hands-on experience architecting, building and maintaining models in Anaplan.",
+      "Demonstrable experience in translating complex business requirements into scalable, enterprise-level Anaplan solutions in financial…",
+      "Hands-on experience with Anaplan Data Orchestrator (ADO), Workflows and polaris."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002",
+    "posted_at": "2026-12-21T09:50:10Z"
   },
   {
     "id": "ashby-normalcomputing-c1974eda-ca4c-4b59-b04d-dd493385cce7",
@@ -1315,6 +1949,23 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4734878006",
     "posted_at": "2026-12-20T02:53:44Z"
+  },
+  {
+    "id": "gh-newsbreak-4715356006",
+    "title": "Head of Brand & B2B Marketing",
+    "company": "NewsBreak",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.",
+    "requirements": [
+      "Job Requirements Director/Senior Director-level experience in brand marketing, product marketing or B2B/platform marketing.",
+      "Experience marketing business-facing products — to advertisers, publishers, creators, merchants, developers or enterprise customers — from…",
+      "Enterprise/platform marketing experience (e.g., Adobe, Salesforce, Snowflake, Databricks, Stripe, Shopify, Twilio/Segment, Cloudflare) also…",
+      "Experience working closely with Product, Sales/GTM and customers to shape go-to-market.",
+      "Demonstrated ability to operate with a bias for action in a 0→1 or fast-changing environment, without full structure or resources in place."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4715356006",
+    "posted_at": "2026-12-20T02:52:39Z"
   },
   {
     "id": "gh-newsbreak-4732312006",
@@ -2137,669 +2788,54 @@
     "posted_at": "2026-12-18T01:08:06Z"
   },
   {
-    "id": "gh-waymo-7932205",
-    "title": "Senior Staff Tech Lead Manager, Android In-Car Experience",
-    "company": "Waymo",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Staff Tech Lead Manager, Android In-Car Experience position at Waymo in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=7932205",
-    "posted_at": "2026-12-18T00:55:47Z"
-  },
-  {
-    "id": "gh-nuro-8227642",
-    "title": "Assistant General Counsel, Employment",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Assistant General Counsel, Employment position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8227642",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7325349",
-    "title": "Autonomous Driving System Safety Lead",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Autonomous Driving System Safety Lead position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7325349",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8263630",
-    "title": "Autonomy Engineering Recruiting Manager",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Autonomy Engineering Recruiting Manager position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8263630",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8044124",
-    "title": "Chief of Staff, Nuro Driver",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Chief of Staff, Nuro Driver position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8044124",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8013856",
-    "title": "Director of AI Data Operations",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Director of AI Data Operations position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8013856",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8357716",
-    "title": "Director of Engineering, Autonomy",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Director of Engineering, Autonomy position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8357716",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8357718",
-    "title": "Director of Engineering, Perception",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Director of Engineering, Perception position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8357718",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8180955",
-    "title": "Embedded Software Engineer",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Embedded Software Engineer position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8180955",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8031871",
-    "title": "Head of Systems Engineering (Senior Director)",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Head of Systems Engineering (Senior Director) position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8031871",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8430558",
-    "title": "Machine Learning Engineer, Sensor Simulation",
+    "id": "gh-nuro-8163218",
+    "title": "Senior Software Engineer, Video Streaming",
     "company": "Nuro",
     "city": "Mountain View, CA",
     "job_type": "Other",
     "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
     "requirements": [
       "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "The ideal candidate has hands-on experience in the research, development, and implementation of machine learning methods (e.g., NeRF or…",
-      "Experience evaluating a model or a dataset against a downstream training or validation metric, rather than against reconstruction quality…",
+      "About the Role The ability to monitor and assist our vehicles remotely plays a key role in our business strategy.",
+      "The team is expected to deliver reliable solutions and license to 3rd party teleoperation usages.",
+      "About the Work Design and implement an efficient pipeline with state-of-the-art video streaming techniques to deliver high priority…",
+      "Proficient in C/C++ and/or Go Familiar with networking protocols such as TCP/IP, socket programming and congestion control etc."
+    ],
+    "apply_url": "https://nuro.ai/careersitem?gh_jid=8163218",
+    "posted_at": "2026-12-18T01:08:06Z"
+  },
+  {
+    "id": "gh-nuro-7875059",
+    "title": "Senior Software Reliability Engineer",
+    "company": "Nuro",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
+    "requirements": [
+      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
+      "About You 6+ years of experience writing and shipping software that runs in production, with an ownership mindset and attention to how it…",
+      "Ability to build and maintain tools and automation that enable other engineers: internal tools, instrumentation, and visualizations.",
+      "Experience applying reliability metrics and operational feedback loops to drive improvements.",
       "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
     ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8430558",
-    "posted_at": "2026-12-18T00:54:13Z"
+    "apply_url": "https://nuro.ai/careersitem?gh_jid=7875059",
+    "posted_at": "2026-12-18T01:08:06Z"
   },
   {
-    "id": "gh-nuro-8341046",
-    "title": "Machine Learning Research Scientist, Active Learning",
+    "id": "gh-nuro-8263629",
+    "title": "Senior/Staff Controls Engineer, Core Development",
     "company": "Nuro",
     "city": "Mountain View, CA",
     "job_type": "Other",
     "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
     "requirements": [
       "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You You have deep expertise and prior experience in some or many of the following areas: You have 3+ years of experience working with…",
-      "You have an expertise in at least one of the following domains: Active learning, data selection and curation Curriculum learning, continual…",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
+      "5+ years of industry experience, including 3+ years focusing on developing and deploying L2+ or higher level automated driving controls…",
+      "Deep knowledge of vehicle dynamics, controls theory, and control strategy development and testing.",
+      "Implementation experience with classical and modern controls methods and/or ML for Controls.",
+      "Strong embedded C (preferred) or C++ programming skills."
     ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8341046",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-5434059",
-    "title": "Machine Learning Research Scientist, Behavior Planning and Prediction",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You You have deep expertise and prior experience in some or many of the following areas: You have an M.Sc.",
-      "You have strong problem solving and programming skills in Python (required) and C++ (beneficial) Strong culture fit and good team player…",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=5434059",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-5416913",
-    "title": "Machine Learning Research Scientist: Generative Modeling for Planning",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You You have deep expertise and prior experience in some or many of the following areas: You have a Ph.D.",
-      "with 2-3 years of experience working with generative models in the lab, in industry, or both.",
-      "You have strong problem solving and programming skills in Python and/or C++ Strong culture fit and good team player.",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=5416913",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7439020",
-    "title": "Machine Learning Research Scientist, Prediction & Smart Agents",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Derive practical, deployable solutions and see them deployed on real-world vehicles About You You have deep expertise and prior experience…",
-      "(preferable) focusing on one or more of the following areas: Computer Science, Artificial Intelligence, Mathematics, or a closely related…",
-      "Technical Skills: You have strong problem solving and programming skills in Python (required) and C++ (beneficial) and ML frameworks such…",
-      "Experience: You have 2+ years of deploying machine learning systems onboard, ideally in the area of prediction."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7439020",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7974966",
-    "title": "Principal Software Engineer, Onboard Infrastructure",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You Master’s degree or PhD in Computer Science, Electrical Engineering, Computer Engineering, Robotics, or related field.",
-      "8+ years of software engineering experience building production-quality systems software.",
-      "5+ years of technical leadership experience, including leading complex projects, setting technical direction, and driving cross-team…",
-      "Strong proficiency in modern C++, with deep experience in concurrency, multi-threading, debugging, memory management, and performance…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7974966",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8384407",
-    "title": "Principal Software Engineer, Performance",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You Master’s degree or PhD in Computer Science, Electrical Engineering, Computer Engineering, Robotics, or related field.",
-      "9+ years of software engineering experience building production-quality systems software.",
-      "5+ years of technical leadership experience, including leading complex projects, setting technical direction, and driving cross-team…",
-      "Strong proficiency in modern C++, with deep experience in concurrency, multi-threading, debugging, memory management, and performance…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8384407",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7902399",
-    "title": "Project Manager, Data Quality",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "That's a different, valuable skill, but it's not this role.",
-      "About the Work: Finding What's Actually Wrong Spend real time in the workflow and form your own read on where it breaks, not just where…",
-      "roadways and driving behavior Experience coordinating offshore or distributed contractor teams A background in taxonomy, ontology, or…",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7902399",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8439237",
-    "title": "Robotaxi Launch & Expansion Lead",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "We are looking for someone who is excited about autonomy (no previous autonomy experience required), enjoys learning about technical…",
-      "About You 7+ years of experience in consulting, program management, or business operations.",
-      "Experience leading complex, cross-functional programs with multiple stakeholders.",
-      "Bonus Points Experience working on large partnerships or external-facing programs."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8439237",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8196053",
-    "title": "Senior Commercial Counsel",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Success requires sound judgment, relentless organization and follow-through, attention to detail, and the ability to build strong…",
-      "Evaluate, deploy, and champion AI tools and legal tech solutions to improve workflows, knowledge management, and overall team productivity.",
-      "About You 7+ years of legal experience in a fast-growing, technology-focused company, top-tier law firm, or a combination of both, with…",
-      "Exceptional drafting, negotiation, communication, and stakeholder-management skills, including the ability to produce polished work for…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8196053",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8263454",
-    "title": "Senior Embedded Software Engineer",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "We're hiring across levels, from engineers with a couple years of embedded experience to those who've shipped a production automotive…",
-      "3+ years of industry experience developing embedded software in C, including work on a real-time operating system.",
-      "Working knowledge of microcontroller internals and peripherals, with depth in at least one of device driver development, CAN or automotive…",
-      "Strong problem-solving and debugging skills, clear written and spoken communication, and a track record of working well with engineers from…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8263454",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8431849",
-    "title": "Senior Hardware Technical Program Manager, Sensors",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You You possess a Bachelor's or Master's degree in Mechanical/Electrical/Software Engineering and/or equivalent technical…",
-      "You have 5+ years of experience in managing technical projects related to vehicles or robotics, with a strong understanding of vehicle…",
-      "You have full lifecycle experience with at least one product or program from concept/launch to sustaining that product.",
-      "You are impeccably organized, detail-oriented, able to multitask, and have strong presentation and multidisciplinary management skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8431849",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8114353",
-    "title": "Senior Manager, FP&A",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "You will build the ability to flex between accrual and cash views of key metrics, and help leadership understand which view is the right…",
-      "About You 7+ years of finance experience, including 3+ years in FP&A at a scaled technology company.",
-      "Hands-on experience with planning systems.",
-      "Bonus Points You’ve built or managed a high-performance FP&A team You’ve led the implementation of planning software You have been through…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8114353",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8180896",
-    "title": "Senior Program Manager, Perception Data Operations",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "What You Bring 5+ years of experience in Technical Program Management or Operations Strategy, managing complex, cross-functional programs…",
-      "Demonstrated ability to translate high-level product roadmaps and engineering requirements into granular operational execution plans…",
-      "Experience overseeing large-scale vendor operations or managed service providers, specifically against quality, latency, and volume targets.",
-      "Proficiency with SQL to query databases, analyze throughput metrics, and generate reports independently."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8180896",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8282222",
-    "title": "Senior Software Engineer, Autonomy Behavior Testing",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You 5+ years of technical work experience in a relevant area with 3+ years of experience with testing of autonomous vehicles/robotic…",
-      "Hands-on software experience with the ability to code in Python or C++ for automation and tooling development.",
-      "Experience in designing, implementing, and managing large scale simulation or test automation pipelines.",
-      "Bonus Points Experience with large scale simulation, or behavior verification, or Fault detection and Response testing for L2+ autonomous…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8282222",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7896065",
-    "title": "Senior Software Engineer, Autonomy Visualization",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Additionally, you’ll also have the opportunity to work end-to-end on viz features and products, exercising both your technical skills…",
-      "About You You have 3+ years of software development experience in C++, OpenGL and QT You have a basic understanding of graphics concepts…",
-      "Prior experience with visualization apps or game engines (OpenGL, Vulkan, Unity, Unreal) You’re deeply technical: you enjoy working through…",
-      "You have strong communication skills, and collaborate effectively with colleagues from a wide range of disciplines and backgrounds."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7896065",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-6953540",
-    "title": "Senior Software Engineer, Behavior Planning",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Provide technical guidance and mentorship to junior members of the behavior team About You PhD or Masters Degree in robotics, computer…",
-      "Machine learning experience with techniques such as deep learning, reinforcement learning, imitation learning, transformers, and diffusion…",
-      "Experience in optimizing model performance through efficient processing, visualization, and analysis of large datasets.",
-      "Strong software development skills and Python/C++ coding proficiency."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=6953540",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7736159",
-    "title": "Senior Software Engineer, Collision Avoidance Testing",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You Bachelor’s Degree, Master’s Degree, or Doctoral Degree in Computer Science, Math, Electrical Engineering, Mechanical Engineering…",
-      "Strong algorithmic problem solving skills and coding (preferably Python or C++) experience to implement scalable solutions.",
-      "Experience with designing simulation-based evaluation suites and scenarios for testing autonomous vehicles using well-defined metrics to…",
-      "Experience developing collision-type metrics, data analytics, evaluation tooling, or CICD test pipelines to quantify robot performance in…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7736159",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8163202",
-    "title": "Senior Software Engineer, Devices Platform",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About the Work Design and develop sensor and compute systems for robotics Architect and/or deploy Nuro sensors & autonomous SW with high…",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8163202",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7896050",
-    "title": "Senior Software Engineer, Distributed Compute System",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Optimize workload efficiency and turnaround time by deeply understanding and analyzing application context to identify inefficiencies and…",
-      "Ability to turn high-level requirements into a detailed, cohesive system design.",
-      "You are highly collaborative and care about creating the best possible user experience.",
-      "You have start-up DNA: You have demonstrated an ability to thrive in the ambiguity of a dynamic, start-up environment or have the DNA to do…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7896050",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8324974",
-    "title": "Senior Software Engineer, Map Platform",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro is a self-driving technology company on a mission to make autonomy accessible to all. Founded in 2016, Nuro is building the world’s most scalable driver, combining cutting-edge AI with automotive-grade hardware.",
-    "requirements": [
-      "With technology proven over years of self-driving deployments, Nuro gives the automakers and mobility platforms a clear path to AVs at…",
-      "We are searching for an engineer with experience building reliable and scalable machine learning infrastructure and a strong desire to…",
-      "Engage with other mapping teams to help identify issues and establish long-term relationships that include knowledge sharing.",
-      "You have experience in one or more of the following areas: large-scale distributed systems; data storage and processing systems; advanced…",
-      "Ability to efficiently develop, debug, and support new technologies in a changing environment."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8324974",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8163209",
-    "title": "Senior Software Engineer, Networking & Real-Time Systems",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Experience: 5+ years of industry experience (or a PhD with a focus on Networking/Distributed Systems and 3+ years of industry experience).",
-      "Bonus Points Video streaming framework experience, e.g., WebRTC Understanding of video codec such as VP8, VP9, H264/265 etc.",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8163209",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8357721",
-    "title": "Senior Software Engineer, Nuro Driver Core Software",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Significant experience developing and maintaining production C++ software in a large codebase.",
-      "Experience independently leading ambiguous systems-software projects from initial design through cross-team adoption and measurable…",
-      "Effective written and verbal communication, with demonstrated ability to build stakeholder alignment and provide high-quality design and…",
-      "5+ years of relevant production software-engineering experience, or equivalent demonstrated scope and impact."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8357721",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7736012",
-    "title": "Senior Software Engineer, Perception Data Infrastructure",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "Experience : 4+ years of industry software engineering experience.",
-      "Ambiguity Navigator : Proven ability to lead cross-functional technical projects, bring order to complex codebases, and drive them to…",
-      "Systems Thinker : You possess deep practical experience in building robust, high-performance software systems or infrastructure.",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7736012",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-6516915",
-    "title": "Senior Software Engineer, Perception, Machine Learning/Computer Vision",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You Recent experience in applying state-of-the-art deep learning techniques to solving autonomous driving problems, such as modern…",
-      "Strong ML fundamentals and has demonstrated experience building and expanding model architectures Strong SWE fundamentals and has…",
-      "compute tradeoff Bonus: Experience working with productizing ML models and the infrastructure supporting model development (data, large…",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=6516915",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7389868",
-    "title": "Senior Software Engineer, Perception ML",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "4+ years of industry software engineering experience with Python fluency and C/C++ familiarity.",
-      "Proven ability to lead cross-functional technical projects from design to completion.",
-      "You bring perception experience, or an exceptionally strong growth trajectory with evidence of quickly building depth and delivering…",
-      "Bonus Points Experience with occupancy, 3D scene understanding, or onboard perception models."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7389868",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8386877",
-    "title": "Senior Software Engineer, Performance",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You Strong system fundamentals and proficiency in C++ Expertise in computer architecture and operating systems Experience developing…",
-      "x86, ARM, GPUs, SoCs Experience with performance profiling tools such as perf, VTune, BPF, Nvidia Nsight Systems 5+ years of relevant…",
-      "Experience with Nvidia DriveOS or ROS.",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8386877",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-7786596",
-    "title": "Senior Software Engineer, Performance Tooling and Infrastructure",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "This performance simulation platform includes systems At Nuro, every autonomy code change, from ML model updates to radius of map around…",
-      "About You Experience: 5+ years of industry software engineering experience.",
-      "Software Engineering: Strong proficiency in Python and working proficiency in C++.",
-      "Data Engineering: Experience building data pipelines, ingestion, transformation, storage, and visualization."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7786596",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8263455",
-    "title": "Senior Software Engineer, Pose",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "We're searching for an experienced engineer with deep experience building robust pose estimation systems that work with real data in…",
-      "About You You have a PhD and/or Masters Degree in computer science, electrical engineering, robotics, or related field.",
-      "You have experience developing pose estimation algorithms with sensors such as IMU, motor resolvers or encoders, GPS, etc., and sensor…",
-      "You have 3+ years of industry experience as a software engineer."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8263455",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-6832319",
-    "title": "Senior Software Engineer, Routing",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "You have at least 4+ years of building and scaling realtime server-side applications.",
-      "You have experience with a wide-range of databases, including relational (PostgreSQL, MySQL), non-relational (BigTable, Cassandra, Redis…",
-      "You have extensive experience working with cloud providers (GCP, AWS, etc).",
-      "You have experience working with Docker & Kubernetes, or are willing to learn."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=6832319",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-8163195",
-    "title": "Senior Software Engineer, Sensor Platform",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About the Work Design and develop sensor and compute systems for robotics Architect and/or deploy Nuro sensors & autonomous SW with high…",
-      "Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills."
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8163195",
-    "posted_at": "2026-12-18T00:54:13Z"
-  },
-  {
-    "id": "gh-nuro-5401358",
-    "title": "Senior Software Engineer, Simulation",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us—that’s why we’re building a universal autonomy platform…",
-    "requirements": [
-      "With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions…",
-      "About You You have 3+ years of experience working in software engineering or related fields.",
-      "You are a talented software developer with experience in C++ and Python.",
-      "You have a high standard of technical excellence and have experience maintaining and raising the technical bar for your team.",
-      "You have start-up DNA: You have demonstrated an ability to thrive in the ambiguity of a dynamic, start-up environment or have the DNA to do…"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=5401358",
-    "posted_at": "2026-12-18T00:54:13Z"
+    "apply_url": "https://nuro.ai/careersitem?gh_jid=8263629",
+    "posted_at": "2026-12-18T01:08:06Z"
   }
 ]

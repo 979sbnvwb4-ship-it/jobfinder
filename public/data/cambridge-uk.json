@@ -1,5 +1,20 @@
 [
   {
+    "id": "ashby-mimica-e06f51d4-2054-4164-a010-62cbeeab9006",
+    "title": "Senior/Lead Platform Engineer - Remote (UK)",
+    "company": "Mimica",
+    "city": "Cambridge, UK",
+    "job_type": "Full-time",
+    "summary": "WHAT WE ARE BUILDING Mimica https://www.mimica.ai/careers is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity.",
+    "requirements": [
+      "Not because companies don’t want to become more efficient, but because they don’t know where to start.",
+      "Mimica automatically analyzes your team’s work, then generates the AI agents to execute it.",
+      "Our software turns everyday work into data-backed decisions, helping companies remove process bottlenecks, automate the right tasks, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/mimica/e06f51d4-2054-4164-a010-62cbeeab9006",
+    "posted_at": "2026-12-22T17:44:00Z"
+  },
+  {
     "id": "ashby-mimica-9fb373af-fcb0-42f0-8803-83fbf7bb961b",
     "title": "Senior/Lead Python Engineer - Remote (UK)",
     "company": "Mimica",
@@ -708,18 +723,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/hiverge/849737bd-1f91-4d8a-9c37-5bc62f68a672",
     "posted_at": "2026-12-09T19:11:36Z"
-  },
-  {
-    "id": "gh-roku-8457411",
-    "title": "Senior Research Data Scientist",
-    "company": "Roku",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "Senior Research Data Scientist position at Roku in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.weareroku.com/jobs/8457411?gh_jid=8457411",
-    "posted_at": "2026-12-08T16:03:42Z"
   }
 ]
