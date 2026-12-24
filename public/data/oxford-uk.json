@@ -1,5 +1,241 @@
 [
   {
+    "id": "ashby-mimica-3a1c1368-d8e9-4486-9c57-e1a00a020be9",
+    "title": "Senior/Lead AI Engineer - Remote (UK)",
+    "company": "Mimica",
+    "city": "Oxford, UK",
+    "job_type": "Full-time",
+    "summary": "WHAT WE ARE BUILDING Mimica https://www.mimica.ai/careers is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity.",
+    "requirements": [
+      "Not because companies don’t want to become more efficient, but because they don’t know where to start.",
+      "Mimica automatically analyzes your team’s work, then generates the AI agents to execute it.",
+      "Our software turns everyday work into data-backed decisions, helping companies remove process bottlenecks, automate the right tasks, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/mimica/3a1c1368-d8e9-4486-9c57-e1a00a020be9",
+    "posted_at": "2026-12-23T19:33:21Z"
+  },
+  {
+    "id": "gh-ionq-6239656004",
+    "title": "Events Marketing Manager - EMEA",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Events Marketing Manager - EMEA position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6239656004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6264903004",
+    "title": "Optics Technician",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Optics Technician position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6264903004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6238392004",
+    "title": "Principal Software Architect",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Principal Software Architect position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6238392004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6264916004",
+    "title": "Senior Customer Success Manager",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Customer Success Manager position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6264916004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6150371004",
+    "title": "Senior Electronics Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Electronics Engineer position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6150371004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6161208004",
+    "title": "Senior FPGA Verification Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior FPGA Verification Engineer position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6161208004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6214108004",
+    "title": "Senior Mechanical Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Mechanical Engineer position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6214108004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6225567004",
+    "title": "Senior Mechanical Engineer, Reliability",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Mechanical Engineer, Reliability position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6225567004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6191682004",
+    "title": "Senior Optics Technician",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Optics Technician position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6191682004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6186363004",
+    "title": "Senior QPU Design Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior QPU Design Engineer position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6186363004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6253307004",
+    "title": "Senior Quantum Field Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Quantum Field Engineer position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6253307004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6192853004",
+    "title": "Senior Quantum Physicist",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Quantum Physicist position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6192853004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6192089004",
+    "title": "Senior Quantum Sales Director - DaaS & Satellite Sales, EMEA",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Quantum Sales Director - DaaS & Satellite Sales, EMEA position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6192089004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6218507004",
+    "title": "Senior Receiving Inspector",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Senior Receiving Inspector position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6218507004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6279527004",
+    "title": "Staff Hardware-in-the-loop (HIL) Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Staff Hardware-in-the-loop (HIL) Engineer position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6279527004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6224159004",
+    "title": "Staff Platform Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Staff Platform Engineer position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6224159004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
+    "id": "gh-ionq-6192752004",
+    "title": "Technical Programme Manager, System Delivery",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "Technical Programme Manager, System Delivery position at IonQ in Oxford, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6192752004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
     "id": "ashby-mimica-e06f51d4-2054-4164-a010-62cbeeab9006",
     "title": "Senior/Lead Platform Engineer - Remote (UK)",
     "company": "Mimica",
@@ -174,18 +410,5 @@
     ],
     "apply_url": "https://ionq.com/job?gh_jid=6288369004",
     "posted_at": "2026-12-10T16:05:16Z"
-  },
-  {
-    "id": "gh-helsing-4924433101",
-    "title": "Electronics Engineer",
-    "company": "Helsing",
-    "city": "Oxford, UK",
-    "job_type": "Other",
-    "summary": "Electronics Engineer position at Helsing in Oxford, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://helsing.ai/jobs/4924433101?gh_jid=4924433101",
-    "posted_at": "2026-12-09T13:08:11Z"
   }
 ]

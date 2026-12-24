@@ -1,5 +1,35 @@
 [
   {
+    "id": "ashby-mimica-3a1c1368-d8e9-4486-9c57-e1a00a020be9",
+    "title": "Senior/Lead AI Engineer - Remote (UK)",
+    "company": "Mimica",
+    "city": "Edinburgh, UK",
+    "job_type": "Full-time",
+    "summary": "WHAT WE ARE BUILDING Mimica https://www.mimica.ai/careers is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity.",
+    "requirements": [
+      "Not because companies don’t want to become more efficient, but because they don’t know where to start.",
+      "Mimica automatically analyzes your team’s work, then generates the AI agents to execute it.",
+      "Our software turns everyday work into data-backed decisions, helping companies remove process bottlenecks, automate the right tasks, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/mimica/3a1c1368-d8e9-4486-9c57-e1a00a020be9",
+    "posted_at": "2026-12-23T19:33:21Z"
+  },
+  {
+    "id": "ashby-seccl-54289bdb-1635-4321-be4c-5c2dfff734a7",
+    "title": "Senior operations analyst - Transfers",
+    "company": "Seccl",
+    "city": "Edinburgh, UK",
+    "job_type": "Full-time",
+    "summary": "Edinburgh, Hybrid working model with 2 days a week on-site ABOUT US Seccl is the Octopus-owned embedded investment platform, on a mission to help more people invest, and invest well. We’re building the infrastructure behind the next generation of investing.",
+    "requirements": [
+      "Seccl and Octopus are both B Corp certified and share a belief that profit and purpose should go hand in hand.",
+      "It’s an exciting, fast-paced role where you’ll be responsible for monitoring, organising and overseeing team outcomes whilst and coaching…",
+      "Our technology already powers some of the UK’s most ambitious fintechs, banks, financial advisers and wealth firms, with close to a million…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/seccl/54289bdb-1635-4321-be4c-5c2dfff734a7",
+    "posted_at": "2026-12-23T16:23:03Z"
+  },
+  {
     "id": "ashby-wordsmith-f3b2decf-2ca7-441e-a5fd-9ba072e2ffc2",
     "title": "Executive Assistant to the Founders (CEO & CCO)",
     "company": "Wordsmith",
@@ -43,6 +73,19 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/M-KOPA/ccbafd70-ddbd-4edf-92da-21599d09ae31",
     "posted_at": "2026-12-23T09:59:26Z"
+  },
+  {
+    "id": "gh-addepar1-8996414002",
+    "title": "Data Onboarding Specialist (EDI)",
+    "company": "Addepar",
+    "city": "Edinburgh, UK",
+    "job_type": "Other",
+    "summary": "Data Onboarding Specialist (EDI) position at Addepar in Edinburgh, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/addepar1/jobs/8996414002",
+    "posted_at": "2026-12-22T23:02:09Z"
   },
   {
     "id": "ashby-mimica-e06f51d4-2054-4164-a010-62cbeeab9006",
@@ -785,49 +828,5 @@
     ],
     "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8468964",
     "posted_at": "2026-12-10T10:19:18Z"
-  },
-  {
-    "id": "gh-fanduel-8396287",
-    "title": "Data API Engineer",
-    "company": "FanDuel",
-    "city": "Edinburgh, UK",
-    "job_type": "Other",
-    "summary": "FanDuel Group is a world-class team of brands and products that deliver sports betting, gaming and entertainment to millions of US sports fans every day. That’s no easy task and wouldn't be possible without a fantastic team who have helped us pioneer new products and innovative features that make…",
-    "requirements": [
-      "Understanding and experience in developing batch and stream data ingestion or developed applications leveraging SQL database like Postrgres…",
-      "The company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland.",
-      "The company’s affiliates have offices worldwide, including in Ireland, Portugal, Romania, and Australia."
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8396287",
-    "posted_at": "2026-12-09T16:34:42Z"
-  },
-  {
-    "id": "gh-fanduel-8396295",
-    "title": "Senior Data Engineer",
-    "company": "FanDuel",
-    "city": "Edinburgh, UK",
-    "job_type": "Other",
-    "summary": "Senior Data Engineer position at FanDuel in Edinburgh, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8396295",
-    "posted_at": "2026-12-09T16:27:28Z"
-  },
-  {
-    "id": "gh-sumup-7785918002",
-    "title": "Field Sales Executive",
-    "company": "SumUp",
-    "city": "Edinburgh, UK",
-    "job_type": "Contract",
-    "summary": "Field Sales Executive Location: Regional Field Sales (Your Local Area) Contract Type: Freelance / Self-Employed (Commission-Only) Compensation: Uncapped Upfront Commission + 5-Year Recurring Revenue | OTE £7,000-£10,000+/month Build a Business. Ready to take on building your own business, backed by…",
-    "requirements": [
-      "Lifetime Residuals: Lifetime Residuals: Earn 25% recurring income from the transaction volume of every merchant you sign, paid monthly for…",
-      "You will only succeed here if you meet the following: Proven Track Record: Experience in high-rejection, face-to-face or B2B sales…",
-      "You possess advanced objection-handling skills and treat every \"no\" as data, not defeat.",
-      "If you have the drive, the resilience, and the B2B sales experience to back it up - and you want to build something that pays you long…"
-    ],
-    "apply_url": "https://sumup.com/careers/positions/7785918002?gh_jid=7785918002",
-    "posted_at": "2026-12-09T14:00:51Z"
   }
 ]
