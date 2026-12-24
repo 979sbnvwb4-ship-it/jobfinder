@@ -1,5 +1,344 @@
 [
   {
+    "id": "gh-beauhurst-8999622002",
+    "title": "Marketing Associate",
+    "company": "Beauhurst",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Marketing Associate position at Beauhurst in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/beauhurst/jobs/8999622002",
+    "posted_at": "2026-12-24T12:38:40Z"
+  },
+  {
+    "id": "gh-stepstone-8512818",
+    "title": "Investment Execution Senior Associate, Private Equity",
+    "company": "StepStone Group",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Investment Execution Senior Associate, Private Equity position at StepStone Group in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8512818",
+    "posted_at": "2026-12-24T12:09:07Z"
+  },
+  {
+    "id": "gh-theeconomistgroup-5088681101",
+    "title": "Revenue Enablement Specialist",
+    "company": "The Economist Group",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Revenue Enablement Specialist position at The Economist Group in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/theeconomistgroup/jobs/5088681101",
+    "posted_at": "2026-12-24T11:45:37Z"
+  },
+  {
+    "id": "gh-sharkninjaoperatingllc-4709143006",
+    "title": "Senior Cloud Engineer",
+    "company": "SharkNinja",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Cloud Engineer position at SharkNinja in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4709143006",
+    "posted_at": "2026-12-24T11:25:02Z"
+  },
+  {
+    "id": "gh-via-8999405002",
+    "title": "Partner Enablement Manager, Remix",
+    "company": "Via",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Partner Enablement Manager, Remix position at Via in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8999405002",
+    "posted_at": "2026-12-24T10:31:36Z"
+  },
+  {
+    "id": "gh-samsara-8042387",
+    "title": "Staff Software Engineer, Cloud Platform",
+    "company": "Samsara",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Staff Software Engineer, Cloud Platform position at Samsara in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8042387?gh_jid=8042387",
+    "posted_at": "2026-12-24T10:28:35Z"
+  },
+  {
+    "id": "gh-samsara-8487570",
+    "title": "Counsel",
+    "company": "Samsara",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Counsel position at Samsara in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.samsara.com/company/careers/roles/8487570?gh_jid=8487570",
+    "posted_at": "2026-12-24T10:16:15Z"
+  },
+  {
+    "id": "gh-public-io-5088598101",
+    "title": "Associate",
+    "company": "PUBLIC",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Associate position at PUBLIC in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.public.io/careers?gh_jid=5088598101",
+    "posted_at": "2026-12-24T10:05:34Z"
+  },
+  {
+    "id": "ashby-preply-88b44973-a833-4e2e-b583-d67f2b48f2ea",
+    "title": "Lead Talent Acquisition Partner - Data & AI/ML",
+    "company": "Preply",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "WE POWER PEOPLE’S PROGRESS. At Preply, we create life-changing learning experiences.",
+    "requirements": [
+      "We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
+      "We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education.",
+      "Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/preply/88b44973-a833-4e2e-b583-d67f2b48f2ea",
+    "posted_at": "2026-12-24T09:43:21Z"
+  },
+  {
+    "id": "ashby-corti-182c6cff-0924-4e1b-ad88-f9d3bf2d95b1",
+    "title": "Product Marketing Manager",
+    "company": "Corti",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "OVERVIEW Corti builds AI for critical industries. We started in healthcare, where messy inputs, specialized knowledge, and consequential errors make demanding engineering problems unavoidable.",
+    "requirements": [
+      "We started in healthcare, where messy inputs, specialized knowledge, and consequential errors make demanding engineering problems…",
+      "- Agents: a harness to build, evaluate, and optimize agents that connect to real systems, with planning, tool use, external knowledge…",
+      "Today we train and post-train models, build agents, and turn research into APIs that developers use to build their products."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/corti/182c6cff-0924-4e1b-ad88-f9d3bf2d95b1",
+    "posted_at": "2026-12-24T09:39:40Z"
+  },
+  {
+    "id": "ashby-ema-8207a75e-2762-4f5f-bb40-1fa168b918e0",
+    "title": "Software Engineer, Full Stack - UK",
+    "company": "Ema",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT EMA Ema delivers agentic AI solutions for HR, IT and Finance. Its AI Employees don’t stop at answering questions.",
+    "requirements": [
+      "They complete the work end to end in the systems your teams already use, from onboarding and employee requests to ticket resolution and…",
+      "Enterprises like Wipro, Hitachi and ADP already run Ema’s AI Employees at scale.",
+      "With Ema’s deep domain expertise and 300+ integrations, you can go live in as little as 4 weeks, with enterprise-ready controls and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/ema/8207a75e-2762-4f5f-bb40-1fa168b918e0",
+    "posted_at": "2026-12-24T09:01:16Z"
+  },
+  {
+    "id": "ashby-ema-6debf9aa-ad1c-4fa8-878f-df222bc789b8",
+    "title": "Engineering Leader",
+    "company": "Ema",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT EMA Ema delivers agentic AI solutions for HR, IT and Finance. Its AI Employees don’t stop at answering questions.",
+    "requirements": [
+      "- Own the quality of what ships, with a strong bias toward shipping and an equal commitment to reliability and customer experience.",
+      "WHAT WE LOOK FOR REQUIRED - 8+",
+      "They complete the work end to end in the systems your teams already use, from onboarding and employee requests to ticket resolution and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/ema/6debf9aa-ad1c-4fa8-878f-df222bc789b8",
+    "posted_at": "2026-12-24T08:58:49Z"
+  },
+  {
+    "id": "gh-dept-7981957",
+    "title": "AI Consultant",
+    "company": "DEPT®",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "AI Consultant position at DEPT® in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/7981957",
+    "posted_at": "2026-12-24T08:41:47Z"
+  },
+  {
+    "id": "ashby-ema-089e8993-acf5-4d11-a7d3-f437f058d194",
+    "title": "Product Manager, UK",
+    "company": "Ema",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT EMA Ema delivers agentic AI solutions for HR, IT and Finance. Its AI Employees don’t stop at answering questions.",
+    "requirements": [
+      "They complete the work end to end in the systems your teams already use, from onboarding and employee requests to ticket resolution and…",
+      "Enterprises like Wipro, Hitachi and ADP already run Ema’s AI Employees at scale.",
+      "With Ema’s deep domain expertise and 300+ integrations, you can go live in as little as 4 weeks, with enterprise-ready controls and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/ema/089e8993-acf5-4d11-a7d3-f437f058d194",
+    "posted_at": "2026-12-24T08:39:26Z"
+  },
+  {
+    "id": "ashby-conveo-dfb1812e-26f8-4325-aa45-e590069b6c47",
+    "title": "Enterprise Saas Sales Director",
+    "company": "Conveo",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "What we are building at Conveo Conveo is the AI research platform enabling fast, affordable, and high-quality consumer / B2B research. Global brands like Unilever, Google, and Orange use our AI video interviewer to generate insights across marketing and product teams.",
+    "requirements": [
+      "Our team has the combination of decades of market research knowledge, incredible engineering ability, and experience building companies.",
+      "You’ll sell beyond the research team, into CMOs, product leaders, and the C-suite, positioning Conveo as the customer knowledge layer for…",
+      "- Move the conversation from single studies to always-on research and an enterprise-wide knowledge layer."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/conveo/dfb1812e-26f8-4325-aa45-e590069b6c47",
+    "posted_at": "2026-12-24T08:32:50Z"
+  },
+  {
+    "id": "gh-ebury-5083218101",
+    "title": "Client Servicing Executive - Ebury Institutional",
+    "company": "Ebury",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Client Servicing Executive - Ebury Institutional position at Ebury in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5083218101",
+    "posted_at": "2026-12-24T08:15:45Z"
+  },
+  {
+    "id": "ashby-sitemate-35bcfa65-c009-49f9-9308-d085e761e9de",
+    "title": "Enterprise Customer Success Manager",
+    "company": "Sitemate",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "Link to the role introduction video here https://www.loom.com/share/cdb0969452214b71b6ba96e0d98937a9 👋 Thanks for stopping by and learning more about this role at Sitemate! ✨🏗️ We’d love to hear from you 👩‍💻👩🏽‍💻🧑🏿‍💻👨🏻‍💻 📝 OVERVIEW Sitemate's Enterprise segment is growing, and this position supports…",
+    "requirements": [
+      "You'll join the Customer Success team and report to Chris Toomey.",
+      "You'll own the relationship with some of our largest customers, the construction, mining, civil engineering, oil & gas and heavy industry…",
+      "You'll be accountable for the full post-sale journey: onboarding, training, adoption, expansion, and supporting renewals."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Sitemate/35bcfa65-c009-49f9-9308-d085e761e9de",
+    "posted_at": "2026-12-24T02:19:07Z"
+  },
+  {
+    "id": "gh-thetradedesk-5331100007",
+    "title": "Senior Software Engineer - DataProc",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Software Engineer - DataProc position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5331100007",
+    "posted_at": "2026-12-24T01:24:27Z"
+  },
+  {
+    "id": "gh-thetradedesk-5307869007",
+    "title": "Staff Applied Scientist, AI Lab",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Staff Applied Scientist, AI Lab position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5307869007",
+    "posted_at": "2026-12-24T01:22:52Z"
+  },
+  {
+    "id": "gh-thetradedesk-5301677007",
+    "title": "Software Engineer II, DataProc",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Software Engineer II, DataProc position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5301677007",
+    "posted_at": "2026-12-24T01:22:12Z"
+  },
+  {
+    "id": "gh-thetradedesk-5285751007",
+    "title": "Business Development Director - Strategic Accounts",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Business Development Director - Strategic Accounts position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5285751007",
+    "posted_at": "2026-12-24T01:21:02Z"
+  },
+  {
+    "id": "gh-thetradedesk-5277887007",
+    "title": "Director, Commercial Deals & Pricing",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Director, Commercial Deals & Pricing position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5277887007",
+    "posted_at": "2026-12-24T01:20:47Z"
+  },
+  {
+    "id": "gh-thetradedesk-5205760007",
+    "title": "Principal UX Researcher",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Principal UX Researcher position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5205760007",
+    "posted_at": "2026-12-24T01:19:04Z"
+  },
+  {
+    "id": "gh-thetradedesk-5194748007",
+    "title": "Software Engineer II, Front-end",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Software Engineer II, Front-end position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5194748007",
+    "posted_at": "2026-12-24T01:18:50Z"
+  },
+  {
+    "id": "gh-thetradedesk-5190668007",
+    "title": "Senior Staff UX Visual Designer",
+    "company": "The Trade Desk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Staff UX Visual Designer position at The Trade Desk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5190668007",
+    "posted_at": "2026-12-24T01:18:45Z"
+  },
+  {
     "id": "gh-syndio-6296997004",
     "title": "Senior Manager, Deployment and Expertise (UK or US)",
     "company": "Syndio",
@@ -296,6 +635,21 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/stuut-ai/71d7b0e0-5a4d-4b17-988e-b38236285444",
     "posted_at": "2026-12-23T16:13:30Z"
+  },
+  {
+    "id": "ashby-stuut-ai-ab923b39-5cc5-4a25-b9db-4080abaddc72",
+    "title": "Forward Deployed Engineer",
+    "company": "Stuut Ai",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
+    "requirements": [
+      "WHAT WE'RE LOOKING FOR - 5+ years as a software engineer who has shipped and owned production systems.",
+      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…",
+      "More than $3 billion has moved through the platform to date."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72",
+    "posted_at": "2026-12-23T16:04:34Z"
   },
   {
     "id": "ashby-modal-c429f591-7a07-4c7a-b096-7c8b6b05d026",
@@ -2100,6 +2454,45 @@
     "posted_at": "2026-12-22T17:28:04Z"
   },
   {
+    "id": "gh-mintel-8365996",
+    "title": "New Business Manager",
+    "company": "Mintel",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "New Business Manager position at Mintel in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.mintel.com/job/8365996?gh_jid=8365996",
+    "posted_at": "2026-12-22T17:28:04Z"
+  },
+  {
+    "id": "gh-mintel-8288526",
+    "title": "Principal Product Lead, Insights Integration",
+    "company": "Mintel",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Principal Product Lead, Insights Integration position at Mintel in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.mintel.com/job/8288526?gh_jid=8288526",
+    "posted_at": "2026-12-22T17:28:04Z"
+  },
+  {
+    "id": "gh-mintel-8364874",
+    "title": "Senior Analyst - Mintel Food & Drink - Fluent French",
+    "company": "Mintel",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Analyst - Mintel Food & Drink - Fluent French position at Mintel in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.mintel.com/job/8364874?gh_jid=8364874",
+    "posted_at": "2026-12-22T17:28:04Z"
+  },
+  {
     "id": "gh-sharkninjaoperatingllc-4730515006",
     "title": "Vice President, Pureplay",
     "company": "SharkNinja",
@@ -2124,6 +2517,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8306112",
     "posted_at": "2026-12-22T17:16:33Z"
+  },
+  {
+    "id": "lever-veeva-8d872013-e846-44a6-81cc-7a23fa46869e",
+    "title": "Analyst - Sales Support",
+    "company": "Veeva",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.",
+    "requirements": [
+      "At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed.",
+      "We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the…",
+      "As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment."
+    ],
+    "apply_url": "https://jobs.lever.co/veeva/8d872013-e846-44a6-81cc-7a23fa46869e",
+    "posted_at": "2026-12-22T16:43:19Z"
   },
   {
     "id": "gh-axiomtalentplatform-8862636002",
@@ -2297,6 +2705,19 @@
     ],
     "apply_url": "https://glginsights.com/careers/jobs/7990120003?gh_jid=7990120003",
     "posted_at": "2026-12-22T16:00:17Z"
+  },
+  {
+    "id": "gh-helsing-5082081101",
+    "title": "AI Research Engineer - Space",
+    "company": "Helsing",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "AI Research Engineer - Space position at Helsing in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://helsing.ai/jobs/5082081101?gh_jid=5082081101",
+    "posted_at": "2026-12-22T15:57:53Z"
   },
   {
     "id": "ashby-stuut-ai-6ae995a7-243b-4993-a2c1-934c62cae022",
@@ -2480,442 +2901,5 @@
     ],
     "apply_url": "https://kao.voyse.io/gh-job/4733580006?gh_jid=4733580006",
     "posted_at": "2026-12-22T15:20:35Z"
-  },
-  {
-    "id": "gh-nice-4981135101",
-    "title": "Business Consultant, CX",
-    "company": "NICE",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Business Consultant, CX position at NICE in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.eu.greenhouse.io/nice/jobs/4981135101?gh_jid=4981135101",
-    "posted_at": "2026-12-22T15:18:01Z"
-  },
-  {
-    "id": "ashby-niantic-spatial-ac1a9c83-9794-4247-9502-a4b04c394b0f",
-    "title": "PhD R&D Intern",
-    "company": "Niantic Spatial",
-    "city": "London, Canada",
-    "job_type": "Internship",
-    "summary": "ABOUT NIANTIC SPATIAL AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space.",
-    "requirements": [
-      "That’s one of the biggest unsolved problems in AI, and it’s the one we’re solving at Niantic Spatial.",
-      "We’ve built Vega, a real-world foundation model, so machines can reason, learn and act safely alongside people in the physical world.",
-      "We turn imagery, maps, environmental data and documents into accurate 4D models that people and machines can query, train in and use to…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f",
-    "posted_at": "2026-12-22T15:17:02Z"
-  },
-  {
-    "id": "ashby-niantic-spatial-cb1e91f1-71a3-40a6-ae1e-72421847e81a",
-    "title": "PhD R&D Intern",
-    "company": "Niantic Spatial",
-    "city": "London, Canada",
-    "job_type": "Internship",
-    "summary": "ABOUT NIANTIC SPATIAL AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space.",
-    "requirements": [
-      "That’s one of the biggest unsolved problems in AI, and it’s the one we’re solving at Niantic Spatial.",
-      "We’ve built Vega, a real-world foundation model, so machines can reason, learn and act safely alongside people in the physical world.",
-      "We turn imagery, maps, environmental data and documents into accurate 4D models that people and machines can query, train in and use to…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a",
-    "posted_at": "2026-12-22T15:15:05Z"
-  },
-  {
-    "id": "ashby-niantic-spatial-cda87be0-0484-4b78-ac5e-679a429df98d",
-    "title": "PhD R&D Intern",
-    "company": "Niantic Spatial",
-    "city": "London, Canada",
-    "job_type": "Internship",
-    "summary": "ABOUT NIANTIC SPATIAL AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space.",
-    "requirements": [
-      "That’s one of the biggest unsolved problems in AI, and it’s the one we’re solving at Niantic Spatial.",
-      "We’ve built Vega, a real-world foundation model, so machines can reason, learn and act safely alongside people in the physical world.",
-      "We turn imagery, maps, environmental data and documents into accurate 4D models that people and machines can query, train in and use to…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d",
-    "posted_at": "2026-12-22T15:14:31Z"
-  },
-  {
-    "id": "gh-capitalontap-8936047002",
-    "title": "Tax Manager",
-    "company": "Capital on Tap",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Tax Manager position at Capital on Tap in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8936047002",
-    "posted_at": "2026-12-22T15:14:31Z"
-  },
-  {
-    "id": "gh-capitalontap-8967699002",
-    "title": "Senior Compliance Officer",
-    "company": "Capital on Tap",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Compliance Officer position at Capital on Tap in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8967699002",
-    "posted_at": "2026-12-22T15:14:07Z"
-  },
-  {
-    "id": "gh-capitalontap-8978142002",
-    "title": "Senior Compliance Assurance Manager",
-    "company": "Capital on Tap",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Compliance Assurance Manager position at Capital on Tap in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8978142002",
-    "posted_at": "2026-12-22T15:13:33Z"
-  },
-  {
-    "id": "gh-capitalontap-8870821002",
-    "title": "Financial Crime Compliance Specialist (Advisory)",
-    "company": "Capital on Tap",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Financial Crime Compliance Specialist (Advisory) position at Capital on Tap in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8870821002",
-    "posted_at": "2026-12-22T15:12:55Z"
-  },
-  {
-    "id": "ashby-vertice-ff0bee00-49f7-4529-b9d6-b1b7a3c28e9b",
-    "title": "Product Marketing Manager",
-    "company": "Vertice",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Our mission is to make enterprise procurement effortless. Technology is one of the biggest line items in any enterprise budget, yet buying it still means months of back-and-forth across Finance, Legal and IT.",
-    "requirements": [
-      "Vertice is the AI procurement platform changing that.",
-      "Our agentic workflows, autonomous negotiation agents, and expert buyers help finance and procurement teams in 100+ countries buy smarter…",
-      "Customers including ARM, Brex and Santander rely on us, and with over $75bn in spend processed, we consistently deliver 20%+ savings while…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/vertice/ff0bee00-49f7-4529-b9d6-b1b7a3c28e9b",
-    "posted_at": "2026-12-22T15:06:51Z"
-  },
-  {
-    "id": "ashby-mimica-02986094-47fa-4a28-a4ef-32f445e58bfb",
-    "title": "Senior / Lead Recruiter - Product & Design",
-    "company": "Mimica",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WHAT WE ARE BUILDING Mimica https://www.mimica.ai/careers is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity.",
-    "requirements": [
-      "We rely on craft, consistency and evidence-based hiring to build the talent density that will define Mimica for years to come.",
-      "Not because companies don’t want to become more efficient, but because they don’t know where to start.",
-      "Mimica automatically analyzes your team’s work, then generates the AI agents to execute it."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/mimica/02986094-47fa-4a28-a4ef-32f445e58bfb",
-    "posted_at": "2026-12-22T15:05:43Z"
-  },
-  {
-    "id": "gh-pulse-8241591003",
-    "title": "Adult Acute Neurosciences Speech and Language Therapist",
-    "company": "Pulse Healthcare",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Adult Acute Neurosciences Speech and Language Therapist position at Pulse Healthcare in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/pulse/jobs/8241591003",
-    "posted_at": "2026-12-22T14:51:44Z"
-  },
-  {
-    "id": "ashby-m-kopa-7b2a18be-9e04-45e1-a2ec-e3082d6f9f1c",
-    "title": "Commercial Analyst – Unit Economics & Pricing",
-    "company": "M Kopa",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "[https://app.ashbyhq.com/api/images/user-content/1d985516-2a99-43c0-b591-957f5adaceb9/5ac97b31-49cd-4012-8bb0-5caf15e33c69/B25.png] Join our growing Underwriting Platform team! We're hiring a Commercial Analyst – Unit Economics & Pricing to explain what drives M-KOPA's commercial performance and…",
-    "requirements": [
-      "🏆 Global recognition: Join a company named by TIME 100 as one of the world's most influential, and by the Financial Times as Africa's…",
-      "[https://app.ashbyhq.com/api/images/user-content/1d985516-2a99-43c0-b591-957f5adaceb9/98cde4bc-fa0a-4874-a12e-0db70c8c4abf/image.png] The…",
-      "We've already unlocked more than $2.5 billion in credit for 10 million customers."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/M-KOPA/7b2a18be-9e04-45e1-a2ec-e3082d6f9f1c",
-    "posted_at": "2026-12-22T12:29:40Z"
-  },
-  {
-    "id": "gh-firstglobalmanagementservicesinc-5293364007",
-    "title": "Project Manager",
-    "company": "First Global Management Services, Inc.",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Project Manager position at First Global Management Services, Inc. in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://firstagency.com/position/?job=5293364007&gh_jid=5293364007",
-    "posted_at": "2026-12-22T12:29:34Z"
-  },
-  {
-    "id": "ashby-hyperexponential-f3445f6a-cc34-46d3-bfb9-7138b5969e00",
-    "title": "Staff Product Manager",
-    "company": "Hyperexponential",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT HYPEREXPONENTIAL (HX) At hyperexponential, we're building the AI-powered platform that enables the world's most critical decisions in a $7 trillion industry: which risks to take, and how to price them. These are decisions that shape real-world outcomes, from whether rockets successfully…",
-    "requirements": [
-      "Until now, insurance has been making billion-dollar decisions using outdated tools.",
-      "Our platform brings together data, AI and human expertise to give insurers the fastest path from submission to decision.",
-      "What began as a single product in one market has rapidly evolved into a multi-product, multi-territory platform, trusted by nearly 60 of…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hyperexponential/f3445f6a-cc34-46d3-bfb9-7138b5969e00",
-    "posted_at": "2026-12-22T12:17:45Z"
-  },
-  {
-    "id": "ashby-attio-cb559703-db99-4a65-ae8b-40cc9159c938",
-    "title": "Executive Assistant",
-    "company": "Attio",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need.",
-    "requirements": [
-      "We've raised $116M from some of the world's best investors: GV (Google Ventures), Redpoint, Balderton, Point Nine, and 01A.",
-      "We hire builders who thrive on complex technical challenges, hold themselves to a high bar, and genuinely care about delighting the people…",
-      "The team here brings sharp judgement, real craft, and the drive to do exceptional work."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/attio/cb559703-db99-4a65-ae8b-40cc9159c938",
-    "posted_at": "2026-12-22T12:14:36Z"
-  },
-  {
-    "id": "gh-thetradedesk-5332994007",
-    "title": "Lead Staff Software Engineer, Policy Store",
-    "company": "The Trade Desk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Lead Staff Software Engineer, Policy Store position at The Trade Desk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332994007",
-    "posted_at": "2026-12-22T12:01:07Z"
-  },
-  {
-    "id": "gh-braze-8498946",
-    "title": "Lead Solutions Consultant",
-    "company": "Braze",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Lead Solutions Consultant position at Braze in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8498946",
-    "posted_at": "2026-12-22T11:43:30Z"
-  },
-  {
-    "id": "ashby-harvey-d2e38589-72f0-46b4-8258-539683eb7fbc",
-    "title": "Sales Manager, Mid-Market",
-    "company": "Harvey",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.",
-    "requirements": [
-      "By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets…",
-      "Ideal candidates will have superb core sales skills, experience scaling high-velocity teams and mentoring colleagues, outstanding…",
-      "This is a rare chance to help build a generational company at a true inflection point."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/harvey/d2e38589-72f0-46b4-8258-539683eb7fbc",
-    "posted_at": "2026-12-22T11:40:47Z"
-  },
-  {
-    "id": "gh-monzo-8336327",
-    "title": "Senior Financial Control Analyst",
-    "company": "Monzo",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Financial Control Analyst position at Monzo in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8336327",
-    "posted_at": "2026-12-22T10:58:25Z"
-  },
-  {
-    "id": "ashby-preply-092dcfa8-7224-4e56-9872-83e997db38ec",
-    "title": "Senior Principal Applied AI Scientist",
-    "company": "Preply",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WE POWER PEOPLE’S PROGRESS. At Preply, we create life-changing learning experiences.",
-    "requirements": [
-      "WHAT YOU’LL BE DOING: - Innovative R&D: Leverage your extensive experience in Deep learning, NLP, Information Retrieval (IR), LLMs and…",
-      "- Mentorship & knowledge sharing: Guide and mentor scientists and engineers, fostering a collaborative and innovative science community…",
-      "We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/preply/092dcfa8-7224-4e56-9872-83e997db38ec",
-    "posted_at": "2026-12-22T10:45:29Z"
-  },
-  {
-    "id": "ashby-thought-machine-4daeecd9-987e-4c21-9c78-282540c100c1",
-    "title": "Senior Software Engineer (Quality Engineering)",
-    "company": "Thought Machine",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Thought Machine's mission is bold – to properly and permanently rid the world's banks of legacy technology. To achieve this, we have developed the foundations of modern banking through core and payments technology which run natively in the cloud.",
-    "requirements": [
-      "We have grown rapidly in the past few years – growing our team to more than 550 individuals across offices in London, New York, Singapore…",
-      "Named one of the world's most innovative fintechs by Global Finance Magazine, we were also recognised by the Financial Times as one of…",
-      "What we are attempting is hard and means we need great people working together to build great technology."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/thought-machine/4daeecd9-987e-4c21-9c78-282540c100c1",
-    "posted_at": "2026-12-22T10:36:49Z"
-  },
-  {
-    "id": "ashby-vistar-d28a15cb-0bf8-49ef-9f09-8d458368645a",
-    "title": "T-Ads Finance Manager",
-    "company": "Vistar",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Vistar Media is the home of out-of-home (OOH). As a global ad tech company and the world's largest digital out-of-home (DOOH) advertising marketplace, we offer technology designed to make buying and selling OOH media easier.",
-    "requirements": [
-      "Our goal is simple: to help the world's marketers leverage OOH's unique ability to motivate and delight.",
-      "From strategic partnerships with major media owner networks to executing impactful campaigns with renowned global brands such as Nestlé…",
-      "Find your home in out-of-home - find your people at Vistar."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/vistar/d28a15cb-0bf8-49ef-9f09-8d458368645a",
-    "posted_at": "2026-12-22T10:05:28Z"
-  },
-  {
-    "id": "gh-helsing-5047139101",
-    "title": "Simulation Backend Engineer",
-    "company": "Helsing",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Simulation Backend Engineer position at Helsing in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://helsing.ai/jobs/5047139101?gh_jid=5047139101",
-    "posted_at": "2026-12-22T10:02:03Z"
-  },
-  {
-    "id": "ashby-multiverse-4fd8c78b-169b-4433-aea9-6d20f108900d",
-    "title": "Legal Counsel, Product & Technology",
-    "company": "Multiverse",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Few have mastered it. Humans were built to adapt, but AI is now moving faster than most workforces can.",
-    "requirements": [
-      "Multiverse is the AI adoption layer: the missing link between the AI tools that companies have invested in and the people expected to use…",
-      "Our ambition is to put AI capability in every worker’s hands.",
-      "Apprenticeships got us started: we’ve trained over a third of the UK’s data and AI apprentices, worked with a third of the FTSE 100, and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/multiverse/4fd8c78b-169b-4433-aea9-6d20f108900d",
-    "posted_at": "2026-12-22T09:56:31Z"
-  },
-  {
-    "id": "gh-monks-6295442004",
-    "title": "Community Manager - 3 Month FTC",
-    "company": "Monks",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Community Manager - 3 Month FTC position at Monks in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.monks.com/careers/6295442004/job?gh_jid=6295442004",
-    "posted_at": "2026-12-22T09:50:38Z"
-  },
-  {
-    "id": "gh-quberesearchandtechnologies-8182022002",
-    "title": "Platform Security Engineer (DevSecOps)",
-    "company": "Qube Research & Technologies",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Platform Security Engineer (DevSecOps) position at Qube Research & Technologies in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8182022002",
-    "posted_at": "2026-12-22T09:31:00Z"
-  },
-  {
-    "id": "ashby-checkatrade-2cfbb60f-0008-4d83-8365-3ba6afff967f",
-    "title": "Engineering Manager - Consumer AI",
-    "company": "Checkatrade",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "POWERING GREAT WORK We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can spend less time on admin and consumers…",
-    "requirements": [
-      "- Build the team's AI proficiency, with Claude as our main tool, and push to automate anything that can be automated.",
-      "- Strong people management, with the ability to raise a team's AI proficiency.",
-      "- Experience balancing expectations across stakeholders with competing interests.",
-      "- Open communication and experience working in a distributed team.",
-      "NICE TO HAVE: - Platform or DevOps knowledge."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/checkatrade/2cfbb60f-0008-4d83-8365-3ba6afff967f",
-    "posted_at": "2026-12-22T09:16:16Z"
-  },
-  {
-    "id": "ashby-preply-0cd0548e-c501-46c4-9225-15e2ebf97b68",
-    "title": "Senior II Platform Software Engineer - SRE",
-    "company": "Preply",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WE POWER PEOPLE’S PROGRESS. At Preply, we create life-changing learning experiences.",
-    "requirements": [
-      "We have diverse technical challenges that will allow you to develop your skills across the stack - sometimes we write about them in our…",
-      "We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
-      "We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/preply/0cd0548e-c501-46c4-9225-15e2ebf97b68",
-    "posted_at": "2026-12-22T08:53:47Z"
-  },
-  {
-    "id": "gh-capitalontap-8853344002",
-    "title": "Senior Database Reliability Engineer",
-    "company": "Capital on Tap",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Database Reliability Engineer position at Capital on Tap in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8853344002",
-    "posted_at": "2026-12-22T08:52:43Z"
-  },
-  {
-    "id": "ashby-voize-3eaed6ab-3bf6-4b6c-810b-db7e1258bdea",
-    "title": "Freelance Sales Development Representative - US hours (m/f/d)",
-    "company": "Voize",
-    "city": "London, Canada",
-    "job_type": "Contract",
-    "summary": "BECAUSE WE'RE MORE THAN JUST A JOB! voize is the voice-based agentic operating system for care.",
-    "requirements": [
-      "We are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive…",
-      "WHAT YOU WILL DO - Own outbound for the US healthcare market, from researching accounts to booking a qualified meeting - Start…",
-      "SaaS experience is great - Hands-on experience with outreach (using tools like HubSpot, LinkedIn Sales N"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/voize/3eaed6ab-3bf6-4b6c-810b-db7e1258bdea",
-    "posted_at": "2026-12-22T08:45:25Z"
-  },
-  {
-    "id": "gh-ebury-5086770101",
-    "title": "Enterprise Sales - Payroll Payments",
-    "company": "Ebury",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Enterprise Sales - Payroll Payments position at Ebury in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5086770101",
-    "posted_at": "2026-12-22T08:10:33Z"
   }
 ]
