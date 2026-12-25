@@ -253,6 +253,23 @@
     "posted_at": "2026-12-23T16:49:40Z"
   },
   {
+    "id": "gh-ionq-6278302004",
+    "title": "Package Design Engineer",
+    "company": "IonQ",
+    "city": "Oxford, UK",
+    "job_type": "Other",
+    "summary": "About IonQ: IonQ, Inc . [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security.",
+    "requirements": [
+      "Work with the Packaging Manufacturing team to define, document and maintain design rules, and flag where a required design needs new…",
+      "Requirements: To be successful, you will need a degree in electrical, electronic, mechanical or materials engineering, physics, or…",
+      "You will be proficient in at least one professional package or layout tool, such as Cadence APD or equivalent.",
+      "Scripting or design automation (for example SKILL, TCL or Python), KLayout, gdsfactory or GDS based mask layout, or a background in…",
+      "Strong working knowledge of manufacturing design rules and design for manufacture and assembly, gained by working directly with a fab…"
+    ],
+    "apply_url": "https://ionq.com/job?gh_jid=6278302004",
+    "posted_at": "2026-12-23T16:49:40Z"
+  },
+  {
     "id": "ashby-mimica-e06f51d4-2054-4164-a010-62cbeeab9006",
     "title": "Senior/Lead Platform Engineer - Remote (UK)",
     "company": "Mimica",
@@ -380,22 +397,5 @@
     ],
     "apply_url": "https://jobs.lever.co/laminarprojects/1be19e38-1f47-4497-931a-a9e8062f9917",
     "posted_at": "2026-12-11T13:42:34Z"
-  },
-  {
-    "id": "gh-ionq-6278302004",
-    "title": "Package Design Engineer",
-    "company": "IonQ",
-    "city": "Oxford, UK",
-    "job_type": "Other",
-    "summary": "About IonQ: IonQ, Inc . [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security.",
-    "requirements": [
-      "Work with the Packaging Manufacturing team to define, document and maintain design rules, and flag where a required design needs new…",
-      "Requirements: To be successful, you will need a degree in electrical, electronic, mechanical or materials engineering, physics, or…",
-      "You will be proficient in at least one professional package or layout tool, such as Cadence APD or equivalent.",
-      "Scripting or design automation (for example SKILL, TCL or Python), KLayout, gdsfactory or GDS based mask layout, or a background in…",
-      "Strong working knowledge of manufacturing design rules and design for manufacture and assembly, gained by working directly with a fab…"
-    ],
-    "apply_url": "https://ionq.com/job?gh_jid=6278302004",
-    "posted_at": "2026-12-11T10:04:51Z"
   }
 ]

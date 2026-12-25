@@ -1,5 +1,48 @@
 [
   {
+    "id": "gh-lucanetgroup-5035433101",
+    "title": "Senior Solution Engineer",
+    "company": "Lucanet Group",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "The role and the team As a Solutions Engineer (all genders) at Lucanet in Singapore, you are the technical expert who shows finance teams how our software helps them get the jobs done in the office of the CFO. You lead technical discovery, deliver product demonstrations and respond to RFPs/RFIs, so…",
+    "requirements": [
+      "Mentor junior colleagues and share best practices and technical knowledge.",
+      "Experience in sales engineering or technical pre-sales, ideally in SaaS or FinTech, with a track record in value selling.",
+      "Experience leading technical discovery and demos, and turning customer challenges into tailored solutions.",
+      "Strong English communication skills to work with stakeholders across APAC and our international teams.",
+      "Analytical and problem-solving skills to deliver innovative solutions."
+    ],
+    "apply_url": "https://www.lucanet.com/en/careers/jobs/?gh_jid=5035433101",
+    "posted_at": "2026-12-25T10:00:01Z"
+  },
+  {
+    "id": "lever-ciandt-aae8fed6-c776-4ea9-b772-cc0775cc6e8e",
+    "title": "Senior ML/AI Engineer-SG",
+    "company": "Ciandt",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "The ML/AI Engineer sits within the Data Science and AI Division’s Platform and Architecture Team and is responsible for productionising, operating and improving machine-learning and AI workloads on the data platform using AWS and Databricks. The role combines ML/AI engineering with practical data…",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://jobs.lever.co/ciandt/aae8fed6-c776-4ea9-b772-cc0775cc6e8e",
+    "posted_at": "2026-12-25T01:30:02Z"
+  },
+  {
+    "id": "lever-ciandt-796c397f-0d69-45b1-b083-071497852c9d",
+    "title": "Senior Data Engineer-SG",
+    "company": "Ciandt",
+    "city": "Singapore",
+    "job_type": "Full-time",
+    "summary": "The Senior Data Engineer sits within the Data Science and AI Division’s Platform and Architecture Team and is responsible for designing, building, productionising and operating trusted data pipelines and reusable data products on the data platform using AWS and Databricks. The role will provide…",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://jobs.lever.co/ciandt/796c397f-0d69-45b1-b083-071497852c9d",
+    "posted_at": "2026-12-25T01:22:15Z"
+  },
+  {
     "id": "gh-point72-8005710002",
     "title": "Data Operations Analyst - Reference Data",
     "company": "Point72",
@@ -199,6 +242,90 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f",
     "posted_at": "2026-12-24T04:04:00Z"
+  },
+  {
+    "id": "gh-alphasense-8999452002",
+    "title": "Pre-Sales Consultant, Financial Services (Japanese Speaker)",
+    "company": "AlphaSense",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
+    "requirements": [
+      "Pre-Sales Consultants combine deep product knowledge, commercial acumen, financial services industry experience, and strong client…",
+      "What You Bring: Financial Services Expertise: 2+ years’ hands-on experience in Financial Services, with buy-side or sell-side experience…",
+      "Curiosity About Generative AI in Financial Services: A demonstrated interest in the transformative potential of AI for the financial…",
+      "Executive Presence & Strong Presentation Skills: A proven capacity to engage stakeholders at all levels, earn their trust, and explain…",
+      "High-Impact, Ownership Mindset: An exceptional ability to thrive on autonomy, tackle client questions and challenges with enthusiasm, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999452002",
+    "posted_at": "2026-12-24T02:47:10Z"
+  },
+  {
+    "id": "gh-alphasense-8999446002",
+    "title": "Solutions Engineer",
+    "company": "AlphaSense",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
+    "requirements": [
+      "Your technical skills let you earn client engineers’ trust and resolve issues quickly.",
+      "Own technical escalations, such as authentication errors and credential or license problems, by testing API requests and reviewing logs.",
+      "Who You Are Required 5+ years in a client-facing technical role, such as solutions engineering, solutions architect, sales engineering…",
+      "Hands-on engineering experience, such as a software engineer or working on projects that show you can write and debug code.",
+      "Strong preference for experience selling to or performing Analyst roles in Banking, Asset Management, Private Markets, or corporate and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999446002",
+    "posted_at": "2026-12-24T02:45:57Z"
+  },
+  {
+    "id": "gh-alphasense-8999445002",
+    "title": "Sales Enablement Lead - Financial Services",
+    "company": "AlphaSense",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
+    "requirements": [
+      "We identify skill/knowledge gaps and opportunities for optimization to shape a scalable enablement strategy that improves overall…",
+      "This person will play a critical role in accelerating time-to-productivity for new hires, equipping them with the highly specialized…",
+      "You have either successfully sold to investment banks, private equity (PE) firms, and hedge funds, or you have direct professional…",
+      "Commercial Transformation Catalyst : You have proven experience or a strong understanding of how to enable sales organizations through…",
+      "AI, Tools & Systems Proficiency: You are proficient with AI and enjoy exploring new tools to improve how you work."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999445002",
+    "posted_at": "2026-12-24T02:45:14Z"
+  },
+  {
+    "id": "gh-alphasense-8999444002",
+    "title": "Sales Development Representative, Korean-Speaker",
+    "company": "AlphaSense",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
+    "requirements": [
+      "At our core, we are a dynamic team of highly driven self-starters who are passionate about the AlphaSense product and rely on product and…",
+      "Who You Are Business proficiency in Korean and English is required to effectively serve clients in the Korean-speaking market.",
+      "Passionate about sales: Whether you have sales experience or are transitioning from another career/industry; you possess the drive and…",
+      "Apply sales development best practices with email, phone and social outreach to connect with new prospects Engage with prospects to…",
+      "In addition, it is the policy of AlphaSense to provide reasonable accommodation to qualified employees who have protected disabilities to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999444002",
+    "posted_at": "2026-12-24T02:44:24Z"
+  },
+  {
+    "id": "gh-alphasense-8999443002",
+    "title": "Sales Development Representative, Japanese-speaker",
+    "company": "AlphaSense",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
+    "requirements": [
+      "At our core, we are a dynamic team of highly driven self-starters who are passionate about the AlphaSense product and rely on product and…",
+      "Who You Are Passionate about sales: Whether you have sales experience or are transitioning from another career/industry; you possess the…",
+      "Apply sales development best practices with email, phone and social outreach to connect with new prospects Engage with prospects to…",
+      "In addition, it is the policy of AlphaSense to provide reasonable accommodation to qualified employees who have protected disabilities to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999443002",
+    "posted_at": "2026-12-24T02:43:38Z"
   },
   {
     "id": "gh-coupang-8376987",
@@ -423,6 +550,21 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/oceanx/jobs/6301840004",
     "posted_at": "2026-12-23T20:28:14Z"
+  },
+  {
+    "id": "lever-espace-11c0e2ef-d405-4f81-92b8-aecb6e76f9fa",
+    "title": "Senior Manager, Market Access and Licensing, Asia",
+    "company": "Espace",
+    "city": "Singapore",
+    "job_type": "Internship",
+    "summary": "Ready to make connectivity from space universally accessible, secure and actionable? Then you’ve come to the right place!",
+    "requirements": [
+      "E-Space is bridging Earth and space to enable hyper-scaled deployments of space-powered Internet of Things (IoT) solutions and services.",
+      "We are fundamentally changing the design, economics, manufacturing, coverage limitations and service delivery associated with traditional…",
+      "By building a highly-advanced low Earth orbit (LEO) space system—with a unique antenna design, highly sustainable spacecraft system and…"
+    ],
+    "apply_url": "https://jobs.lever.co/espace/11c0e2ef-d405-4f81-92b8-aecb6e76f9fa",
+    "posted_at": "2026-12-23T20:25:11Z"
   },
   {
     "id": "gh-dforeferrals-6301860004",
@@ -2564,132 +2706,5 @@
     ],
     "apply_url": "https://stripe.com/jobs/search?gh_jid=8505825",
     "posted_at": "2026-12-22T05:04:00Z"
-  },
-  {
-    "id": "gh-pantheonpublic-8981186002",
-    "title": "Client Solutions Intern",
-    "company": "Pantheon Ventures Careers",
-    "city": "Singapore",
-    "job_type": "Internship",
-    "summary": "Client Solutions Intern position at Pantheon Ventures Careers in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/pantheonpublic/jobs/8981186002",
-    "posted_at": "2026-12-22T05:01:11Z"
-  },
-  {
-    "id": "gh-rimestechnologies-6264136004",
-    "title": "Data Developer",
-    "company": "Rimes Technologies",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Data Developer position at Rimes Technologies in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/rimestechnologies/jobs/6264136004",
-    "posted_at": "2026-12-22T05:00:26Z"
-  },
-  {
-    "id": "gh-rimestechnologies-6235968004",
-    "title": "Data Modelling Engineer",
-    "company": "Rimes Technologies",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Data Modelling Engineer position at Rimes Technologies in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/rimestechnologies/jobs/6235968004",
-    "posted_at": "2026-12-22T05:00:26Z"
-  },
-  {
-    "id": "gh-rimestechnologies-6218091004",
-    "title": "Executive Director, Strategic Client Engagement",
-    "company": "Rimes Technologies",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Executive Director, Strategic Client Engagement position at Rimes Technologies in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/rimestechnologies/jobs/6218091004",
-    "posted_at": "2026-12-22T05:00:25Z"
-  },
-  {
-    "id": "gh-rimestechnologies-6208371004",
-    "title": "Project Manager",
-    "company": "Rimes Technologies",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Project Manager position at Rimes Technologies in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/rimestechnologies/jobs/6208371004",
-    "posted_at": "2026-12-22T05:00:25Z"
-  },
-  {
-    "id": "gh-rimestechnologies-6215288004",
-    "title": "Senior Business Analyst",
-    "company": "Rimes Technologies",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Business Analyst position at Rimes Technologies in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/rimestechnologies/jobs/6215288004",
-    "posted_at": "2026-12-22T05:00:25Z"
-  },
-  {
-    "id": "ashby-bjakcareer-3a13117a-5ce5-45a5-8a0a-c7a60a1eb4f2",
-    "title": "Mobile Developer - AI Finance Agent",
-    "company": "Bjakcareer",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.",
-    "requirements": [
-      "THE ROLE We are looking for Android engineers to build the native Android experience for BJAK's AI Neobank App.",
-      "WHAT WE'RE LOOKING FOR - 3+ years of Android development experience using Kotlin.",
-      "- Strong Android fundamentals and experience shipping production apps.",
-      "- Good knowledge of Jetpack, Coroutines, Flow and modern Android architecture.",
-      "- Experience integrating REST APIs and debugging production issues."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/3a13117a-5ce5-45a5-8a0a-c7a60a1eb4f2",
-    "posted_at": "2026-12-22T03:54:22Z"
-  },
-  {
-    "id": "ashby-bjakcareer-12d6d4e5-38a1-422b-ad1a-3485b14c2ae5",
-    "title": "Android Software Engineer - AI Finance Agent",
-    "company": "Bjakcareer",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.",
-    "requirements": [
-      "THE ROLE We are looking for Android software engineers to build the native Android experience for BJAK's AI Finance Agent.",
-      "WHAT WE'RE LOOKING FOR - 3+ years of Android development experience using Kotlin.",
-      "- Strong Android fundamentals and experience shipping production apps.",
-      "- Good knowledge of Jetpack, Coroutines, Flow and modern Android architecture.",
-      "- Experience integrating REST APIs and debugging production issues."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/12d6d4e5-38a1-422b-ad1a-3485b14c2ae5",
-    "posted_at": "2026-12-22T03:46:30Z"
-  },
-  {
-    "id": "ashby-bjakcareer-65b8694d-244e-40e9-9a24-4b90d9ff5130",
-    "title": "Android Developer - AI Finance Agent",
-    "company": "Bjakcareer",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.",
-    "requirements": [
-      "THE ROLE We are looking for Android Developer to build the native Android experience for BJAK's AI Finance Agent This role is for someone…",
-      "WHAT WE'RE LOOKING FOR - Strong native Android experience using Kotlin.",
-      "- Experience shipping Android apps used by real users."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/65b8694d-244e-40e9-9a24-4b90d9ff5130",
-    "posted_at": "2026-12-22T03:46:06Z"
   }
 ]

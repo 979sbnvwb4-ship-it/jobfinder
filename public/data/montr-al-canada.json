@@ -739,6 +739,74 @@
     "posted_at": "2026-12-14T22:33:37Z"
   },
   {
+    "id": "gh-2k-8226910003",
+    "title": "Lead Level Artist",
+    "company": "2K",
+    "city": "Montréal, Canada",
+    "job_type": "Other",
+    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
+    "requirements": [
+      "Skills & Experiences: 7 or more years of experience in internal game development with an emphasis on environmental art or level…",
+      "Prior experience leading other artists and managing their career growth, goal-setting, and overall job performance.",
+      "Ability to communicate and collaborate across multiple disciplines and locations clearly and effectively.",
+      "Knowledge of current industry standard tools: 3D Studio Max / Maya, ZBrush, Substance, Photoshop, etc.",
+      "Experience with industry-standard asset management tools."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226910003",
+    "posted_at": "2026-12-14T15:25:32Z"
+  },
+  {
+    "id": "gh-2k-8226921003",
+    "title": "Lead Lighting Artist",
+    "company": "2K",
+    "city": "Montréal, Canada",
+    "job_type": "Other",
+    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
+    "requirements": [
+      "Skills & Experiences: 7+ years of experience in real-time lighting and final rendering, with a proven track record as an Art Lead on at…",
+      "Proven experience collaborating directly with Core Tech and Production teams to establish and optimize real-time pipelines under runtime…",
+      "Curious and growth-minded—eager to learn new skills and iterate quickly based on fresh insights or creative constraints.",
+      "For candidates located in Quebec: This position requires professional proficiency in both French and English.",
+      "Proficiency in English is required to collaborate with our U.S."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226921003",
+    "posted_at": "2026-12-14T14:53:25Z"
+  },
+  {
+    "id": "gh-2k-8226949003",
+    "title": "Lead UI Artist",
+    "company": "2K",
+    "city": "Montréal, Canada",
+    "job_type": "Other",
+    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
+    "requirements": [
+      "In your role, you will collaborate closely across disciplines to craft high-fidelity UI elements and 2D artwork that elevate our immersive…",
+      "Skills & Experiences: 7+ years of UI, graphic design, or 2D art experience within the video game industry, with proven experience leading a…",
+      "Bachelor’s degree in Graphic Design, UI/UX, Fine Art, or equivalent practical experience.",
+      "Expert-level proficiency in standard UI design tools (Figma, Adobe XD, Sketch) and Adobe Creative Suite (Photoshop, Illustrator).",
+      "(Note: While illustrative skills are a plus, this role is primarily focused on strong UI design and team leadership rather than driving…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226949003",
+    "posted_at": "2026-12-14T14:46:35Z"
+  },
+  {
+    "id": "gh-2k-8227014003",
+    "title": "Senior Graphics Programmer",
+    "company": "2K",
+    "city": "Montréal, Canada",
+    "job_type": "Other",
+    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
+    "requirements": [
+      "Actively improve skill sets and abilities by keeping aware of industry trends and learn new techniques.",
+      "Skills & Experiences: Bachelor’s degree in Computer Science or related discipline.",
+      "5+ years industry or related experience.",
+      "Experience shipping at least one AAA console and/or PC game.",
+      "Previous experience working in a senior role as a Graphics or Rendering Engineer/Programmer."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8227014003",
+    "posted_at": "2026-12-14T14:44:13Z"
+  },
+  {
     "id": "gh-sharkninjaoperatingllc-4724227006",
     "title": "Chef(fe) d’équipe, opérations B2B (contrat de 12 mois) // Team Lead, B2B Operations (12-month contract)",
     "company": "SharkNinja",
@@ -842,23 +910,6 @@
     "posted_at": "2026-12-11T17:19:45Z"
   },
   {
-    "id": "gh-alayacare-8982651002",
-    "title": "Intern - Fullstack Developer (Python - Summer 2027)",
-    "company": "AlayaCare",
-    "city": "Montréal, Canada",
-    "job_type": "Internship",
-    "summary": "About AlayaCare At AlayaCare, we’re more than just a fast-growing SaaS company — we’re a team of people passionate about transforming home healthcare. Our cloud-based platform empowers care providers around the world to deliver better outcomes for their clients.",
-    "requirements": [
-      "Whether you're early in your career or a seasoned expert, AlayaCare offers the opportunity to grow your impact, your skills, and your…",
-      "You’ll be supported by mentors who will help you develop both your technical abilities and professional skills.",
-      "Please note: If you're selected, you must be available on February 3rd or 4th, 2027 to attend the in-person technical interview at our…",
-      "Strong communication skills and the ability to collaborate with both technical and non-technical teammates.",
-      "Strong communication and collaboration skills in both French and English, with the ability to communicate clearly with technical and…"
-    ],
-    "apply_url": "https://alayacare.com/open-positions?gh_jid=8982651002",
-    "posted_at": "2026-12-11T14:16:29Z"
-  },
-  {
     "id": "gh-2k-7964894003",
     "title": "Analyste en assurance qualité linguistique (LQA) arabe / Localization Quality Assurance Analyst - LQA Arabic",
     "company": "2K",
@@ -873,7 +924,7 @@
       "Flag localization risks early in the development cycle, including potential issues with variables, UI constraints, or source text clarity…"
     ],
     "apply_url": "https://job-boards.greenhouse.io/2k/jobs/7964894003",
-    "posted_at": "2026-12-11T06:31:11Z"
+    "posted_at": "2026-12-11T17:19:45Z"
   },
   {
     "id": "gh-2k-8181262003",
@@ -890,7 +941,7 @@
       "What Will Make You A Great Fit 4–6+ years of experience in localization, production coordination, QA, or related fields in gaming or media."
     ],
     "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8181262003",
-    "posted_at": "2026-12-11T06:31:11Z"
+    "posted_at": "2026-12-11T17:19:45Z"
   },
   {
     "id": "gh-2k-8181268003",
@@ -907,125 +958,23 @@
       "What Will Make You A Great Fit 4–6+ years of experience in localization, production coordination, QA, or related fields in gaming or media."
     ],
     "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8181268003",
-    "posted_at": "2026-12-11T06:31:11Z"
+    "posted_at": "2026-12-11T17:19:45Z"
   },
   {
-    "id": "gh-2k-8226894003",
-    "title": "Gameplay Engineer",
-    "company": "2K",
+    "id": "gh-alayacare-8982651002",
+    "title": "Intern - Fullstack Developer (Python - Summer 2027)",
+    "company": "AlayaCare",
     "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
+    "job_type": "Internship",
+    "summary": "About AlayaCare At AlayaCare, we’re more than just a fast-growing SaaS company — we’re a team of people passionate about transforming home healthcare. Our cloud-based platform empowers care providers around the world to deliver better outcomes for their clients.",
     "requirements": [
-      "Skills & Experiences: 3+ years industry or related experience.",
-      "Previous experience being a contributor to a gameplay engineering team.",
-      "Strong 3D Math skills with C/C++ experience.",
-      "Experience with the C/C++ programming language along with a strong familiarity of Object-Oriented (OO) design principles.",
-      "Debugging/Problem-Solving Skills."
+      "Whether you're early in your career or a seasoned expert, AlayaCare offers the opportunity to grow your impact, your skills, and your…",
+      "You’ll be supported by mentors who will help you develop both your technical abilities and professional skills.",
+      "Please note: If you're selected, you must be available on February 3rd or 4th, 2027 to attend the in-person technical interview at our…",
+      "Strong communication skills and the ability to collaborate with both technical and non-technical teammates.",
+      "Strong communication and collaboration skills in both French and English, with the ability to communicate clearly with technical and…"
     ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226894003",
-    "posted_at": "2026-12-11T06:31:11Z"
-  },
-  {
-    "id": "gh-2k-8226910003",
-    "title": "Lead Level Artist",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Skills & Experiences: 7 or more years of experience in internal game development with an emphasis on environmental art or level…",
-      "Prior experience leading other artists and managing their career growth, goal-setting, and overall job performance.",
-      "Ability to communicate and collaborate across multiple disciplines and locations clearly and effectively.",
-      "Knowledge of current industry standard tools: 3D Studio Max / Maya, ZBrush, Substance, Photoshop, etc.",
-      "Experience with industry-standard asset management tools."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226910003",
-    "posted_at": "2026-12-11T06:31:11Z"
-  },
-  {
-    "id": "gh-2k-8226921003",
-    "title": "Lead Lighting Artist",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Skills & Experiences: 7+ years of experience in real-time lighting and final rendering, with a proven track record as an Art Lead on at…",
-      "Proven experience collaborating directly with Core Tech and Production teams to establish and optimize real-time pipelines under runtime…",
-      "Curious and growth-minded—eager to learn new skills and iterate quickly based on fresh insights or creative constraints.",
-      "For candidates located in Quebec: This position requires professional proficiency in both French and English.",
-      "Proficiency in English is required to collaborate with our U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226921003",
-    "posted_at": "2026-12-11T06:31:11Z"
-  },
-  {
-    "id": "gh-2k-8226937003",
-    "title": "Lead Producer",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Skills & Experiences: 8+ years of experience in game production spanning all major pipelines and phases of development, including at least…",
-      "Demonstrated ability to facilitate clear, multi-directional communication between senior studio leadership and the broader development team.",
-      "Proven ability to thrive in high-pressure, ambiguous environments with emotional resilience, while effectively resolving team conflict and…",
-      "Expert-level proficiency with industry-standard production tools (Jira, Monday.com, Excel, Confluence, Perforce) and Agile/Scrum software…",
-      "Curious and growth-minded—eager to learn new skills and iterate quickly based on fresh insights or creative constraints."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226937003",
-    "posted_at": "2026-12-11T06:31:11Z"
-  },
-  {
-    "id": "gh-2k-8226949003",
-    "title": "Lead UI Artist",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "In your role, you will collaborate closely across disciplines to craft high-fidelity UI elements and 2D artwork that elevate our immersive…",
-      "Skills & Experiences: 7+ years of UI, graphic design, or 2D art experience within the video game industry, with proven experience leading a…",
-      "Bachelor’s degree in Graphic Design, UI/UX, Fine Art, or equivalent practical experience.",
-      "Expert-level proficiency in standard UI design tools (Figma, Adobe XD, Sketch) and Adobe Creative Suite (Photoshop, Illustrator).",
-      "(Note: While illustrative skills are a plus, this role is primarily focused on strong UI design and team leadership rather than driving…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226949003",
-    "posted_at": "2026-12-11T06:31:11Z"
-  },
-  {
-    "id": "gh-2k-8227014003",
-    "title": "Senior Graphics Programmer",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Actively improve skill sets and abilities by keeping aware of industry trends and learn new techniques.",
-      "Skills & Experiences: Bachelor’s degree in Computer Science or related discipline.",
-      "5+ years industry or related experience.",
-      "Experience shipping at least one AAA console and/or PC game.",
-      "Previous experience working in a senior role as a Graphics or Rendering Engineer/Programmer."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8227014003",
-    "posted_at": "2026-12-11T06:31:11Z"
-  },
-  {
-    "id": "gh-2k-8226974003",
-    "title": "Senior Technical Animator",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Skills & Experiences: 5+ years of professional technical animation experience in video game development, with at least one shipped AAA…",
-      "Deep practical knowledge of UE5 animation toolsets, including Animation Blueprints, Control Rigs, Montages, Notifies, and the Rewind…",
-      "Curious and growth-minded—eager to learn new skills and iterate quickly based on fresh insights or creative constraints.",
-      "F or candidates located in Quebec: This position requires professional proficiency in both French and English.",
-      "Proficiency in English is required to collaborate with our U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226974003",
-    "posted_at": "2026-12-11T06:31:11Z"
+    "apply_url": "https://alayacare.com/open-positions?gh_jid=8982651002",
+    "posted_at": "2026-12-11T14:16:29Z"
   }
 ]
