@@ -1,5 +1,83 @@
 [
   {
+    "id": "gh-point72-8005710002",
+    "title": "Data Operations Analyst - Reference Data",
+    "company": "Point72",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Data Operations Analyst - Reference Data position at Point72 in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002",
+    "posted_at": "2026-12-24T18:02:27Z"
+  },
+  {
+    "id": "gh-point72-8486835002",
+    "title": "Quantitative Researcher Intern",
+    "company": "Point72",
+    "city": "Singapore",
+    "job_type": "Internship",
+    "summary": "Quantitative Researcher Intern position at Point72 in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+    "posted_at": "2026-12-24T17:54:24Z"
+  },
+  {
+    "id": "gh-point72-8999287002",
+    "title": "Quantitative Researcher Intern",
+    "company": "Point72",
+    "city": "Singapore",
+    "job_type": "Internship",
+    "summary": "Quantitative Researcher Intern position at Point72 in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+    "posted_at": "2026-12-24T17:47:45Z"
+  },
+  {
+    "id": "gh-okx-8242931003",
+    "title": "(Senior) Compliance Data Scientist",
+    "company": "OKX",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "(Senior) Compliance Data Scientist position at OKX in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8242931003",
+    "posted_at": "2026-12-24T15:51:35Z"
+  },
+  {
+    "id": "gh-okx-8242928003",
+    "title": "Director, Compliance Data Science & AI",
+    "company": "OKX",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Director, Compliance Data Science & AI position at OKX in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8242928003",
+    "posted_at": "2026-12-24T15:44:09Z"
+  },
+  {
+    "id": "gh-ebury-5088735101",
+    "title": "FX Sales / Key Account Director - Funds",
+    "company": "Ebury",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "FX Sales / Key Account Director - Funds position at Ebury in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5088735101",
+    "posted_at": "2026-12-24T14:07:16Z"
+  },
+  {
     "id": "gh-okx-7777028003",
     "title": "Principal/Senior Product Manager, AI & Web3 Wallet",
     "company": "OKX",
@@ -121,6 +199,19 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f",
     "posted_at": "2026-12-24T04:04:00Z"
+  },
+  {
+    "id": "gh-coupang-8376987",
+    "title": "Staff Back-end Engineer",
+    "company": "Coupang",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Staff Back-end Engineer position at Coupang in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8376987",
+    "posted_at": "2026-12-24T02:28:11Z"
   },
   {
     "id": "gh-neteasegames-5324115007",
@@ -1098,6 +1189,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8215100003",
     "posted_at": "2026-12-23T03:34:40Z"
+  },
+  {
+    "id": "gh-thunes-8206270003",
+    "title": "Customer Marketing Intern (Global)",
+    "company": "Thunes",
+    "city": "Singapore",
+    "job_type": "Internship",
+    "summary": "Customer Marketing Intern (Global) position at Thunes in Singapore. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.thunes.com/jobs/8206270003?gh_jid=8206270003",
+    "posted_at": "2026-12-23T03:01:12Z"
   },
   {
     "id": "gh-fastly-8461754",
@@ -2587,121 +2691,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/bjakcareer/65b8694d-244e-40e9-9a24-4b90d9ff5130",
     "posted_at": "2026-12-22T03:46:06Z"
-  },
-  {
-    "id": "ashby-bjakcareer-202a9c8b-2ad0-4baa-b001-dc7b0371d87b",
-    "title": "iOS Developer - AI Finance Agent",
-    "company": "Bjakcareer",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.",
-    "requirements": [
-      "THE ROLE We are looking for iOS engineers to build the native iOS experience for BJAK's app.",
-      "WHAT WE'RE LOOKING FOR - Strong native iOS experience using Swift.",
-      "- Experience shipping iOS apps used by real users."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/202a9c8b-2ad0-4baa-b001-dc7b0371d87b",
-    "posted_at": "2026-12-22T03:44:29Z"
-  },
-  {
-    "id": "ashby-bjakcareer-41fae14b-3d6b-4ae3-b384-3d442cfc4322",
-    "title": "Mobile Application Developer - AI Finance Agent",
-    "company": "Bjakcareer",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.",
-    "requirements": [
-      "THE ROLE We are looking for Mobile developer to build the native Android experience for BJAK's AI Finance Agent.",
-      "WHAT WE'RE LOOKING FOR - 3+ years of Android development experience using Kotlin.",
-      "- Strong Android fundamentals and experience shipping production apps.",
-      "- Good knowledge of Jetpack, Coroutines, Flow and modern Android architecture.",
-      "- Experience integrating REST APIs and debugging production issues."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/41fae14b-3d6b-4ae3-b384-3d442cfc4322",
-    "posted_at": "2026-12-22T03:42:01Z"
-  },
-  {
-    "id": "ashby-bjakcareer-705d2eee-2eef-472d-a241-c5244d194cf4",
-    "title": "Mobile Engineer",
-    "company": "Bjakcareer",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.",
-    "requirements": [
-      "- Improve app performance, reliability, crash rate and user experience.",
-      "WHAT WE'RE LOOKING FOR - 3+ years of mobile development experience in Android, iOS or both.",
-      "- Strong experience with Kotlin and/or Swift.",
-      "- Experience shipping production apps used by real users."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/705d2eee-2eef-472d-a241-c5244d194cf4",
-    "posted_at": "2026-12-22T03:41:04Z"
-  },
-  {
-    "id": "ashby-bjakcareer-19f2dfe6-8762-41ce-9ada-281d1d814b05",
-    "title": "Mobile Engineer - AI Finance Agent",
-    "company": "Bjakcareer",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.",
-    "requirements": [
-      "- Improve app performance, reliability, crash rate and user experience.",
-      "WHAT WE'RE LOOKING FOR - 3+ years of mobile development experience in Android, iOS or both.",
-      "- Strong experience with Kotlin and/or Swift.",
-      "- Experience shipping production apps used by real users."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/19f2dfe6-8762-41ce-9ada-281d1d814b05",
-    "posted_at": "2026-12-22T03:40:17Z"
-  },
-  {
-    "id": "gh-boomilp-6266087004",
-    "title": "Commercial Account Executive",
-    "company": "Boomi",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Commercial Account Executive position at Boomi in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/boomilp/jobs/6266087004",
-    "posted_at": "2026-12-22T03:39:08Z"
-  },
-  {
-    "id": "gh-boomilp-6116635004",
-    "title": "Commercial Account Executive - Bahasa Melayu Speaker",
-    "company": "Boomi",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Commercial Account Executive - Bahasa Melayu Speaker position at Boomi in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/boomilp/jobs/6116635004",
-    "posted_at": "2026-12-22T03:39:08Z"
-  },
-  {
-    "id": "gh-braze-8506452",
-    "title": "Senior Workplace Experience Specialist Singapore",
-    "company": "Braze",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Workplace Experience Specialist Singapore position at Braze in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8506452",
-    "posted_at": "2026-12-22T03:31:33Z"
-  },
-  {
-    "id": "gh-asm-5043893101",
-    "title": "Senior Technical Recruiter",
-    "company": "ASM",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Technical Recruiter position at ASM in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=5043893101",
-    "posted_at": "2026-12-22T03:27:01Z"
   }
 ]

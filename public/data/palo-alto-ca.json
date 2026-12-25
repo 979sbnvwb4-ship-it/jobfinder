@@ -1,5 +1,39 @@
 [
   {
+    "id": "gh-spacex-8999756002",
+    "title": "Principal DFT Engineer (Silicon Engineering)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "PRINCIPAL DFT ENGINEER (SILICON ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
+      "Provide post-silicon testing and validation support Responsible for evaluating design readiness for scan insertion through RTL and physical…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8999756002?gh_jid=8999756002",
+    "posted_at": "2026-12-25T00:44:04Z"
+  },
+  {
+    "id": "gh-spacex-8999749002",
+    "title": "Sr. SOC/ASIC DFT Engineer (Silicon Engineering)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "SOC/ASIC DFT ENGINEER (SILICON ENGINEERING) At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy…",
+      "Run and debug non-timing and SDF annotated gate-level simulations Create and validate DFT patterns for post-silicon bringup and also help…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8999749002?gh_jid=8999749002",
+    "posted_at": "2026-12-24T19:54:57Z"
+  },
+  {
     "id": "gh-altentechnologyusa-5274514007",
     "title": "Sr. Field Failure Analysis (Infotainment, Connectivity, Vehicle Access ECU)",
     "company": "ALTEN Technology USA",
@@ -323,6 +357,23 @@
     ],
     "apply_url": "https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424",
     "posted_at": "2026-12-23T18:29:08Z"
+  },
+  {
+    "id": "gh-pinterest-8386360",
+    "title": "Principal Machine Learning Engineer, Ads Quality",
+    "company": "Pinterest",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
+    "requirements": [
+      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
+      "What we’re looking for Significant experience designing, building, and deploying large-scale machine-learning systems, with technical…",
+      "Experience with conversion, value, ROAS, bidding, or other lower-funnel optimization problems is strongly preferred.",
+      "Proven ability to connect modeling objectives and offline metrics to online experiments and business outcomes.",
+      "Experience operating production ML systems with demanding requirements for latency, availability, calibration, privacy, reliability, and…"
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360",
+    "posted_at": "2026-12-23T17:07:48Z"
   },
   {
     "id": "gh-spacex-8975375002",
@@ -2669,45 +2720,6 @@
       "See the full job details on the employer's official site"
     ],
     "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5164239008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5169804008",
-    "title": "Senior Product Manager, Fulfillment",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Product Manager, Fulfillment position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5169804008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5281488008",
-    "title": "Senior Recruiter, Campus",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Recruiter, Campus position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5281488008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5323879008",
-    "title": "Staff Data Scientist, Planning and Forecasting",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Data Scientist, Planning and Forecasting position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5323879008",
     "posted_at": "2026-12-17T19:59:03Z"
   }
 ]

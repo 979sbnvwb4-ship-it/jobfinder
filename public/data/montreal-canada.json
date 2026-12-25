@@ -1,5 +1,35 @@
 [
   {
+    "id": "ashby-ourritual-1c4f2a40-e9b3-4a0e-90c3-ba684694fd7b",
+    "title": "Couples Therapist",
+    "company": "Ourritual",
+    "city": "Montreal, Canada",
+    "job_type": "Contract",
+    "summary": "Are you a passionate couples therapist eager to make a meaningful impact? Do you aspire to join a team that is redefining how people experience and strengthen their romantic relationships?",
+    "requirements": [
+      "Do you aspire to join a team that is redefining how people experience and strengthen their romantic relationships?",
+      "At OurRitual, we are on a mission to empower modern individuals to nurture healthier, more meaningful relationships through continuous…",
+      "We are committed to making high-quality relationship support accessible to everyone — and we believe the heart of that mission lies in our…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/OurRitual/1c4f2a40-e9b3-4a0e-90c3-ba684694fd7b",
+    "posted_at": "2026-12-24T16:41:00Z"
+  },
+  {
+    "id": "lever-dulcedo-d099cf67-1eea-481d-832b-38a4edca0290",
+    "title": "AI Content Producer",
+    "company": "Dulcedo",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "We are HYPERMUSE HYPERMUSE Studio is an AI Image & Video studio, built to extend what talent, creators, and brand partners can achieve when human vision is amplified by the best emerging technology. HYPERMUSE is designed to deliver high-end, campaign-ready content with the speed and flexibility of…",
+    "requirements": [
+      "We don't treat AI as a shortcut.",
+      "We treat it as a new production advantage that is carefully directed, ethically structured, and built to protect the long-term value of the…",
+      "Our studio exists to solve real commercial problems for brands - unlocking new formats, new creative worlds, and new efficiencies - while…"
+    ],
+    "apply_url": "https://jobs.lever.co/dulcedo/d099cf67-1eea-481d-832b-38a4edca0290",
+    "posted_at": "2026-12-24T16:27:32Z"
+  },
+  {
     "id": "gh-dunnhumby-8241920003",
     "title": "Customer Engagement Client Lead",
     "company": "dunnhumby",
@@ -1055,6 +1085,21 @@
     "posted_at": "2026-12-18T15:03:31Z"
   },
   {
+    "id": "lever-xsolla-55a57577-993f-4cf4-bdbb-27219e761584",
+    "title": "Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior)",
+    "company": "Xsolla",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games.",
+    "requirements": [
+      "This is a role for an experienced specialist: 3+ years in security engineering with hands-on email, messaging or DNS security work…",
+      "The team's working language and all documentation are in English, so English at CEFR B2 (upper-intermediate) level or above is required.",
+      "Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually…"
+    ],
+    "apply_url": "https://jobs.lever.co/xsolla/55a57577-993f-4cf4-bdbb-27219e761584",
+    "posted_at": "2026-12-18T14:06:10Z"
+  },
+  {
     "id": "ashby-cohere-dce2cef0-07cf-494a-b2ae-4270f6de6512",
     "title": "Engineering Manager, FDE Agentic Platform",
     "company": "Cohere",
@@ -1882,6 +1927,51 @@
     ],
     "apply_url": "https://www.squarepoint-capital.com/open-opportunities?id=3604160&gh_jid=3604160",
     "posted_at": "2026-12-16T08:28:47Z"
+  },
+  {
+    "id": "lever-xsolla-aae7e509-575c-4c60-a216-c7a30f997871",
+    "title": "Detection Engineer (Mid-level / Senior)",
+    "company": "Xsolla",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games.",
+    "requirements": [
+      "About the role This is a role for an experienced specialist: at least 3 years of hands-on detection work, including writing detection…",
+      "Experience as an L2/L3 SOC analyst counts if you wrote and tuned rules yourself.",
+      "The team's working language and all documentation are in English, so English at CEFR B2 (upper-intermediate) level or above is required."
+    ],
+    "apply_url": "https://jobs.lever.co/xsolla/aae7e509-575c-4c60-a216-c7a30f997871",
+    "posted_at": "2026-12-16T08:11:54Z"
+  },
+  {
+    "id": "lever-xsolla-24e21ad5-573d-4ae0-9356-950ce61d0bc7",
+    "title": "DevSecOps Engineer (Mid-level / Senior)",
+    "company": "Xsolla",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games.",
+    "requirements": [
+      "About the role This is a role for an experienced specialist: 3+ years in DevOps, SRE or DevSecOps, including at least a year on CI/CD…",
+      "The team's working language and all documentation are in English, so English at CEFR B2 (upper-intermediate) level or above is required.",
+      "Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually…"
+    ],
+    "apply_url": "https://jobs.lever.co/xsolla/24e21ad5-573d-4ae0-9356-950ce61d0bc7",
+    "posted_at": "2026-12-16T08:10:04Z"
+  },
+  {
+    "id": "lever-xsolla-1088ba62-a43d-4bf5-bb2a-ed3946047eba",
+    "title": "Application Security Engineer (Mid-level / Senior)",
+    "company": "Xsolla",
+    "city": "Montreal, Canada",
+    "job_type": "Full-time",
+    "summary": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games.",
+    "requirements": [
+      "About the role This is a role for an experienced specialist: 3+ years of hands-on application security experience (Mid-level) or 5+ years…",
+      "The team's working language and all documentation are in English, so English at CEFR B2 (upper-intermediate) level or above is required.",
+      "Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually…"
+    ],
+    "apply_url": "https://jobs.lever.co/xsolla/1088ba62-a43d-4bf5-bb2a-ed3946047eba",
+    "posted_at": "2026-12-16T08:08:19Z"
   },
   {
     "id": "gh-convera-5014404101",
@@ -2829,106 +2919,6 @@
       "Experience prospecting and cold calling director-level and executive-level decision-makers."
     ],
     "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8292266002",
-    "posted_at": "2026-12-11T19:56:43Z"
-  },
-  {
-    "id": "gh-coveoen-8931730002",
-    "title": "Intermediate Software Developer, DevOps",
-    "company": "Coveo",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Help shape the future of software deployment at Coveo! What does it take to help developers ship software faster, more securely, and with confidence?",
-    "requirements": [
-      "Here is what will qualify you for the role: Around 3+ years of experience in software development, DevOps, or platform engineering, with…",
-      "Hands-on programming experience, ideally with Python, and an interest in building tools that simplify the path from code to production.",
-      "Familiarity with continuous integration and continuous deployment principles, along with a willingness to deepen your knowledge of cloud…",
-      "A collaborative, curious mindset, strong problem-solving skills, and the ability to take ownership of tasks while knowing when to seek…",
-      "What will make you stand out: Experience with Amazon Web Services, Terraform, or Kubernetes."
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8931730002",
-    "posted_at": "2026-12-11T19:56:43Z"
-  },
-  {
-    "id": "gh-coveoen-8851706002",
-    "title": "Senior Business Value Analytics Advisor",
-    "company": "Coveo",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Turn data into stories that prove real business impact! Are you driven by transforming complex data into clear, strategic insights?",
-    "requirements": [
-      "Here is what will qualify you for the role: 5+ years of experience in analytics, data strategy, or digital measurement roles, ideally in a…",
-      "Strong proficiency in SQL and hands-on experience working with cloud data warehouses like Snowflake.",
-      "Strong experience with event-based analytics and tracking frameworks, including Google Analytics 4 and Google Tag Manager.",
-      "Experience building dashboards in tools such as Sigma, Metabase, Looker Studio, or similar, with strong data visualization skills to…",
-      "GTM Server-Side,, custom API-based pipelines) and the ability to guide hybrid client/server implementations."
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8851706002",
-    "posted_at": "2026-12-11T19:56:43Z"
-  },
-  {
-    "id": "gh-coveoen-8912955002",
-    "title": "Senior Data Analytics Developer",
-    "company": "Coveo",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Build the data foundation powering Coveo's next generation of product innovation. Are you passionate about building the data foundations that power innovative products?",
-    "requirements": [
-      "Here is what will qualify you for the role: You have 5 years of experience in a similar role, with expertise in building data pipelines…",
-      "You possess a strong engineering background, with hands-on experience in Python, dbt, Snowflake and Databricks.",
-      "You have in-depth knowledge of SQL, ETL processes, data warehousing, and Data Lake architecture.",
-      "You have experience with automated testing frameworks and a commitment to code quality, including unit testing, integration testing, and…",
-      "You excel at working collaboratively with cross-functional teams and possess exceptional written and verbal communication skills on both…"
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8912955002",
-    "posted_at": "2026-12-11T19:56:43Z"
-  },
-  {
-    "id": "gh-coveoen-8944576002",
-    "title": "Senior GRC Analyst",
-    "company": "Coveo",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Turn governance into meaningful impact! Want to take ownership of meaningful governance, risk and compliance initiatives while helping shape how an AI company governs its own use of artificial intelligence?",
-    "requirements": [
-      "Your expertise, sound judgment and ability to work independently will help improve how we manage risks, strengthen controls and make…",
-      "Here is what will qualify you for the role: 5+ years of demonstrated experience in governance, risk and compliance, security assurance…",
-      "Strong analytical skills and sound judgment to assess risks, navigate ambiguity, prioritize issues and recommend practical, proportionate…",
-      "Curiosity about technology and AI governance, with the ability to understand technical concepts, ask relevant questions and collaborate…",
-      "Clear communication and strong collaboration skills, with the ability to engage technical and business stakeholders, influence decisions…"
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8944576002",
-    "posted_at": "2026-12-11T19:56:43Z"
-  },
-  {
-    "id": "gh-coveoen-8696107002",
-    "title": "Senior Solution Architect - PS",
-    "company": "Coveo",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "Design intelligent experiences that actually make sense. How do you translate complex business needs into elegant technical solutions that deliver real impact?",
-    "requirements": [
-      "Here is what will qualify you for the role: 8+ years of experience in business analysis, solution architecture, or similar client-facing…",
-      "As a Solution Architect on our Professional Services team, you’ll be the trusted technical advisor helping world-class customers unlock the…",
-      "You’ll work at the intersection of business, technology, and people, guiding customers through the design and delivery of intelligent…"
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8696107002",
-    "posted_at": "2026-12-11T19:56:43Z"
-  },
-  {
-    "id": "gh-coveoen-8487496002",
-    "title": "Senior Solution Consultant - Implementation",
-    "company": "Coveo",
-    "city": "Montreal, Canada",
-    "job_type": "Other",
-    "summary": "The technical backbone behind every successful implementation First time hearing about Professional Services at Coveo? We are THE technical team that brings the Coveo AI-powered search products to life for our clients.",
-    "requirements": [
-      "As a Senior Solutions Consultant, you’ll guide our enterprise customers through transformative Generative AI experiences implementations…",
-      "You’ll combine deep technical skills with a consulting mindset to design, customize, and deploy high impact AI solutions that index…",
-      "Here is what will qualify you for the role: 8+ years of hands on development experience with JavaScript, TypeScript and modern UI…",
-      "Consulting experience is a must, with proven ability to operate in client-facing roles and manage communication with enterprise…",
-      "What will make you stand out: Experience with large-scale system integrations or cloud enterprise platforms."
-    ],
-    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8487496002",
     "posted_at": "2026-12-11T19:56:43Z"
   }
 ]
