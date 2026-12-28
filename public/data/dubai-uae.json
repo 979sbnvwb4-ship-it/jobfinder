@@ -1,5 +1,22 @@
 [
   {
+    "id": "ashby-newxel-66022b31-0b93-4e27-af2f-c73c0f3b84be",
+    "title": "Middle Project Manager (NXJ-238)",
+    "company": "Newxel",
+    "city": "Dubai, UAE",
+    "job_type": "Full-time",
+    "summary": "Office-based, full-time. ABOUT THE ROLE Our client is a fintech company building payment and money-transfer products.",
+    "requirements": [
+      "WHAT WE EXPECT - 3 to 6 years managing technology projects, with at least one launch in payments, banking or e-wallets.",
+      "- Experience with projects where a regulator, bank or auditor had to approve the result.",
+      "- Working knowledge of KYC/AML and transaction monitoring.",
+      "- Experience managing several outside providers at once.",
+      "NICE TO HAVE - Experience launching a card programme, e-wallet or cross-border transfer service."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/newxel/66022b31-0b93-4e27-af2f-c73c0f3b84be",
+    "posted_at": "2026-12-28T11:09:05Z"
+  },
+  {
     "id": "lever-anybotics-cf84ec18-8763-4ebd-a304-9129619a7ac6",
     "title": "(Senior) Field Engineer, Industrial Robotics",
     "company": "Anybotics",
@@ -850,6 +867,19 @@
     ],
     "apply_url": "https://www.vml.com/careers/job/8947135002?gh_jid=8947135002",
     "posted_at": "2026-12-18T22:18:45Z"
+  },
+  {
+    "id": "gh-scaleai-4713429005",
+    "title": "Head of Solutions Engineering, EMEA",
+    "company": "Scale AI",
+    "city": "Dubai, UAE",
+    "job_type": "Other",
+    "summary": "Head of Solutions Engineering, EMEA position at Scale AI in Dubai, UAE. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4713429005",
+    "posted_at": "2026-12-18T17:45:26Z"
   },
   {
     "id": "gh-crunchyroll-8250492",
@@ -2027,105 +2057,5 @@
     ],
     "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002",
     "posted_at": "2026-12-14T16:00:33Z"
-  },
-  {
-    "id": "gh-capco-8484800",
-    "title": "CRM Programme Lead",
-    "company": "Capco",
-    "city": "Dubai, UAE",
-    "job_type": "Full-time",
-    "summary": "Location: Abu Dhabi, UAE | Practice Area: Banking and Payments | Type : Full time Lead the strategic direction of an enterprise CRM transformation – establish a Centre of Excellence, drive delivery excellence and build sustainable capabilities that deliver lasting business value. The Role As a CRM…",
-    "requirements": [
-      "You will lead the establishment and ongoing operations of a CRM Centre of Excellence, creating the governance structures and capabilities…",
-      "Provide executive-level reporting and strategic recommendations, enabling informed decision-making while ensuring effective knowledge…",
-      "What We’re Looking For Strong strategic leadership, with the ability to take ownership of complex transformation programmes and translate…",
-      "Commercial awareness and sound judgement, with the ability to balance contractual commitments, delivery constraints, quality standards and…",
-      "Strong executive stakeholder management skills, with the ability to influence senior decision-makers, constructively challenge assumptions…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8484800",
-    "posted_at": "2026-12-14T12:47:06Z"
-  },
-  {
-    "id": "gh-capco-8484726",
-    "title": "Microsoft Dynamics 365 Solution Architect",
-    "company": "Capco",
-    "city": "Dubai, UAE",
-    "job_type": "Full-time",
-    "summary": "Location: Abu Dhabi, UAE | Practice Area: Banking and Payments | Type : Full time Own the architectural vision for enterprise CRM transformation – shape the future of Dynamics 365, influence critical design decisions and deliver scalable, resilient banking technology solutions. The Role As a…",
-    "requirements": [
-      "What We’re Looking For Strong architectural leadership, with the ability to take ownership of complex technology decisions and communicate…",
-      "The ability to constructively challenge proposed solutions, influence design decisions and build consensus across multidisciplinary teams.",
-      "Strong analytical and problem-solving capabilities, with the ability to navigate complex architectural dependencies and competing…",
-      "Technical Skills & Experience Strong solution architecture expertise across Microsoft Dynamics 365 CRM, Dataverse, Power Platform and the…",
-      "Experience acting as a technical design authority, defining target solution architectures, architectural principles and technical standards."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8484726",
-    "posted_at": "2026-12-14T12:37:24Z"
-  },
-  {
-    "id": "gh-capco-8484693",
-    "title": "CRM Techno-Functional Analyst",
-    "company": "Capco",
-    "city": "Dubai, UAE",
-    "job_type": "Full-time",
-    "summary": "Location: Abu Dhabi, UAE | Practice Area: Banking and Payments | Type : Full time Shape the future of banking CRM – maximise the power of Dynamics 365, challenge solution design and turn complex business requirements into scalable technology solutions. The Role As a CRM Techno-Functional Analyst at…",
-    "requirements": [
-      "Identify and assess opportunities to embed Copilot, Generative AI and Agentic AI into CRM business processes, supporting product…",
-      "What We’re Looking For Strong analytical and problem-solving capabilities, with the ability to translate complex banking requirements into…",
-      "Strong stakeholder engagement skills, with the ability to communicate effectively across business and technical teams.",
-      "The ability to balance competing business priorities, technical constraints and delivery objectives to achieve meaningful client outcomes.",
-      "Technical Skills & Experience 5+ years of hands-on Microsoft Dynamics 365 CRM product and functional expertise across relevant modules…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8484693",
-    "posted_at": "2026-12-14T12:29:02Z"
-  },
-  {
-    "id": "gh-scaleai-4713429005",
-    "title": "Head of Solutions Engineering, EMEA",
-    "company": "Scale AI",
-    "city": "Dubai, UAE",
-    "job_type": "Other",
-    "summary": "We are seeking a Head of Solutions Engineering to lead and grow our technical pre-sales function across the EMEA region. You’ll define how we bring our AI services to customers - from the first discovery conversation to pilot, deployment, and production success.",
-    "requirements": [
-      "What We’re Looking For Full fluency in both Arabic and English 10+ years of experience in Solutions Engineering, Sales Engineering, or…",
-      "Proven experience building and scaling technical pre-sales or customer engineering teams across multiple markets.",
-      "Strong foundation in cloud architecture, enterprise infrastructure, and API-driven products Hands-on technical ability — comfortable both…",
-      "Excellent cross-functional collaboration skills, aligning Sales, Product, and Services toward shared outcomes.",
-      "Experience navigating diverse, fast-evolving markets and driving impact in ambiguous, high-growth environments."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4713429005",
-    "posted_at": "2026-12-14T11:36:42Z"
-  },
-  {
-    "id": "gh-recordedfuture-8981355002",
-    "title": "Senior Executive Intelligence Advisor (Dubai)",
-    "company": "Recorded Future",
-    "city": "Dubai, UAE",
-    "job_type": "Other",
-    "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Insikt Group's Executive Intelligence team is looking for an analyst who can translate a wide breadth of information into compelling…",
-    "requirements": [
-      "What You'll Bring: 5+ years of experience as a research analyst, consultant, or similar position.",
-      "Strong critical thinking, writing, and speaking ability — to be assessed via (1) an executive blog and (2) a panel presentation.",
-      "Demonstrable experience researching and analyzing cyber, geopolitical, and/or physical threats.",
-      "Ability to simplify complex technical concepts in written and verbal products.",
-      "Ability to craft compelling perspectives around a technical topic, then argue their validity in a logical and persuasive way."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8981355002",
-    "posted_at": "2026-12-14T11:11:40Z"
-  },
-  {
-    "id": "ashby-solidgate-8d2356a9-b1c8-40b2-8ab3-5f1e6661b77e",
-    "title": "Revenue Operations Manager, Go-to-Market",
-    "company": "Solidgate",
-    "city": "Dubai, UAE",
-    "job_type": "Internship",
-    "summary": "OUR MISSION AND VISION At Solidgate, our mission is clear: to empower outstanding entrepreneurs to build exceptional internet companies. We exist to fuel the builders — the ones shaping the digital economy — with the financial infrastructure they deserve.",
-    "requirements": [
-      "- Build the knowledge base: help keep one source of truth on products, markets, competitors and processes, so sales execs find the answer…",
-      "To achieve that, we’re on a bold path: to become the #1 payments orchestration platform in the world.",
-      "We believe the future of payments is shaped by people who think big, take ownership, and bring curiosity and drive to everything they do."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/solidgate/8d2356a9-b1c8-40b2-8ab3-5f1e6661b77e",
-    "posted_at": "2026-12-14T10:21:01Z"
   }
 ]
