@@ -288,6 +288,21 @@
     "posted_at": "2026-12-25T03:24:51Z"
   },
   {
+    "id": "ashby-brinc-4ffc380f-5194-4475-ae00-141b5c8b41bc",
+    "title": "Senior Electrical Engineer, Hardware",
+    "company": "Brinc",
+    "city": "Seattle, WA",
+    "job_type": "Full-time",
+    "summary": "ABOUT BRINC: At BRINC, we are building the technology that will define the future of emergency response. As a vertically integrated U.S.",
+    "requirements": [
+      "QUALIFICATIONS: - 8+ years of industry experience in electric",
+      "drone technology company, BRINC designs and manufactures unmanned aircraft systems, autonomous drone stations, command-and-control…",
+      "Today, BRINC deploys Drone as First Responder (DFR) networks that dispatch drones directly to 911 calls, providing real-time aerial…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/brinc/4ffc380f-5194-4475-ae00-141b5c8b41bc",
+    "posted_at": "2026-12-24T23:02:13Z"
+  },
+  {
     "id": "ashby-brinc-45f74d65-e988-4c3d-8458-2d9548d438e9",
     "title": "Electrical Engineer, Hardware",
     "company": "Brinc",
@@ -318,6 +333,22 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473949",
     "posted_at": "2026-12-24T20:27:56Z"
+  },
+  {
+    "id": "gh-anthropic-5518785008",
+    "title": "Head of Strategy & Operations, Hiring Programs",
+    "company": "Anthropic",
+    "city": "Seattle, WA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "The playbook from the past twenty years won’t get us there.",
+      "Key responsibilities Design the operating model for coordination: which work needs human judgment, which work Claude takes on, and how…",
+      "Annual Salary: $300,000 — $390,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+    "posted_at": "2026-12-24T19:14:55Z"
   },
   {
     "id": "gh-anthropic-5228463008",
@@ -3161,31 +3192,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/truveta/jobs/6150147004",
     "posted_at": "2026-12-23T05:00:38Z"
-  },
-  {
-    "id": "gh-truveta-6242286004",
-    "title": "Vice President of Marketing",
-    "company": "Truveta",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Vice President of Marketing position at Truveta in Seattle, WA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/truveta/jobs/6242286004",
-    "posted_at": "2026-12-23T05:00:38Z"
-  },
-  {
-    "id": "gh-axon-8242169003",
-    "title": "Product Success Manager, Virtual Reality",
-    "company": "Axon",
-    "city": "Seattle, WA",
-    "job_type": "Other",
-    "summary": "Product Success Manager, Virtual Reality position at Axon in Seattle, WA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/axon/jobs/8242169003",
-    "posted_at": "2026-12-23T03:59:21Z"
   }
 ]
