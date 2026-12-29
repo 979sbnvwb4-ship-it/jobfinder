@@ -1,5 +1,410 @@
 [
   {
+    "id": "gh-altentechnologyusa-5294017007",
+    "title": "Technical Program Manager",
+    "company": "ALTEN Technology USA",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Technical Program Manager position at ALTEN Technology USA in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5294017007",
+    "posted_at": "2026-12-29T01:42:28Z"
+  },
+  {
+    "id": "gh-altentechnologyusa-5293991007",
+    "title": "Hardware Validation Engineer",
+    "company": "ALTEN Technology USA",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Hardware Validation Engineer position at ALTEN Technology USA in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5293991007",
+    "posted_at": "2026-12-29T01:35:37Z"
+  },
+  {
+    "id": "gh-altentechnologyusa-5252654007",
+    "title": "ECU MCAD Engineer",
+    "company": "ALTEN Technology USA",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "ECU MCAD Engineer position at ALTEN Technology USA in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5252654007",
+    "posted_at": "2026-12-29T00:59:59Z"
+  },
+  {
+    "id": "gh-spacex-8946179002",
+    "title": "Security Engineer, GRC Fintech & Financial Services",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Security Engineer, GRC Fintech & Financial Services position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946179002?gh_jid=8946179002",
+    "posted_at": "2026-12-28T23:02:28Z"
+  },
+  {
+    "id": "gh-wing-8544725002",
+    "title": "Senior Hardware Validation Engineer",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Senior Hardware Validation Engineer position at Wing in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://wing.com/careers/8544725002?gh_jid=8544725002",
+    "posted_at": "2026-12-28T22:23:33Z"
+  },
+  {
+    "id": "gh-spacex-8943817002",
+    "title": "Software Engineer, Test & Automation (Starlink Mobile)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Test & Automation (Starlink Mobile) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8943817002?gh_jid=8943817002",
+    "posted_at": "2026-12-28T21:52:23Z"
+  },
+  {
+    "id": "gh-spacex-8564810002",
+    "title": "Principal Wi-Fi Software Engineer (Starlink)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Principal Wi-Fi Software Engineer (Starlink) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8564810002?gh_jid=8564810002",
+    "posted_at": "2026-12-28T21:34:54Z"
+  },
+  {
+    "id": "gh-spacex-9001001002",
+    "title": "Embedded Software Engineer, Wireless (Starlink)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Embedded Software Engineer, Wireless (Starlink) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/9001001002?gh_jid=9001001002",
+    "posted_at": "2026-12-28T20:35:58Z"
+  },
+  {
+    "id": "gh-wing-8991977002",
+    "title": "Senior Technical Program Manager, Product Dev",
+    "company": "Wing",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Senior Technical Program Manager, Product Dev position at Wing in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://wing.com/careers/8991977002?gh_jid=8991977002",
+    "posted_at": "2026-12-28T20:32:17Z"
+  },
+  {
+    "id": "ashby-plaud-82c11d11-60cc-4726-b5a0-3aa5dff4c5d4",
+    "title": "Security Engineer, Data Security & GRC",
+    "company": "Plaud",
+    "city": "Palo Alto, CA",
+    "job_type": "Full-time",
+    "summary": "Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the intelligence generated in…",
+    "requirements": [
+      "- Plaud is a skyrocketing company, profitable since day 1, having reached $100M ARR within two years.",
+      "is a Delaware-incorporated, San Francisco-based company.",
+      "With GDPR, SOC 2 Type II, HIPAA, ISO 27001, ISO 27701, and EN 18031 compliance, Plaud is committed to the highest standards of data…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Plaud/82c11d11-60cc-4726-b5a0-3aa5dff4c5d4",
+    "posted_at": "2026-12-28T20:13:37Z"
+  },
+  {
+    "id": "gh-summittherapeutics-4380731009",
+    "title": "Associate Director, Scientific Publications",
+    "company": "Summit Therapeutics",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Associate Director, Scientific Publications position at Summit Therapeutics in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4380731009",
+    "posted_at": "2026-12-28T20:13:14Z"
+  },
+  {
+    "id": "gh-quince-5238950008",
+    "title": "Director of Data Science - Storefront",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Director of Data Science - Storefront position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5238950008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5414536008",
+    "title": "Senior Data Analyst, Storefront",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Senior Data Analyst, Storefront position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5414536008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5164239008",
+    "title": "Senior Engineering Manager, MLOps",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Senior Engineering Manager, MLOps position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5164239008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5169804008",
+    "title": "Senior Product Manager, Fulfillment",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Senior Product Manager, Fulfillment position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5169804008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5281488008",
+    "title": "Senior Recruiter, Campus",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Senior Recruiter, Campus position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5281488008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5323879008",
+    "title": "Staff Data Scientist, Planning and Forecasting",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff Data Scientist, Planning and Forecasting position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5323879008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5415808008",
+    "title": "Staff Engineer",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff Engineer position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5415808008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5236110008",
+    "title": "Staff Engineer - Growth",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff Engineer - Growth position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5236110008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5369017008",
+    "title": "Staff Engineer, Machine Learning Infrastructure",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff Engineer, Machine Learning Infrastructure position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5369017008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5423658008",
+    "title": "Staff Infrastructure & Devops Engineer",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff Infrastructure & Devops Engineer position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5423658008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-4949151008",
+    "title": "Staff Product Manager - Search, Discovery, Personalization",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff Product Manager - Search, Discovery, Personalization position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/4949151008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5423724008",
+    "title": "Staff UX Designer",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff UX Designer position at Quince in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5423724008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-bitgo-8995874002",
+    "title": "Senior Manager, Internal Audit (SOC & Technology Assurance)",
+    "company": "BitGo",
+    "city": "Palo Alto, CA",
+    "job_type": "Internship",
+    "summary": "Senior Manager, Internal Audit (SOC & Technology Assurance) position at BitGo in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/bitgo/jobs/8995874002",
+    "posted_at": "2026-12-28T19:04:05Z"
+  },
+  {
+    "id": "gh-obsidiansecurity-5520730008",
+    "title": "Staff Platform Engineer - Data Processing",
+    "company": "Obsidian Security US",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Staff Platform Engineer - Data Processing position at Obsidian Security US in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/5520730008",
+    "posted_at": "2026-12-28T18:54:49Z"
+  },
+  {
+    "id": "gh-aloyoga-6306912004",
+    "title": "Sales & Service Lead (Full - Time) - Stanford",
+    "company": "ALO",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Sales & Service Lead (Full - Time) - Stanford position at ALO in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6306912004?gh_jid=6306912004",
+    "posted_at": "2026-12-28T18:46:04Z"
+  },
+  {
+    "id": "gh-spacex-8971811002",
+    "title": "Software Engineer, Unified Billing",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Software Engineer, Unified Billing position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002",
+    "posted_at": "2026-12-28T18:42:54Z"
+  },
+  {
+    "id": "gh-spacex-9000803002",
+    "title": "Sr. Business Analyst (Starlink Platform Integrity)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Sr. Business Analyst (Starlink Platform Integrity) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/9000803002?gh_jid=9000803002",
+    "posted_at": "2026-12-28T17:32:41Z"
+  },
+  {
+    "id": "gh-spacex-9000804002",
+    "title": "Sr. Platform Integrity Analyst (Starlink)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Sr. Platform Integrity Analyst (Starlink) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/9000804002?gh_jid=9000804002",
+    "posted_at": "2026-12-28T17:07:33Z"
+  },
+  {
+    "id": "gh-spacex-9000788002",
+    "title": "Platform Integrity Manager (Starlink)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Platform Integrity Manager (Starlink) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/9000788002?gh_jid=9000788002",
+    "posted_at": "2026-12-28T17:06:55Z"
+  },
+  {
+    "id": "gh-spacex-9000784002",
+    "title": "Business Operations Manager (Starlink Platform Integrity)",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "Business Operations Manager (Starlink Platform Integrity) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/9000784002?gh_jid=9000784002",
+    "posted_at": "2026-12-28T17:05:51Z"
+  },
+  {
     "id": "gh-everlane-8243574003",
     "title": "Floor Leader - Stanford",
     "company": "Everlane",
@@ -58,6 +463,19 @@
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8999749002?gh_jid=8999749002",
     "posted_at": "2026-12-24T19:54:57Z"
+  },
+  {
+    "id": "lever-brillio-2-e2acc38d-e6ad-49b1-98aa-e976eb805026",
+    "title": "Consultant - R01575749",
+    "company": "Brillio 2",
+    "city": "Palo Alto, CA",
+    "job_type": "Contract",
+    "summary": "Consultant - R01575749 position at Brillio 2 in Palo Alto, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://jobs.lever.co/brillio-2/e2acc38d-e6ad-49b1-98aa-e976eb805026",
+    "posted_at": "2026-12-24T16:15:03Z"
   },
   {
     "id": "gh-altentechnologyusa-5274514007",
@@ -2301,425 +2719,5 @@
     ],
     "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8196949003",
     "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8182734003",
-    "title": "Manager, Passive Components",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Manager, Passive Components position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8182734003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7603137003",
-    "title": "Mechanical Design Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Mechanical Design Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7603137003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8214399003",
-    "title": "Photonic Circuit Data Analysis Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Photonic Circuit Data Analysis Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8214399003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8214404003",
-    "title": "Photonic Circuit Design and Simulation Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Photonic Circuit Design and Simulation Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8214404003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7686599003",
-    "title": "Photonic Model Integrator",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Photonic Model Integrator position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7686599003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7743064003",
-    "title": "Photonics Circuit Designer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Photonics Circuit Designer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7743064003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8033608003",
-    "title": "Photonics Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Photonics Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8033608003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8040245003",
-    "title": "Photonics Layout Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Photonics Layout Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8040245003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-4633782003",
-    "title": "Resume Submission",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Resume Submission position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=4633782003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7709053003",
-    "title": "Senior Control System Architect",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Control System Architect position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7709053003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8200649003",
-    "title": "Senior Cryogenic Business Development & Program Manager",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Cryogenic Business Development & Program Manager position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8200649003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7896348003",
-    "title": "Senior Director, Finance Business Partner – Optical Circuit Switch (OCS)",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Director, Finance Business Partner – Optical Circuit Switch (OCS) position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7896348003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8044810003",
-    "title": "Senior Employee Relations Business Partner",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Employee Relations Business Partner position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8044810003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7760358003",
-    "title": "Senior Integrated Photonics Engineer - Active Devices and Circuits",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Integrated Photonics Engineer - Active Devices and Circuits position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7760358003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7685892003",
-    "title": "Senior Integration/API architect",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Integration/API architect position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7685892003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8200665003",
-    "title": "Senior Optical Systems Validation Engineer - Optical Circuit Switch (OCS)",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Optical Systems Validation Engineer - Optical Circuit Switch (OCS) position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8200665003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7695744003",
-    "title": "Senior Photonic Technical Program Manager",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Photonic Technical Program Manager position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7695744003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8044780003",
-    "title": "Senior Product Manager, Quantum Applications Research",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Product Manager, Quantum Applications Research position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8044780003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7978876003",
-    "title": "Senior Quantum Chemistry Product Manager",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Quantum Chemistry Product Manager position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7978876003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7796329003",
-    "title": "Senior R&D Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior R&D Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7796329003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7767551003",
-    "title": "Staff Optomechanical / Photonics Packaging Engineer",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Optomechanical / Photonics Packaging Engineer position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7767551003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8037726003",
-    "title": "Staff Software Engineer, Observability/Site Reliability",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer, Observability/Site Reliability position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8037726003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-7767571003",
-    "title": "Staff Software Engineer, Photonics",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer, Photonics position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=7767571003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8221832003",
-    "title": "Staff Technology Communications Manager",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Technology Communications Manager position at PsiQuantum in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8221832003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-psiquantum-8052209003",
-    "title": "Sr. HPC Engineer - Platforms",
-    "company": "PsiQuantum",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "PsiQuantum's mission is to build the first useful quantum computers: machines capable of delivering the breakthroughs the field has long promised. Since our founding in 2016, our singular focus has been to build and deploy million-qubit, fault-tolerant quantum systems.",
-    "requirements": [
-      "Experience/Qualifications: Education: Bachelor's or master's degree in computer science, Electrical Engineering, Computational Science, or…",
-      "Advanced degrees or relevant certifications are a plus.",
-      "Experience: 3+ years of experience in HPC development, with a focus on parallel and distributed computing, and experience with scalable…",
-      "5+ years previous experience in scientific software development.",
-      "Technical Skills: NVIDIA GPU Programming: Proficiency in CUDA and familiarity with NVIDIA’s HPC software stack, including cuDNN, NCCL, and…"
-    ],
-    "apply_url": "https://www.psiquantum.com/open-roles?gh_jid=8052209003",
-    "posted_at": "2026-12-17T20:13:17Z"
-  },
-  {
-    "id": "gh-spacex-8946059002",
-    "title": "Analytics Engineer (X)",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Analytics Engineer (X) position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002",
-    "posted_at": "2026-12-17T20:01:34Z"
-  },
-  {
-    "id": "gh-quince-5495005008",
-    "title": "Director, IT & Security",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Director, IT & Security position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5495005008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5411623008",
-    "title": "Infrastructure & DevOps Engineer III",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Infrastructure & DevOps Engineer III position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5411623008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5416685008",
-    "title": "Lead UX Designer - Platform Tools",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Lead UX Designer - Platform Tools position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5416685008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5276046008",
-    "title": "Principal Engineer - Supply Chain Planning",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Principal Engineer - Supply Chain Planning position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5276046008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5404444008",
-    "title": "Recruiting Coordinator, Palo Alto",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Recruiting Coordinator, Palo Alto position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5404444008",
-    "posted_at": "2026-12-17T19:59:03Z"
-  },
-  {
-    "id": "gh-quince-5258075008",
-    "title": "Senior Data Analyst, Growth Marketing",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Senior Data Analyst, Growth Marketing position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5258075008",
-    "posted_at": "2026-12-17T19:59:03Z"
   }
 ]

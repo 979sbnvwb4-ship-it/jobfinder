@@ -1,5 +1,39 @@
 [
   {
+    "id": "gh-internaljobsatlush-8517634",
+    "title": "Casual Sales Ambassador - Rideau Centre",
+    "company": "Internal Job Board",
+    "city": "Ottawa, Canada",
+    "job_type": "Other",
+    "summary": "Position: Casual Sales Ambassador Weekly: 4-19 hours Sales Ambassador Sales Ambassadors at Lush are experts in product and brand knowledge, as well as providing exceptional customer consultations and product demonstrations. Sales Ambassadors cultivate strong team relationships and contribute to…",
+    "requirements": [
+      "Position: Casual Sales Ambassador Weekly: 4-19 hours Sales Ambassador Sales Ambassadors at Lush are experts in product and brand knowledge…",
+      "Whether it's providing personalized product recommendations or sharing your knowledge and expertise, you have the power to create a unique…",
+      "Responsibilities: Sales and Customer Experience: Driving Sales: Utilize StoreForce dashboard results and seek feedback to exceed sales…",
+      "Customer Experience: Consistently deliver a world-class customer experience to every customer who walks through our doors.",
+      "Product Passion: Continually expand your product knowledge with ongoing learning and diving deep into all things Lush."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/internaljobsatlush/jobs/8517634",
+    "posted_at": "2026-12-28T18:27:56Z"
+  },
+  {
+    "id": "gh-mattermost-5493018008",
+    "title": "Technical Account Manager",
+    "company": "Mattermost",
+    "city": "Ottawa, Canada",
+    "job_type": "Other",
+    "summary": "Mattermost is the leading collaborative workflow platform for defense, intelligence, security, and critical infrastructure. Department of War and Fortune 500s, our platform runs on-premises and in private clouds, delivering secure messaging, file sharing, workflow automation, audio/screenshare, and…",
+    "requirements": [
+      "Align deployments with required frameworks, such as ITSG-33, NIST 800-53, FedRAMP and ISO 27001, and support customer assessment and…",
+      "Required Qualifications Proven experience in Technical Account Management, Sales Engineering, Customer Success Engineering, or a comparable…",
+      "Deep knowledge of Linux administration, networking, containers (Docker, Kubernetes) and cloud infrastructure.",
+      "Hands-on scripting or development experience in Python, Go, Node.js or similar.",
+      "Practical experience deploying or integrating AI or LLM-based systems, such as model hosting or API integration, retrieval-augmented…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/mattermost/jobs/5493018008",
+    "posted_at": "2026-12-28T18:13:07Z"
+  },
+  {
     "id": "gh-zafinlabsamericasinc-5267376007",
     "title": "Security Engineer",
     "company": "Zafin",
@@ -638,20 +672,5 @@
     ],
     "apply_url": "https://jobs.lever.co/flynncompanies/63d19127-165c-4e3b-b016-8474dd57f11b",
     "posted_at": "2026-12-15T16:25:11Z"
-  },
-  {
-    "id": "lever-telesat-2101fe4e-8acc-49ce-92a6-fc5ec3d3a925",
-    "title": "Configuration Management Specialist, Change Control Coordinator",
-    "company": "Telesat",
-    "city": "Ottawa, Canada",
-    "job_type": "Full-time",
-    "summary": "Telesat (Nasdaq and TSX: TSAT) is a leading global satellite operator, providing reliable and secure satellite-delivered communications solutions worldwide to broadcast, telecommunications, corporate and government customers for over 55 years. Backed by a legacy of engineering excellence…",
-    "requirements": [
-      "Telesat (Nasdaq and TSX: TSAT) is a leading global satellite operator, providing reliable and secure satellite-delivered communications…",
-      "The Telesat Lightspeed Configuration Control Coordinator will report to the Lightspeed Manager, Configuration Management & Change Control…",
-      "The Configuration Control Coordinator will require a good working knowledge of Configuration Control processes and procedures with…"
-    ],
-    "apply_url": "https://jobs.lever.co/telesat/2101fe4e-8acc-49ce-92a6-fc5ec3d3a925",
-    "posted_at": "2026-12-14T19:15:05Z"
   }
 ]

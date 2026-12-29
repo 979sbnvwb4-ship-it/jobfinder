@@ -1,5 +1,96 @@
 [
   {
+    "id": "gh-waymo-8399242",
+    "title": "Staff Software Engineer, Trip Platform",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Staff Software Engineer, Trip Platform position at Waymo in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8399242",
+    "posted_at": "2026-12-28T21:45:36Z"
+  },
+  {
+    "id": "gh-waymo-8518007",
+    "title": "Staff Systems Engineer, Vehicle Security",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Staff Systems Engineer, Vehicle Security position at Waymo in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8518007",
+    "posted_at": "2026-12-28T21:30:32Z"
+  },
+  {
+    "id": "gh-coupang-8497227",
+    "title": "[Opportunistic Hire] Staff Software Engineer",
+    "company": "Coupang",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "[Opportunistic Hire] Staff Software Engineer position at Coupang in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497227",
+    "posted_at": "2026-12-28T19:58:47Z"
+  },
+  {
+    "id": "gh-coupanginternal-8500134",
+    "title": "Staff Software Engineer",
+    "company": "Coupang Internal",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Staff Software Engineer position at Coupang Internal in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8500134?gh_jid=8500134",
+    "posted_at": "2026-12-28T19:53:25Z"
+  },
+  {
+    "id": "gh-coupang-8500133",
+    "title": "Staff Software Engineer",
+    "company": "Coupang",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Staff Software Engineer position at Coupang in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500133",
+    "posted_at": "2026-12-28T19:52:29Z"
+  },
+  {
+    "id": "gh-waymo-8517668",
+    "title": "Staff ML Accelerator Architect",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Staff ML Accelerator Architect position at Waymo in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8517668",
+    "posted_at": "2026-12-28T17:56:24Z"
+  },
+  {
+    "id": "gh-waymo-8517664",
+    "title": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
+    "company": "Waymo",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Lead Noise, Vibration, and Harshness (NVH) Engineer position at Waymo in Mountain View, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8517664",
+    "posted_at": "2026-12-28T17:55:44Z"
+  },
+  {
     "id": "gh-otter-8584382002",
     "title": "Software Engineer - Customer Lifecycle",
     "company": "Otter",
@@ -2748,96 +2839,5 @@
     ],
     "apply_url": "https://nuro.ai/careersitem?gh_jid=8230855",
     "posted_at": "2026-12-18T16:51:39Z"
-  },
-  {
-    "id": "gh-nuro-8501193",
-    "title": "Senior Software Engineer, Software Updates",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer, Software Updates position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8501193",
-    "posted_at": "2026-12-18T16:51:13Z"
-  },
-  {
-    "id": "gh-nuro-7998328",
-    "title": "Software Engineer, C++ Onboard Infrastructure",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer, C++ Onboard Infrastructure position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7998328",
-    "posted_at": "2026-12-18T16:48:03Z"
-  },
-  {
-    "id": "gh-nuro-8501183",
-    "title": "Staff Software Engineer, C++ Onboard Infrastructure",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer, C++ Onboard Infrastructure position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8501183",
-    "posted_at": "2026-12-18T16:47:16Z"
-  },
-  {
-    "id": "gh-nuro-7998327",
-    "title": "Senior Software Engineer, C++ Onboard Infrastructure",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer, C++ Onboard Infrastructure position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=7998327",
-    "posted_at": "2026-12-18T16:45:13Z"
-  },
-  {
-    "id": "gh-newsbreak-4737355006",
-    "title": "Trust & Safety Specialist, Short Drama & AI-Generated Content",
-    "company": "NewsBreak",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Trust & Safety Specialist, Short Drama & AI-Generated Content position at NewsBreak in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4737355006",
-    "posted_at": "2026-12-18T02:20:30Z"
-  },
-  {
-    "id": "gh-nuro-8144807",
-    "title": "Senior Technical Recruiter",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Senior Technical Recruiter position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8144807",
-    "posted_at": "2026-12-18T01:08:06Z"
-  },
-  {
-    "id": "gh-nuro-8221208",
-    "title": "Software Engineer, Cloud Infrastructure and Observability",
-    "company": "Nuro",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer, Cloud Infrastructure and Observability position at Nuro in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8221208",
-    "posted_at": "2026-12-18T01:08:06Z"
   }
 ]

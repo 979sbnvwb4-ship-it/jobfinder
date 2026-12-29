@@ -1,5 +1,50 @@
 [
   {
+    "id": "lever-mirego-77ae2ffd-10e9-4aae-a001-0f38e812dec1",
+    "title": "Développeur(euse) logiciel Back-End/DevOps Sr.",
+    "company": "Mirego",
+    "city": "Montréal, Canada",
+    "job_type": "Other",
+    "summary": "Au sein de l'équipe de développement, tu prends part chaque jour à la création de produits numériques innovants qui ont pour ambition de changer le monde, quels que soient leur envergure ou leur domaine. Tu es spécialisé en développement back-end, mais ce qui te distingue, c'est ta maîtrise de…",
+    "requirements": [
+      "Tu ne te contentes pas d'écrire du code robuste et maintenable : tu conçois, déploies et opères l'infrastructure qui lui permet de vivre et…",
+      "Ton enthousiasme pour le développement te pousse naturellement à relever des défis stimulants et à rester à l'avant-garde des technologies.",
+      "Ce n'est pas simplement livrer d'excellents produits et services qui t'apporte de la fierté, mais aussi le chemin parcouru pour y arriver."
+    ],
+    "apply_url": "https://jobs.lever.co/mirego/77ae2ffd-10e9-4aae-a001-0f38e812dec1",
+    "posted_at": "2026-12-28T20:14:39Z"
+  },
+  {
+    "id": "lever-mirego-94e83825-321e-4aba-b41b-eebd954e3288",
+    "title": "Développeur(euse) Fullstack Sr.",
+    "company": "Mirego",
+    "city": "Montréal, Canada",
+    "job_type": "Other",
+    "summary": "Au sein de l'équipe de développement, tu prends part chaque jour à la création de produits numériques innovants qui ont pour ambition de changer le monde, quels que soient leur envergure ou leur domaine. À l’aise autant côté front-end que back-end, et c'est cette polyvalence qui te permet de…",
+    "requirements": [
+      "Ton enthousiasme pour le développement te pousse naturellement à relever des défis stimulants et à rester à l'avant-garde des technologies.",
+      "Ce n'est pas simplement livrer d'excellents produits et services qui t'apporte de la fierté, mais aussi le chemin parcouru pour y arriver.",
+      "C'est pourquoi tu aspires constamment à t’entourer des personnes les plus talentueuses, afin de progresser et d'évoluer collectivement."
+    ],
+    "apply_url": "https://jobs.lever.co/mirego/94e83825-321e-4aba-b41b-eebd954e3288",
+    "posted_at": "2026-12-28T20:12:37Z"
+  },
+  {
+    "id": "ashby-alan-70d6e3d6-fa2a-4c0a-ad3b-b16f6e435bbb",
+    "title": "Operations Expert - Canadian Market",
+    "company": "Alan",
+    "city": "Montréal, Canada",
+    "job_type": "Full-time",
+    "summary": "Not for symptoms to get worse. Not for a six‑month appointment.",
+    "requirements": [
+      "Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.",
+      "Not for a system to catch up.",
+      "But that’s exactly how healthcare works today."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/alan/70d6e3d6-fa2a-4c0a-ad3b-b16f6e435bbb",
+    "posted_at": "2026-12-28T13:41:15Z"
+  },
+  {
     "id": "gh-medeloop-4567773009",
     "title": "Senior Security Engineer",
     "company": "Medeloop",
@@ -208,6 +253,23 @@
     ],
     "apply_url": "https://jobs.lever.co/deepsky/64cafdaa-dbcb-4409-b416-979e5ead5fb3",
     "posted_at": "2026-12-22T00:11:15Z"
+  },
+  {
+    "id": "gh-databricks-8980152002",
+    "title": "Forward Deployed Engineer- Montreal, CA",
+    "company": "Databricks",
+    "city": "Montréal, Canada",
+    "job_type": "Other",
+    "summary": "CSQ128R89 As a Forward Deployed Engineer (FDE), you will partner directly with customers to architect, build, and productionize software solutions for their most complex data and AI challenges on the Databricks platform. You will own system architecture, lead technical design decisions, and ship…",
+    "requirements": [
+      "What we look for: 3+ years of experience in software engineering, distributed systems, data engineering, or data platforms.",
+      "Bachelor’s degree in Computer Science, Engineering, a related technical field, or equivalent practical experience.",
+      "Strong software engineering fundamentals with production proficiency in languages such as Python, Java, JavaScript/TypeScript, or similar.",
+      "Proven experience architecting, building, and operating production systems that combine data, AI, and applications—with a focus on…",
+      "Ability to translate ambiguous business problems into clear technical specifications and ship solutions against an agreed delivery plan."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
+    "posted_at": "2026-12-21T09:50:38Z"
   },
   {
     "id": "gh-databricks-8652590002",
@@ -737,161 +799,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/national/jobs/5326944007",
     "posted_at": "2026-12-15T03:41:22Z"
-  },
-  {
-    "id": "gh-databricks-8980152002",
-    "title": "Forward Deployed Engineer- Montreal, CA",
-    "company": "Databricks",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "Forward Deployed Engineer- Montreal, CA position at Databricks in Montréal, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
-    "posted_at": "2026-12-14T22:33:37Z"
-  },
-  {
-    "id": "gh-2k-8226910003",
-    "title": "Lead Level Artist",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Skills & Experiences: 7 or more years of experience in internal game development with an emphasis on environmental art or level…",
-      "Prior experience leading other artists and managing their career growth, goal-setting, and overall job performance.",
-      "Ability to communicate and collaborate across multiple disciplines and locations clearly and effectively.",
-      "Knowledge of current industry standard tools: 3D Studio Max / Maya, ZBrush, Substance, Photoshop, etc.",
-      "Experience with industry-standard asset management tools."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226910003",
-    "posted_at": "2026-12-14T15:25:32Z"
-  },
-  {
-    "id": "gh-2k-8226921003",
-    "title": "Lead Lighting Artist",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Skills & Experiences: 7+ years of experience in real-time lighting and final rendering, with a proven track record as an Art Lead on at…",
-      "Proven experience collaborating directly with Core Tech and Production teams to establish and optimize real-time pipelines under runtime…",
-      "Curious and growth-minded—eager to learn new skills and iterate quickly based on fresh insights or creative constraints.",
-      "For candidates located in Quebec: This position requires professional proficiency in both French and English.",
-      "Proficiency in English is required to collaborate with our U.S."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226921003",
-    "posted_at": "2026-12-14T14:53:25Z"
-  },
-  {
-    "id": "gh-2k-8226949003",
-    "title": "Lead UI Artist",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "In your role, you will collaborate closely across disciplines to craft high-fidelity UI elements and 2D artwork that elevate our immersive…",
-      "Skills & Experiences: 7+ years of UI, graphic design, or 2D art experience within the video game industry, with proven experience leading a…",
-      "Bachelor’s degree in Graphic Design, UI/UX, Fine Art, or equivalent practical experience.",
-      "Expert-level proficiency in standard UI design tools (Figma, Adobe XD, Sketch) and Adobe Creative Suite (Photoshop, Illustrator).",
-      "(Note: While illustrative skills are a plus, this role is primarily focused on strong UI design and team leadership rather than driving…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8226949003",
-    "posted_at": "2026-12-14T14:46:35Z"
-  },
-  {
-    "id": "gh-2k-8227014003",
-    "title": "Senior Graphics Programmer",
-    "company": "2K",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences.",
-    "requirements": [
-      "Actively improve skill sets and abilities by keeping aware of industry trends and learn new techniques.",
-      "Skills & Experiences: Bachelor’s degree in Computer Science or related discipline.",
-      "5+ years industry or related experience.",
-      "Experience shipping at least one AAA console and/or PC game.",
-      "Previous experience working in a senior role as a Graphics or Rendering Engineer/Programmer."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/2k/jobs/8227014003",
-    "posted_at": "2026-12-14T14:44:13Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4724227006",
-    "title": "Chef(fe) d’équipe, opérations B2B (contrat de 12 mois) // Team Lead, B2B Operations (12-month contract)",
-    "company": "SharkNinja",
-    "city": "Montréal, Canada",
-    "job_type": "Contract",
-    "summary": "About Us SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven track record of…",
-    "requirements": [
-      "Oversee weekly carrier compliance reporting and submission of required data to retailers.",
-      "Support the team in resolving complex issues and escalate blockers with a clear assessment of the impact, required action, and timeline.",
-      "Identify skill gaps and provide targeted coaching to improve accuracy, productivity, and service quality.",
-      "Support individual development plans and create opportunities for team members to build their skills.",
-      "Encourage knowledge sharing and strengthen backup coverage across retail accounts."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4724227006",
-    "posted_at": "2026-12-14T13:39:17Z"
-  },
-  {
-    "id": "lever-mirego-98b70658-2b71-4dc0-83ff-90f863079319",
-    "title": "Représentant(e), développement des affaires",
-    "company": "Mirego",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "Tu aimes ouvrir des portes, susciter l’intérêt et transformer une première discussion en une collaboration concrète? Chez Mirego, tu contribues directement à la croissance de l’équipe en bâtissant de nouvelles relations d’affaires et en faisant naître des projets numériques d’envergure, du premier…",
-    "requirements": [
-      "Tu prends en charge l’ensemble du cycle de vente : repérer les organisations à fort potentiel, amorcer le dialogue, qualifier les…",
-      "Une fois le partenariat conclu, tu passes le relais à la personne responsable de la gestion du compte, qui veillera au succès de la…"
-    ],
-    "apply_url": "https://jobs.lever.co/mirego/98b70658-2b71-4dc0-83ff-90f863079319",
-    "posted_at": "2026-12-14T13:29:29Z"
-  },
-  {
-    "id": "lever-mirego-697fcb76-ea1d-4a32-a68e-7c15160502ac",
-    "title": "Product Owner",
-    "company": "Mirego",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "En tant que responsable de produit chez Mirego, tu as pour mission de maximiser la valeur des produits numériques livrés à nos clients. Au cœur de l’équipe, tu coordonnes les différentes expertises afin d’assurer l’alignement, une communication fluide et l’atteinte des objectifs.",
-    "requirements": [
-      "Tu accompagnes des clients issus de divers secteurs d’activité et les aides à se réinventer grâce à des produits de haute qualité, en…",
-      "Tu es convaincu·e que les produits numériques représentent une occasion unique de répondre aux besoins des personnes utilisatrices, de…"
-    ],
-    "apply_url": "https://jobs.lever.co/mirego/697fcb76-ea1d-4a32-a68e-7c15160502ac",
-    "posted_at": "2026-12-14T13:26:19Z"
-  },
-  {
-    "id": "lever-mirego-8cbe740c-fda4-40ce-95ad-eea6cfb64dd6",
-    "title": "Développeur(euse) logiciel Back-End/DevOps",
-    "company": "Mirego",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "Au sein de l'équipe de développement, tu prends part chaque jour à la création de produits numériques innovants qui ont pour ambition de changer le monde, quels que soient leur envergure ou leur domaine. Tu es spécialisé en développement back-end, mais ce qui te distingue, c'est ta maîtrise de…",
-    "requirements": [
-      "Tu ne te contentes pas d'écrire du code robuste et maintenable : tu conçois, déploies et opères l'infrastructure qui lui permet de vivre et…",
-      "Ton enthousiasme pour le développement te pousse naturellement à relever des défis stimulants et à rester à l'avant-garde des technologies.",
-      "Ce n'est pas simplement livrer d'excellents produits et services qui t'apporte de la fierté, mais aussi le chemin parcouru pour y arriver."
-    ],
-    "apply_url": "https://jobs.lever.co/mirego/8cbe740c-fda4-40ce-95ad-eea6cfb64dd6",
-    "posted_at": "2026-12-14T13:24:50Z"
-  },
-  {
-    "id": "lever-mirego-13ada6fd-dd1c-4866-ac90-26e5043d441b",
-    "title": "Développeur(euse) Fullstack",
-    "company": "Mirego",
-    "city": "Montréal, Canada",
-    "job_type": "Other",
-    "summary": "Au sein de l'équipe de développement, tu prends part chaque jour à la création de produits numériques innovants qui ont pour ambition de changer le monde, quels que soient leur envergure ou leur domaine. À l’aise autant côté front-end que back-end, et c'est cette polyvalence qui te permet de…",
-    "requirements": [
-      "Ton enthousiasme pour le développement te pousse naturellement à relever des défis stimulants et à rester à l'avant-garde des technologies.",
-      "Ce n'est pas simplement livrer d'excellents produits et services qui t'apporte de la fierté, mais aussi le chemin parcouru pour y arriver.",
-      "C'est pourquoi tu aspires constamment à t’entourer des personnes les plus talentueuses, afin de progresser et d'évoluer collectivement."
-    ],
-    "apply_url": "https://jobs.lever.co/mirego/13ada6fd-dd1c-4866-ac90-26e5043d441b",
-    "posted_at": "2026-12-14T13:23:02Z"
   }
 ]

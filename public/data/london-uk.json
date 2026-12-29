@@ -1,5 +1,626 @@
 [
   {
+    "id": "gh-newrelic-5468037008",
+    "title": "Senior Sales Manager (Northern Europe) - Acquisition",
+    "company": "New Relic",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Sales Manager (Northern Europe) - Acquisition position at New Relic in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5468037008",
+    "posted_at": "2026-12-28T22:45:54Z"
+  },
+  {
+    "id": "gh-anthropic-5264820008",
+    "title": "Contracts Manager, EMEA",
+    "company": "Anthropic",
+    "city": "London, UK",
+    "job_type": "Contract",
+    "summary": "Contracts Manager, EMEA position at Anthropic in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5264820008",
+    "posted_at": "2026-12-28T21:12:18Z"
+  },
+  {
+    "id": "ashby-profound-1ed1ca56-ec35-4f46-811a-bd11bd5cb6d8",
+    "title": "Deal Strategy Associate, EMEA",
+    "company": "Profound",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside…",
+    "requirements": [
+      "Built on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back.",
+      "Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts…",
+      "It measures what works and gets better every day."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/Profound/1ed1ca56-ec35-4f46-811a-bd11bd5cb6d8",
+    "posted_at": "2026-12-28T20:21:02Z"
+  },
+  {
+    "id": "gh-reachdesk-5040334101",
+    "title": "Revenue Systems and Integrations Engineer",
+    "company": "Reachdesk Ltd",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Revenue Systems and Integrations Engineer position at Reachdesk Ltd in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/reachdesk/jobs/5040334101",
+    "posted_at": "2026-12-28T20:13:54Z"
+  },
+  {
+    "id": "gh-reachdesk-4980580101",
+    "title": "Product Manager",
+    "company": "Reachdesk Ltd",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Product Manager position at Reachdesk Ltd in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/reachdesk/jobs/4980580101",
+    "posted_at": "2026-12-28T20:13:51Z"
+  },
+  {
+    "id": "gh-reachdesk-5084855101",
+    "title": "Junior Business Systems Engineer",
+    "company": "Reachdesk Ltd",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Junior Business Systems Engineer position at Reachdesk Ltd in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/reachdesk/jobs/5084855101",
+    "posted_at": "2026-12-28T20:12:07Z"
+  },
+  {
+    "id": "gh-reachdesk-4967738101",
+    "title": "Business Development Representative",
+    "company": "Reachdesk Ltd",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Business Development Representative position at Reachdesk Ltd in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/reachdesk/jobs/4967738101",
+    "posted_at": "2026-12-28T20:11:45Z"
+  },
+  {
+    "id": "gh-invisibletech-4987597101",
+    "title": "Senior Solutions Architect - Data Labs",
+    "company": "Invisible Technologies",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Solutions Architect - Data Labs position at Invisible Technologies in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4987597101",
+    "posted_at": "2026-12-28T20:01:51Z"
+  },
+  {
+    "id": "gh-quince-5499008008",
+    "title": "Customer Service Team Manager",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Customer Service Team Manager position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5499008008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5434813008",
+    "title": "Director, International Tax",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Internship",
+    "summary": "Director, International Tax position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5434813008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5430872008",
+    "title": "Director - Specialty Fibers",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Director - Specialty Fibers position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5430872008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-4754164008",
+    "title": "Head of Women's Apparel UK/EU",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Head of Women's Apparel UK/EU position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/4754164008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5434809008",
+    "title": "Legal Counsel",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Legal Counsel position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5434809008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5439815008",
+    "title": "Manager, CRM Category Expansion",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Manager, CRM Category Expansion position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5439815008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5434871008",
+    "title": "Senior Category Manager, Home - Bedding UK/EU",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Category Manager, Home - Bedding UK/EU position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5434871008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5289520008",
+    "title": "Senior Category Manager, Home EU",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Category Manager, Home EU position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5289520008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5443392008",
+    "title": "Senior Category Manager, Women's - Wovens UK/EU",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Category Manager, Women's - Wovens UK/EU position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5443392008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5287066008",
+    "title": "Senior CRM Lifecycle + Journeys Manager",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior CRM Lifecycle + Journeys Manager position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5287066008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5434794008",
+    "title": "Senior Fraud Operations Coordinator",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Fraud Operations Coordinator position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5434794008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5462027008",
+    "title": "Senior Garment Technologist",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Garment Technologist position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5462027008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5434810008",
+    "title": "Senior Manager of Global Communications",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Manager of Global Communications position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5434810008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5478145008",
+    "title": "Senior Manager, Paid Social",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Manager, Paid Social position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5478145008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5478148008",
+    "title": "Senior SEM Manager",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior SEM Manager position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5478148008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5516798008",
+    "title": "Sr. Logistics Project Manager, EU & UK",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Sr. Logistics Project Manager, EU & UK position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5516798008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5511206008",
+    "title": "Sr. Manager, Inventory Planning - Home, EU",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Sr. Manager, Inventory Planning - Home, EU position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5511206008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-quince-5511506008",
+    "title": "Sr. Manager, Last Mile Delivery",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Sr. Manager, Last Mile Delivery position at Quince in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5511506008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
+    "id": "gh-hackerrank-8517579",
+    "title": "Account Executive - Commercial",
+    "company": "HackerRank Careers",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Account Executive - Commercial position at HackerRank Careers in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8517579",
+    "posted_at": "2026-12-28T19:06:54Z"
+  },
+  {
+    "id": "gh-anthropic-5115935008",
+    "title": "Research Engineer, Machine Learning (Reinforcement Learning)",
+    "company": "Anthropic",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Research Engineer, Machine Learning (Reinforcement Learning) position at Anthropic in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5115935008",
+    "posted_at": "2026-12-28T18:38:01Z"
+  },
+  {
+    "id": "gh-anthropic-5264619008",
+    "title": "Research Engineer, RL Scaling Science",
+    "company": "Anthropic",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Research Engineer, RL Scaling Science position at Anthropic in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5264619008",
+    "posted_at": "2026-12-28T18:38:01Z"
+  },
+  {
+    "id": "gh-ripple-8511562",
+    "title": "Organic Growth Marketing Manager/ SEO & AEO Manager",
+    "company": "Ripple",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Organic Growth Marketing Manager/ SEO & AEO Manager position at Ripple in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://ripple.com/careers/all-jobs/job/8511562?gh_jid=8511562",
+    "posted_at": "2026-12-28T18:12:43Z"
+  },
+  {
+    "id": "gh-pendo-8959693002",
+    "title": "Customer Engineer (Pre & Post Sales)",
+    "company": "Pendo",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Customer Engineer (Pre & Post Sales) position at Pendo in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pendo/jobs/8959693002",
+    "posted_at": "2026-12-28T17:30:29Z"
+  },
+  {
+    "id": "gh-reddit-8495460",
+    "title": "Learning Architect, AI Readiness",
+    "company": "Reddit",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Learning Architect, AI Readiness position at Reddit in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8495460",
+    "posted_at": "2026-12-28T16:56:00Z"
+  },
+  {
+    "id": "gh-reddit-8487952",
+    "title": "Global Head of Partner Enablement",
+    "company": "Reddit",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Global Head of Partner Enablement position at Reddit in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8487952",
+    "posted_at": "2026-12-28T16:54:34Z"
+  },
+  {
+    "id": "gh-mariadbplc-4945863101",
+    "title": "Enterprise Account Executive",
+    "company": "MariaDB plc",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Enterprise Account Executive position at MariaDB plc in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4945863101",
+    "posted_at": "2026-12-28T16:42:46Z"
+  },
+  {
+    "id": "ashby-trulioo-6e59ac13-99d8-461e-a107-f7c0fb520fd3",
+    "title": "Senior Product Manager, eIDs",
+    "company": "Trulioo",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Are you ready to embark on a career that truly affects people around the world? Trulioo invites you to be a catalyst for change in the dynamic realm of digital identity verification.",
+    "requirements": [
+      "As the global front-runner in our industry, we are redefining how businesses grow, innovate and comply online.",
+      "Picture yourself at the forefront of innovation, contributing to our award-winning platform that enables organizations worldwide to quickly…",
+      "Fueled by Silicon Valley support, Trulioo stands as the trusted platform that can verify more than 5 billion people and 700 million…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/trulioo/6e59ac13-99d8-461e-a107-f7c0fb520fd3",
+    "posted_at": "2026-12-28T15:49:26Z"
+  },
+  {
+    "id": "gh-tipaltisolutions-6293154004",
+    "title": "Principal, AI Transformation - GTM",
+    "company": "Tipalti",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Principal, AI Transformation - GTM position at Tipalti in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://tipalti.com/jobs/?gh_jid=6293154004",
+    "posted_at": "2026-12-28T14:49:00Z"
+  },
+  {
+    "id": "ashby-talentful-b68ba972-e68b-4700-a000-b9371d243050",
+    "title": "Technical Recruitment Manager",
+    "company": "Talentful",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who…",
+    "requirements": [
+      "We’d love to chat with you if you have: - Experience leading from the front, proven experience recruiting across multiple business…",
+      "Founded in 2015, Talentful brings together seasoned talent leaders who embed seamlessly alongside in-house teams.",
+      "Through a flexible, subscription-based model, we provide the strategic horsepower and operational execution needed to scale with…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/talentful/b68ba972-e68b-4700-a000-b9371d243050",
+    "posted_at": "2026-12-28T13:53:21Z"
+  },
+  {
+    "id": "ashby-cloudscaler-276d47b1-d01b-46df-885e-9fef9845277a",
+    "title": "Resourcing & PMO Coordinator",
+    "company": "Cloudscaler",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Role: Resourcing & PMO Coordinator Team: Delivery Reports to: Chief Consulting Officer Salary: £30,000 to £34,000 About Cloudscaler Cloudscaler is a rapidly growing cloud consultancy. We partner with ambitious enterprise and public sector customers to design, build, operate, and support secure…",
+    "requirements": [
+      "It also needs someone with real people skills, who can understand how a person fits a role and a team, not just match a CV to a brief.",
+      "- Track bench colleagues and consultants between assignments, keeping their status, skills, and preferences up to date.",
+      "- Maintain the information used to assess fit: skills, experience, career progression goals, team preferences, client need, and personal…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cloudscaler/276d47b1-d01b-46df-885e-9fef9845277a",
+    "posted_at": "2026-12-28T13:47:26Z"
+  },
+  {
+    "id": "ashby-cloudscaler-5d21689f-f509-4ade-8879-1b035e7642d8",
+    "title": "Engineering Performance Manager",
+    "company": "Cloudscaler",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Engineering Performance Manager Team: Consulting (front office) Reports to: Chief Consulting Officer Line management: Up to 40 Academy and Cloud Engineers Location: London/Hybrid. Some travel to client sites and Cloudscaler offices.",
+    "requirements": [
+      "Our engineering community of practice and senior engineers will own the craft: technical standards, coaching and the skills matrix.",
+      "- Progress against AWS and professional certification plans, tracked and reported.",
+      "Salary: £50,000 to £70,000 DOE Role Purpose Cloudscaler is growing."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/cloudscaler/5d21689f-f509-4ade-8879-1b035e7642d8",
+    "posted_at": "2026-12-28T13:44:01Z"
+  },
+  {
+    "id": "gh-lyft-8995092002",
+    "title": "(Senior) IT Support Specialist",
+    "company": "Lyft",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "(Senior) IT Support Specialist position at Lyft in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995092002?gh_jid=8995092002",
+    "posted_at": "2026-12-28T13:39:21Z"
+  },
+  {
+    "id": "gh-verve-8995174002",
+    "title": "Director, Commercial Development (In-App, Gaming)",
+    "company": "Verve",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Director, Commercial Development (In-App, Gaming) position at Verve in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8995174002",
+    "posted_at": "2026-12-28T13:06:08Z"
+  },
+  {
+    "id": "gh-verve-8995203002",
+    "title": "Director, Commercial Development (In-App, Non Gaming)",
+    "company": "Verve",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Director, Commercial Development (In-App, Non Gaming) position at Verve in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8995203002",
+    "posted_at": "2026-12-28T13:06:08Z"
+  },
+  {
+    "id": "gh-verve-8995242002",
+    "title": "Director, Commercial Development (Web & CTV)",
+    "company": "Verve",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Director, Commercial Development (Web & CTV) position at Verve in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8995242002",
+    "posted_at": "2026-12-28T13:06:08Z"
+  },
+  {
+    "id": "gh-verve-8995085002",
+    "title": "Director, Strategic Partnerships (UK)",
+    "company": "Verve",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Director, Strategic Partnerships (UK) position at Verve in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8995085002",
+    "posted_at": "2026-12-28T13:06:08Z"
+  },
+  {
+    "id": "gh-verve-8979022002",
+    "title": "Junior Salesforce Administrator",
+    "company": "Verve",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Junior Salesforce Administrator position at Verve in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8979022002",
+    "posted_at": "2026-12-28T13:06:08Z"
+  },
+  {
+    "id": "gh-verve-8995316002",
+    "title": "Senior Manager, Marketplace Partnerships",
+    "company": "Verve",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Manager, Marketplace Partnerships position at Verve in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8995316002",
+    "posted_at": "2026-12-28T13:06:08Z"
+  },
+  {
+    "id": "gh-verve-8852111002",
+    "title": "Senior Product Manager (w/m/d)",
+    "company": "Verve",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Senior Product Manager (w/m/d) position at Verve in London, UK. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8852111002",
+    "posted_at": "2026-12-28T13:06:08Z"
+  },
+  {
     "id": "ashby-n8n-9f0b9aa8-d6d2-4284-b09a-440300db797b",
     "title": "GTM Strategy & Operations Manager, Post-Sales",
     "company": "N8N",
@@ -2184,666 +2805,5 @@
     ],
     "apply_url": "https://job-boards.eu.greenhouse.io/payhawkio/jobs/5088286101",
     "posted_at": "2026-12-23T17:59:38Z"
-  },
-  {
-    "id": "gh-payhawkio-5032202101",
-    "title": "Integrated Campaign Marketing Lead",
-    "company": "Payhawk",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Integrated Campaign Marketing Lead position at Payhawk in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/payhawkio/jobs/5032202101",
-    "posted_at": "2026-12-23T17:59:18Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4676149006",
-    "title": "Technical Project Manager",
-    "company": "SharkNinja",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Technical Project Manager position at SharkNinja in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4676149006",
-    "posted_at": "2026-12-23T17:59:04Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4736755006",
-    "title": "Senior Medical Device Complaints Specialist",
-    "company": "SharkNinja",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Medical Device Complaints Specialist position at SharkNinja in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736755006",
-    "posted_at": "2026-12-23T17:56:34Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4726707006",
-    "title": "Senior Manager, Technical Project Manager",
-    "company": "SharkNinja",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Manager, Technical Project Manager position at SharkNinja in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726707006",
-    "posted_at": "2026-12-23T17:53:17Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4718345006",
-    "title": "Senior Design Manager",
-    "company": "SharkNinja",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Design Manager position at SharkNinja in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718345006",
-    "posted_at": "2026-12-23T17:50:51Z"
-  },
-  {
-    "id": "ashby-conduct-e51e1048-6137-4ab9-adca-3dc69eeb792e",
-    "title": "Offensive Security Engineer",
-    "company": "Conduct",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "WHY CONDUCT Behind every car, parcel and supermarket shelf is a company running on software twenty years deep. Finding what to change takes longer than changing it, and shipping new code takes months instead of days.",
-    "requirements": [
-      "WHY CONDUCT Behind every car, parcel and supermarket shelf is a company running on software twenty years deep.",
-      "In short, we help the world’s largest companies change the systems they run on in days, not years.",
-      "Conduct builds the agentic system that lets these companies read billions of lines of code and ship changes the same day."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/conduct/e51e1048-6137-4ab9-adca-3dc69eeb792e",
-    "posted_at": "2026-12-23T17:48:25Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4736743006",
-    "title": "Medical Device Complaints Specialist",
-    "company": "SharkNinja",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Medical Device Complaints Specialist position at SharkNinja in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736743006",
-    "posted_at": "2026-12-23T17:47:19Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4726659006",
-    "title": "Lead Product Developer",
-    "company": "SharkNinja",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Lead Product Developer position at SharkNinja in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726659006",
-    "posted_at": "2026-12-23T17:44:53Z"
-  },
-  {
-    "id": "ashby-conduct-e98b3a83-6a73-48c1-91d1-fb875d8b4303",
-    "title": "Security Engineer",
-    "company": "Conduct",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "WHY CONDUCT Behind every car, parcel and supermarket shelf is a company running on software twenty years deep. Finding what to change takes longer than changing it, and shipping new code takes months instead of days.",
-    "requirements": [
-      "WHY CONDUCT Behind every car, parcel and supermarket shelf is a company running on software twenty years deep.",
-      "In short, we help the world’s largest companies change the systems they run on in days, not years.",
-      "Conduct builds the agentic system that lets these companies read billions of lines of code and ship changes the same day."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/conduct/e98b3a83-6a73-48c1-91d1-fb875d8b4303",
-    "posted_at": "2026-12-23T17:44:35Z"
-  },
-  {
-    "id": "gh-sigmacomputing-8238350003",
-    "title": "Marketing Manager, EMEA",
-    "company": "Sigma Computing",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Marketing Manager, EMEA position at Sigma Computing in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8238350003",
-    "posted_at": "2026-12-23T17:36:46Z"
-  },
-  {
-    "id": "gh-anaplan-8951779002",
-    "title": "AVP, Data, Analytics & Applied AI",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "AVP, Data, Analytics & Applied AI position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8951779002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8893765002",
-    "title": "Enterprise Account Executive",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Enterprise Account Executive position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8893765002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8966476002",
-    "title": "Enterprise Account Executive, New Business",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Enterprise Account Executive, New Business position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8966476002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8629246002",
-    "title": "Manager, Exposure & Vulnerability Management",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Manager, Exposure & Vulnerability Management position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8629246002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8984429002",
-    "title": "Program Manager, Security",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Program Manager, Security position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8984429002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8901810002",
-    "title": "Sales Development Representative - Arabic Speaker",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Sales Development Representative - Arabic Speaker position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8901810002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8890870002",
-    "title": "Senior GRC Engineer",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior GRC Engineer position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8890870002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8973601002",
-    "title": "Senior Solutions Architect - FP&A",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Solutions Architect - FP&A position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8973601002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8946565002",
-    "title": "Solution Architect (Anaplan) - FP&A",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Solution Architect (Anaplan) - FP&A position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8946565002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8749194002",
-    "title": "Solution Implementation Manager",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Solution Implementation Manager position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8749194002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8893766002",
-    "title": "Solutions Architect - Supply Chain",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Solutions Architect - Supply Chain position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8893766002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8819345002",
-    "title": "Sr. Customer Success Business Partner",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Sr. Customer Success Business Partner position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8819345002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8729106002",
-    "title": "Threat Response Engineer IV",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Threat Response Engineer IV position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8729106002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-anaplan-8793525002",
-    "title": "VP, Applications, Supply Chain, EMEA",
-    "company": "Anaplan",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "VP, Applications, Supply Chain, EMEA position at Anaplan in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/anaplan/jobs/8793525002",
-    "posted_at": "2026-12-23T17:33:28Z"
-  },
-  {
-    "id": "gh-appian-8303032",
-    "title": "Regional Partner, Technical Success Architect",
-    "company": "Appian Corporation",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Regional Partner, Technical Success Architect position at Appian Corporation in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/appian/jobs/8303032",
-    "posted_at": "2026-12-23T17:15:55Z"
-  },
-  {
-    "id": "gh-ripple-8330754",
-    "title": "Senior DevOps Engineer",
-    "company": "Ripple",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior DevOps Engineer position at Ripple in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://ripple.com/careers/all-jobs/job/8330754?gh_jid=8330754",
-    "posted_at": "2026-12-23T17:15:53Z"
-  },
-  {
-    "id": "gh-ebury-5085719101",
-    "title": "FX Sales Associate",
-    "company": "Ebury",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "FX Sales Associate position at Ebury in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5085719101",
-    "posted_at": "2026-12-23T17:07:22Z"
-  },
-  {
-    "id": "gh-deliveroo-8330743",
-    "title": "Product Manager, Pricing",
-    "company": "Deliveroo",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Product Manager, Pricing position at Deliveroo in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8330743",
-    "posted_at": "2026-12-23T17:04:30Z"
-  },
-  {
-    "id": "gh-financialtimes33-5059860101",
-    "title": "Graphics journalist, Visual and Data desk (Contract role)",
-    "company": "Financial Times",
-    "city": "London, UK",
-    "job_type": "Contract",
-    "summary": "Graphics journalist, Visual and Data desk (Contract role) position at Financial Times in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5059860101",
-    "posted_at": "2026-12-23T17:00:00Z"
-  },
-  {
-    "id": "gh-capstoneinvestmentadvisors-8998892002",
-    "title": "2027 - Software Engineer, Digital Transformation",
-    "company": "Capstone Investment Advisors",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "2027 - Software Engineer, Digital Transformation position at Capstone Investment Advisors in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998892002",
-    "posted_at": "2026-12-23T16:54:38Z"
-  },
-  {
-    "id": "gh-soundcloud71-8991717002",
-    "title": "Director - Data Science & Analytics",
-    "company": "SoundCloud",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "SoundCloud empowers artists, tastemakers and fans to connect and share through music. Founded in 2007, SoundCloud is a creator-first platform helping artists build and grow their careers by providing them with the most advanced tools, services, and resources.",
-    "requirements": [
-      "SoundCloud is making its largest product bet in years with the launch of Scenes, our communities platform; alongside a renewed investment…",
-      "Experience and Background: 7+ years of experience in data science, analytics, or a related field, including 4+ years leading and scaling…",
-      "Experience as a senior leader who has built and retained high-performing teams.",
-      "Strong communication skills with the ability to translate complex analytical findings into clear, actionable recommendations for executive…",
-      "Nice to Have: Experience in music, audio, or creator economy platforms, with an understanding of the dynamics of two-sided creator/fan…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/soundcloud71/jobs/8991717002",
-    "posted_at": "2026-12-23T16:50:12Z"
-  },
-  {
-    "id": "lever-zopa-cd337040-d055-4991-a04e-b49f8e20cfa0",
-    "title": "Complex Case Specialist",
-    "company": "Zopa",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Our Story Hello there. We started our journey back in 2005, building the first ever peer-to-peer lending company.",
-    "requirements": [
-      "You’ll work five days per week on the following shift patterns: 8am to 4:30pm 9am to 5:30pm 9:30am to 6pm 11:30am to 8pm Some bank holiday…",
-      "Fast forward to 2020 and we launched Zopa Bank.",
-      "A bank that listens to what our customers don’t like about finance and does the opposite."
-    ],
-    "apply_url": "https://jobs.lever.co/zopa/cd337040-d055-4991-a04e-b49f8e20cfa0",
-    "posted_at": "2026-12-23T16:47:40Z"
-  },
-  {
-    "id": "gh-dept-8493918",
-    "title": "Production Designer (6m FTC)",
-    "company": "DEPT®",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Production Designer (6m FTC) position at DEPT® in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8493918",
-    "posted_at": "2026-12-23T16:39:26Z"
-  },
-  {
-    "id": "gh-algolia-6277527004",
-    "title": "Senior Product Manager, Core Platform",
-    "company": "Algolia",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top…",
-    "requirements": [
-      "What we are looking for Core Platform Product Experience At least 3 years of Product Management experience on the core platform of a…",
-      "Experience with commercial packaging of dedicated capacity, performance guarantees or enterprise infrastructure offerings.",
-      "Technical Depth Working knowledge of distributed systems and multi-tenant data platforms, including ingestion, indexing, query processing…",
-      "A bonus: knowledge of hybrid search pipelines and architectures.",
-      "The exact compensation offered for this role may vary depending on specific location and job-related knowledge, technical skills, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/algolia/jobs/6277527004",
-    "posted_at": "2026-12-23T16:38:01Z"
-  },
-  {
-    "id": "gh-aloyoga-6220795004",
-    "title": "Senior Employment Counsel, Europe",
-    "company": "ALO",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living.",
-    "requirements": [
-      "This role requires a strategic lawyer with employment experience from a leading law firm and in-house who is comfortable working…",
-      "Advise on right-to-work checks and sponsor license obligations.",
-      "QUALIFICATIONS Law degree from a leading university and strong academic credentials Qualified as a solicitor in England and Wales (or as a…",
-      "Substantial post-qualification experience in employment law, combining work at a leading UK or international law firm with in-house work at…",
-      "Practical experience advising across other European countries Experience with works councils, collective consultation, cross-border…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6220795004?gh_jid=6220795004",
-    "posted_at": "2026-12-23T16:37:39Z"
-  },
-  {
-    "id": "gh-dept-8497873",
-    "title": "Performance Media Lead",
-    "company": "DEPT®",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Performance Media Lead London / hybrid DEPT® is a Growth Invention company built to help the world’s most ambitious brands grow faster. Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention services across Brand & Media, Experience, Commerce…",
-    "requirements": [
-      "Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention services across Brand & Media…",
-      "We have been certified B Corp and Climate Neutral since 2021.",
-      "WHAT YOU BRING 5+ years in paid search, including experience guiding, mentoring or line-managing junior team members; Experience running…",
-      "DEPT® has been a Certified B Corp® since 2021 and named ‘Agency of the Year’ at both The Lovies and The Webby Awards; Awesome clients.",
-      "We want to enable you to do what you do best and help you develop your skills further with training, development and certifications; Global…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8497873",
-    "posted_at": "2026-12-23T16:20:44Z"
-  },
-  {
-    "id": "gh-appnovation-8998791002",
-    "title": "Account & Operations Lead - Pfizer - Contract",
-    "company": "Appnovation Technologies",
-    "city": "London, UK",
-    "job_type": "Contract",
-    "summary": "About us Appnovation is the AI Product Company. Headquartered in Vancouver, Canada, with teams around the world, Appnovation builds AI products, delivers enterprise AI and digital solutions, and co-invests with clients to bring new AI products to market.",
-    "requirements": [
-      "Experience running intake and prioritization within an internal agency or shared service model.",
-      "Proven capacity planning experience: reading resource allocation and utilization and forecasting demand across multiple delivery teams.",
-      "Experience managing project budgets by reviewing forecasts against actuals to inform delivery commitments.",
-      "Strong quantitative and spreadsheet skills, able to build and maintain trusted trackers and explain findings in plain terms.",
-      "Experience working alongside agile delivery teams, with sufficient technical literacy to question statuses and understand dependencies."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/appnovation/jobs/8998791002",
-    "posted_at": "2026-12-23T16:19:12Z"
-  },
-  {
-    "id": "lever-zopa-1e7839a8-e791-434c-8d5e-7067416ad669",
-    "title": "Financial Crime Investigations & Decisions Lead",
-    "company": "Zopa",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Our Story Hello there. We started our journey back in 2005, building the first ever peer-to-peer lending company.",
-    "requirements": [
-      "Occasionally, you may be required to work one day at the weekend to meet business needs.",
-      "Fast forward to 2020 and we launched Zopa Bank.",
-      "A bank that listens to what our customers don’t like about finance and does the opposite."
-    ],
-    "apply_url": "https://jobs.lever.co/zopa/1e7839a8-e791-434c-8d5e-7067416ad669",
-    "posted_at": "2026-12-23T16:16:55Z"
-  },
-  {
-    "id": "ashby-stuut-ai-6ae995a7-243b-4993-a2c1-934c62cae022",
-    "title": "EMEA Partnerships Lead",
-    "company": "Stuut Ai",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
-    "requirements": [
-      "EXPERIENCE/QUALIFICATIONS: - 7-10 years of experience in European private equity, investment banking, growth equity, or consulting.",
-      "- Experience in Big 4 consulting, finance transformation, or transaction services is highly rel",
-      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/6ae995a7-243b-4993-a2c1-934c62cae022",
-    "posted_at": "2026-12-23T16:14:29Z"
-  },
-  {
-    "id": "gh-verve-8900041002",
-    "title": "Financial Accountant",
-    "company": "Verve",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Who We Are Verve has created a more efficient and privacy-focused way to buy and monetize advertising. Verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter the screen or…",
-    "requirements": [
-      "Taking ownership of the US scope, this position plays a key role in delivering reliable financial reporting, leveraging strong Excel skills…",
-      "Responsibilities include Own the monthly revenue and cost-of-sales close, including preparing and recording revenue, cost of sales, and…",
-      "With offices across the globe and with an eye on servicing forward-thinking advertising customers, Verve’s solutions are trusted by more…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8900041002",
-    "posted_at": "2026-12-23T16:13:41Z"
-  },
-  {
-    "id": "ashby-stuut-ai-71d7b0e0-5a4d-4b17-988e-b38236285444",
-    "title": "Enterprise Account Executive - London (German or French Speaking Preferred)",
-    "company": "Stuut Ai",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
-    "requirements": [
-      "You Might Be a Fit If You… - You have an ownership mentality and are excited to take on responsibility - Have 4+ years of experience…",
-      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…",
-      "More than $3 billion has moved through the platform to date."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/71d7b0e0-5a4d-4b17-988e-b38236285444",
-    "posted_at": "2026-12-23T16:13:30Z"
-  },
-  {
-    "id": "ashby-profound-0a5ed17a-c645-468c-b458-a2f3172d78cf",
-    "title": "GTM Ops Business Partner",
-    "company": "Profound",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside…",
-    "requirements": [
-      "WHO YOU ARE - 4+ years of required experience in Sales or Post-Sales Strategy & Ops, in a high-growth tech/SaaS environment.",
-      "- Additional experience in investment banking, private equity, venture c",
-      "Built on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Profound/0a5ed17a-c645-468c-b458-a2f3172d78cf",
-    "posted_at": "2026-12-23T16:10:03Z"
-  },
-  {
-    "id": "ashby-stuut-ai-ab923b39-5cc5-4a25-b9db-4080abaddc72",
-    "title": "Forward Deployed Engineer",
-    "company": "Stuut Ai",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
-    "requirements": [
-      "WHAT WE'RE LOOKING FOR - 5+ years as a software engineer who has shipped and owned production systems.",
-      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…",
-      "More than $3 billion has moved through the platform to date."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72",
-    "posted_at": "2026-12-23T16:04:34Z"
-  },
-  {
-    "id": "gh-block-5519291008",
-    "title": "Dispute Resolution Specialist",
-    "company": "Block",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Block is one company built from many blocks, all united by the same purpose of economic empowerment. The blocks that form our foundational teams — People, Finance, Counsel, Hardware, Information Security, Platform Infrastructure Engineering, and more — provide support and guidance at the corporate…",
-    "requirements": [
-      "Manage multiple complaint cases simultaneously and in an efficient manner Focus on providing a supportive customer experience and ensuring…",
-      "Other: Other tasks and ad hoc projects within the scope of the role may be required from time to time You Have Proven background in FOS…",
-      "Proven experience in conflict resolution and strong problem solving abilities Demonstrated experience in complaint resolution, including…",
-      "Strong verbal & written communication skills - ability to draft detailed, logical and comprehensive findings to external dispute bodies.",
-      "Strong time management skills and ability to meet deadlines."
-    ],
-    "apply_url": "http://block.xyz/careers/jobs/5519291008?gh_jid=5519291008",
-    "posted_at": "2026-12-23T15:59:45Z"
-  },
-  {
-    "id": "gh-eplusinc-4504411009",
-    "title": "UK Solutions Architect, Req #1500",
-    "company": "ePlus Technology, inc.",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Overview As a Solutions Architect, you will function as the technical lead for targeted, key solution sets. You will be a key contributor in the pre-sales process, assisting the regional sales team in evaluating customers’ needs, and developing solutions from concept to implementation.",
-    "requirements": [
-      "Your Impact The essential functions of this position include: Provide technical expertise/credibility to account team on designated focus…",
-      "Participate in weekly SAT planning conference calls Complete administrative tasks (expenses, time reporting) in a timely fashion…",
-      "Three or more years of experience in providing pre-sales engineering support, translating business and technical requirements into…",
-      "Proven experience designing hybrid cloud solutions, integrating on-premises infrastructure with public cloud platforms such as AWS and…",
-      "Good understanding of data center networking and security principles Strong presales/engineering experience with compute and storage…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/eplusinc/jobs/4504411009",
-    "posted_at": "2026-12-23T15:58:25Z"
-  },
-  {
-    "id": "ashby-modal-c429f591-7a07-4c7a-b096-7c8b6b05d026",
-    "title": "GTM Associate",
-    "company": "Modal",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT US: AI NEEDS A NEW INFRASTRUCTURE LAYER. WE'RE BUILDING IT AT MODAL.",
-    "requirements": [
-      "Our team includes creators of popular open-source projects (e.g., Seaborn https://github.com/mwaskom/seaborn, Luigi…",
-      "Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud.",
-      "Each time, the company that rebuilt the layer underneath defined the decade."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/modal/c429f591-7a07-4c7a-b096-7c8b6b05d026",
-    "posted_at": "2026-12-23T15:57:09Z"
-  },
-  {
-    "id": "ashby-profound-925e36db-b0bc-4087-b55c-1562631e8406",
-    "title": "EMEA Payroll Manager",
-    "company": "Profound",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside…",
-    "requirements": [
-      "As an AI company, we expect this role to use AI and automation as a normal part of how payroll gets done, with the judgment to know where…",
-      "Built on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back.",
-      "Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Profound/925e36db-b0bc-4087-b55c-1562631e8406",
-    "posted_at": "2026-12-23T15:36:46Z"
   }
 ]
