@@ -127,6 +127,38 @@
     "posted_at": "2026-12-22T04:36:03Z"
   },
   {
+    "id": "gh-veeamsoftware-5079127101",
+    "title": "Senior Cloud Security Engineer",
+    "company": "Veeam Software",
+    "city": "Brisbane, Australia",
+    "job_type": "Other",
+    "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for…",
+    "requirements": [
+      "What you will bring 6+ years in cloud security, security operations or a closely related role.",
+      "Hands-on experience securing at least two of AWS, Azure and Google Cloud, with working knowledge of the third.",
+      "Practical experience with cloud-native security tools: GuardDuty, Security Hub, Defender for Cloud, Microsoft Sentinel or Security Command…",
+      "Experience working with a SIEM, including alert triage, investigation and writing or tuning detection rules.",
+      "Experience setting guardrails with AWS SCPs, Azure Policy or GCP Organization Policies."
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5079127101",
+    "posted_at": "2026-12-21T15:16:07Z"
+  },
+  {
+    "id": "gh-veeamsoftware-5048103101",
+    "title": "Senior Forward Deployed Engineer",
+    "company": "Veeam Software",
+    "city": "Brisbane, Australia",
+    "job_type": "Other",
+    "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for…",
+    "requirements": [
+      "What You'll Do Own technical delivery for the most complex customer accounts, from deployment through scaled, everyday use Lead deployments…",
+      "By submitting your application, you confirm that the information provided, including any supporting documents, is complete and accurate to…",
+      "Headquartered in Seattle with offices in more than 30 countries, Veeam protects over 550,000 customers worldwide, who trust Veeam to keep…"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5048103101",
+    "posted_at": "2026-12-21T08:14:43Z"
+  },
+  {
     "id": "gh-databricks-8994844002",
     "title": "Technical Program Manager",
     "company": "Databricks",
@@ -385,46 +417,5 @@
     ],
     "apply_url": "http://block.xyz/careers/jobs/5428287008?gh_jid=5428287008",
     "posted_at": "2026-12-15T17:07:02Z"
-  },
-  {
-    "id": "gh-veeamsoftware-5079127101",
-    "title": "Senior Cloud Security Engineer",
-    "company": "Veeam Software",
-    "city": "Brisbane, Australia",
-    "job_type": "Other",
-    "summary": "Senior Cloud Security Engineer position at Veeam Software in Brisbane, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5079127101",
-    "posted_at": "2026-12-15T11:04:17Z"
-  },
-  {
-    "id": "gh-veeamsoftware-5048103101",
-    "title": "Senior Forward Deployed Engineer",
-    "company": "Veeam Software",
-    "city": "Brisbane, Australia",
-    "job_type": "Other",
-    "summary": "Senior Forward Deployed Engineer position at Veeam Software in Brisbane, Australia. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5048103101",
-    "posted_at": "2026-12-15T04:57:53Z"
-  },
-  {
-    "id": "lever-megaport-ed3005fb-f8ae-4d26-b7e6-b097af22b70b",
-    "title": "Senior Network Operations Engineer",
-    "company": "Megaport",
-    "city": "Brisbane, Australia",
-    "job_type": "Full-time",
-    "summary": "About Megaport We’re not your typical tech company - and don’t want to be. Megaport’s global automated infrastructure platform has transformed the way businesses connect to the cloud, data centers, and each other.",
-    "requirements": [
-      "Passionate about scalable networking with an interest in automation and software, you will work on robustly solving problems with a focus…",
-      "Ideally, you have come from a telecommunications or content distribution network background with experience working on large global…",
-      "Experience with SDN and cloud-based networking concepts is a must."
-    ],
-    "apply_url": "https://jobs.lever.co/megaport/ed3005fb-f8ae-4d26-b7e6-b097af22b70b",
-    "posted_at": "2026-12-15T04:26:38Z"
   }
 ]
