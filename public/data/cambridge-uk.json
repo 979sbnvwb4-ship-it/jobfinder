@@ -1,5 +1,20 @@
 [
   {
+    "id": "gh-peregrinetechnologies-4767522005",
+    "title": "Founding Enterprise Account Executive, UK Public Sector/Public Safety",
+    "company": "Peregrine Technologies",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Backed by leading Silicon Valley investors, Peregrine helps public safety organizations, state and local and governments, federal agencies , and private-sector institutions address society’s challenges with unprecedented speed and accuracy. Our AI-enabled platform turns siloed and disconnected data…",
+    "requirements": [
+      "Responsibilities: Drive new business and revenue growth within UK policing, managing the entire sales lifecycle from prospecting through…",
+      "Willingness to undergo further national security vetting (SC) if required Right to work in the United Kingdom Excellent executive-level…",
+      "Today Peregrine supports hundreds of customers across 30+ states and two countries, serving more than 125 million people — and we’re…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4767522005",
+    "posted_at": "2026-12-30T02:05:22Z"
+  },
+  {
     "id": "ashby-mimica-3a1c1368-d8e9-4486-9c57-e1a00a020be9",
     "title": "Senior/Lead AI Engineer - Remote (UK)",
     "company": "Mimica",
@@ -480,6 +495,22 @@
     "posted_at": "2026-12-22T20:41:00Z"
   },
   {
+    "id": "gh-lilasciences-4477297009",
+    "title": "ML Scientist, Multimodal Scientific Data Extraction & Understanding",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is building a platform where AI and automation co-evolve to accelerate scientific discovery. We are hiring an ML Scientist to turn unstructured scientific data (papers, figures, tables, spectra, microscopy, and instrument outputs) into structured, actionable insight that…",
+    "requirements": [
+      "What You'll Need to Succeed PhD in Computer Science, Machine Learning, Chemistry, Materials Science, Physics, or a related field, plus…",
+      "Experience with noisy, heterogeneous scientific data (units, measurements, spectra) and data pipelines at scale.",
+      "Structured output generation and knowledge graph construction.",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477297009",
+    "posted_at": "2026-12-22T20:41:00Z"
+  },
+  {
     "id": "ashby-mimica-e06f51d4-2054-4164-a010-62cbeeab9006",
     "title": "Senior/Lead Platform Engineer - Remote (UK)",
     "company": "Mimica",
@@ -562,6 +593,40 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8968201002",
     "posted_at": "2026-12-18T13:56:10Z"
+  },
+  {
+    "id": "gh-graphcore-8963908002",
+    "title": "Staff AI Research Engineer",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Engineer in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
+    "requirements": [
+      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
+      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
+      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
+      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
+      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
+    "posted_at": "2026-12-18T13:55:37Z"
+  },
+  {
+    "id": "gh-graphcore-8963925002",
+    "title": "Staff AI Research Scientist",
+    "company": "Graphcore",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Scientist in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
+    "requirements": [
+      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
+      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
+      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
+      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
+      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
+    "posted_at": "2026-12-18T13:55:37Z"
   },
   {
     "id": "gh-graphcore-8632581002",
@@ -765,114 +830,5 @@
     ],
     "apply_url": "https://boards.greenhouse.io/morsecorp/jobs/7984084003?gh_jid=7984084003",
     "posted_at": "2026-12-17T01:56:47Z"
-  },
-  {
-    "id": "gh-graphcore-8636572002",
-    "title": "Infrastructure and MLOps Engineer",
-    "company": "Graphcore",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "About the job Keep the platforms that Graphcore’s AI researchers and engineers rely on operational and performant. As an Infrastructure and MLOps Engineer, you’ll own tools and services that support AI research, development and deployment.",
-    "requirements": [
-      "What we’re looking for Knowledge of Python.",
-      "Experience managing or developing in Linux environments.",
-      "Experience using Kubernetes.",
-      "Experience maintaining ML applications, deploying ML orchestration tools or managing ML accelerators is desirable.",
-      "Other useful experience includes infrastructure as code, GitHub Actions, observability tools such as Prometheus or Grafana, or Go, Java…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002",
-    "posted_at": "2026-12-16T12:46:15Z"
-  },
-  {
-    "id": "gh-roku-8345963",
-    "title": "Software Engineering Internship Program (Summer 2027)",
-    "company": "Roku",
-    "city": "Cambridge, UK",
-    "job_type": "Internship",
-    "summary": "Software Engineering Internship Program (Summer 2027) position at Roku in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
-    "posted_at": "2026-12-16T11:54:43Z"
-  },
-  {
-    "id": "gh-roku-8345947",
-    "title": "AI Engineering Internship Program (Summer 2027)",
-    "company": "Roku",
-    "city": "Cambridge, UK",
-    "job_type": "Internship",
-    "summary": "AI Engineering Internship Program (Summer 2027) position at Roku in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.weareroku.com/jobs/8345947?gh_jid=8345947",
-    "posted_at": "2026-12-16T11:54:20Z"
-  },
-  {
-    "id": "gh-graphcore-8963925002",
-    "title": "Staff AI Research Scientist",
-    "company": "Graphcore",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Scientist in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
-    "requirements": [
-      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
-      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
-      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
-      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
-      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
-    "posted_at": "2026-12-16T11:37:27Z"
-  },
-  {
-    "id": "gh-graphcore-8963908002",
-    "title": "Staff AI Research Engineer",
-    "company": "Graphcore",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Engineer in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
-    "requirements": [
-      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
-      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
-      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
-      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
-      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
-    "posted_at": "2026-12-16T11:34:04Z"
-  },
-  {
-    "id": "gh-graphcore-8965091002",
-    "title": "Principal Silicon Verification Engineer",
-    "company": "Graphcore",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "About the job Shape verification strategy across interconnected IP, subsystem and SoC work, from planning through sign-off. Align plans across teams : Work with Architecture, Logical Design, Physical Design and Design for Test to resolve requirements and trade-offs.",
-    "requirements": [
-      "Strategy and sign-off : Ability to align interconnected verification plans and assess the combined evidence needed for sign-off.",
-      "Verification expertise : Extensive experience in complex IP, subsystem or SoC verification using constrained-random testing and functional…",
-      "Coding and methods : Strong SystemVerilog, practical Python and Linux experience, and deep knowledge of verification methods and…",
-      "Technical judgement : Ability to resolve ambiguous requirements, complex hardware and software failures, and trade-offs that affect several…",
-      "While we have outlined a set of requirements, we value transferable skills and diverse experiences."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8965091002",
-    "posted_at": "2026-12-16T09:48:56Z"
-  },
-  {
-    "id": "lever-alimentiv-2-28e51b1b-1bf3-4267-82db-04796c4b3bbc",
-    "title": "Clinical Operations Process Manager",
-    "company": "Alimentiv 2",
-    "city": "Cambridge, UK",
-    "job_type": "Full-time",
-    "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD…",
-    "requirements": [
-      "GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic…",
-      "We operate as a private, profit-with-purpose company, channeling our commercial success back into scientific research, technology, and our…",
-      "With approximately 700 people across multiple countries and three service lines, we are growing deliberately, and the capability of our…"
-    ],
-    "apply_url": "https://jobs.lever.co/alimentiv-2/28e51b1b-1bf3-4267-82db-04796c4b3bbc",
-    "posted_at": "2026-12-16T02:30:20Z"
   }
 ]

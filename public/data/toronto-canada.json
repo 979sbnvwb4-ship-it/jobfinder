@@ -1,5 +1,122 @@
 [
   {
+    "id": "ashby-paddle-0b5a7b89-2dc2-4326-89a8-32cbbdd74ead",
+    "title": "Director of Risk Operations",
+    "company": "Paddle",
+    "city": "Toronto, Canada",
+    "job_type": "Full-time",
+    "summary": "Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.",
+    "requirements": [
+      "You will also act as a senior deputy to the VP, Risk Operations, providing leadership cover and representing the function with senior…",
+      "As Merchant of Record, Paddle takes on full liability for selling globally, from payments and tax compliance to fraud prevention, billing…",
+      "It runs everything as one system and works alongside its customers to improve it with every transaction, helping them grow revenue, reduce…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/paddle/0b5a7b89-2dc2-4326-89a8-32cbbdd74ead",
+    "posted_at": "2026-12-30T11:24:49Z"
+  },
+  {
+    "id": "gh-nitrosoftwareinc-8306843",
+    "title": "Director, Customer Marketing (Hybrid)",
+    "company": "Nitro",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Us: A global SaaS leader for seamless digital document workflows, Nitro offers a suite of solutions for PDF, eSigning, identity verification and analytics supported by a best-in-class customer success and change management team. With more than 3 million licensed users and 13,000+ business…",
+    "requirements": [
+      "Requirements: Essential 10+ years in B2B marketing, with 5+ years leading customer, lifecycle or retention marketing in SaaS.",
+      "Experience with both product-led (self-serve) and sales-led customer motions.",
+      "Proven ability to influence Sales, Customer Success and Product without direct authority.",
+      "Experience working across time zones with teams in EMEA and North America.",
+      "Experience building a customer marketing function or team from the ground up."
+    ],
+    "apply_url": "https://www.gonitro.com/about/careers/8306843?gh_jid=8306843",
+    "posted_at": "2026-12-30T10:37:17Z"
+  },
+  {
+    "id": "gh-applovin-4723470006",
+    "title": "Business Operations Analyst",
+    "company": "AppLovin",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About AppLovin AppLovin makes technologies that help businesses of every size connect to their ideal customers. The company provides end-to-end advertising solutions for businesses to reach, monetize and grow their global audiences.",
+    "requirements": [
+      "Qualifications At least two years of relevant professional experience in business operations, technical operations, analytics, software…",
+      "Demonstrated technical ability through a bachelor’s degree in a field such as engineering, statistics, mathematics, computer science, or…",
+      "Strong problem-solving skills and demonstrated ability to learn unfamiliar systems, connect information across sources, and work through…",
+      "Practical experience with Python, SQL, Git, pull-request workflows, and APIs, including investigating and debugging existing code.",
+      "Hands-on experience managing GCP services and workflows, including permissions, credentials, configuration, and troubleshooting."
+    ],
+    "apply_url": "https://boards.greenhouse.io/applovin/jobs/4723470006?gh_jid=4723470006",
+    "posted_at": "2026-12-30T10:21:49Z"
+  },
+  {
+    "id": "gh-flexport-8029024",
+    "title": "Enterprise Account Executive",
+    "company": "Flexport",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
+    "requirements": [
+      "The Opportunity: We are seeking an Account Executive with experience in end to end supply chain solutions and fulfillment to build and…",
+      "You will Build your book of business by closing net-new customers and/or cross-selling and upselling existing customers that contribute to…",
+      "You succeed when they succeed Competitive and creative drive to win over customers and think outside the box to get a deal done…",
+      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…",
+      "The Canada base salary range for this position (this does not include bonus, equity and benefits): $91,000 — $115,000 CAD Commitment to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8029024",
+    "posted_at": "2026-12-30T07:20:06Z"
+  },
+  {
+    "id": "gh-flexport-8460962",
+    "title": "Global Operations Associate",
+    "company": "Flexport",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it.",
+    "requirements": [
+      "This role will focus on driving a first in class customer experience by obsessing over quality and on time performance.",
+      "If you're interested in a fast-paced career with the potential for international experience, this opportunity could offer you unmatched…",
+      "Follow standard operating procedures (SOP) Own the client experience; solving client issues quickly and ensuring smooth operations at…",
+      "Quote and invoice client shipments with responsibility to their P&L Participate in QBR and MBR presentation prep as well as hold client…",
+      "Within the range displayed, individual pay is determined by work location and additional factors, including job-related skills, experience…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8460962",
+    "posted_at": "2026-12-30T07:20:06Z"
+  },
+  {
+    "id": "gh-tenstorrent-5301370007",
+    "title": "Staff Cloud Security Engineer",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "Who You Are A cloud security builder with deep AWS and GCP experience who fixes misconfigurations by shipping clean Terraform.",
+      "What We Need Deep experience securing multi-account AWS (Organizations, IAM Identity Center, GuardDuty, Security Hub, CloudTrail, KMS) and…",
+      "Experience running CSPM and migrating workloads to short-lived OIDC / workload identity federation and HashiCorp Vault."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5301370007",
+    "posted_at": "2026-12-30T04:21:29Z"
+  },
+  {
+    "id": "gh-tenstorrent-5301364007",
+    "title": "IT Governance, Risk, and Compliance (GRC) Analyst",
+    "company": "Tenstorrent",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
+    "requirements": [
+      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
+      "We welcome candidates at various experience levels for this role.",
+      "A concise, direct communicator with a bachelor's degree in a related field or equivalent practical experience.",
+      "What We Need Hands-on experience running SOC 2 Type 1 and Type 2 programs on a GRC automation platform such as Vanta or Drata, including…",
+      "Third-party risk management experience: tiering vendors, running security questionnaires, reviewing SOC 2 and ISO 27001 reports, and…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5301364007",
+    "posted_at": "2026-12-30T04:21:08Z"
+  },
+  {
     "id": "gh-tenstorrent-4118635007",
     "title": "Staff Design Verification Engineer, AI HW",
     "company": "Tenstorrent",
@@ -192,6 +309,57 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/EliseAI/59437d93-4f47-467c-86be-d45c84b0485c",
     "posted_at": "2026-12-29T20:01:37Z"
+  },
+  {
+    "id": "gh-rocketlab-7993738003",
+    "title": "Business Development Intern Summer 2027",
+    "company": "Rocket Lab Corporation",
+    "city": "Toronto, Canada",
+    "job_type": "Internship",
+    "summary": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity’s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible…",
+    "requirements": [
+      "WHAT YOU’LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your…",
+      "Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects…",
+      "Must be enrolled in a bachelor’s, master's or doctorate degree program in an engineering, physics, or business discipline and have at least…",
+      "GPA of 3.0 or above 3+ months of applied engineering experience (internship, laboratory, and personal/team project experience is…",
+      "Final agreed upon compensation is based upon individual qualifications and experience."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/7993738003",
+    "posted_at": "2026-12-29T19:52:55Z"
+  },
+  {
+    "id": "gh-rocketlab-7990043003",
+    "title": "Electrical Engineering Intern Summer 2027",
+    "company": "Rocket Lab Corporation",
+    "city": "Toronto, Canada",
+    "job_type": "Internship",
+    "summary": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity’s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible…",
+    "requirements": [
+      "WHAT YOU’LL GET TO DO As an intern, you will work closely with your mentor and other employees within the department to apply your…",
+      "Success in this position will be measured by the knowledge and experience you bring to the role, your ability to lead development projects…",
+      "Must be enrolled in a bachelor’s, master's or doctorate degree program in an engineering, physics or math discipline and have at least one…",
+      "Final agreed upon compensation is based upon individual qualifications and experience.",
+      "Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990043003",
+    "posted_at": "2026-12-29T19:52:55Z"
+  },
+  {
+    "id": "gh-rocketlab-8244853003",
+    "title": "Senior Inventory Coordinator I",
+    "company": "Rocket Lab Corporation",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity’s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible…",
+    "requirements": [
+      "Additional duties as reasonably required YOU’LL BRING THESE QUALIFICATIONS: High school diploma and 2+ year of experience Proficient using…",
+      "Experience with ERP Systems Prior experience in high-paced, rapid growth environment Team oriented, strong ability to multi-task and work…",
+      "Final agreed upon compensation is based upon individual qualifications and experience.",
+      "Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must…",
+      "as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244853003",
+    "posted_at": "2026-12-29T19:52:55Z"
   },
   {
     "id": "gh-nitrosoftwareinc-8368378",
@@ -1326,6 +1494,23 @@
     "posted_at": "2026-12-28T19:13:45Z"
   },
   {
+    "id": "gh-alayacare-8635701002",
+    "title": "Controller, North America",
+    "company": "AlayaCare",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "About AlayaCare At AlayaCare, we’re more than just a fast-growing SaaS company, we’re a team of people passionate about transforming home healthcare. Our cloud-based platform empowers care providers around the world to deliver better outcomes for their clients.",
+    "requirements": [
+      "Whether you're early in your career or a seasoned expert, AlayaCare offers the opportunity to grow your impact, your skills, and your…",
+      "We look for candidates with hands-on experience using AI tools who can demonstrate how they've improved the efficiency, quality, or impact…",
+      "What You’ll Bring to the Team 6+ years of progressive accounting experience, including 2+ years in a senior or supervisory role.",
+      "CPA designation required (CPA, CA or CPA, CMA).",
+      "Strong knowledge of IFRS, including IFRS 15, multi-entity consolidation."
+    ],
+    "apply_url": "https://alayacare.com/open-positions?gh_jid=8635701002",
+    "posted_at": "2026-12-28T18:40:53Z"
+  },
+  {
     "id": "gh-lush-8517468",
     "title": "Casual Sales Ambassador - Yorkdale Shopping Centre",
     "company": "Lush Handmade Cosmetics",
@@ -1657,6 +1842,23 @@
     "posted_at": "2026-12-28T11:30:09Z"
   },
   {
+    "id": "gh-dept-8509045",
+    "title": "Designer - Toronto/Vancouver (6 month FTC)",
+    "company": "DEPT®",
+    "city": "Toronto, Canada",
+    "job_type": "Contract",
+    "summary": "This is a 6 month fixed term employee contract initially, with a strong likelihood of extension. This posting reflects an existing vacancy.",
+    "requirements": [
+      "Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention services across Brand & Media…",
+      "We have been certified B Corp and Climate Neutral since 2021.",
+      "In addition, you possess strong problem-solving skills and a track record of success.",
+      "Work with minimal processes in place, solving problems by being optimistic and using proactive thought processes and skills.",
+      "WHAT YOU WILL BRING: Relevant experience in design and interactive work."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8509045",
+    "posted_at": "2026-12-28T09:28:02Z"
+  },
+  {
     "id": "ashby-alan-9f54bf65-8b29-4a31-bd67-804f82082815",
     "title": "Account Executive - Canada 🇨🇦",
     "company": "Alan",
@@ -1956,6 +2158,40 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/internationalbusinessuniversity/jobs/4454750009",
     "posted_at": "2026-12-24T15:28:02Z"
+  },
+  {
+    "id": "gh-range-5334397007",
+    "title": "Sr. Manager, B2B Marketing (Travel)",
+    "company": "Range",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "At Range Group we believe in the power of the professional travel advisor. We represent over $4.5 billion in annual travel sales.",
+    "requirements": [
+      "You'll bring hands-on experience in luxury marketing, where the audience is discerning, the product is considered and brand consistency…",
+      "What You Bring 10+ years of marketing experience across digital, CRM (HubSpot), webinars, social and events, ideally in luxury, tech or…",
+      "Hands-on experience building automated customer journeys across email and SMS, using A/B testing and performance insights to continuously…",
+      "Direct experience building sales enablement tools or collateral that drive measurable business results.",
+      "Experience leveraging AI to streamline marketing workflows and build efficiency"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/range/jobs/5334397007",
+    "posted_at": "2026-12-24T15:26:47Z"
+  },
+  {
+    "id": "gh-kensingtontours-5331088007",
+    "title": "Sr. Manager, B2B Marketing (Travel)",
+    "company": "Kensington",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Kensington delivers the world’s most personal travel experiences. We bring to life each client’s desire to travel in a way that’s tailored specifically for them, in the company of local private guides who ensure that they enjoy the authentic best of their destination.",
+    "requirements": [
+      "We achieve this because of our extraordinary people, passionate experts with deep knowledge of their destinations.",
+      "You'll bring hands-on experience in luxury marketing, where the audience is discerning, the product is considered and brand consistency…",
+      "What You Bring 10+ years of marketing experience across digital, CRM (HubSpot), webinars, social and events, ideally in luxury, tech or…",
+      "Hands-on experience building automated customer journeys across email and SMS, using A/B testing and performance insights to continuously…",
+      "Direct experience building sales enablement tools or collateral that drive measurable business results."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5331088007",
+    "posted_at": "2026-12-24T15:26:04Z"
   },
   {
     "id": "gh-dentalook-5333906007",
@@ -2738,193 +2974,5 @@
     ],
     "apply_url": "https://ionq.com/job?gh_jid=6270516004",
     "posted_at": "2026-12-23T16:49:40Z"
-  },
-  {
-    "id": "gh-ionq-6234936004",
-    "title": "Senior Research Scientist - Fault Tolerant Quantum Algorithms",
-    "company": "IonQ",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Senior Research Scientist - Fault Tolerant Quantum Algorithms position at IonQ in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://ionq.com/job?gh_jid=6234936004",
-    "posted_at": "2026-12-23T16:49:40Z"
-  },
-  {
-    "id": "gh-ionq-6270541004",
-    "title": "Staff Quantum Solution Engineer, Life Sciences",
-    "company": "IonQ",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Staff Quantum Solution Engineer, Life Sciences position at IonQ in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://ionq.com/job?gh_jid=6270541004",
-    "posted_at": "2026-12-23T16:49:40Z"
-  },
-  {
-    "id": "gh-dept-8502184",
-    "title": "Lead, Visual Design, E-commerce (6m FTC)",
-    "company": "DEPT®",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Lead, Visual Design, E-commerce (6m FTC) position at DEPT® in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8502184",
-    "posted_at": "2026-12-23T16:42:25Z"
-  },
-  {
-    "id": "gh-dept-8498912",
-    "title": "Design Lead (6m FTC)",
-    "company": "DEPT®",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Design Lead (6m FTC) position at DEPT® in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8498912",
-    "posted_at": "2026-12-23T16:42:04Z"
-  },
-  {
-    "id": "gh-pinterest-8510429",
-    "title": "Client Account Manager II",
-    "company": "Pinterest",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Client Account Manager II position at Pinterest in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429",
-    "posted_at": "2026-12-23T16:24:03Z"
-  },
-  {
-    "id": "gh-appnovation-8998784002",
-    "title": "Senior Developer (Salesforce)",
-    "company": "Appnovation Technologies",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Senior Developer (Salesforce) position at Appnovation Technologies in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/appnovation/jobs/8998784002",
-    "posted_at": "2026-12-23T16:17:09Z"
-  },
-  {
-    "id": "gh-pinterest-8510403",
-    "title": "Sr. Client Partner, Mid-Market",
-    "company": "Pinterest",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Sr. Client Partner, Mid-Market position at Pinterest in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403",
-    "posted_at": "2026-12-23T16:14:46Z"
-  },
-  {
-    "id": "gh-pinterest-8510427",
-    "title": "Industry Manager II, Mid-Market",
-    "company": "Pinterest",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Industry Manager II, Mid-Market position at Pinterest in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510427",
-    "posted_at": "2026-12-23T16:08:42Z"
-  },
-  {
-    "id": "gh-pinterest-8510415",
-    "title": "Client Partner II",
-    "company": "Pinterest",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Client Partner II position at Pinterest in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510415",
-    "posted_at": "2026-12-23T15:59:49Z"
-  },
-  {
-    "id": "gh-onetrust-8506225",
-    "title": "Enterprise Account Executive, New Logo",
-    "company": "OneTrust",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Enterprise Account Executive, New Logo position at OneTrust in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8506225",
-    "posted_at": "2026-12-23T15:57:04Z"
-  },
-  {
-    "id": "ashby-jobber-8eec4604-023e-4265-b430-76f8a429cc78",
-    "title": "Senior GTM Manager - Payments",
-    "company": "Jobber",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "Please note the internal job title is: Principal Payments GTM Operations and Strategy WANT TO BUILD THE GO-TO-MARKET ENGINE FOR A FAST GROWING PAYMENTS BUSINESS? Then Jobber might be the place for you!",
-    "requirements": [
-      "With Jobber they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
-      "With an Executive team that has over thirty years of industry experience of leading the way, we’ve come a long way from our first customer…",
-      "We’re looking for a Payments GTM Operations and Strategy Lead to be part of our Fintech department."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/jobber/8eec4604-023e-4265-b430-76f8a429cc78",
-    "posted_at": "2026-12-23T14:42:32Z"
-  },
-  {
-    "id": "ashby-jobber-59ca75cc-f5eb-4e9d-9025-749f3569e350",
-    "title": "Senior GTM Manager - Payments",
-    "company": "Jobber",
-    "city": "Toronto, Canada",
-    "job_type": "Internship",
-    "summary": "Please note the internal job title is: Principal Payments GTM and Strategy WANT TO BUILD THE GO-TO-MARKET ENGINE FOR A FAST GROWING PAYMENTS BUSINESS? Then Jobber might be the place for you!",
-    "requirements": [
-      "With Jobber they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
-      "With an Executive team that has over thirty years of industry experience of leading the way, we’ve come a long way from our first customer…",
-      "We’re looking for a Principal Payments GTM and Strategy Lead to be part of our Fintech team."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/jobber/59ca75cc-f5eb-4e9d-9025-749f3569e350",
-    "posted_at": "2026-12-23T14:41:57Z"
-  },
-  {
-    "id": "gh-pinterest-8403647",
-    "title": "Senior Manager, Engineering, Business Integrity",
-    "company": "Pinterest",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Senior Manager, Engineering, Business Integrity position at Pinterest in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647",
-    "posted_at": "2026-12-23T14:36:59Z"
-  },
-  {
-    "id": "lever-kepler-19cd9f88-5df0-464f-92be-fdfab53d9525",
-    "title": "Senior Satellite Systems Engineer",
-    "company": "Kepler",
-    "city": "Toronto, Canada",
-    "job_type": "Full-time",
-    "summary": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation.",
-    "requirements": [
-      "* We’re a certified Great Place to Work®, seven years in a row!",
-      "This role demands deep expertise in systems engineering, leadership capabilities, and a strong ability to mentor junior engineers while…",
-      "With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous…"
-    ],
-    "apply_url": "https://jobs.lever.co/kepler/19cd9f88-5df0-464f-92be-fdfab53d9525",
-    "posted_at": "2026-12-23T14:27:59Z"
   }
 ]

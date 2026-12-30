@@ -1,5 +1,18 @@
 [
   {
+    "id": "gh-doordashusa-8522115",
+    "title": "Senior Manager, Analytics, DashOS",
+    "company": "DoorDash USA",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Senior Manager, Analytics, DashOS position at DoorDash USA in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8522115",
+    "posted_at": "2026-12-30T12:14:56Z"
+  },
+  {
     "id": "gh-coreweave-4709392006",
     "title": "Senior Software Engineer II, Kubernetes",
     "company": "CoreWeave",
@@ -1760,6 +1773,19 @@
     "posted_at": "2026-12-16T21:41:33Z"
   },
   {
+    "id": "gh-coreweave-4699370006",
+    "title": "Senior Engineer, Compute Services (Kubernetes, Bare Metal)",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Senior Engineer, Compute Services (Kubernetes, Bare Metal) position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4699370006&board=coreweave&gh_jid=4699370006",
+    "posted_at": "2026-12-16T21:15:07Z"
+  },
+  {
     "id": "gh-onemedical-8496437",
     "title": "Member Support Specialist (Sunnyvale)",
     "company": "One Medical",
@@ -2464,18 +2490,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8092262",
     "posted_at": "2026-12-16T13:19:30Z"
-  },
-  {
-    "id": "gh-coreweave-4699370006",
-    "title": "Senior Engineer, Compute Services (Kubernetes, Bare Metal)",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "Senior Engineer, Compute Services (Kubernetes, Bare Metal) position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4699370006&board=coreweave&gh_jid=4699370006",
-    "posted_at": "2026-12-16T04:34:05Z"
   }
 ]

@@ -197,6 +197,40 @@
     "posted_at": "2026-12-18T13:56:10Z"
   },
   {
+    "id": "gh-graphcore-8963908002",
+    "title": "Staff AI Research Engineer",
+    "company": "Graphcore",
+    "city": "Bristol, UK",
+    "job_type": "Other",
+    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Engineer in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
+    "requirements": [
+      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
+      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
+      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
+      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
+      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
+    "posted_at": "2026-12-18T13:55:37Z"
+  },
+  {
+    "id": "gh-graphcore-8963925002",
+    "title": "Staff AI Research Scientist",
+    "company": "Graphcore",
+    "city": "Bristol, UK",
+    "job_type": "Other",
+    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Scientist in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
+    "requirements": [
+      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
+      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
+      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
+      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
+      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
+    "posted_at": "2026-12-18T13:55:37Z"
+  },
+  {
     "id": "gh-graphcore-8632581002",
     "title": "AI Research Engineer",
     "company": "Graphcore",
@@ -372,119 +406,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8420446",
     "posted_at": "2026-12-16T13:19:28Z"
-  },
-  {
-    "id": "gh-graphcore-8556044002",
-    "title": "Infrastructure and MLOps Engineer",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "About the job Keep the platforms that Graphcore’s AI researchers and engineers rely on operational and performant. As an Infrastructure and MLOps Engineer, you’ll own tools and services that support AI research, development and deployment.",
-    "requirements": [
-      "What we’re looking for Knowledge of Python.",
-      "Experience managing or developing in Linux environments.",
-      "Experience using Kubernetes.",
-      "Experience maintaining ML applications, deploying ML orchestration tools or managing ML accelerators is desirable.",
-      "Other useful experience includes infrastructure as code, GitHub Actions, observability tools such as Prometheus or Grafana, or Go, Java…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002",
-    "posted_at": "2026-12-16T12:45:57Z"
-  },
-  {
-    "id": "gh-graphcore-8963925002",
-    "title": "Staff AI Research Scientist",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Scientist in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
-    "requirements": [
-      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
-      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
-      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
-      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
-      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
-    "posted_at": "2026-12-16T11:37:27Z"
-  },
-  {
-    "id": "gh-graphcore-8963908002",
-    "title": "Staff AI Research Engineer",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Engineer in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
-    "requirements": [
-      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
-      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
-      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
-      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
-      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
-    "posted_at": "2026-12-16T11:34:04Z"
-  },
-  {
-    "id": "ashby-m-kopa-9d8a87b2-2bad-4e48-9796-efbe6e8c7db7",
-    "title": "Product Security Lead",
-    "company": "M Kopa",
-    "city": "Bristol, UK",
-    "job_type": "Full-time",
-    "summary": "[https://app.ashbyhq.com/api/images/user-content/1d985516-2a99-43c0-b591-957f5adaceb9/5ac97b31-49cd-4012-8bb0-5caf15e33c69/B25.png] Own the security of every phone M-KOPA finances, from the chip to the app. Most M-KOPA customers pay for their smartphone a little at a time.",
-    "requirements": [
-      "🏆 Recognised growth: named by TIME 100 as one of the world's most influential companies, and one of the Financial Times' fastest-growing in…",
-      "A payment lock on the phone makes that credit possible, so the security of the phone is the security of the loan book.",
-      "Our Product Security team has already found serious flaws in chip vendor code before anyone outside M-KOPA did."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/M-KOPA/9d8a87b2-2bad-4e48-9796-efbe6e8c7db7",
-    "posted_at": "2026-12-16T10:23:38Z"
-  },
-  {
-    "id": "ashby-m-kopa-0eeee9fc-9f67-4840-a8a7-7d08838c45bc",
-    "title": "Lead Security Engineer",
-    "company": "M Kopa",
-    "city": "Bristol, UK",
-    "job_type": "Full-time",
-    "summary": "[https://app.ashbyhq.com/api/images/user-content/1d985516-2a99-43c0-b591-957f5adaceb9/5ac97b31-49cd-4012-8bb0-5caf15e33c69/B25.png] Be the first hire. Build M-KOPA's Security Engineering team from scratch.",
-    "requirements": [
-      "🏆 Recognised growth: Named by TIME 100 as one of the world's most influential companies, and one of the Financial Times' fastest-growing in…",
-      "We're setting up a Security Engineering team in 2027, and we need a hands-on lead to build it.",
-      "Today, the people who write policy and answer auditors also do the security engineering."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/M-KOPA/0eeee9fc-9f67-4840-a8a7-7d08838c45bc",
-    "posted_at": "2026-12-16T10:23:13Z"
-  },
-  {
-    "id": "gh-graphcore-8965091002",
-    "title": "Principal Silicon Verification Engineer",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "About the job Shape verification strategy across interconnected IP, subsystem and SoC work, from planning through sign-off. Align plans across teams : Work with Architecture, Logical Design, Physical Design and Design for Test to resolve requirements and trade-offs.",
-    "requirements": [
-      "Strategy and sign-off : Ability to align interconnected verification plans and assess the combined evidence needed for sign-off.",
-      "Verification expertise : Extensive experience in complex IP, subsystem or SoC verification using constrained-random testing and functional…",
-      "Coding and methods : Strong SystemVerilog, practical Python and Linux experience, and deep knowledge of verification methods and…",
-      "Technical judgement : Ability to resolve ambiguous requirements, complex hardware and software failures, and trade-offs that affect several…",
-      "While we have outlined a set of requirements, we value transferable skills and diverse experiences."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8965091002",
-    "posted_at": "2026-12-16T09:48:56Z"
-  },
-  {
-    "id": "gh-sonderaustralia-7951586002",
-    "title": "Sonder Responder - Bristol",
-    "company": "Sonder.io",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "At Sonder, we believe that every person deserves to feel safe, supported, and empowered to be at their best - wherever they are. That’s why we’re redefining workplace health, safety, and wellbeing through a seamless blend of technology and human expertise.",
-    "requirements": [
-      "What you'll be doing Nurture partnership relations, engagement and training Conduct stakeholder engagement to support Sonder’s business and…",
-      "We are looking for someone who is confident in their ability to assess a critical situation and determine, or recommend, the next steps.",
-      "To be successful in this role, you should have; Recent or current experience in the UK within emergency services, mental health or…",
-      "Due to the nature of our industry, all Sonder employees are required to complete a National Police Check and DBS check."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sonderaustralia/jobs/7951586002",
-    "posted_at": "2026-12-16T03:48:53Z"
   }
 ]
