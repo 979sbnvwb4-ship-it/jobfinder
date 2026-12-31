@@ -1,5 +1,477 @@
 [
   {
+    "id": "ashby-pleo-c79cde07-aace-4b77-a704-247e541b721a",
+    "title": "Marketing Operations Manager",
+    "company": "Pleo",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "ABOUT PLEO At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence.",
+    "requirements": [
+      "Finance teams get clarity and control of all the numbers and data in one place and employees get an experience that they actually enjoy.",
+      "We haven’t got everything figured out, but we’re committed to developing and delivering an experience as elevated as the craft of finance.",
+      "In order to do that, the busywork that comes with expense management needs to move out the way."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/pleo/c79cde07-aace-4b77-a704-247e541b721a",
+    "posted_at": "2026-12-31T11:41:33Z"
+  },
+  {
+    "id": "gh-doordashcanada-7514829",
+    "title": "Shift Lead, Dashmart",
+    "company": "DoorDash Canada",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Shift Lead, Dashmart position at DoorDash Canada in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/7514829",
+    "posted_at": "2026-12-31T11:12:28Z"
+  },
+  {
+    "id": "gh-sevenroomsuk-8318973",
+    "title": "Software Engineer, Backend",
+    "company": "SevenRooms, a DoorDash company - United Kingdom",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Software Engineer, Backend position at SevenRooms, a DoorDash company - United Kingdom in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sevenroomsuk/jobs/8318973",
+    "posted_at": "2026-12-31T10:47:27Z"
+  },
+  {
+    "id": "gh-mongodb-8181144",
+    "title": "Senior Consulting Engineer",
+    "company": "MongoDB",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Consulting Engineer position at MongoDB in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8181144",
+    "posted_at": "2026-12-31T10:47:13Z"
+  },
+  {
+    "id": "gh-monzo-8098919",
+    "title": "Credit Analyst, Business Borrowing",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Credit Analyst, Business Borrowing position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8098919",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8416864",
+    "title": "Director of Savings",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Director of Savings position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8416864",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8188282",
+    "title": "Global Director of Sales",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Global Director of Sales position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8188282",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8498913",
+    "title": "Principal, Business Borrowing & Underwriting",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Principal, Business Borrowing & Underwriting position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8498913",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-7775842",
+    "title": "Product Director, Flex (Borrowing)",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Product Director, Flex (Borrowing) position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/7775842",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8281671",
+    "title": "Sales Account Executive",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Sales Account Executive position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8281671",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8472795",
+    "title": "Senior Credit Analyst, Credit Decisioning Platform",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Credit Analyst, Credit Decisioning Platform position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8472795",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8098960",
+    "title": "Senior Credit Analyst, Flex",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Credit Analyst, Flex position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8098960",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8378844",
+    "title": "Senior Financial Control Analyst, 9 Month Fixed Term Contract",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Contract",
+    "summary": "Senior Financial Control Analyst, 9 Month Fixed Term Contract position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8378844",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8385865",
+    "title": "Senior Regulatory Reporting Analyst",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Regulatory Reporting Analyst position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8385865",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8195253",
+    "title": "Senior Third Party Risk Manager",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Third Party Risk Manager position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8195253",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8392560",
+    "title": "Staff Backend Engineer",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Staff Backend Engineer position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8392560",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzo-8232732",
+    "title": "Staff Data Scientist",
+    "company": "Monzo",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Staff Data Scientist position at Monzo in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8232732",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzoreferrals-8370847",
+    "title": "Lead Product Manager",
+    "company": "Referrals Only",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Lead Product Manager position at Referrals Only in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzoreferrals/jobs/8370847",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzoreferrals-8355492",
+    "title": "Lead Product Manager",
+    "company": "Referrals Only",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Lead Product Manager position at Referrals Only in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzoreferrals/jobs/8355492",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzoreferrals-8317756",
+    "title": "Lead Product Manager, Growth",
+    "company": "Referrals Only",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Lead Product Manager, Growth position at Referrals Only in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzoreferrals/jobs/8317756",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzoreferrals-8317719",
+    "title": "Product Manager",
+    "company": "Referrals Only",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Product Manager position at Referrals Only in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzoreferrals/jobs/8317719",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monzoreferrals-8352202",
+    "title": "Senior Product Manager",
+    "company": "Referrals Only",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Product Manager position at Referrals Only in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/monzoreferrals/jobs/8352202",
+    "posted_at": "2026-12-31T10:40:22Z"
+  },
+  {
+    "id": "gh-monks-6309369004",
+    "title": "Senior Producer - FTC",
+    "company": "Monks",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Senior Producer - FTC position at Monks in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.monks.com/careers/6309369004/job?gh_jid=6309369004",
+    "posted_at": "2026-12-31T09:37:25Z"
+  },
+  {
+    "id": "ashby-deliveroo-29a0bd42-896a-4f28-90d3-f45223f3a9c0",
+    "title": "Warehouse Supervisor - Randall Road",
+    "company": "Deliveroo",
+    "city": "London, Canada",
+    "job_type": "Full-time",
+    "summary": "SUPERVISOR Location: Vauxhall (SE11) Working pattern: Onsite | Full-time | Shift-based (37.5 hours per week) Pay: £15.55 per hour Join us in our mission to transform the way people shop and eat, where impact, innovation, and growth drives everything we do. Our Site Operations team powers the…",
+    "requirements": [
+      "WHAT YOU’LL NEED TO THRIVE Our ideal candidate will bring strong expertise in some of these areas and curiosity to grow in others…",
+      "From launching new sites to ensuring operational excellence across markets, we combine retail and hospitality expertise with operational…",
+      "If you thrive in hands-on environments and want to help redefine how food and groceries reach customers—come join us on the ground."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/deliveroo/29a0bd42-896a-4f28-90d3-f45223f3a9c0",
+    "posted_at": "2026-12-31T08:23:03Z"
+  },
+  {
+    "id": "gh-payhawkio-5090823101",
+    "title": "Partnerships Manager - Advisory",
+    "company": "Payhawk",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Partnerships Manager - Advisory position at Payhawk in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.eu.greenhouse.io/payhawkio/jobs/5090823101",
+    "posted_at": "2026-12-31T07:29:43Z"
+  },
+  {
+    "id": "gh-appsflyer-8917820002",
+    "title": "Industry lead E-Commerce",
+    "company": "AppsFlyer",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Industry lead E-Commerce position at AppsFlyer in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.appsflyer.com/jobs/position/8917820002?gh_jid=8917820002",
+    "posted_at": "2026-12-31T05:00:47Z"
+  },
+  {
+    "id": "gh-appsflyer-8951255002",
+    "title": "Sales Development Representative Maternity Leave Cover",
+    "company": "AppsFlyer",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Sales Development Representative Maternity Leave Cover position at AppsFlyer in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://careers.appsflyer.com/jobs/position/8951255002?gh_jid=8951255002",
+    "posted_at": "2026-12-31T05:00:47Z"
+  },
+  {
+    "id": "gh-eucalyptus-4747064005",
+    "title": "Search Lead, UK",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Search Lead, UK position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4747064005",
+    "posted_at": "2026-12-31T05:00:45Z"
+  },
+  {
+    "id": "gh-eucalyptus-4747063005",
+    "title": "SEM Lead, UK",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "SEM Lead, UK position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4747063005",
+    "posted_at": "2026-12-31T05:00:45Z"
+  },
+  {
+    "id": "gh-eucalyptus-4743398005",
+    "title": "Strategy & Commercial Associate, International",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Internship",
+    "summary": "Strategy & Commercial Associate, International position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4743398005",
+    "posted_at": "2026-12-31T05:00:45Z"
+  },
+  {
+    "id": "gh-eucalyptus-4735422005",
+    "title": "Director, International Patient Operations",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Internship",
+    "summary": "Director, International Patient Operations position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4735422005",
+    "posted_at": "2026-12-31T05:00:44Z"
+  },
+  {
+    "id": "gh-eucalyptus-4735419005",
+    "title": "General Manager - New Verticals (6month FTC)",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "General Manager - New Verticals (6month FTC) position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4735419005",
+    "posted_at": "2026-12-31T05:00:44Z"
+  },
+  {
+    "id": "gh-eucalyptus-4729952005",
+    "title": "Growth Lead",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Growth Lead position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4729952005",
+    "posted_at": "2026-12-31T05:00:44Z"
+  },
+  {
+    "id": "gh-eucalyptus-4713467005",
+    "title": "Paid Search Lead, UK",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Paid Search Lead, UK position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4713467005",
+    "posted_at": "2026-12-31T05:00:43Z"
+  },
+  {
+    "id": "gh-eucalyptus-4709374005",
+    "title": "Strategy & Commercial Manager, International",
+    "company": "Careers at Eucalyptus",
+    "city": "London, Canada",
+    "job_type": "Internship",
+    "summary": "Strategy & Commercial Manager, International position at Careers at Eucalyptus in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4709374005",
+    "posted_at": "2026-12-31T05:00:43Z"
+  },
+  {
+    "id": "gh-unybrands-6238154004",
+    "title": "Talent Acquisition Partner (Temporary)",
+    "company": "unybrands",
+    "city": "London, Canada",
+    "job_type": "Temporary",
+    "summary": "Talent Acquisition Partner (Temporary) position at unybrands in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/unybrands/jobs/6238154004",
+    "posted_at": "2026-12-31T05:00:22Z"
+  },
+  {
     "id": "ashby-relay-b1b38697-163a-44f3-9e10-79d8764e768b",
     "title": "Senior/Staff Machine Learning Scientist, Computer Vision",
     "company": "Relay",
@@ -1337,6 +1809,19 @@
     "posted_at": "2026-12-29T05:03:18Z"
   },
   {
+    "id": "gh-axiomtalentplatform-8615863002",
+    "title": "Product Lawyer",
+    "company": "Axiom Talent Platform",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Product Lawyer position at Axiom Talent Platform in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.axiomlaw.com/careers/lawyers/available-positions/8615863002?gh_jid=8615863002",
+    "posted_at": "2026-12-29T05:03:15Z"
+  },
+  {
     "id": "gh-axiomtalentplatform-8433609002",
     "title": "Intellectual Property Lawyer",
     "company": "Axiom Talent Platform",
@@ -1348,6 +1833,19 @@
     ],
     "apply_url": "https://www.axiomlaw.com/careers/lawyers/available-positions/8433609002?gh_jid=8433609002",
     "posted_at": "2026-12-29T05:03:10Z"
+  },
+  {
+    "id": "gh-axiomtalentplatform-6802614002",
+    "title": "Technology Lawyer",
+    "company": "Axiom Talent Platform",
+    "city": "London, Canada",
+    "job_type": "Other",
+    "summary": "Technology Lawyer position at Axiom Talent Platform in London, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://www.axiomlaw.com/careers/lawyers/available-positions/6802614002?gh_jid=6802614002",
+    "posted_at": "2026-12-29T05:02:41Z"
   },
   {
     "id": "gh-axiomtalentplatform-6411397002",
@@ -2412,531 +2910,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5301677007",
     "posted_at": "2026-12-24T01:22:12Z"
-  },
-  {
-    "id": "gh-thetradedesk-5285751007",
-    "title": "Business Development Director - Strategic Accounts",
-    "company": "The Trade Desk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Business Development Director - Strategic Accounts position at The Trade Desk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5285751007",
-    "posted_at": "2026-12-24T01:21:02Z"
-  },
-  {
-    "id": "gh-thetradedesk-5277887007",
-    "title": "Director, Commercial Deals & Pricing",
-    "company": "The Trade Desk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Director, Commercial Deals & Pricing position at The Trade Desk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5277887007",
-    "posted_at": "2026-12-24T01:20:47Z"
-  },
-  {
-    "id": "gh-thetradedesk-5205760007",
-    "title": "Principal UX Researcher",
-    "company": "The Trade Desk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Principal UX Researcher position at The Trade Desk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5205760007",
-    "posted_at": "2026-12-24T01:19:04Z"
-  },
-  {
-    "id": "gh-thetradedesk-5194748007",
-    "title": "Software Engineer II, Front-end",
-    "company": "The Trade Desk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Software Engineer II, Front-end position at The Trade Desk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5194748007",
-    "posted_at": "2026-12-24T01:18:50Z"
-  },
-  {
-    "id": "gh-thetradedesk-5190668007",
-    "title": "Senior Staff UX Visual Designer",
-    "company": "The Trade Desk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Staff UX Visual Designer position at The Trade Desk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5190668007",
-    "posted_at": "2026-12-24T01:18:45Z"
-  },
-  {
-    "id": "gh-syndio-6296997004",
-    "title": "Senior Manager, Deployment and Expertise (UK or US)",
-    "company": "Syndio",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Manager, Deployment and Expertise (UK or US) position at Syndio in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://synd.io/careers/?gh_jid=6296997004",
-    "posted_at": "2026-12-24T00:53:58Z"
-  },
-  {
-    "id": "gh-stripe-8477968",
-    "title": "Fraud Strategist",
-    "company": "Stripe",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Fraud Strategist position at Stripe in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8477968",
-    "posted_at": "2026-12-24T00:17:10Z"
-  },
-  {
-    "id": "ashby-hyperexponential-9cfbe70e-4291-436d-9053-24e573c1f53f",
-    "title": "Senior Account Executive, Int'l",
-    "company": "Hyperexponential",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT HYPEREXPONENTIAL (HX) At hyperexponential, we're building the AI-powered platform that enables the world's most critical decisions in a $7 trillion industry: which risks to take, and how to price them. These are decisions that shape real-world outcomes, from whether rockets successfully…",
-    "requirements": [
-      "Until now, insurance has been making billion-dollar decisions using outdated tools.",
-      "Our platform brings together data, AI and human expertise to give insurers the fastest path from submission to decision.",
-      "What began as a single product in one market has rapidly evolved into a multi-product, multi-territory platform, trusted by nearly 60 of…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hyperexponential/9cfbe70e-4291-436d-9053-24e573c1f53f",
-    "posted_at": "2026-12-23T19:46:17Z"
-  },
-  {
-    "id": "ashby-mimica-3a1c1368-d8e9-4486-9c57-e1a00a020be9",
-    "title": "Senior/Lead AI Engineer - Remote (UK)",
-    "company": "Mimica",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WHAT WE ARE BUILDING Mimica https://www.mimica.ai/careers is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity.",
-    "requirements": [
-      "Not because companies don’t want to become more efficient, but because they don’t know where to start.",
-      "Mimica automatically analyzes your team’s work, then generates the AI agents to execute it.",
-      "Our software turns everyday work into data-backed decisions, helping companies remove process bottlenecks, automate the right tasks, and…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/mimica/3a1c1368-d8e9-4486-9c57-e1a00a020be9",
-    "posted_at": "2026-12-23T19:33:21Z"
-  },
-  {
-    "id": "gh-renaissancelearning-emea-5480134008",
-    "title": "Customer Success Manager (FTC)",
-    "company": "Renaissance Learning EMEA APAC",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Customer Success Manager (FTC) position at Renaissance Learning EMEA APAC in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/renaissancelearning-emea/jobs/5480134008",
-    "posted_at": "2026-12-23T19:17:13Z"
-  },
-  {
-    "id": "lever-veeva-b835fc43-822e-4f0b-9712-06ed43f5c0ee",
-    "title": "Account Partner",
-    "company": "Veeva",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.",
-    "requirements": [
-      "At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed.",
-      "We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the…",
-      "As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment."
-    ],
-    "apply_url": "https://jobs.lever.co/veeva/b835fc43-822e-4f0b-9712-06ed43f5c0ee",
-    "posted_at": "2026-12-23T19:14:40Z"
-  },
-  {
-    "id": "gh-payhawkio-5088286101",
-    "title": "Account-Based Marketer",
-    "company": "Payhawk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Account-Based Marketer position at Payhawk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/payhawkio/jobs/5088286101",
-    "posted_at": "2026-12-23T17:59:38Z"
-  },
-  {
-    "id": "gh-payhawkio-5032202101",
-    "title": "Integrated Campaign Marketing Lead",
-    "company": "Payhawk",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Integrated Campaign Marketing Lead position at Payhawk in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/payhawkio/jobs/5032202101",
-    "posted_at": "2026-12-23T17:59:18Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4676149006",
-    "title": "Technical Project Manager",
-    "company": "SharkNinja",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Technical Project Manager position at SharkNinja in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4676149006",
-    "posted_at": "2026-12-23T17:59:04Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4736755006",
-    "title": "Senior Medical Device Complaints Specialist",
-    "company": "SharkNinja",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Medical Device Complaints Specialist position at SharkNinja in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736755006",
-    "posted_at": "2026-12-23T17:56:34Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4726707006",
-    "title": "Senior Manager, Technical Project Manager",
-    "company": "SharkNinja",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Manager, Technical Project Manager position at SharkNinja in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726707006",
-    "posted_at": "2026-12-23T17:53:17Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4718345006",
-    "title": "Senior Design Manager",
-    "company": "SharkNinja",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Senior Design Manager position at SharkNinja in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718345006",
-    "posted_at": "2026-12-23T17:50:51Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4736743006",
-    "title": "Medical Device Complaints Specialist",
-    "company": "SharkNinja",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Medical Device Complaints Specialist position at SharkNinja in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736743006",
-    "posted_at": "2026-12-23T17:47:19Z"
-  },
-  {
-    "id": "gh-sharkninjaoperatingllc-4726659006",
-    "title": "Lead Product Developer",
-    "company": "SharkNinja",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Lead Product Developer position at SharkNinja in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726659006",
-    "posted_at": "2026-12-23T17:44:53Z"
-  },
-  {
-    "id": "gh-ebury-5085719101",
-    "title": "FX Sales Associate",
-    "company": "Ebury",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "FX Sales Associate position at Ebury in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5085719101",
-    "posted_at": "2026-12-23T17:07:22Z"
-  },
-  {
-    "id": "gh-financialtimes33-5059860101",
-    "title": "Graphics journalist, Visual and Data desk (Contract role)",
-    "company": "Financial Times",
-    "city": "London, Canada",
-    "job_type": "Contract",
-    "summary": "Graphics journalist, Visual and Data desk (Contract role) position at Financial Times in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5059860101",
-    "posted_at": "2026-12-23T17:00:00Z"
-  },
-  {
-    "id": "gh-soundcloud71-8991717002",
-    "title": "Director - Data Science & Analytics",
-    "company": "SoundCloud",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Director - Data Science & Analytics position at SoundCloud in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/soundcloud71/jobs/8991717002",
-    "posted_at": "2026-12-23T16:50:12Z"
-  },
-  {
-    "id": "lever-zopa-cd337040-d055-4991-a04e-b49f8e20cfa0",
-    "title": "Customer Care Specialist",
-    "company": "Zopa",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Our Story Hello there. We started our journey back in 2005, building the first ever peer-to-peer lending company.",
-    "requirements": [
-      "You’ll work five days per week on the following shift patterns: 8am to 4:30pm 9am to 5:30pm 9:30am to 6pm 11:30am to 8pm Some bank holiday…",
-      "Fast forward to 2020 and we launched Zopa Bank.",
-      "A bank that listens to what our customers don’t like about finance and does the opposite."
-    ],
-    "apply_url": "https://jobs.lever.co/zopa/cd337040-d055-4991-a04e-b49f8e20cfa0",
-    "posted_at": "2026-12-23T16:47:40Z"
-  },
-  {
-    "id": "gh-dept-8493918",
-    "title": "Production Designer (6m FTC)",
-    "company": "DEPT®",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Production Designer (6m FTC) position at DEPT® in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8493918",
-    "posted_at": "2026-12-23T16:39:26Z"
-  },
-  {
-    "id": "gh-dept-8497873",
-    "title": "Performance Media Lead",
-    "company": "DEPT®",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Performance Media Lead position at DEPT® in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8497873",
-    "posted_at": "2026-12-23T16:20:44Z"
-  },
-  {
-    "id": "lever-zopa-1e7839a8-e791-434c-8d5e-7067416ad669",
-    "title": "Financial Crime Investigations & Decisions Lead",
-    "company": "Zopa",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Our Story Hello there. We started our journey back in 2005, building the first ever peer-to-peer lending company.",
-    "requirements": [
-      "Occasionally, you may be required to work one day at the weekend to meet business needs.",
-      "Fast forward to 2020 and we launched Zopa Bank.",
-      "A bank that listens to what our customers don’t like about finance and does the opposite."
-    ],
-    "apply_url": "https://jobs.lever.co/zopa/1e7839a8-e791-434c-8d5e-7067416ad669",
-    "posted_at": "2026-12-23T16:16:55Z"
-  },
-  {
-    "id": "ashby-stuut-ai-6ae995a7-243b-4993-a2c1-934c62cae022",
-    "title": "EMEA Partnerships Lead",
-    "company": "Stuut Ai",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
-    "requirements": [
-      "EXPERIENCE/QUALIFICATIONS: - 7-10 years of experience in European private equity, investment banking, growth equity, or consulting.",
-      "- Experience in Big 4 consulting, finance transformation, or transaction services is highly rel",
-      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/6ae995a7-243b-4993-a2c1-934c62cae022",
-    "posted_at": "2026-12-23T16:14:29Z"
-  },
-  {
-    "id": "ashby-stuut-ai-71d7b0e0-5a4d-4b17-988e-b38236285444",
-    "title": "Enterprise Account Executive - London (German or French Speaking Preferred)",
-    "company": "Stuut Ai",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
-    "requirements": [
-      "You Might Be a Fit If You… - You have an ownership mentality and are excited to take on responsibility - Have 4+ years of experience…",
-      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…",
-      "More than $3 billion has moved through the platform to date."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/71d7b0e0-5a4d-4b17-988e-b38236285444",
-    "posted_at": "2026-12-23T16:13:30Z"
-  },
-  {
-    "id": "ashby-stuut-ai-ab923b39-5cc5-4a25-b9db-4080abaddc72",
-    "title": "Forward Deployed Engineer",
-    "company": "Stuut Ai",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT STUUT Stuut is the AI coworker that runs order-to-cash for the world’s leading enterprises. Across order management, credit, collections, payments, cash application, disputes and deductions, Stuut does the work end to end and keeps going until the cash hits the bank.",
-    "requirements": [
-      "WHAT WE'RE LOOKING FOR - 5+ years as a software engineer who has shipped and owned production systems.",
-      "Over 150 companies, spanning the mid-market to the Fortune 50, including Honeywell, ZoomInfo and PerkinElmer, use Stuut to unlock up to 40%…",
-      "More than $3 billion has moved through the platform to date."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72",
-    "posted_at": "2026-12-23T16:04:34Z"
-  },
-  {
-    "id": "ashby-modal-c429f591-7a07-4c7a-b096-7c8b6b05d026",
-    "title": "GTM Associate",
-    "company": "Modal",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT US: AI NEEDS A NEW INFRASTRUCTURE LAYER. WE'RE BUILDING IT AT MODAL.",
-    "requirements": [
-      "Our team includes creators of popular open-source projects (e.g., Seaborn https://github.com/mwaskom/seaborn, Luigi…",
-      "Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud.",
-      "Each time, the company that rebuilt the layer underneath defined the decade."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/modal/c429f591-7a07-4c7a-b096-7c8b6b05d026",
-    "posted_at": "2026-12-23T15:57:09Z"
-  },
-  {
-    "id": "ashby-taktile-882a96dc-0422-4210-b01e-2bd59ee528a7",
-    "title": "GTM Systems Architect",
-    "company": "Taktile",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT TAKTILE Taktile is the Agentic Decision Platform for banking and insurance. Our platform combines data, rules, AI agents, and human expertise to enable banks and insurers to constantly improve business and consumer underwriting, customer onboarding, and claims management.",
-    "requirements": [
-      "Over 200 banks and insurers use Taktile to onboard more qualified customers, lend to the right businesses, and settle claims faster.",
-      "Our team of forward-deployed engineers enables risk, operations, and technical teams to implement, test, and refine every decision while…",
-      "Taktile is backed by leading investors including Goldman Sachs, Index Ventures, Tiger Global, Balderton Capital, and Y Combinator."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/taktile/882a96dc-0422-4210-b01e-2bd59ee528a7",
-    "posted_at": "2026-12-23T15:30:41Z"
-  },
-  {
-    "id": "ashby-trainline-bc0d648d-1792-4d20-9831-693373907710",
-    "title": "People Operations Advisor",
-    "company": "Trainline",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "About us At Trainline, our purpose is to empower greener travel choices, connecting people and places. https://www.thetrainline.com/terms/sustainability-faqs Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our…",
-    "requirements": [
-      "By building a better train travel experience, we help more people choose rail - creating a positive impact for customers, our business and…",
-      "Great journeys start with Trainline 🚄 We’re Europe’s leading independent rail platform, helping millions of travellers find and book the…",
-      "Our job is to make the green travel choice the best choice."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/trainline/bc0d648d-1792-4d20-9831-693373907710",
-    "posted_at": "2026-12-23T15:29:17Z"
-  },
-  {
-    "id": "ashby-trainline-bef6bea0-e1de-4baa-a855-8d5a333771fe",
-    "title": "Senior Advertising Sales Manager, Trainline Media",
-    "company": "Trainline",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "About us At Trainline, our purpose is to empower greener travel choices, connecting people and places. https://www.thetrainline.com/terms/sustainability-faqs Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our…",
-    "requirements": [
-      "By building a better train travel experience, we help more people choose rail - creating a positive impact for customers, our business and…",
-      "Great journeys start with Trainline 🚄 We’re Europe’s leading independent rail platform, helping millions of travellers find and book the…",
-      "Our job is to make the green travel choice the best choice."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/trainline/bef6bea0-e1de-4baa-a855-8d5a333771fe",
-    "posted_at": "2026-12-23T15:29:12Z"
-  },
-  {
-    "id": "ashby-scarlet-3c4de6bd-bae1-489b-a03f-3cbfa893b68c",
-    "title": "Certification Program Engineer",
-    "company": "Scarlet",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "WE PULL MEDICAL TECHNOLOGY FROM THE FUTURE TO SOLVE HUMAN HEALTH. Scarlet is authorised to assess and certify medical devices.",
-    "requirements": [
-      "Scarlet is authorised to assess and certify medical devices.",
-      "We combine clinical, technical and regulatory expertise with AI agents and software so rigorous certification can keep pace with product…",
-      "Our customers have cut a year or more from their certification timelines for new AI-enabled medical devices and shortened product-update…",
-      "ABOUT THE ROLE As a Certification Program Engineer at Scarlet, you will help safe medical technologies reach patients sooner by running and…",
-      "You will own operational delivery across customer certification programs, working closely with auditors, assessors and account managers."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/scarlet/3c4de6bd-bae1-489b-a03f-3cbfa893b68c",
-    "posted_at": "2026-12-23T15:05:00Z"
-  },
-  {
-    "id": "gh-assemblyai-4752669005",
-    "title": "Applied AI Engineer",
-    "company": "AssemblyAI",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Applied AI Engineer position at AssemblyAI in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/assemblyai/jobs/4752669005",
-    "posted_at": "2026-12-23T14:55:33Z"
-  },
-  {
-    "id": "gh-octopuslegacy-4963485101",
-    "title": "Lifecycle Marketing Manager",
-    "company": "Octopus Legacy",
-    "city": "London, Canada",
-    "job_type": "Other",
-    "summary": "Lifecycle Marketing Manager position at Octopus Legacy in London, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/octopuslegacy/jobs/4963485101",
-    "posted_at": "2026-12-23T14:46:02Z"
-  },
-  {
-    "id": "ashby-axle-careers-c57ac676-73c4-46a1-a965-5c0792132247",
-    "title": "Biz Ops",
-    "company": "Axle Careers",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries.",
-    "requirements": [
-      "We control hundreds of thousands of energy assets.",
-      "We’re building in a legacy industry and moving gigawatt-hours of electrons in the real world, but we operate at lightning speed, and we’re…",
-      "We’re proud to be supported by world-leading investors, including Energize Capital and Accel."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/axle-careers/c57ac676-73c4-46a1-a965-5c0792132247",
-    "posted_at": "2026-12-23T14:38:20Z"
-  },
-  {
-    "id": "ashby-axle-careers-79036317-9f82-44b8-9c94-7a62416d7435",
-    "title": "Commercial",
-    "company": "Axle Careers",
-    "city": "London, Canada",
-    "job_type": "Full-time",
-    "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries.",
-    "requirements": [
-      "We’re looking for someone with strong commercial instincts, a sharp GTM mindset, and the ability to operate comfortably in technical…",
-      "You will have the ability to make an immediate contribution to our rapidly increasing revenue growth - Owning new customer acquisition…",
-      "We control hundreds of thousands of energy assets."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/axle-careers/79036317-9f82-44b8-9c94-7a62416d7435",
-    "posted_at": "2026-12-23T14:38:01Z"
   }
 ]

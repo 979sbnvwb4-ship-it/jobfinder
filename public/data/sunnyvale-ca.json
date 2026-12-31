@@ -132,6 +132,19 @@
     "posted_at": "2026-12-30T12:14:56Z"
   },
   {
+    "id": "gh-tensordyne-8990023002",
+    "title": "Staff Mechanical Engineer",
+    "company": "Tensordyne",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Staff Mechanical Engineer position at Tensordyne in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/tensordyne/jobs/8990023002",
+    "posted_at": "2026-12-29T23:21:58Z"
+  },
+  {
     "id": "gh-coreweave-4709392006",
     "title": "Senior Software Engineer II, Kubernetes",
     "company": "CoreWeave",
@@ -1096,6 +1109,19 @@
     "posted_at": "2026-12-21T19:10:47Z"
   },
   {
+    "id": "gh-coreweave-4727743006",
+    "title": "Staff Technical Program Manager, Inference",
+    "company": "CoreWeave",
+    "city": "Sunnyvale, CA",
+    "job_type": "Other",
+    "summary": "Staff Technical Program Manager, Inference position at CoreWeave in Sunnyvale, CA. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4727743006&board=coreweave&gh_jid=4727743006",
+    "posted_at": "2026-12-21T19:00:52Z"
+  },
+  {
     "id": "gh-doordashusa-7967848",
     "title": "Principal Machine Learning Engineer, Consumer",
     "company": "DoorDash USA",
@@ -1772,56 +1798,5 @@
     ],
     "apply_url": "https://job-boards.eu.greenhouse.io/lotusworks/jobs/5079779101",
     "posted_at": "2026-12-17T15:06:21Z"
-  },
-  {
-    "id": "gh-coreweave-4735802006",
-    "title": "Staff Technical Program Manager – Inference",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Establish success metrics, dashboards, and operating cadences to measure platform adoption, customer experience, delivery predictability…",
-      "Who You Are: Bachelor’s degree in a technical field or equivalent practical experience.",
-      "8+ years of technical program management experience in distributed systems, cloud infrastructure, or AI/ML platform engineering.",
-      "Proven experience driving large-scale, cross-functional technical programs from concept to production in complex, multi-team environments.",
-      "Experience delivering platform capabilities involving distributed systems, APIs, developer tooling, or enterprise cloud services."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4735802006&board=coreweave&gh_jid=4735802006",
-    "posted_at": "2026-12-17T07:33:29Z"
-  },
-  {
-    "id": "gh-coreweave-4727743006",
-    "title": "Staff Technical Program Manager, Inference",
-    "company": "CoreWeave",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "Who You Are: Bachelor’s degree in a technical field or equivalent practical experience.",
-      "8+ years of technical program management experience in distributed systems, cloud infrastructure, or AI/ML platform engineering.",
-      "Proven experience driving large-scale infrastructure or platform programs from concept to production in complex, cross-functional…",
-      "Excellent written and verbal communication skills, with the ability to align engineering, product, infrastructure, and customer-facing…",
-      "Experience with inference-serving systems, model onboarding workflows, rollout strategies, and observability tooling."
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4727743006&board=coreweave&gh_jid=4727743006",
-    "posted_at": "2026-12-17T07:32:59Z"
-  },
-  {
-    "id": "gh-tensordyne-8990023002",
-    "title": "Staff Mechanical Engineer",
-    "company": "Tensordyne",
-    "city": "Sunnyvale, CA",
-    "job_type": "Other",
-    "summary": "About Tensordyne Artificial intelligence (AI) is transforming our world. It can perform cognitive functions that previously only humans could do, such as perceiving interactions across different modalities and environments - with the ability to quickly learn and then solve complex problems.",
-    "requirements": [
-      "It can perform cognitive functions that previously only humans could do, such as perceiving interactions across different modalities and…",
-      "degree in Mechanical Engineering.",
-      "10+ years of mechanical engineering and experience with product-cycle aspects therein.",
-      "Hands-on experience in CAD design, as well as understanding mechanical and thermal design areas.",
-      "Experience in Solidworks, PTC Creo or equivalent."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tensordyne/jobs/8990023002",
-    "posted_at": "2026-12-17T04:12:58Z"
   }
 ]
