@@ -1,5 +1,20 @@
 [
   {
+    "id": "ashby-creatoriq-8f095446-aedd-4cf4-9788-adb125677fcf",
+    "title": "Product Manager, Messaging",
+    "company": "Creatoriq",
+    "city": "Ontario, Canada",
+    "job_type": "Full-time",
+    "summary": "PRODUCT MANAGER, MESSAGING We’re looking for a Product Manager who wants to own how brands actually talk to creators at scale. This role owns CreatorIQ’s messaging product: the unified inbox and composer that creator marketing teams live in every day, the sending infrastructure underneath it, and…",
+    "requirements": [
+      "In this role, you'll get to: - Take real ownership of the creator messaging experience end to end — inbox, composer, threads, templates —…",
+      "Messaging is where creator relationships are won or lost, and the opportunity is to let AI do the work a manager currently does one message…",
+      "If you love turning a messy, high-volume communication problem into workflows that marketers trust — and you have the taste to tell when…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/creatoriq/8f095446-aedd-4cf4-9788-adb125677fcf",
+    "posted_at": "2026-12-30T19:33:54Z"
+  },
+  {
     "id": "gh-mattermost-5495459008",
     "title": "Product Marketing Director",
     "company": "Mattermost",
@@ -82,6 +97,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7721851",
     "posted_at": "2026-12-29T12:07:10Z"
+  },
+  {
+    "id": "gh-reddit-7131934",
+    "title": "Machine Learning Engineer",
+    "company": "Reddit",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "Machine Learning Engineer position at Reddit in Ontario, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
+    "posted_at": "2026-12-24T15:39:36Z"
   },
   {
     "id": "gh-fivetran-7998054003",
@@ -582,37 +610,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4437969009",
     "posted_at": "2026-12-17T01:46:06Z"
-  },
-  {
-    "id": "gh-samsara-8207928",
-    "title": "Account Development Representative - Canada",
-    "company": "Samsara",
-    "city": "Ontario, Canada",
-    "job_type": "Internship",
-    "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping…",
-    "requirements": [
-      "In this role, you will: Provide a timely response to inquiries from prospective customers, and book demos of Samsara’s products Receive…",
-      "As most roles are not required to be in the office, we are able to hire remotely where Samsara has an established presence.",
-      "If a role is required to be in a certain location and candidates do not have work authorization for that location, Samsara will conduct an…",
-      "If the role is not required to be in a specific location, Samsara will move forward with the remote location that works best for the…",
-      "All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company."
-    ],
-    "apply_url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
-    "posted_at": "2026-12-16T21:45:01Z"
-  },
-  {
-    "id": "gh-reddit-7131934",
-    "title": "Machine Learning Engineer",
-    "company": "Reddit",
-    "city": "Ontario, Canada",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "What You’ll Work On As a Machine Learning Engineer at Reddit, you will design and build production ML systems that power core experiences…",
-      "Partner cross-functionally with Product, Data Science, Infrastructure, and Engineering teams to translate complex problems into ML…",
-      "Every day, Reddit users submit, vote, and comment on the topics they care most about."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
-    "posted_at": "2026-12-16T16:41:35Z"
   }
 ]

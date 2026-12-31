@@ -1,5 +1,54 @@
 [
   {
+    "id": "gh-raft-6303011004",
+    "title": "Senior Engineer",
+    "company": "Raft Company Website",
+    "city": "Costa Mesa, CA",
+    "job_type": "Other",
+    "summary": "All of the programs we support require U.S. citizenship to be eligible for employment.",
+    "requirements": [
+      "All work must be conducted within the continental U.S.",
+      "Required Qualifications: Experience with backend languages such as Java, Go, Python Experience using Kafka and Delta Lake Educational…",
+      "We must live the customer-obsessed mindset, always."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/raft/jobs/6303011004",
+    "posted_at": "2026-12-30T21:56:49Z"
+  },
+  {
+    "id": "gh-andurilindustries-5075670007",
+    "title": "Senior Technical Program Manager, Release, Mission Autonomy",
+    "company": "Anduril Industries",
+    "city": "Costa Mesa, CA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "You'll bring both strategic systems thinking and execution excellence: blending your ability to proactively identify dependencies and…",
+      "Rapidly assess technical risks and identify critical release blockers, developing actionable plans to drive issues to resolution Continuous…",
+      "Demonstrated ability to thrive and provide strategic direction in ambiguous, rapidly evolving environments with minimal oversight.",
+      "Bachelor's degree in Computer Science, Engineering, or a related technical field."
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5075670007?gh_jid=5075670007",
+    "posted_at": "2026-12-30T19:48:31Z"
+  },
+  {
+    "id": "gh-andurilindustries-5247776007",
+    "title": "Product Manager, Group 5 Mission Autonomy Aviation SME",
+    "company": "Anduril Industries",
+    "city": "Costa Mesa, CA",
+    "job_type": "Other",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
+    "requirements": [
+      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
+      "Collaborate with engineering teams to implement requirements Work collaboratively with cross-functional teams, including software…",
+      "Desire to see the product meet the need of the end customer Strong analytical skills, with the ability to interpret test data, diagnose…",
+      "Up to 25% travel as required for customer engagements and product development activities Active U.S.",
+      "Top Secret security clearance and experience with Special Access Programs PREFERRED QUALIFICATIONS 5th generation aircraft pilot experience…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5247776007?gh_jid=5247776007",
+    "posted_at": "2026-12-30T16:32:56Z"
+  },
+  {
     "id": "gh-andurilindustries-5247769007",
     "title": "Program Manager, Open Architecture - Active Clearance",
     "company": "Anduril Industries",
@@ -2974,57 +3023,6 @@
       "Understanding of core supply chain elements—sourcing, procurement, inventory, and payment—and an eagerness to continuously deepen your…"
     ],
     "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5188138007?gh_jid=5188138007",
-    "posted_at": "2026-12-23T00:46:20Z"
-  },
-  {
-    "id": "gh-andurilindustries-5266125007",
-    "title": "Director, Business Development – Connected Warfare (International / APAC)",
-    "company": "Anduril Industries",
-    "city": "Costa Mesa, CA",
-    "job_type": "Internship",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "You must be comfortable rolling up your sleeves to set up hardware demonstrations, brief technical officers on tactical networking, draft…",
-      "REQUIRED QUALIFICATIONS In-Region Presence: Must currently reside in, or be fully willing to relocate as an in-region expatriate to Tokyo…",
-      "10+ Years of Direct Sales & Capture Track Record: Proven background in defense business development, commercial capture, or technical…",
-      "Proven Commercial Hunter DNA: Demonstrated ability to close business under challenging procurement conditions."
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5266125007?gh_jid=5266125007",
-    "posted_at": "2026-12-23T00:46:20Z"
-  },
-  {
-    "id": "gh-andurilindustries-5142328007",
-    "title": "Director, Business Development - Devices (Bluechip)",
-    "company": "Anduril Industries",
-    "city": "Costa Mesa, CA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "Foster a creative, high-ownership culture, and proactively assess team skills versus needs to identify development and recruitment…",
-      "Required Qualifications Minimum of 10 years of business development, capture, and/or direct sales experience, with a verifiable track…",
-      "Proven ability to build a pipeline from zero and close multi-million-dollar hardware deals against entrenched incumbents.",
-      "Direct experience selling or capturing physical devices, ruggedized hardware, or mission compute — not pure SaaS, cloud, or software…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5142328007?gh_jid=5142328007",
-    "posted_at": "2026-12-23T00:46:20Z"
-  },
-  {
-    "id": "gh-andurilindustries-5142812007",
-    "title": "Director, Business Development - SkillBridge",
-    "company": "Anduril Industries",
-    "city": "Costa Mesa, CA",
-    "job_type": "Other",
-    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology.",
-    "requirements": [
-      "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor…",
-      "If qualified for the role, you will interview with a team that best matches your background/experience and location preference.",
-      "You must project the company’s ethos, conveying insights that illustrate our approach to building next-generation defense technology and…",
-      "REQUIRED QUALIFICATIONS Proven experience in business development, strategy development, or development program management Ability to…",
-      "Secret security clearance Eligible for DoW SkillBridge Program PREFERRED QUALIFICATIONS High ownership and ability to work in a fast-paced…"
-    ],
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5142812007?gh_jid=5142812007",
     "posted_at": "2026-12-23T00:46:20Z"
   }
 ]
