@@ -223,6 +223,23 @@
     "posted_at": "2026-12-21T13:47:20Z"
   },
   {
+    "id": "gh-graphcore-8990177002",
+    "title": "Senior Software Engineer in Test - Firmware & Systems",
+    "company": "Graphcore",
+    "city": "Bristol, UK",
+    "job_type": "Other",
+    "summary": "About the job Bringing system software components together and making each release dependable across the stack. Graphcore's AI compute depends on hardware, firmware and software working together.",
+    "requirements": [
+      "What we’re looking for Experience in low-level system testing and integration, including firmware Experience working with RTOS and complex…",
+      "Experience with server-class systems, OpenBMC or Zephyr, and QEMU or similar emulation environments.",
+      "While we have outlined a set of requirements, we value transferable skills and diverse experiences.",
+      "Benefits Flexible working: Balance your work and personal life with greater flexibility Generous leave: Take time to rest, recharge and…",
+      "Sponsorship Applicants must have the legal right to work in Poland."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8990177002",
+    "posted_at": "2026-12-21T10:28:43Z"
+  },
+  {
     "id": "gh-deliveroo-8413779",
     "title": "Merchant Onboarding Specialist (Launcher)",
     "company": "Deliveroo",
@@ -234,108 +251,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8413779",
     "posted_at": "2026-12-19T06:53:53Z"
-  },
-  {
-    "id": "gh-graphcore-8458643002",
-    "title": "Director, Silicon DFT",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "Director, Silicon DFT position at Graphcore in Bristol, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8458643002",
-    "posted_at": "2026-12-18T16:09:40Z"
-  },
-  {
-    "id": "gh-graphcore-8223577002",
-    "title": "Principal Debug Validation Engineer",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "Principal Debug Validation Engineer position at Graphcore in Bristol, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8223577002",
-    "posted_at": "2026-12-18T15:15:51Z"
-  },
-  {
-    "id": "gh-graphcore-8968201002",
-    "title": "Machine Learning Engineering Manager",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "About the job As a Machine Learning Engineering Manager in Applied AI, you’ll lead and develop engineers optimising models for Graphcore hardware. You’ll stay close to technical decisions, with scope for hands-on work alongside people management.",
-    "requirements": [
-      "Experience guiding substantial engineering work by agreeing priorities and expectations, reviewing progress and resolving problems across…",
-      "Experience developing engineers through mentoring, technical leadership or line management, with clear feedback and communication of…",
-      "Strong machine learning foundations, including hardware-accelerated model training, optimisation and evaluation, with experience…",
-      "Proficiency in a deep learning framework such as PyTorch or JAX, plus strong Python or C++ development skills.",
-      "Experience designing and evaluating ML experiments and using benchmarking and profiling to assess technical approaches."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8968201002",
-    "posted_at": "2026-12-18T13:56:10Z"
-  },
-  {
-    "id": "gh-graphcore-8963908002",
-    "title": "Staff AI Research Engineer",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Engineer in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
-    "requirements": [
-      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
-      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
-      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
-      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
-      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
-    "posted_at": "2026-12-18T13:55:37Z"
-  },
-  {
-    "id": "gh-graphcore-8963925002",
-    "title": "Staff AI Research Scientist",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "About the job Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware. As a Staff AI Research Scientist in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation.",
-    "requirements": [
-      "Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale.",
-      "What we’re looking for A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics…",
-      "Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.",
-      "Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.",
-      "Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
-    "posted_at": "2026-12-18T13:55:37Z"
-  },
-  {
-    "id": "gh-graphcore-8632581002",
-    "title": "AI Research Engineer",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "AI Research Engineer position at Graphcore in Bristol, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8632581002",
-    "posted_at": "2026-12-18T13:31:37Z"
-  },
-  {
-    "id": "gh-graphcore-8990177002",
-    "title": "Senior Software Engineer",
-    "company": "Graphcore",
-    "city": "Bristol, UK",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer position at Graphcore in Bristol, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8990177002",
-    "posted_at": "2026-12-18T08:48:46Z"
   }
 ]

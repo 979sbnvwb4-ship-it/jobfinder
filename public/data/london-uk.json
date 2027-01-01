@@ -1,5 +1,338 @@
 [
   {
+    "id": "gh-nebius-5088575101",
+    "title": "Senior Technical Program Manager – GPU & Cloud Capacity Planning (Agentic Search)",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "We are particularly interested in hearing from Site Reliability Engineers (SREs), infrastructure-focused Technical Program Managers and…",
+      "What we expect from you A strong understanding of and experience with IaaS cloud infrastructure, both from a customer perspective and in…",
+      "Hands-on experience with Excel, Grafana and analytical databases.",
+      "Strong skills in designing and managing processes, stakeholder management and vendor management.",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5088575101",
+    "posted_at": "2027-01-01T18:51:18Z"
+  },
+  {
+    "id": "gh-nebius-5086441101",
+    "title": "Capacity Manager (Agentic Search)",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "What we expect from you A strong understanding of and experience with IaaS cloud infrastructure, both from a customer perspective and in…",
+      "Hands-on experience with Excel, Grafana and analytical databases.",
+      "Strong skills in designing and managing processes, stakeholder management and vendor management.",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5086441101",
+    "posted_at": "2027-01-01T18:51:06Z"
+  },
+  {
+    "id": "gh-coreweaveu-4739488006",
+    "title": "Technical Solutions Manager - EMEA",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the Team The Field Engineering organization at CoreWeave is dedicated to ensuring every customer running AI workloads at scale has a…",
+      "in Computer Science or a related technical discipline, or equivalent experience 5+ years of experience in technical program management…",
+      "Experience with multiple staples of leadership, with the ability to work in a bottom-up leadership-style organization that focuses on…",
+      "Demonstrated experience with proactive self-management, with examples of recognizing when to seek help and is willing to ask for it in a…",
+      "Preferred Skills: Experience with client management within a cloud infrastructure landscape, ideally with an understanding of the…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739488006&board=coreweaveu&gh_jid=4739488006",
+    "posted_at": "2027-01-01T15:14:01Z"
+  },
+  {
+    "id": "gh-coreweaveu-4739522006",
+    "title": "Specialist Field Engineer - EMEA - Field Ops",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Qualifications: 5+ years in infrastructure operations, site reliability, HPC operations or field engineering for large compute environments.",
+      "Hands-on experience operating GPU or HPC clusters, including hardware troubleshooting, firmware and node lifecycle management.",
+      "Strong Linux skills and scripting ability in Python or Bash.",
+      "Working knowledge of Kubernetes or Slurm, and of observability tooling.",
+      "Education: Bachelor's degree in a technical field or equivalent practical experience."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739522006&board=coreweaveu&gh_jid=4739522006",
+    "posted_at": "2027-01-01T15:13:20Z"
+  },
+  {
+    "id": "gh-sonyinteractiveentertainmentglobal-6300613004",
+    "title": "Senior Manager, Audit",
+    "company": "PlayStation Global",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work.",
+    "requirements": [
+      "This position requires strong leadership, business acumen and the ability to build effective relationships with senior stakeholders across…",
+      "What we're looking for: 12+ years of relevant professional experience within internal audit, public accounting, finance, risk management or…",
+      "Proven audit leadership experience in a complex, global matrix organisation, with a focus on commercial operations, revenue models and the…",
+      "Qualified Chartered Accountant (ACA, ACCA, CA), Certified Public Accountant (CPA) or equivalent professional qualification.",
+      "Demonstrated experience leading, managing and developing high-performing audit teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6300613004",
+    "posted_at": "2027-01-01T11:00:00Z"
+  },
+  {
+    "id": "gh-coreweaveu-4732315006",
+    "title": "Senior Network Engineer II",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role: Quickly adapt to a rapidly changing environment and learn new emerging networking technologies Design and deploy consistent…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "The starting salary will be determined by job-related knowledge, skills, experience, and the market location.",
+      "To fulfill our obligation to protect client data, successful applicants offered employment with CoreWeave will be required to complete a…",
+      "With respect to transfers originating from the UK or the European Economic Area (\"EEA\") to a country outside the UK or the EEA, we…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4732315006&board=coreweaveu&gh_jid=4732315006",
+    "posted_at": "2027-01-01T08:45:29Z"
+  },
+  {
+    "id": "gh-coreweaveu-4691957006",
+    "title": "Senior Global Supply Chain Manager - EMEA",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are 10+ years of progressive experience in global supply chain management, including demonstrated leadership experience.",
+      "Solid working knowledge of international trade compliance, customs clearance procedures, incoterms, and regional VAT/duty structures.",
+      "Proven proficiency in enterprise ERP systems (e.g., SAP, Oracle, NetSuite) and modern supply chain planning software.",
+      "Demonstrated experience developing supply chain risk mitigation frameworks, safety stock policies, and business continuity plans.",
+      "Preferred: Bachelor’s or Master’s degree in Supply Chain Management, Business, Engineering, or a related technical discipline."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4691957006&board=coreweaveu&gh_jid=4691957006",
+    "posted_at": "2027-01-01T08:43:38Z"
+  },
+  {
+    "id": "gh-coreweaveu-4732320006",
+    "title": "Staff Software Engineer — Network Development",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "A solid understanding of networking fundamentals is required, but deep network engineering expertise is not.",
+      "Mentor other engineers, review code and designs, and help grow the technical skills of the team.",
+      "Who You Are: 8 or more years of professional software engineering experience, ideally building and operating production infrastructure…",
+      "Strong proficiency in Python and Go.",
+      "Solid understanding and experience in CI/CD (testing, code review, maintaining continuous builds and deployments)."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4732320006&board=coreweaveu&gh_jid=4732320006",
+    "posted_at": "2027-01-01T08:37:31Z"
+  },
+  {
+    "id": "gh-reddit-8487714",
+    "title": "Senior Marketing Science Partner, App Dev - EMEA",
+    "company": "Reddit",
+    "city": "London, UK",
+    "job_type": "Internship",
+    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
+    "requirements": [
+      "This individual will be a key partner to our sales team, fusing best practices, industry knowledge, and critical thinking in order to help…",
+      "Measurement knowledge including attitudinal survey research, offline and online sales/ROI measurement, impression/attribution/conversion…",
+      "Develop and support our go-to-market teams in EMEA with your measurement expertise, industry knowledge, and insights specific to market…",
+      "The ideal candidate is someone who possesses the ability to collaborate effectively, identify & understand issues, and work effectively to…",
+      "6+ years in ad research or ad tech – at a research vendor, media owner, client or agency partner."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8487714",
+    "posted_at": "2027-01-01T08:31:01Z"
+  },
+  {
+    "id": "gh-reddit-8487219",
+    "title": "Senior Marketing Science Partner - EMEA",
+    "company": "Reddit",
+    "city": "London, UK",
+    "job_type": "Internship",
+    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
+    "requirements": [
+      "This individual will be a key partner to our sales team, fusing best practices, industry knowledge, and critical thinking in order to help…",
+      "Measurement knowledge including attitudinal survey research, offline and online sales/ROI measurement, impression/attribution/conversion…",
+      "Develop and support our go-to-market teams in EMEA with your measurement expertise, industry knowledge, and insights specific to market…",
+      "The ideal candidate is someone who possesses the ability to collaborate effectively, identify & understand issues, and work effectively to…",
+      "5+ years in ad research or ad tech – at a research vendor, media owner, client or agency partner."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8487219",
+    "posted_at": "2027-01-01T08:31:00Z"
+  },
+  {
+    "id": "gh-coveoen-8976446002",
+    "title": "Director, Partner Success",
+    "company": "Coveo",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Build the foundation for partner-led customer success at Coveo Ready to shape how our partners drive customer success on a global scale? Coveo helps over 700 organizations transform their data into personalized, high-impact digital experiences.",
+    "requirements": [
+      "As our Director, Partner Success, you will: Define and lead the Partner Success strategy across the entire partner lifecycle, from initial…",
+      "Drive cross-functional collaboration across Support, Technical Success and Professional Services, including paid engagements, while…",
+      "Define and report on partner performance metrics to the Chief Customer Officer and leadership, tracking implementation success, business…",
+      "Here is what will qualify you for the role: At least 10 years of experience in partner success, implementation or delivery within an…",
+      "Strong relationship-building and influencing skills, with experience working with partners ranging from boutique firms to global systems…"
+    ],
+    "apply_url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8976446002",
+    "posted_at": "2027-01-01T08:16:17Z"
+  },
+  {
+    "id": "gh-ensono-4758113005",
+    "title": "Client Engagement Partner",
+    "company": "Ensono",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Ensono is a private equity-backed global business headquartered in the USA, with a strong reputation as a leading managed services provider and digital business enabler. We exist to serve our clients, enabling them to achieve incredible business outcomes by leveraging our portfolio of capabilities…",
+    "requirements": [
+      "Experience of creating opportunities from whitespace, opening up new business units and converting complex client needs into high-value…",
+      "Strong enterprise solution-selling experience within managed services, cloud, digital transformation, consulting or an adjacent technology…",
+      "Experience of leading complex, multi-stakeholder sales cycles and virtual pursuit teams from prospecting to contract signature.",
+      "Ability to connect Ensono capabilities to measurable client outcomes and build compelling commercial value propositions.",
+      "Exceptional communication, presentation, negotiation and influencing skills."
+    ],
+    "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4758113005",
+    "posted_at": "2027-01-01T08:07:04Z"
+  },
+  {
+    "id": "gh-ensono-4755729005",
+    "title": "Sales Manager, Partners & Advisors",
+    "company": "Ensono",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Sales Manager, Partners & Advisors Who are we? At Ensono, our purpose is to be a relentless ally, disrupting the status quo and enabling our clients to Do Great Things.",
+    "requirements": [
+      "What you will bring to Ensono Significant experience in business development or new logo sales, partner management, alliances, channel…",
+      "Strong commercial focus, with the ability to move partner relationships from strategic discussion into measurable lead generation and sales…",
+      "Experience developing joint business plans, account maps, go-to-market propositions and co-sell motions.",
+      "Strong stakeholder-management skills, with the credibility to engage partner executives, sales leaders, account teams and technical…",
+      "Strong communication, presentation and relationship-building skills."
+    ],
+    "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4755729005",
+    "posted_at": "2027-01-01T08:06:11Z"
+  },
+  {
+    "id": "gh-scopely-5428783008",
+    "title": "Senior Product Manager (Roadmap) - Star Trek Fleet Command",
+    "company": "Scopely",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Scopely is looking for a Senior Product Manager to join our Star Trek™ Fleet Command team in London on a hybrid basis. Star Trek Fleet Command's ongoing success goes from strength to strength.",
+    "requirements": [
+      "What We're Looking For Extensive experience in product management, ideally with significant responsibility on a F2P mobile game…",
+      "Whether building global sensations like “MONOPOLY GO!” from the ground up, or expanding through strategic acquisitions, including the…",
+      "Our in-house developed 4X MMO was launched in 2018 and continues to evolve, being consistently one of the top grossing Massive Multiplayer…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/scopely/jobs/5428783008?gh_jid=5428783008",
+    "posted_at": "2027-01-01T08:02:56Z"
+  },
+  {
+    "id": "gh-ripple-8511562",
+    "title": "Organic Growth Marketing Manager/ SEO & AEO Manager",
+    "company": "Ripple",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "At Ripple, we’re building a world where value moves like information does today. It’s big, it’s bold, and we’re already doing it.",
+    "requirements": [
+      "And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs.",
+      "WHAT YOU'LL BRING: 6 to 8+ years in SEO, organic growth or web growth marketing at a B2B company.",
+      "Hands-on AEO experience: you have measured and improved how a brand shows up in AI answers.",
+      "Strong technical SEO, and experience managing an agency.",
+      "Experience running A/B tests in a tool such as VWO or Optimizely."
+    ],
+    "apply_url": "https://ripple.com/careers/all-jobs/job/8511562?gh_jid=8511562",
+    "posted_at": "2027-01-01T08:02:34Z"
+  },
+  {
+    "id": "gh-okta-8456152",
+    "title": "Sales Strategy & Operations Manager, WEMEA & CEE",
+    "company": "Okta",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
+    "requirements": [
+      "Requirements 8+ years of related experience in a professional role with a Bachelor’s degree; or 6+ years with a Master’s degree; or 3+…",
+      "Direct experience contributing to or leading annual planning processes, specifically capacity planning, territory design, and quota setting.",
+      "Deep proficiency in Salesforce.com (SFDC), Anaplan, Google Workspace, Tableau, and advanced data visualization and reporting tools.",
+      "Exceptional analytical and quantitative skills, paired with strong attention to detail in data hygiene, process governance, and operational…",
+      "Proven ability to influence stakeholders across all levels of an organization, backed by strong written and verbal communication skills and…"
+    ],
+    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8456152",
+    "posted_at": "2027-01-01T08:02:25Z"
+  },
+  {
+    "id": "gh-pitchbookdata-4726339006",
+    "title": "Employee Engagement Specialist",
+    "company": "PitchBook Data",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "At PitchBook, a Morningstar company, we are always looking forward. We continue to innovate, evolve, and invest in ourselves to bring out the best in everyone.",
+    "requirements": [
+      "The People team fosters a culture of collaboration, and we hold ourselves to a high bar to consistently deliver an exceptional employee…",
+      "We push ourselves to continuously learn while leveraging diverse skill sets and perspectives to create employee-centric programs that are…",
+      "As our Employee Engagement Specialist in London, you will play a crucial role in shaping day-to-day employee experience and bringing…",
+      "Your positive attitude and behind the scenes efforts make the employee experience at PitchBook unique.",
+      "Primary Job Responsibilities: Own and execute monthly engagement programming that fosters genuine connection across teams and offices with…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4726339006",
+    "posted_at": "2027-01-01T08:02:05Z"
+  },
+  {
+    "id": "gh-pitchbookdata-4730233006",
+    "title": "People Experience Coordinator",
+    "company": "PitchBook Data",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "At PitchBook, a Morningstar company, we are always looking forward. We continue to innovate, evolve, and invest in ourselves to bring out the best in everyone.",
+    "requirements": [
+      "The People team fosters a culture of collaboration, and we hold ourselves to a high bar to consistently deliver an exceptional employee…",
+      "We push ourselves to continuously learn while leveraging diverse skill sets and perspectives to create employee-centric programs that are…",
+      "As our People Experience Coordinator in London, you will play a crucial role in shaping day-to-day employee experience and bringing…",
+      "Your positive attitude and behind the scenes efforts make the employee experience at PitchBook unique.",
+      "Primary Job Responsibilities: Own and execute monthly engagement programming that fosters genuine connection across teams and offices with…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4730233006",
+    "posted_at": "2027-01-01T08:02:05Z"
+  },
+  {
+    "id": "gh-capitalontap-7895618002",
+    "title": "Engineering Team Lead",
+    "company": "Capital on Tap",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "We’re Capital on Tap 👋 💳 Capital on Tap started because small businesses were underserved. Big banks were slow, their products weren't fit for purpose, and small business owners often couldn't access what they needed.",
+    "requirements": [
+      "Provide mentorship, constructive feedback, and foster a culture of collaboration and continuous improvement Address underperformance…",
+      "We set out to fix that.",
+      "Today we're a financial platform - not just a credit card company."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/7895618002",
+    "posted_at": "2027-01-01T08:00:00Z"
+  },
+  {
+    "id": "gh-capitalontap-8556135002",
+    "title": "Senior Software Engineer",
+    "company": "Capital on Tap",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "We’re Capital on Tap 👋 💳 Capital on Tap started because small businesses were underserved. Big banks were slow, their products weren't fit for purpose, and small business owners often couldn't access what they needed.",
+    "requirements": [
+      "What You’ll Be Doing Designing and building robust, scalable solutions in .Net/C#, taking full ownership of the SDLC from concept through…",
+      "Not just years in the seat, but ownership, judgement, and the ability to operate with ambiguity Strong testing practices across unit and…",
+      "We set out to fix that."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8556135002",
+    "posted_at": "2027-01-01T08:00:00Z"
+  },
+  {
     "id": "gh-mongodb-8406014",
     "title": "EAE AI Sales Specialist - UKI",
     "company": "MongoDB",
@@ -999,6 +1332,663 @@
     ],
     "apply_url": "https://glginsights.com/careers/jobs/7990100003?gh_jid=7990100003",
     "posted_at": "2026-12-31T20:20:55Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990101003",
+    "title": "Client Success Associate (Financial Services) - Italian Speaker - April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Italian Speaking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990101003?gh_jid=7990101003",
+    "posted_at": "2026-12-31T20:20:55Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990104003",
+    "title": "Client Success Associate (Financial Services) - Spanish Speaker - April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Spanish Speaking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990104003?gh_jid=7990104003",
+    "posted_at": "2026-12-31T20:20:55Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990114003",
+    "title": "Client Success Associate (Financial Services) - Swedish Speaker - April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Swedish Speaking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990114003?gh_jid=7990114003",
+    "posted_at": "2026-12-31T20:20:55Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7567370003",
+    "title": "Client Success Associate - Corporate",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and most varied source…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7567370003?gh_jid=7567370003",
+    "posted_at": "2026-12-31T20:20:42Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7996033003",
+    "title": "Client Success Associate (Consulting) - English Speaker - February and April Start, 2027",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and most varied source…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7996033003?gh_jid=7996033003",
+    "posted_at": "2026-12-31T20:20:26Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990074003",
+    "title": "Client Success Associate (Consulting) - French Speaker - February and April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking French Speaking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990074003?gh_jid=7990074003",
+    "posted_at": "2026-12-31T20:20:26Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990117003",
+    "title": "Client Success Associate (Consulting) - German Speaker - February and April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking German Speaking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990117003?gh_jid=7990117003",
+    "posted_at": "2026-12-31T20:20:26Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990118003",
+    "title": "Client Success Associate (Consulting) - Italian Speaker - February and April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and most varied source…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990118003?gh_jid=7990118003",
+    "posted_at": "2026-12-31T20:20:26Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990120003",
+    "title": "Client Success Associate (Consulting) - Spanish Speaker - Feb and April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Spanish Speaking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990120003?gh_jid=7990120003",
+    "posted_at": "2026-12-31T20:20:26Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7990122003",
+    "title": "Client Success Associate (Consulting) - Swedish Speaker - Feb and April 2027 Start",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking Swedish Speaking Client Success Associates who are excited to learn and excel at best-in-class client service in a strong performance-driven, merit-based, and team-oriented environment. Client Success Associates are the engine driving GLG's Insight Network – the world's largest and…",
+    "requirements": [
+      "Associates should have a natural curiosity, strong critical thinking skills, and a competitive spirit to win for clients.",
+      "Armed with those qualities, you’ll go through our robust onboarding and training programs so that you can grow and hone the skills needed…",
+      "In just a few months, you will be owning the project lifecycle, speaking frequently with leading clients and experts – all while receiving…",
+      "Specific responsibilities include (but are not limited to): Engaging daily with clients to build relationships, deliver tailored support…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7990122003?gh_jid=7990122003",
+    "posted_at": "2026-12-31T20:20:26Z"
+  },
+  {
+    "id": "gh-anthropic-5183053008",
+    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+    "company": "Anthropic",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "We provide funding and mentorship to promising technical talent - regardless of previous experience.",
+      "Potential research areas and mentors include: Economics Maxim Massenkoff Peter McCrory Policy, Security, and Society Jack Clark Marina…",
+      "Logistics Requirements: To participate in the Fellows program, you must have work authorization in the US, UK, or Canada and be located in…",
+      "Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+    "posted_at": "2026-12-31T19:39:45Z"
+  },
+  {
+    "id": "gh-quince-5516798008",
+    "title": "Sr. Logistics Project Manager, EU & UK",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably.",
+    "requirements": [
+      "Over the next two years we will launch a series of European markets.",
+      "What you bring 8+ years of project or program management in e-commerce logistics, a 3PL or a carrier; at least one warehouse or WMS…",
+      "We deliver on that mission through a unique manufacturer-to-consumer (M2C) model eliminating the layers of traditional retail that add cost…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5516798008",
+    "posted_at": "2026-12-31T19:32:23Z"
+  },
+  {
+    "id": "gh-quince-5499008008",
+    "title": "Customer Service Team Manager",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably.",
+    "requirements": [
+      "The Role: Customer Service Team Manager We are seeking a Customer Service Team Manager to build and lead our founding UK Customer…",
+      "Fluency in English is required, as you will hire, coach, and develop frontline English-speaking Customer Experience Specialists while…",
+      "Elevate team performance and KPIs (CSAT, FCR, Quality, Productivity) through continuous improvement, empowering the team to deliver…",
+      "Qualifications At least 4 years of customer experience or support leadership, including at least 2 years managing high-volume, customer…",
+      "Proven ability to maintain engagement, accountability, and performance in remote and distributed teams."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5499008008",
+    "posted_at": "2026-12-31T19:31:33Z"
+  },
+  {
+    "id": "gh-quince-5511206008",
+    "title": "Sr. Manager, Inventory Planning - Home, EU",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably.",
+    "requirements": [
+      "Qualifications Required: - 5+ years in inventory, demand, supply, or merchandise planning, ideally within a DTC, e-commerce, or…",
+      "- Direct, hands-on experience sizing launch buys for new products.",
+      "- Experience reading early sell-through data on new products and triggering replen decisions fast.",
+      "- Strong working knowledge of forecasting and replenishment logics applied to new-product contexts and the quantitative literacy to…",
+      "- Demonstrated experience managing POs end-to-end with global vendors."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5511206008",
+    "posted_at": "2026-12-31T19:30:34Z"
+  },
+  {
+    "id": "gh-quince-5511506008",
+    "title": "Sr. Manager, Last Mile Delivery",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably.",
+    "requirements": [
+      "Responsibilities Carrier & Network Operations Manage day-to-day performance of the European last-mile carrier network (national postal…",
+      "We deliver on that mission through a unique manufacturer-to-consumer (M2C) model eliminating the layers of traditional retail that add cost…",
+      "We find, build relationships with, and work directly with the manufacturing partners behind some of the world’s finest products."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5511506008",
+    "posted_at": "2026-12-31T19:29:09Z"
+  },
+  {
+    "id": "gh-quince-5478148008",
+    "title": "Senior SEM Manager",
+    "company": "Quince",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably.",
+    "requirements": [
+      "Responsibilities Own day-to-day execution of Paid Search across Google Shopping/PLA, Google Search, and Apple Search Ads for UK, extending…",
+      "We deliver on that mission through a unique manufacturer-to-consumer (M2C) model eliminating the layers of traditional retail that add cost…",
+      "We find, build relationships with, and work directly with the manufacturing partners behind some of the world’s finest products."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5478148008",
+    "posted_at": "2026-12-31T19:26:32Z"
+  },
+  {
+    "id": "gh-nebius-5089591101",
+    "title": "Growth Marketing Manager, AI Inference",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "We expect you to have: 5+ years of experience in performance or growth marketing, including hands-on ownership of paid search and paid…",
+      "Experience managing budgets and making investment decisions based on acquisition costs and customer behavior.",
+      "Experience designing experiments, interpreting results and applying what you learn to the next campaign.",
+      "Strong written and spoken English and the ability to work independently across teams as priorities change.",
+      "It will be an added bonus if you have: Experience marketing a self-service B2B product, developer tool or AI platform is a plus."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5089591101",
+    "posted_at": "2026-12-31T19:08:50Z"
+  },
+  {
+    "id": "gh-anthropic-5183051008",
+    "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
+    "company": "Anthropic",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "We provide funding and mentorship to promising technical talent - regardless of previous experience.",
+      "Potential mentors include: Alwin Peng Zygi Straznickas Note: You may research mentors' prior work, but all applications must go through the…",
+      "For a past example of an engineering-heavy project, see: AI agents find $4.6M in blockchain smart contract exploits Projects in this…",
+      "in trading) Have experience with training, fine-tuning, or evaluating large language models Are adept at analyzing and debugging model…",
+      "Potential research areas and mentors include: Ruhua Jiang Kaidi Cao Sunny Duan David Brandfonbrener Colt Steele Dino Distefano Will…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+    "posted_at": "2026-12-31T18:59:39Z"
+  },
+  {
+    "id": "gh-anthropic-5183044008",
+    "title": "Anthropic Fellows Program, AI Safety & Security",
+    "company": "Anthropic",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "We provide funding and mentorship to promising technical talent - regardless of previous experience.",
+      "economics, social sciences, or cybersecurity) Experience in areas of research or engineering related to their workstream Candidates must…",
+      "Potential mentors include: Alex Tamkin Nina Panickssery Trenton Bricken Collin Burns Fabien Roger Samuel Marks Kyle Fish Ethan Perez Note…",
+      "Unique candidate criteria You might be a particularly great fit for this workstream if you: Are motivated by reducing catastrophic risks…",
+      "Potential mentors include: Nicholas Carlini Keri Warr Evyatar Ben Asher Newton Cheng Note: You may research mentors' prior work, but all…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
+    "posted_at": "2026-12-31T18:57:13Z"
+  },
+  {
+    "id": "ashby-sift-54e93c3f-db24-4f9a-b1ed-16962f4d4105",
+    "title": "Senior Sales Engineer",
+    "company": "Sift",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "ABOUT THE ROLE Sift is looking for an experienced Senior Sales Engineer to help enterprise and mid-market customers evaluate and adopt our Digital Trust platform. In this role, you will partner closely with Enterprise Account Executives to lead the technical side of complex sales cycles, from…",
+    "requirements": [
+      "WHAT YOU'LL DO - Partner with Enterprise Account Executives to drive complex technical sales cycles with strategic accounts - Lead…",
+      "You will work with some of the world’s largest and fastest-growing digital businesses to understand their fraud, risk, and trust…",
+      "You will engage both technical buyers and executive stakeholders, helping prospects move from technical interest to buying confidence."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/sift/54e93c3f-db24-4f9a-b1ed-16962f4d4105",
+    "posted_at": "2026-12-31T18:03:58Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-8237655003",
+    "title": "Senior Account Manager - Global Corporate",
+    "company": "GLG",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "GLG is seeking a tenacious, results-oriented Account Manager to join our Healthcare/Life Sciences team. In this pivotal client-facing role, you will support pharmaceutical, medical device, and diagnostic clients, playing a vital part in GLG’s relationships with leading global corporations.",
+    "requirements": [
+      "An Ideal Candidate Will Have: Education: Bachelor’s degree or higher, ideally in a life sciences field (e.g., Biology, Chemistry, Physics).",
+      "Experience: 2–5 years of sales experience (Inside Sales, Business Development, or Medical Representation) within Healthcare, Pharma…",
+      "Industry Knowledge: Strong understanding of the pharmaceutical and/or medical device industry, including therapy/device development…",
+      "Proven Track Record: Experience in subscription-based account management with a history of securing renewals and hitting growth targets.",
+      "Expert Communication: Outstanding written and oral communication skills with the ability to navigate complex client organizations."
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/8237655003?gh_jid=8237655003",
+    "posted_at": "2026-12-31T18:01:20Z"
+  },
+  {
+    "id": "gh-nebius-5040676101",
+    "title": "Senior Site Reliability Engineer (Data Platform)",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "This gives us the ability to take improvements from design through implementation to production.",
+      "We expect you to have: Experience operating distributed, stateful systems in production and taking responsibility for their reliability.",
+      "Strong Linux and networking fundamentals, including the ability to investigate resource bottlenecks and failures beyond the application…",
+      "Practical Kubernetes experience: deploying, operating, and troubleshooting production workloads.",
+      "Strong programming skills and experience building maintainable software."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5040676101",
+    "posted_at": "2026-12-31T17:57:57Z"
+  },
+  {
+    "id": "gh-nebius-4889227101",
+    "title": "Senior Site Reliability Engineer (DevTools)",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "Y our responsibilities will include: Improving services based on user feedback Building fault-tolerant, self-healing architecture Finding…",
+      "Our code is in Java/Kotlin, Go, Python, and Ruby An understanding of what's happening under the hood in Unix-like systems and the JVM A…",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4889227101",
+    "posted_at": "2026-12-31T17:57:57Z"
+  },
+  {
+    "id": "gh-nebius-4376374101",
+    "title": "Senior Site Reliability Engineer (SRE)",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "We expect you to have: Solid experience with programming languages (like Go, Python, or C++); Solid understanding of classic algorithms and…",
+      "It will be an added bonus if you have: Desire to be involved in backend development; Experience designing, developing, and running…",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…"
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4376374101",
+    "posted_at": "2026-12-31T17:57:57Z"
+  },
+  {
+    "id": "gh-nebius-4600919101",
+    "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "Experience shepherding GPU-heavy workloads — whether with vLLM, Triton, Ray, or another accelerator stack — will serve you well, as will a…",
+      "Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as…",
+      "Built by engineers, for engineers."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=4600919101",
+    "posted_at": "2026-12-31T17:57:57Z"
+  },
+  {
+    "id": "gh-nebius-5040922101",
+    "title": "Senior/Staff Site Reliability Engineer (Server Infrastructure)",
+    "company": "Nebius",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large…",
+    "requirements": [
+      "We expect you to have: Strong software engineering experience in Go and a solid understanding of Linux systems.",
+      "Experience designing, building, and operating infrastructure services, including distributed systems and failure handling.",
+      "Practical knowledge of SRE principles: service level objectives, observability, incident management, capacity planning, and toil reduction.",
+      "Sound technical judgment and the ability to guide architecture and investigate difficult production problems.",
+      "Experience mentoring engineers and improving engineering practices through collaboration and technical example."
+    ],
+    "apply_url": "https://careers.nebius.com/?gh_jid=5040922101",
+    "posted_at": "2026-12-31T17:57:57Z"
+  },
+  {
+    "id": "gh-point72-8782933002",
+    "title": "Macro Analyst, Market Intelligence, Europe",
+    "company": "Point72",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "ABOUT PROPRIETARY RESEARCH On our proprietary research team—Market Intelligence— you will uncover insights about markets and the broader economy through deep compliant fundamental research and applying data science and engineering techniques to alternative data sets. In partnership with our…",
+    "requirements": [
+      "Specifically, you will: Analyze and interpret alternative data from multiple sources and develop subject-matter expertise on the key themes…",
+      "Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and…",
+      "We look for other bright, motivated, and collaborative people to join our team and grow with us—a majority of the leaders in our group were…"
+    ],
+    "apply_url": "https://boards.greenhouse.io/point72/jobs/8782933002?gh_jid=8782933002",
+    "posted_at": "2026-12-31T17:45:59Z"
+  },
+  {
+    "id": "gh-convene-8499118",
+    "title": "Kitchen Porter- NEW OPENING!",
+    "company": "Convene Hospitality Group",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Client Support Team- Kitchen Porter, NEW OPENING EVENTS VENUE! Please note: candidates must currently reside in the UK and be able to work in the UK without sponsorship.",
+    "requirements": [
+      "Please note: candidates must currently reside in the UK and be able to work in the UK without sponsorship.",
+      "Join our Client Support Team at Convene Hospitality Group and gain valuable experience in hospitality and events - where we don’t just run…",
+      "As a member of our opening team, you will play a key role in shaping the culture, guest experience, and long-term success of one of…",
+      "Care and cleaning of kitchen equipment, dish room and pot washing areas: Wash pots, pans, trays and other cooking and serving equipment May…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/convene/jobs/8499118",
+    "posted_at": "2026-12-31T17:26:23Z"
+  },
+  {
+    "id": "gh-convene-8498935",
+    "title": "Facilities Assistant- NEW OPENING!",
+    "company": "Convene Hospitality Group",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Facilities Assistant, NEW OPENING EVENTS VENUE! Client Support Team | London, UK Please note: Candidates must currently reside in the UK and be able to work in the UK without sponsorship.",
+    "requirements": [
+      "Client Support Team | London, UK Please note: Candidates must currently reside in the UK and be able to work in the UK without sponsorship.",
+      "Join our Client Support Team at Convene and gain valuable experience in hospitality and events - where we don’t just run meetings and…",
+      "As a member of our opening team, you will play a key role in shaping the culture, guest experience, and long-term success of one of…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/convene/jobs/8498935",
+    "posted_at": "2026-12-31T17:25:33Z"
+  },
+  {
+    "id": "gh-convene-8499034",
+    "title": "Conference & Events Assistant - NEW OPENING!",
+    "company": "Convene Hospitality Group",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "Conference & Events Assistant, NEW OPENING EVENTS VENUE! Client Support Team | London, UK Please note: All candidates must currently reside in the UK and be able to work in the UK without sponsorship.",
+    "requirements": [
+      "Client Support Team | London, UK Please note: All candidates must currently reside in the UK and be able to work in the UK without…",
+      "Join our Client Support Team at Convene and gain valuable experience in hospitality and events - where we don’t just run meetings and…",
+      "As a member of our opening team, you will play a key role in shaping the culture, guest experience, and long-term success of one of…",
+      "In this position, you will interact with our clients and ensure they have a great experience at Convene.",
+      "We need someone with excellent communication and interpersonal skills, as well as someone highly motivated and ready to work with others."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/convene/jobs/8499034",
+    "posted_at": "2026-12-31T17:24:51Z"
+  },
+  {
+    "id": "gh-thetradedesk-5332999007",
+    "title": "Software Engineer II, API / AI",
+    "company": "The Trade Desk",
+    "city": "London, UK",
+    "job_type": "Internship",
+    "summary": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile…",
+    "requirements": [
+      "Who you are You have hands-on professional experience building and operating backend systems for a web or data platform.",
+      "Experience with C#/.NET and SQL is a strong plus, though not required.",
+      "Preferred skills Experience designing or building GraphQL and/or REST APIs is a plus.",
+      "Experience with reporting, data pipelines, or scheduled-reporting systems is a plus.",
+      "Experience building AI or agentic systems is a plus."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332999007",
+    "posted_at": "2026-12-31T17:19:29Z"
+  },
+  {
+    "id": "gh-capstoneinvestmentadvisors-8998892002",
+    "title": "Software Engineer, Digital Transformation",
+    "company": "Capstone Investment Advisors",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "We see the world differently at Capstone Investment Advisors. Capstone is a global, alternative investment management firm operating across a broad range of derivatives-based strategies with a deep understanding of volatility.",
+    "requirements": [
+      "Our commitment to provoking the evolution of asset management provides us with a perpetual hunger for knowledge that we believe drives the…",
+      "You’ll build and own the tooling and SDLC for our Citizen Developers, whilst partnering with them as a mentor and tutor to understand their…",
+      "The ideal candidate is an agent for change who brings cross-functional technical knowledge, a proven passion for AI, pride in the quality…",
+      "Responsibilities and Impact: Design, build and maintain the SDLC for Capstone’s citizen developers, including: building the tooling needed…",
+      "Some benefits included in this role are: Training and development opportunities Robust Wellness Resources: Physical, Mental and Financial…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998892002",
+    "posted_at": "2026-12-31T17:16:54Z"
+  },
+  {
+    "id": "gh-coreweaveu-4739375006",
+    "title": "Account Executive - UKI - Greenfield",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role: Role and Responsibilities Drive new business into the Nordics and Benelux Enterprise & AI Native territories Develop and…",
+      "Requirements 5+ years of progressive SaaS or infrastructure sales experience Consistent track record of success in closing business…",
+      "Able to thrive in an evolving, entrepreneurial structure and environment Outstanding verbal and written communication skills Ability to…",
+      "We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you…",
+      "To fulfill our obligation to protect client data, successful applicants offered employment with CoreWeave will be required to complete a…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739375006&board=coreweaveu&gh_jid=4739375006",
+    "posted_at": "2026-12-31T16:41:15Z"
+  },
+  {
+    "id": "gh-coreweaveu-4739376006",
+    "title": "EMEA Strategic Deal Program Manager",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Track required diligence, supporting evidence and functional sign-offs.",
+      "Required diligence, approvals and agreed exceptions are documented at each stage, and material decisions are easy to trace.",
+      "Qualifications Experience managing complex, cross-functional programs with multiple concurrent workstreams, dependencies and stakeholders.",
+      "Experience coordinating stage reviews, approvals and handovers across commercial, technical or operational teams.",
+      "Ability to coordinate across time zones and keep work moving as priorities and timelines change."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739376006&board=coreweaveu&gh_jid=4739376006",
+    "posted_at": "2026-12-31T16:40:41Z"
+  },
+  {
+    "id": "gh-coreweaveu-4739377006",
+    "title": "EMEA Strategic Program Management Leader",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "It offers close exposure to international business leadership and the opportunity to build experience that can support progression into…",
+      "Maintain a documented scorecard that gives an accurate view of progress, commitments, risks and decisions required.",
+      "Qualifications Experience in strategy consulting, business operations, strategic program management, an executive office or a related role…",
+      "Demonstrated ability to combine data from multiple sources, test assumptions and translate analysis into clear insights and recommendations…",
+      "Strong writing and presentation development experience, with examples of independently producing first drafts and refining them into…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739377006&board=coreweaveu&gh_jid=4739377006",
+    "posted_at": "2026-12-31T16:40:11Z"
+  },
+  {
+    "id": "gh-coreweaveu-4739378006",
+    "title": "EMEA Advisory Leader",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Define the skills and capacity the team needs, allocate people across engagements, and bring in CoreWeave specialists or delivery partners…",
+      "Experience owning a portfolio of complex customer engagements, including scoping, staffing, financial oversight, executive governance and…",
+      "Experience taking cloud, data or AI workloads into production.",
+      "Experience building or expanding a services practice, launching new offerings, or turning early customer engagements into a repeatable…",
+      "Experience delivering with systems integrators or specialist partners across multiple markets."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739378006&board=coreweaveu&gh_jid=4739378006",
+    "posted_at": "2026-12-31T16:39:32Z"
+  },
+  {
+    "id": "gh-coreweaveu-4739379006",
+    "title": "EMEA Strategic Deal Program Manager",
+    "company": "CoreWeave Europe",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Define what each stage must demonstrate, from a working application or agent to validated production readiness and sustained usage.",
+      "Qualifications Experience designing and launching enterprise adoption, customer enablement or go-to-market programs.",
+      "Experience defining customer incentives, investment criteria or service packages and securing agreement across Sales, Finance and technical…",
+      "Ability to turn complex technical and commercial requirements into clear program rules, delivery plans and materials for customer-facing…",
+      "Preferred qualifications Experience with enterprise AI, cloud infrastructure, developer platforms or consumption-based products."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739379006&board=coreweaveu&gh_jid=4739379006",
+    "posted_at": "2026-12-31T16:38:44Z"
+  },
+  {
+    "id": "ashby-juro-1b1d20f2-a33b-4f29-aad4-f1b9928b7580",
+    "title": "Implementation Consultant (Legal Engineer)",
+    "company": "Juro",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "View our much better version of this job spec on our careers page: https://juro.notion.site/le *** THE KEY BITS - Location: We can currently only accept applications from candidates that are located and have long-term working rights in the UK. - Flexibility: We have office hubs in London and…",
+    "requirements": [
+      "We operate a choice-first work approach https://juro.notion.site/choice-first-work that lets you work fully remotely from Day One even if…",
+      "- Salary: We benchmarked ~£60,000 + 20% bonus + equity at IC3 level in our progression framework https://juro.notion.site/progression for…",
+      "- Interviews: 3 stages totalling around 3 hours over 2-3 weeks."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/juro/1b1d20f2-a33b-4f29-aad4-f1b9928b7580",
+    "posted_at": "2026-12-31T15:44:58Z"
+  },
+  {
+    "id": "gh-drweng-8523294",
+    "title": "Trading Systems Support Engineer​",
+    "company": "DRW",
+    "city": "London, UK",
+    "job_type": "Other",
+    "summary": "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world. We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading…",
+    "requirements": [
+      "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to…",
+      "We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own…",
+      "What’s needed in this role: Superior troubleshooting skills and the ability to navigate issues which may not have a pre-defined runbook…",
+      "Strong communication skills.",
+      "The ability to communicate clearly and concisely with colleagues from many different backgrounds both written and verbally."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/drweng/jobs/8523294",
+    "posted_at": "2026-12-31T15:36:32Z"
+  },
+  {
+    "id": "ashby-the-flex-46f083fb-2e53-4c1b-bfbc-13be11ca031d",
+    "title": "Digital Marketing Manager",
+    "company": "The Flex",
+    "city": "London, UK",
+    "job_type": "Full-time",
+    "summary": "Meet the founder: watch this 60 second video https://www.instagram.com/reel/Df5BrcyIYg4/ GROW BASE360 IN YOUR COUNTRY AND YOUR LANGUAGE Base360.ai is the AI operating system for short term rental businesses. We are expanding fast and want marketers who can make Base360 the name operators know in…",
+    "requirements": [
+      "- Bonus: B2B SaaS, proptech or hospitality experience.",
+      "WHY BASE360 - We run The Flex's 1,000 rooms across 7 cities on it.",
+      "- Paying operators in the UK, Europe and beyond use it every day."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d",
+    "posted_at": "2026-12-31T15:27:31Z"
   },
   {
     "id": "gh-deliveroo-8508950",
@@ -2049,849 +3039,5 @@
     ],
     "apply_url": "https://jobs.lever.co/emburse/32a071b9-9f1c-4da0-ae3d-16521f037233",
     "posted_at": "2026-12-30T18:06:57Z"
-  },
-  {
-    "id": "gh-nflcareers-5473093008",
-    "title": "Director, Global Social Impact, UK (External Agency Position)",
-    "company": "The National Football League",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Director, Global Social Impact, UK (External Agency Position) position at The National Football League in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nflcareers/jobs/5473093008",
-    "posted_at": "2026-12-30T18:00:47Z"
-  },
-  {
-    "id": "gh-nflcareers-5147736008",
-    "title": "Manager, Global Sponsorship & New Business Development (UK - External Agency Position)",
-    "company": "The National Football League",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Manager, Global Sponsorship & New Business Development (UK - External Agency Position) position at The National Football League in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nflcareers/jobs/5147736008",
-    "posted_at": "2026-12-30T18:00:47Z"
-  },
-  {
-    "id": "gh-nflcareers-5378202008",
-    "title": "Manager, Hospitality (UK-External Agency Position)",
-    "company": "The National Football League",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Manager, Hospitality (UK-External Agency Position) position at The National Football League in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nflcareers/jobs/5378202008",
-    "posted_at": "2026-12-30T18:00:47Z"
-  },
-  {
-    "id": "gh-nflcareers-5496907008",
-    "title": "Manager Partnerships, UK & Ireland (Leave Cover - External Agency Position)",
-    "company": "The National Football League",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Manager Partnerships, UK & Ireland (Leave Cover - External Agency Position) position at The National Football League in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nflcareers/jobs/5496907008",
-    "posted_at": "2026-12-30T18:00:47Z"
-  },
-  {
-    "id": "gh-nflcareers-5504590008",
-    "title": "Manager, Ticketing Strategy & Operations",
-    "company": "The National Football League",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Manager, Ticketing Strategy & Operations position at The National Football League in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nflcareers/jobs/5504590008",
-    "posted_at": "2026-12-30T18:00:47Z"
-  },
-  {
-    "id": "gh-nflcareers-5477052008",
-    "title": "Senior Manager, Special Events and Logistics- UK (External Agency Position)",
-    "company": "The National Football League",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Senior Manager, Special Events and Logistics- UK (External Agency Position) position at The National Football League in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/nflcareers/jobs/5477052008",
-    "posted_at": "2026-12-30T18:00:47Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246020003",
-    "title": "Writer",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Writer position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246020003",
-    "posted_at": "2026-12-30T17:55:49Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246117003",
-    "title": "Reporter",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Reporter position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246117003",
-    "posted_at": "2026-12-30T17:55:35Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246113003",
-    "title": "Private Equity Content Writer",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Private Equity Content Writer position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246113003",
-    "posted_at": "2026-12-30T17:55:30Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246122003",
-    "title": "Junior Financial Journalist",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Junior Financial Journalist position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246122003",
-    "posted_at": "2026-12-30T17:55:22Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246114003",
-    "title": "Journalist",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Journalist position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246114003",
-    "posted_at": "2026-12-30T17:55:08Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246028003",
-    "title": "Investment Writer",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Investment Writer position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246028003",
-    "posted_at": "2026-12-30T17:55:02Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246118003",
-    "title": "Financial Reporter",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Financial Reporter position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246118003",
-    "posted_at": "2026-12-30T17:54:54Z"
-  },
-  {
-    "id": "lever-rws-aa425f9b-47b9-4b2e-8ea7-b969ba7d161a",
-    "title": "AI Data Specialist - Pashto",
-    "company": "Rws",
-    "city": "London, UK",
-    "job_type": "Part-time",
-    "summary": "We are looking for AI Data Specialists to support the improvement of AI-generated content in Pashto. Job Type: Freelance Location: Work from home Work Schedule: Part-time - 10+ hours per week.",
-    "requirements": [
-      "- Object tagging and labeling across different content types (audio, video, images, or collected data) What we’re looking for…",
-      "Flexible - work whenever you want.",
-      "Start Date: Immediately Rate: Rates vary per country."
-    ],
-    "apply_url": "https://jobs.lever.co/rws/aa425f9b-47b9-4b2e-8ea7-b969ba7d161a",
-    "posted_at": "2026-12-30T17:54:48Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246115003",
-    "title": "Financial Journalist",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Financial Journalist position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246115003",
-    "posted_at": "2026-12-30T17:54:40Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246052003",
-    "title": "Financial Content Writer",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Financial Content Writer position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246052003",
-    "posted_at": "2026-12-30T17:54:31Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246036003",
-    "title": "Finance Writer",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Finance Writer position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246036003",
-    "posted_at": "2026-12-30T17:54:02Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246121003",
-    "title": "Editorial Assistant",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Editorial Assistant position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246121003",
-    "posted_at": "2026-12-30T17:53:44Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246044003",
-    "title": "Content Writer",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Content Writer position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246044003",
-    "posted_at": "2026-12-30T17:53:36Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246119003",
-    "title": "Business Reporter",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Business Reporter position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246119003",
-    "posted_at": "2026-12-30T17:53:21Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246024003",
-    "title": "Writer",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Writer position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246024003",
-    "posted_at": "2026-12-30T17:53:13Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246107003",
-    "title": "Reporter",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Reporter position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246107003",
-    "posted_at": "2026-12-30T17:52:59Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246102003",
-    "title": "Private Equity Content Writer",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Private Equity Content Writer position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246102003",
-    "posted_at": "2026-12-30T17:52:53Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246111003",
-    "title": "Junior Financial Journalist",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Junior Financial Journalist position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246111003",
-    "posted_at": "2026-12-30T17:52:45Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246032003",
-    "title": "Investment Writer",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Investment Writer position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246032003",
-    "posted_at": "2026-12-30T17:52:32Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246108003",
-    "title": "Financial Reporter",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Financial Reporter position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246108003",
-    "posted_at": "2026-12-30T17:52:26Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246105003",
-    "title": "Financial Journalist",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Financial Journalist position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246105003",
-    "posted_at": "2026-12-30T17:52:18Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246056003",
-    "title": "Financial Content Writer",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Financial Content Writer position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246056003",
-    "posted_at": "2026-12-30T17:52:04Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246040003",
-    "title": "Finance Writer",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Finance Writer position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246040003",
-    "posted_at": "2026-12-30T17:51:58Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246110003",
-    "title": "Editorial Assistant",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Editorial Assistant position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246110003",
-    "posted_at": "2026-12-30T17:51:50Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246048003",
-    "title": "Content Writer",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Content Writer position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246048003",
-    "posted_at": "2026-12-30T17:51:38Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246106003",
-    "title": "Business Journalist",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Business Journalist position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246106003",
-    "posted_at": "2026-12-30T17:51:34Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246112003",
-    "title": "Content Editor",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Content Editor position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246112003",
-    "posted_at": "2026-12-30T17:51:30Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246123003",
-    "title": "Content Editor",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Content Editor position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246123003",
-    "posted_at": "2026-12-30T17:51:10Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246109003",
-    "title": "Business Reporter",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Business Reporter position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246109003",
-    "posted_at": "2026-12-30T17:50:57Z"
-  },
-  {
-    "id": "gh-cfoinsights-8246116003",
-    "title": "Business Journalist",
-    "company": "CFO Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Business Journalist position at CFO Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/cfoinsights/jobs/8246116003",
-    "posted_at": "2026-12-30T17:50:52Z"
-  },
-  {
-    "id": "gh-privateequityinsights-8246104003",
-    "title": "Journalist",
-    "company": "Private Equity Insights",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Journalist position at Private Equity Insights in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8246104003",
-    "posted_at": "2026-12-30T17:50:32Z"
-  },
-  {
-    "id": "gh-mongodb-8500477",
-    "title": "Principal Technologist",
-    "company": "MongoDB",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Principal Technologist position at MongoDB in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8500477",
-    "posted_at": "2026-12-30T17:46:02Z"
-  },
-  {
-    "id": "ashby-hiverge-94ad9571-46ba-42cc-873f-c5fcb71df11d",
-    "title": "Platform Engineer",
-    "company": "Hiverge",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT HIVERGE At Hiverge, we’re transforming the algorithms the world runs on. We’re building a platform that orchestrates thousands of AI research agents to discover new computational approaches to solve the highest-value challenges.",
-    "requirements": [
-      "WHAT YOU’LL OWN - Deploying and operating AI agents at scale, with high availability and robust performance across thousands of parallel…",
-      "Our founding team is composed of world-class researchers from Google DeepMind and University of Cambridge, having co-developed AlphaTensor…",
-      "At Hiverge, you will be working with the brightest minds in AI, algorithms, and mathematics."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hiverge/94ad9571-46ba-42cc-873f-c5fcb71df11d",
-    "posted_at": "2026-12-30T17:23:31Z"
-  },
-  {
-    "id": "gh-scandit-8467659",
-    "title": "Product & Sales Trainer - London",
-    "company": "Scandit",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Product & Sales Trainer - London position at Scandit in London, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.scandit.com/careers/job-description/?gh_jid=8467659",
-    "posted_at": "2026-12-30T17:13:27Z"
-  },
-  {
-    "id": "gh-map-8603927002",
-    "title": "Senior Data Insights Consultant",
-    "company": "MAP",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Who We Are MAP | WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to…",
-    "requirements": [
-      "Do you have strong data and analytical skills?",
-      "Here, you will provide your data skills and business knowledge to support our clients in making data-driven decisions to improve their…",
-      "You will join a team of hands-on Data Analysts, Data Scientists, Consultants, and Data Engineers who are passionate about bringing value…",
-      "Furthermore, you have the drive, enthusiasm and technical skills to take lead when facing the client in data and insights related matters.",
-      "It’s an advantage, if you have agency experience and marketing domain knowledge, but it’s not a requirement."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/map/jobs/8603927002",
-    "posted_at": "2026-12-30T12:44:16Z"
-  },
-  {
-    "id": "ashby-airwallex-0b33e6d7-6310-4850-9990-93d15232847f",
-    "title": "Senior Director, Enterprise, UK",
-    "company": "Airwallex",
-    "city": "London, UK",
-    "job_type": "Full-time",
-    "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize…",
-    "requirements": [
-      "We started in Melbourne in 2015 to build the infrastructure global commerce runs on.",
-      "We're the regulated backbone behind global payments: not by accident, but by design.",
-      "A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/airwallex/0b33e6d7-6310-4850-9990-93d15232847f",
-    "posted_at": "2026-12-30T12:30:01Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246535003",
-    "title": "RevOps Engineer",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246535003",
-    "posted_at": "2026-12-30T12:28:42Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246534003",
-    "title": "Sales Operations Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246534003",
-    "posted_at": "2026-12-30T12:28:35Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246533003",
-    "title": "Revenue Strategy Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246533003",
-    "posted_at": "2026-12-30T12:28:16Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246532003",
-    "title": "Revenue Strategy Analyst",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246532003",
-    "posted_at": "2026-12-30T12:28:10Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246531003",
-    "title": "Revenue Operations Specialist",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246531003",
-    "posted_at": "2026-12-30T12:27:50Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246530003",
-    "title": "Revenue Operations Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246530003",
-    "posted_at": "2026-12-30T12:27:43Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246529003",
-    "title": "Revenue Operations Analyst",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246529003",
-    "posted_at": "2026-12-30T12:27:24Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246528003",
-    "title": "Revenue Growth Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246528003",
-    "posted_at": "2026-12-30T12:27:17Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246527003",
-    "title": "Marketing Strategy Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246527003",
-    "posted_at": "2026-12-30T12:26:55Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246526003",
-    "title": "Marketing Specialist",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246526003",
-    "posted_at": "2026-12-30T12:26:48Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246525003",
-    "title": "Marketing Operations Specialist",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246525003",
-    "posted_at": "2026-12-30T12:26:22Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246524003",
-    "title": "Marketing Consultant",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246524003",
-    "posted_at": "2026-12-30T12:26:07Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246523003",
-    "title": "Marketing Operations Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246523003",
-    "posted_at": "2026-12-30T12:25:53Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246522003",
-    "title": "Marketing Automation Specialist",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246522003",
-    "posted_at": "2026-12-30T12:25:39Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246521003",
-    "title": "Marketing Automation Engineer",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246521003",
-    "posted_at": "2026-12-30T12:25:28Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246520003",
-    "title": "Marketing Automation Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246520003",
-    "posted_at": "2026-12-30T12:25:12Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246519003",
-    "title": "Marketing Associate",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246519003",
-    "posted_at": "2026-12-30T12:25:01Z"
-  },
-  {
-    "id": "gh-unitedmedia-8246518003",
-    "title": "Marketing Automation Consultant",
-    "company": "United Media",
-    "city": "London, UK",
-    "job_type": "Other",
-    "summary": "Growth at United Media Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week?",
-    "requirements": [
-      "Skills that compound for life.",
-      "Fast execution, copywriting, pricing, conversion optimisation, structured problem solving, and the ability to create impact anywhere in the…",
-      "What we expect from you 1 to 3 years of experience Min.",
-      "a bachelor or master degree with great results A UK work permit."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/unitedmedia/jobs/8246518003",
-    "posted_at": "2026-12-30T12:24:46Z"
   }
 ]

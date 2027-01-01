@@ -1,5 +1,73 @@
 [
   {
+    "id": "gh-databricks-8203285002",
+    "title": "Sr Product Manager, Employee Experience",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "Sr Product Manager, Employee Experience Location: San Francisco, CA or Mountain View, CA GAQ426R322 About Databricks At Databricks, our mission is to help data teams solve the world’s toughest problems and that starts with empowering our own employees. The Databricks IT organization is a…",
+    "requirements": [
+      "Sr Product Manager, Employee Experience Location: San Francisco, CA or Mountain View, CA GAQ426R322 About Databricks At Databricks, our…",
+      "We’re reimagining how employees and managers interact with internal tools; designing a unified, AI-driven experience that integrates data…",
+      "This role is a \"zero to one\" initiative focused on building next-generation agentic workflows on top of Databricks to fundamentally enhance…",
+      "This team is responsible for defining and delivering product vision to simplify and unify the employee experience, designing an integrated…",
+      "What You’ll Do Own the Zero-to-One Vision: Define and evolve the long-term strategy for the unified employee and manager experience…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8203285002",
+    "posted_at": "2027-01-01T07:24:10Z"
+  },
+  {
+    "id": "gh-databricks-7987657002",
+    "title": "Senior Engineering Manager for Self-Serve (Learning)",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ427R621 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "The Self-Serve team owns Databricks' product-led growth motion — the experience that takes someone from discovering Databricks to…",
+      "This is a genuine 0→1 product with real systems depth — on-demand provisioning, identity, sandboxing, and an interactive learning engine…",
+      "What We Look For 10+ years of software engineering experience.",
+      "4+ years managing engineering teams, including experience leading managers.",
+      "Staff+ engineer-caliber technical background with full-stack experience, including back-end systems, and comfort leading a mix of front-end…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7987657002",
+    "posted_at": "2027-01-01T07:14:23Z"
+  },
+  {
+    "id": "gh-databricks-7959180002",
+    "title": "Sr. Manager, Engineering - Search",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ426R193 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI…",
+    "requirements": [
+      "These capabilities power everything from Retrieval Augmented Generation (RAG), AI assistants, and recommendation systems to enterprise…",
+      "What we look for: 5+ years of experience in search, database systems, or AI/ML infrastructure.",
+      "Strong leadership experience — building, growing, and managing high-performing engineering teams.",
+      "Experience defining and meeting SLOs for distributed, production-grade systems.",
+      "Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7959180002",
+    "posted_at": "2027-01-01T07:13:41Z"
+  },
+  {
+    "id": "gh-databricks-8575248002",
+    "title": "Sr. Staff Software Engineer — Observability, Insights & Governance",
+    "company": "Databricks",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "RDQ126R35 At Databricks, observability and governance are what turn a massive, multi-tenant data and AI platform into one customers can trust at scale. We are looking for a senior technical leader to drive strategy and execution across three closely related teams at the heart of that mission: Query…",
+    "requirements": [
+      "What We Look For 12+ years building and operating large-scale distributed systems, observability or governance platforms, databases, or…",
+      "Experience with one or more of: observability and telemetry pipelines, query engines and query analytics, distributed tracing and metrics…",
+      "Strong cross-functional communication skills — able to align engineering, product, and infrastructure partners across multiple teams on…",
+      "BS in Computer Science or equivalent practical experience (MS/PhD a plus).",
+      "Bonus: experience building agentic experiences using LLMs"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
+    "posted_at": "2027-01-01T07:08:53Z"
+  },
+  {
     "id": "gh-databricks-8980038002",
     "title": "Revenue Operations Manager",
     "company": "Databricks",
@@ -49,6 +117,23 @@
     ],
     "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002",
     "posted_at": "2026-12-31T21:46:45Z"
+  },
+  {
+    "id": "gh-doordashusa-8240747",
+    "title": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations",
+    "company": "DoorDash USA",
+    "city": "Mountain View, CA",
+    "job_type": "Other",
+    "summary": "About the Team Our New Verticals team launched in 2020 with the purpose of delighting our customers and empowering local communities outside of just restaurants. Since then, we’ve launched Grocery, Convenience, Alcohol, Retail, and DashMarts while also building merchant services, dasher tooling and…",
+    "requirements": [
+      "In this role you will serve as the general manager of your respective segment – the central owner of the end to end merchant and customer…",
+      "We’re excited about you because… You have 4-6+ years of experience.",
+      "You’ve succeeded in similar cultures that are highly analytical and cross-functional (whether in tech, operations, strategy, consulting…",
+      "You have a completed Bachelor’s Degree in a field that builds a mix of quantitative and general critical thinking skills.",
+      "Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8240747",
+    "posted_at": "2026-12-31T12:26:45Z"
   },
   {
     "id": "gh-nuro-8470421",
@@ -2761,70 +2846,5 @@
     ],
     "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679972002",
     "posted_at": "2026-12-21T09:01:57Z"
-  },
-  {
-    "id": "gh-databricks-8679970002",
-    "title": "Sr Business Systems Analyst, Finance Systems",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr Business Systems Analyst, Finance Systems position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679970002",
-    "posted_at": "2026-12-21T09:01:54Z"
-  },
-  {
-    "id": "gh-databricks-8570009002",
-    "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr. Counsel, Commercial (Healthcare & Life Sciences) position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002",
-    "posted_at": "2026-12-21T08:55:19Z"
-  },
-  {
-    "id": "gh-databricks-8560772002",
-    "title": "Staff Product Manager, Agentic AI Applications",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Staff Product Manager, Agentic AI Applications position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002",
-    "posted_at": "2026-12-21T08:52:26Z"
-  },
-  {
-    "id": "gh-databricks-8510921002",
-    "title": "Sr. Engineering Manager - Agentic Service Platform",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Sr. Engineering Manager - Agentic Service Platform position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8510921002",
-    "posted_at": "2026-12-21T08:51:15Z"
-  },
-  {
-    "id": "gh-databricks-8472398002",
-    "title": "Engineering Manager - Databricks SQL Control Plane",
-    "company": "Databricks",
-    "city": "Mountain View, CA",
-    "job_type": "Other",
-    "summary": "Engineering Manager - Databricks SQL Control Plane position at Databricks in Mountain View, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8472398002",
-    "posted_at": "2026-12-21T08:50:06Z"
   }
 ]

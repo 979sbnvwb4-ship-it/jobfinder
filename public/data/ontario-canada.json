@@ -17,6 +17,23 @@
     "posted_at": "2026-12-31T22:15:00Z"
   },
   {
+    "id": "gh-anthropic-5183053008",
+    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+    "company": "Anthropic",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "We provide funding and mentorship to promising technical talent - regardless of previous experience.",
+      "Potential research areas and mentors include: Economics Maxim Massenkoff Peter McCrory Policy, Security, and Society Jack Clark Marina…",
+      "Logistics Requirements: To participate in the Fellows program, you must have work authorization in the US, UK, or Canada and be located in…",
+      "Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+    "posted_at": "2026-12-31T19:39:45Z"
+  },
+  {
     "id": "gh-redwoodsoftware-4437969009",
     "title": "Principal Software Engineer- RMJ (AI Accelerated)",
     "company": "Redwood Software",
@@ -32,6 +49,40 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4437969009",
     "posted_at": "2026-12-31T19:16:12Z"
+  },
+  {
+    "id": "gh-anthropic-5183051008",
+    "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
+    "company": "Anthropic",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "We provide funding and mentorship to promising technical talent - regardless of previous experience.",
+      "Potential mentors include: Alwin Peng Zygi Straznickas Note: You may research mentors' prior work, but all applications must go through the…",
+      "For a past example of an engineering-heavy project, see: AI agents find $4.6M in blockchain smart contract exploits Projects in this…",
+      "in trading) Have experience with training, fine-tuning, or evaluating large language models Are adept at analyzing and debugging model…",
+      "Potential research areas and mentors include: Ruhua Jiang Kaidi Cao Sunny Duan David Brandfonbrener Colt Steele Dino Distefano Will…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+    "posted_at": "2026-12-31T18:59:39Z"
+  },
+  {
+    "id": "gh-conga-5273098007",
+    "title": "Staff Program Manager",
+    "company": "Conga",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "A career that’s the whole package! At Conga, we’ve built a community where our colleagues can thrive.",
+    "requirements": [
+      "Why it's a big deal As part of Conga's Program Management team, you'll play an important part in advancing the company's platform strategy…",
+      "You bring 10+ years of deep program management experience in SaaS software platforms.",
+      "Proficiency using Jira for program tracking and management.",
+      "Experience working with global teams, including flexibility for early morning or late evening calls.",
+      "Strong communication skills to engage with Engineering, Product Delivery, and Product Marketing."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/conga/jobs/5273098007",
+    "posted_at": "2026-12-31T18:01:03Z"
   },
   {
     "id": "gh-redwoodsoftware-4556312009",
@@ -228,6 +279,40 @@
       "Skills We're Looking For 8+ years of large enterprise software sales experience and well-developed pattern recognition for navigating…"
     ],
     "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7998054003",
+    "posted_at": "2026-12-23T22:54:05Z"
+  },
+  {
+    "id": "gh-fivetran-8013527003",
+    "title": "Senior Engineering Manager, dbt Engine",
+    "company": "Fivetran",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+    "requirements": [
+      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+      "This is a backfill role for an engineering leader who can combine strong software-engineering judgment with people leadership, product…",
+      "The role sits at the center of several parts of the dbt product: the engine and orchestration, the IDE and developer experience, adapters…",
+      "Mandatory skills Experience leading teams through multiple concurrent priorities and diverse integration points.",
+      "Strong software-engineering fundamentals and prior experience as a senior/staff engineer, technical lead, or equivalent hands-on technical…"
+    ],
+    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8013527003",
+    "posted_at": "2026-12-23T22:54:05Z"
+  },
+  {
+    "id": "gh-fivetran-7980977003",
+    "title": "Senior Software Engineer, Orchestration",
+    "company": "Fivetran",
+    "city": "Ontario, Canada",
+    "job_type": "Other",
+    "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+    "requirements": [
+      "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required.",
+      "Technologies You'll Use Python, Rust, GraphQL, Postgres, Snowflake, Kafka, Kubernetes, Docker, AWS, GCP, Datadog What You'll Do Design and…",
+      "Claude, ChatGPT) to research, author, review, and synthesize SDLC artifacts Bonus Skills Experience in data processing (ETL, ELT) and/or…",
+      "Within the range, individual compensation is determined by additional factors, including job-related skills, experience, relevant education…",
+      "We will work with you to provide reasonable accommodations to facilitate your participation and ensure a fair and accessible interview…"
+    ],
+    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
     "posted_at": "2026-12-23T22:54:05Z"
   },
   {
@@ -518,61 +603,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/mattermost/jobs/5515856008",
     "posted_at": "2026-12-18T22:51:00Z"
-  },
-  {
-    "id": "gh-fivetran-8013527003",
-    "title": "Senior Engineering Manager, dbt Engine",
-    "company": "Fivetran",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "Senior Engineering Manager, dbt Engine position at Fivetran in Ontario, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8013527003",
-    "posted_at": "2026-12-18T17:26:34Z"
-  },
-  {
-    "id": "gh-fivetran-7980977003",
-    "title": "Senior Software Engineer, Orchestration",
-    "company": "Fivetran",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "Senior Software Engineer, Orchestration position at Fivetran in Ontario, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
-    "posted_at": "2026-12-18T17:22:08Z"
-  },
-  {
-    "id": "gh-movableink-8438213",
-    "title": "Associate Director, People Systems and Operations",
-    "company": "Movable Ink",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility.",
-    "requirements": [
-      "Customers don’t experience data, they experience content.",
-      "You will be the primary point of contact for HR data and reporting requests, partner closely with Finance, Legal, IT, Workplace Experience…",
-      "Employee lifecycle and service Run the employee lifecycle, from offer acceptance and employment verification through promotions, leaves…",
-      "What you'll bring 7+ years in People Operations, HR Operations, or HR systems, including leading a team and managing vendors.",
-      "Hands-on HRIS administration (ideally HiBob, ADP, and ChartHop) and experience with system implementations or migrations."
-    ],
-    "apply_url": "https://movableink.com/job-listing?gh_jid=8438213",
-    "posted_at": "2026-12-18T17:06:59Z"
-  },
-  {
-    "id": "gh-conga-5273098007",
-    "title": "Staff Program Manager",
-    "company": "Conga",
-    "city": "Ontario, Canada",
-    "job_type": "Other",
-    "summary": "Staff Program Manager position at Conga in Ontario, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/conga/jobs/5273098007",
-    "posted_at": "2026-12-18T16:30:48Z"
   }
 ]

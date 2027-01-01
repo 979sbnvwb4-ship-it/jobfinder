@@ -939,6 +939,23 @@
     "posted_at": "2026-12-28T19:54:18Z"
   },
   {
+    "id": "gh-quince-5453185008",
+    "title": "Strategic Finance Manager",
+    "company": "Quince",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essentials for really low prices, fairly and sustainably.",
+    "requirements": [
+      "The ideal candidate brings a strong foundation in investment banking and corporate finance, with experience supporting complex, high-growth…",
+      "Success in this role requires comfort operating in ambiguity, a proactive problem-solving mindset, and the ability to scale processes and…",
+      "This person is required to be in office 4 days a week in San Francisco, CA or Palo Alto, CA.",
+      "Qualifications Requirements: Bachelor's degree in Finance, Accounting, Business Administration, Economics, or a related discipline.",
+      "4 - 8 years of progressive experience, ideally combining investment banking or corporate finance with FP&A, strategic finance, or a similar…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5453185008",
+    "posted_at": "2026-12-28T19:54:18Z"
+  },
+  {
     "id": "gh-bitgo-8995874002",
     "title": "Senior Manager, Internal Audit (SOC & Technology Assurance)",
     "company": "BitGo",
@@ -1566,6 +1583,56 @@
     "posted_at": "2026-12-23T17:05:58Z"
   },
   {
+    "id": "gh-pinterest-7990090",
+    "title": "Staff Software Engineer, Edge",
+    "company": "Pinterest",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
+    "requirements": [
+      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
+      "What we’re looking for: 6+ years of experience in infrastructure, networking, or platform engineering, with a deep focus on traffic…",
+      "Experience with bot detection, scraping prevention, or automation traffic management systems is a plus.",
+      "Proficiency in C++, Golang, or Python, with experience developing L7 HTTP proxies such as Envoy, Nginx, Varnish, and Traefik.",
+      "Deep understanding of network protocols across L3-L7 and hands-on experience debugging production networking issues at scale."
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7990090",
+    "posted_at": "2026-12-23T17:05:49Z"
+  },
+  {
+    "id": "gh-pinterest-7985302",
+    "title": "Staff Product Manager, Ads Quality Ranking",
+    "company": "Pinterest",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
+    "requirements": [
+      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
+      "The ideal candidate has a passion for delighting our Pinners and strong intuition about what matters most to their experience.",
+      "In addition, they must possess a deep understanding of the back-end systems, have worked cross functionally with engineering, data teams…",
+      "Build features within our ads bidding and optimization solutions that help advertisers clearly express objectives and align budgets to…",
+      "What we’re looking for: 6+ years of experience working as a Product Manager, Engineering Manager, Data Scientist, or related role."
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302",
+    "posted_at": "2026-12-23T17:05:47Z"
+  },
+  {
+    "id": "gh-pinterest-7577227",
+    "title": "Sr. Staff Software Engineer, AI Platform",
+    "company": "Pinterest",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
+    "requirements": [
+      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
+      "What you’ll do: Identify modernization opportunities and scale the roadmap for a company-wide evaluation system in partnership with…",
+      "Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.",
+      "By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true…"
+    ],
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7577227",
+    "posted_at": "2026-12-23T17:05:41Z"
+  },
+  {
     "id": "gh-spacex-8975375002",
     "title": "Machine Learning Engineer, Recommendation Systems",
     "company": "SpaceX",
@@ -1665,6 +1732,22 @@
     ],
     "apply_url": "https://boards.greenhouse.io/spacex/jobs/8997923002?gh_jid=8997923002",
     "posted_at": "2026-12-23T02:11:58Z"
+  },
+  {
+    "id": "gh-spacex-8991908002",
+    "title": "Accountant, Revenue",
+    "company": "SpaceX",
+    "city": "Palo Alto, CA",
+    "job_type": "Other",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.",
+    "requirements": [
+      "We’re eager to bring on a talented Accountant to bolster our rapid expansion and help build the revenue accounting function from the ground…",
+      "You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential…",
+      "Government export regulations, applicant must be a (i) U.S.",
+      "§ 1158, or be eligible to obtain the required authorizations from the U.S."
+    ],
+    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8991908002?gh_jid=8991908002",
+    "posted_at": "2026-12-23T00:42:56Z"
   },
   {
     "id": "gh-wing-8991995002",
@@ -2400,334 +2483,5 @@
     ],
     "apply_url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
     "posted_at": "2026-12-18T19:50:09Z"
-  },
-  {
-    "id": "gh-marksman-4558252009",
-    "title": "Retail Security Officer – Palo Alto, CA",
-    "company": "Marksman Security LLC",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Retail Security Officer – Palo Alto, CA position at Marksman Security LLC in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/marksman/jobs/4558252009",
-    "posted_at": "2026-12-18T19:37:33Z"
-  },
-  {
-    "id": "gh-rubrik-8490061",
-    "title": "Sr. Manager, Global Campaigns",
-    "company": "Rubrik Job Board",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr. Manager, Global Campaigns position at Rubrik Job Board in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8490061?gh_jid=8490061",
-    "posted_at": "2026-12-18T19:31:38Z"
-  },
-  {
-    "id": "gh-marksman-4558320009",
-    "title": "Security Agent – Palo Alto, CA",
-    "company": "Marksman Security LLC",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Security Agent – Palo Alto, CA position at Marksman Security LLC in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/marksman/jobs/4558320009",
-    "posted_at": "2026-12-18T19:26:16Z"
-  },
-  {
-    "id": "gh-rubrik-8306434",
-    "title": "Product Management Strategy Intern (MBA), Summer 2027",
-    "company": "Rubrik Job Board",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "Product Management Strategy Intern (MBA), Summer 2027 position at Rubrik Job Board in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
-    "posted_at": "2026-12-18T18:56:09Z"
-  },
-  {
-    "id": "gh-spacex-8991908002",
-    "title": "Accountant, Revenue",
-    "company": "SpaceX",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Accountant, Revenue position at SpaceX in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/spacex/jobs/8991908002?gh_jid=8991908002",
-    "posted_at": "2026-12-18T18:50:12Z"
-  },
-  {
-    "id": "gh-rubrik-8306451",
-    "title": "Product Management Operations Intern (MBA), Summer 2027",
-    "company": "Rubrik Job Board",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "Product Management Operations Intern (MBA), Summer 2027 position at Rubrik Job Board in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451",
-    "posted_at": "2026-12-18T18:45:00Z"
-  },
-  {
-    "id": "gh-quince-5453185008",
-    "title": "Strategic Finance Manager",
-    "company": "Quince",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Strategic Finance Manager position at Quince in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/quince/jobs/5453185008",
-    "posted_at": "2026-12-18T17:42:27Z"
-  },
-  {
-    "id": "gh-pinterest-8470797",
-    "title": "Manager II, Engineering – Conversion Ingestion",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the…",
-    "requirements": [
-      "To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.",
-      "What we’re looking for: 7+ years of experience building and deploying large-scale systems in production (e.g., ads, measurement…",
-      "2+ years of experience as an engineering manager or technical lead.",
-      "Degree in Computer Science, Statistics, or a related technical field, or equivalent experience.",
-      "Strong plus: Meaningful hands-on experience or strong familiarity with ads conversion attribution, identity matching, ads ranking or ads…"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470797",
-    "posted_at": "2026-12-18T16:18:54Z"
-  },
-  {
-    "id": "gh-pinterest-8269069",
-    "title": "Engineering Manager II, Database and Indexer Platform",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Engineering Manager II, Database and Indexer Platform position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8269069",
-    "posted_at": "2026-12-18T16:18:53Z"
-  },
-  {
-    "id": "gh-pinterest-8336944",
-    "title": "Staff Software Engineer, Delivery Infrastructure",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer, Delivery Infrastructure position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
-    "posted_at": "2026-12-18T16:18:53Z"
-  },
-  {
-    "id": "gh-pinterest-8138097",
-    "title": "Master's Data Science Internship 2027 (USA)",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "Master's Data Science Internship 2027 (USA) position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8138090",
-    "title": "Master's Machine Learning Internship 2027 (USA)",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "Master's Machine Learning Internship 2027 (USA) position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8140169",
-    "title": "PhD Data Science Internship 2027 (USA)",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "PhD Data Science Internship 2027 (USA) position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8140140",
-    "title": "PhD Machine Learning Internship 2027 (USA)",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Internship",
-    "summary": "PhD Machine Learning Internship 2027 (USA) position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8227344",
-    "title": "Software Engineer II, EPD Ads",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Software Engineer II, EPD Ads position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8231071",
-    "title": "Sr Software Engineer, EPD Ads",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr Software Engineer, EPD Ads position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8231071",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8244282",
-    "title": "Sr. Staff Software Engineer - Delivery Retrieval Infrastructure",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr. Staff Software Engineer - Delivery Retrieval Infrastructure position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8132504",
-    "title": "Director, Engineering",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Director, Engineering position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8132504",
-    "posted_at": "2026-12-18T16:18:52Z"
-  },
-  {
-    "id": "gh-pinterest-8258175",
-    "title": "Director, Machine Learning Engineering, Ads Quality",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Director, Machine Learning Engineering, Ads Quality position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8258175",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-6121543",
-    "title": "Machine Learning Engineer, EPD Ads",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Machine Learning Engineer, EPD Ads position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-7685466",
-    "title": "Principal Software Engineer, ML & Media Infra",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Principal Software Engineer, ML & Media Infra position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7685466",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-6121551",
-    "title": "Sr. Machine Learning Engineer, EPD Ads",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr. Machine Learning Engineer, EPD Ads position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121551",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-7770970",
-    "title": "Sr. Product Manager, Ads Quality Delivery",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr. Product Manager, Ads Quality Delivery position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770970",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-7577227",
-    "title": "Sr. Staff Software Engineer, AI Platform",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Sr. Staff Software Engineer, AI Platform position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7577227",
-    "posted_at": "2026-12-18T16:18:51Z"
-  },
-  {
-    "id": "gh-pinterest-7985302",
-    "title": "Staff Product Manager, Ads Quality Ranking",
-    "company": "Pinterest",
-    "city": "Palo Alto, CA",
-    "job_type": "Other",
-    "summary": "Staff Product Manager, Ads Quality Ranking position at Pinterest in Palo Alto, CA. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302",
-    "posted_at": "2026-12-18T16:18:51Z"
   }
 ]
