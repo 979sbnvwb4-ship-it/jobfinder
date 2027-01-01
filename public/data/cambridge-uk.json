@@ -41,6 +41,23 @@
     "posted_at": "2026-12-30T15:07:00Z"
   },
   {
+    "id": "gh-charlesriverassociates-849996",
+    "title": "Associate/Strategy Consulting (Life Sciences)",
+    "company": "Charles River Associates",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
+    "requirements": [
+      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
+      "Their trust in us is rooted in our emphatic focus on clients and specifically our hands-on life sciences experience, in-depth sector…",
+      "Joining the Life Sciences Practice at CRA will provide you with a unique opportunity to develop your knowledge of healthcare globally.",
+      "We provide professional development and mentoring that will give you access to our global practice where you can get exposure to colleagues…",
+      "Excel workbooks), including clear tables and graphics, under the supervision of senior team members; Present your own work confidently to…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/849996",
+    "posted_at": "2026-12-30T11:24:10Z"
+  },
+  {
     "id": "gh-peregrinetechnologies-4767522005",
     "title": "Founding Enterprise Account Executive, UK Public Sector/Public Safety",
     "company": "Peregrine Technologies",
@@ -552,6 +569,91 @@
     "posted_at": "2026-12-22T20:41:00Z"
   },
   {
+    "id": "gh-lilasciences-4423490009",
+    "title": "Manager / Senior Manager, AI Safety Data and Evaluation Program",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "What You'll Need to Succeed Experience delivering expert-data, research-operations, evaluation or similarly demanding programs involving…",
+      "Strong operational judgment and the ability to manage dependencies, changing requirements and several parallel workstreams.",
+      "Clear communication, careful documentation and the ability to build effective relationships with researchers, experts and vendors.",
+      "Bonus Points For Experience contributing to scientific study design, assessing scientific validity or developing evaluation rubrics.",
+      "Deeper scientific expertise or research experience in biology, chemistry or materials science."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423490009",
+    "posted_at": "2026-12-22T20:41:00Z"
+  },
+  {
+    "id": "gh-lilasciences-4423488009",
+    "title": "Research Scientist / Research Engineer, Automated Safety",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "As scientific AI systems become more capable and autonomous, their safety assessment and safeguards must develop alongside them.",
+      "What You'll Need to Succeed Strong empirical judgment, practical programming ability and experience working with modern AI systems.",
+      "The ability to investigate ambiguous failures, design informative comparisons and communicate limitations clearly.",
+      "An interest in scientific misuse risks and the ability to collaborate productively with domain specialists.",
+      "Experience with safety monitoring, model-based evaluators or scalable experimental infrastructure."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423488009",
+    "posted_at": "2026-12-22T20:41:00Z"
+  },
+  {
+    "id": "gh-lilasciences-4423492009",
+    "title": "Staff / Principal Research Engineer, AI Safety Mitigations",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "This is a high-priority individual contributor role for an engineer who has built safety interventions within the development and…",
+      "What You'll Need to Succeed Hands-on experience developing and validating safety interventions for frontier models within training…",
+      "Experience working directly with model-development or safeguards teams, using access appropriate to the intervention—such as training…",
+      "Strong research-engineering skills and the ability to move from an ambiguous problem to working, maintainable implementations.",
+      "Sound experimental judgment, including an ability to assess robustness, interpret imperfect metrics and reason about competing objectives."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423492009",
+    "posted_at": "2026-12-22T20:41:00Z"
+  },
+  {
+    "id": "gh-lilasciences-4429015009",
+    "title": "Staff / Principal Security Engineer, AI Safety and Security",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA Lila is developing AI systems for scientific discovery, connecting advanced models with scientific tools and automated laboratories. As these systems become more capable, we need to understand how they could be misused or compromised, which protections matter most, and how to…",
+    "requirements": [
+      "Prior experience in AI safety is welcome, but not required.",
+      "What You'll Need to Succeed Substantial hands-on security experience and deep expertise in at least one relevant discipline , such as…",
+      "We value demonstrated security depth, sound judgment and the ability to learn.",
+      "A research PhD or experience in every security discipline is not required.",
+      "Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4429015009",
+    "posted_at": "2026-12-22T20:41:00Z"
+  },
+  {
+    "id": "gh-lilasciences-4423484009",
+    "title": "Staff Software Engineer, AI Safety",
+    "company": "Lila Sciences",
+    "city": "Cambridge, UK",
+    "job_type": "Other",
+    "summary": "Your Impact at LILA We're building a talent-dense, high-agency AI safety team at Lila that will engage all core teams within the organization (science, model training, lab integration, etc.), to identify and mitigate risks from scientific superintelligence while retaining the core scientific…",
+    "requirements": [
+      "Strong Python and backend engineering skills, with experience designing APIs, working with databases and building dependable data or…",
+      "Experience translating the needs of researchers, domain experts or other technical users into usable tools, and comfort working across…",
+      "Engineering experience in AI research, AI safety, scientific computing or other settings with rapidly evolving experimental workflows.",
+      "Clear communication and an interest in scientific AI safety, with the ability to understand research context and make informed engineering…",
+      "Experience with distributed experiment execution, model-serving integrations or isolated environments for agent evaluations."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423484009",
+    "posted_at": "2026-12-22T20:41:00Z"
+  },
+  {
     "id": "ashby-mimica-e06f51d4-2054-4164-a010-62cbeeab9006",
     "title": "Senior/Lead Platform Engineer - Remote (UK)",
     "company": "Mimica",
@@ -681,104 +783,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/graphcore/jobs/8632581002",
     "posted_at": "2026-12-18T13:31:37Z"
-  },
-  {
-    "id": "gh-charlesriverassociates-484402",
-    "title": "Consulting Associate/Strategy Consulting (Life Sciences)",
-    "company": "Charles River Associates",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
-    "requirements": [
-      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
-      "Their trust in us is rooted in our emphatic focus on clients and specifically our hands-on life sciences experience, in-depth sector…",
-      "Joining the Life Sciences Practice at CRA will provide you with a unique opportunity to develop your knowledge of healthcare globally.",
-      "We provide professional development and mentoring that will give you access to our global practice where you can get exposure to colleagues…",
-      "Excel workbooks) whilst under the supervision of senior team members; Proactively develop knowledge of the life sciences industry as well…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/484402",
-    "posted_at": "2026-12-17T19:09:36Z"
-  },
-  {
-    "id": "gh-charlesriverassociates-849996",
-    "title": "Associate/Strategy Consulting (Life Sciences)",
-    "company": "Charles River Associates",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "About Charles River Associates Charles River Associates is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to…",
-    "requirements": [
-      "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with…",
-      "Their trust in us is rooted in our emphatic focus on clients and specifically our hands-on life sciences experience, in-depth sector…",
-      "Joining the Life Sciences Practice at CRA will provide you with a unique opportunity to develop your knowledge of healthcare globally.",
-      "We provide professional development and mentoring that will give you access to our global practice where you can get exposure to colleagues…",
-      "Excel workbooks) whilst under the supervision of senior team members; Proactively develop knowledge of the life sciences industry as well…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/849996",
-    "posted_at": "2026-12-17T18:58:33Z"
-  },
-  {
-    "id": "gh-lilasciences-4423484009",
-    "title": "Staff Software Engineer, AI Safety",
-    "company": "Lila Sciences",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer, AI Safety position at Lila Sciences in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423484009",
-    "posted_at": "2026-12-17T18:15:37Z"
-  },
-  {
-    "id": "gh-lilasciences-4429015009",
-    "title": "Staff / Principal Security Engineer, AI Safety and Security",
-    "company": "Lila Sciences",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "Staff / Principal Security Engineer, AI Safety and Security position at Lila Sciences in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4429015009",
-    "posted_at": "2026-12-17T18:14:58Z"
-  },
-  {
-    "id": "gh-lilasciences-4423492009",
-    "title": "Staff / Principal Research Engineer, AI Safety Mitigations",
-    "company": "Lila Sciences",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "Staff / Principal Research Engineer, AI Safety Mitigations position at Lila Sciences in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423492009",
-    "posted_at": "2026-12-17T18:14:11Z"
-  },
-  {
-    "id": "gh-lilasciences-4423488009",
-    "title": "Research Scientist / Research Engineer, Automated Safety",
-    "company": "Lila Sciences",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "Research Scientist / Research Engineer, Automated Safety position at Lila Sciences in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423488009",
-    "posted_at": "2026-12-17T18:12:06Z"
-  },
-  {
-    "id": "gh-lilasciences-4423490009",
-    "title": "Manager / Senior Manager, AI Safety Data and Evaluation Program",
-    "company": "Lila Sciences",
-    "city": "Cambridge, UK",
-    "job_type": "Other",
-    "summary": "Manager / Senior Manager, AI Safety Data and Evaluation Program position at Lila Sciences in Cambridge, UK. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423490009",
-    "posted_at": "2026-12-17T18:11:34Z"
   }
 ]

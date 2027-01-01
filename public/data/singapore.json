@@ -1,5 +1,966 @@
 [
   {
+    "id": "gh-nice-5079049101",
+    "title": "Account Executive",
+    "company": "NICE",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "At NiCE, we don’t limit our challenges. We challenge our limits.",
+    "requirements": [
+      "As a player (selling): Owning a number of named accounts and territory, with your own sales plan and annual quota Uncovering, creating…",
+      "Experience in the financial sector in the sell-side or buy-side Familiarity with the associated regulatory requirements across APAC Prior…",
+      "Very organised Excellent sales competences: presentation skills, negotiation, planning and accurate forecasting Hands on and can-do…"
+    ],
+    "apply_url": "https://boards.eu.greenhouse.io/nice/jobs/5079049101?gh_jid=5079049101",
+    "posted_at": "2027-01-01T05:01:58Z"
+  },
+  {
+    "id": "gh-nice-5051937101",
+    "title": "Sales Enablement Strategist",
+    "company": "NICE",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "At NiCE, we don’t limit our challenges. We challenge our limits.",
+    "requirements": [
+      "Sales Motion Design & Ownership Own the end-to-end definition of the NiCE acquisition (new logo) and expand (cross sell, upsell, renewal…",
+      "Sales Process & Salesforce Operationalization Partner with Revenue Operations to design how motions live in Salesforce: stage definitions…",
+      "Carry what the summits surface (skill gaps, motion confusion, regional differences) back into the playbook and the Field Readiness agenda.",
+      "What Success Looks Like Reduced ramp time for new sellers • Increased win rates and average deal size • High adoption of tools and sales…"
+    ],
+    "apply_url": "https://boards.eu.greenhouse.io/nice/jobs/5051937101?gh_jid=5051937101",
+    "posted_at": "2027-01-01T05:01:57Z"
+  },
+  {
+    "id": "gh-avepoint-8437323",
+    "title": "Platform Operations Engineer (Managed Services)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "The engineer will provide operational and project support for Microsoft Purview data protection and compliance services across Microsoft 365, including Exchange Online, SharePoint Online, OneDrive, Teams and endpoint DLP. The role covers DLP policy configuration, testing, monitoring…",
+    "requirements": [
+      "Review DLP alerts, perform initial triage, capture evidence and escalate issues where required.",
+      "Essential Requirements 2 to 5 years of experience in Microsoft 365, security, compliance, data protection or enterprise IT operations.",
+      "Working knowledge of Microsoft Purview DLP, sensitivity labels, Information Protection and compliance capabilities.",
+      "Experience supporting or coordinating IT projects, including planning, progress tracking, risk/issue management and status reporting.",
+      "Good troubleshooting, documentation, communication and stakeholder management skills."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8437323",
+    "posted_at": "2027-01-01T05:01:29Z"
+  },
+  {
+    "id": "gh-avepoint-8370617",
+    "title": "Middleware Engineer (Middleware and Web Services)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Summary: The successful candidate will work with engineering teams to drive the next-generation automation solutions for middleware, and web services: evolving legacy systems while leading build, integration, and migration to Cloud-native, open-source, AI/agent-powered platforms. He/she is expected…",
+    "requirements": [
+      "He/she is expected to have deep technical credibility with visionary leadership and ability to partner with application, AI, analytics, and…",
+      "Enforce enterprise information security protocols, manage SSL certificates, and execute vulnerability patching for middleware components.",
+      "Ability to analyze Information Security Procedures and help implement the same across all of IT and Business.",
+      "Strong judgment and decision-making skills.",
+      "Skillset Requirements Possess a degree in Computer Science/Information Technology or related fields."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8370617",
+    "posted_at": "2027-01-01T05:01:27Z"
+  },
+  {
+    "id": "gh-avepoint-8305462",
+    "title": "PeopleSoft Tech Lead / Senior Developer (New)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "About AvePoint AvePoint is the unifying Trust Layer for AI. AvePoint enables more than 28,000 organizations and 6,000 channel partners to protect, secure, and govern their entire AI estate across data, infrastructure, AI and agents for Microsoft, Google, Salesforce, and other leading cloud…",
+    "requirements": [
+      "It also underpins faculty teaching management, degree-programme billing and payment (integrated with a third-party payment gateway), and…",
+      "Key Responsibilities Technical Leadership and Architecture Lead or contribute to the technical architecture and evolution of the PeopleSoft…",
+      "To learn more, visit www.avepoint.com"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8305462",
+    "posted_at": "2027-01-01T05:01:25Z"
+  },
+  {
+    "id": "gh-avepoint-8029829",
+    "title": "AI Engineer (Managed Services)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "We are looking for a highly skilled AI Engineer specializing in Large Language Models (LLMs) and Agentic AI. You will architect, build, and deploy production-grade LLM applications — from intelligent knowledge bases and RAG systems to autonomous multi-agent workflows.",
+    "requirements": [
+      "You will architect, build, and deploy production-grade LLM applications — from intelligent knowledge bases and RAG systems to autonomous…",
+      "KEY RESPONSIBILITIES LLM Application Development Design and develop enterprise LLM-powered applications: intelligent Q&A systems…",
+      "Knowledge in harness engineering, context management in ensuring LLM interactions and or AI agents reliable and deterministic.",
+      "Contribute to internal knowledge sharing: tech talks, documentation, and best-practice guides on LLM development.",
+      "REQUIRED QUALIFICATIONS Bachelor's degree or above in Computer Science, Artificial Intelligence, Machine Learning, or related technical…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8029829",
+    "posted_at": "2027-01-01T05:01:17Z"
+  },
+  {
+    "id": "gh-avepoint-8029830",
+    "title": "Data Architect (Managed Services)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "ROLE OVERVIEW We are looking for a seasoned Data Architect with deep expertise in enterprise data warehousing, ETL/ELT pipeline development, and business intelligence. You will be responsible for the end-to-end design and implementation of our data architecture — from data ingestion and cleansing…",
+    "requirements": [
+      "This role requires strong hands-on capability combined with architectural vision, and prior experience in complex industries such as…",
+      "REQUIRED QUALIFICATIONS Bachelor's degree or above in Computer Science, Statistics, Mathematics, Information Systems, or related technical…",
+      "3+ years of professional experience in data development, data engineering, or data architecture roles, with a proven track record of…",
+      "Expert-level proficiency in SQL (complex queries, window functions, CTEs, query optimization) and Python for data processing and pipeline…",
+      "Demonstrated experience designing star schemas, snowflake schemas, and aggregate tables for complex business domains."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=8029830",
+    "posted_at": "2027-01-01T05:01:17Z"
+  },
+  {
+    "id": "gh-avepoint-7928623",
+    "title": "Application Support Engineer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "What You Will Be Doing As an Application Support Engineer, you will play a critical role in supporting enterprise applications and ensuring smooth system operations for our clients. You will work closely with customers, project teams, developers, QA engineers, and R&D teams to investigate issues…",
+    "requirements": [
+      "Ensure customer satisfaction in Project Support and Maintenance Provide Level 1 and Level 2 application support to enterprise clients…",
+      "2–4 years of experience in Application Support / Technical Support / Production Support roles Experience supporting web-based or enterprise…",
+      "This role is ideal for candidates who enjoy technical troubleshooting, system investigations, SQL queries, APIs, log analysis, and client…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7928623",
+    "posted_at": "2027-01-01T05:01:12Z"
+  },
+  {
+    "id": "gh-avepoint-7936100",
+    "title": "Platform Operations Engineer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "The Platform Operations Engineer is responsible for maintaining and supporting on-premises infrastructure platforms that underpin mission-critical systems. This role ensures platform reliability, operational stability, and drives infrastructure modernisation and automation initiatives, while…",
+    "requirements": [
+      "Requirements Over 6 years of relevant experience in infrastructure or platform operations.",
+      "Strong problem-solving and analytical skills with the ability to work independently.",
+      "Experience in enterprise infrastructure environments.",
+      "Strong communication skills to engage both technical and non-technical stakeholders.",
+      "Strong teamwork, organisational, and interpersonal skills."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7936100",
+    "posted_at": "2027-01-01T05:01:12Z"
+  },
+  {
+    "id": "gh-avepoint-7936095",
+    "title": "Software Engineer (Jira)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Summary: Jira Software Engineer with deep expertise in Jira software engineering to administer and enhance Jira Cloud environment. This role will focus on improving workflows, building automation, and optimizing Jira configurations to support efficient project tracking and collaboration.",
+    "requirements": [
+      "Strong scripting skills, hands-on experience with Jira automation, and a deep understanding of how to leverage Jira Cloud capabilities to…",
+      "Skillset (Must have) Possess a degree in Computer Science, STEM, or related field.",
+      "At least 3 years of hands-on experience administering Jira Cloud in a production environment.",
+      "Strong proficiency in scripting languages (e.g.",
+      "Proven experience in building Jira automation rules and using REST APIs and webhooks for custom integrations."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7936095",
+    "posted_at": "2027-01-01T05:01:12Z"
+  },
+  {
+    "id": "gh-avepoint-7936625",
+    "title": "Software Engineer (SRE)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Software Engineer (SRE) What you will be working on Solution Engineering Maintain comprehensive system architecture with deep understanding of integration patterns and dependencies across the technology stack Design and implement robust monitoring frameworks, intelligent alerting systems, and…",
+    "requirements": [
+      "Software Engineer (SRE) What you will be working on Solution Engineering Maintain comprehensive system architecture with deep understanding…",
+      "Example, Experience in designing and implementing java applications, SQL skills, and shell scripting Strong understanding of Server-side…",
+      "Docker, Kubernetes) Strong understanding and experience handling file transfers - interfaces, interfaces resiliency, connectivity protocols…",
+      "Grafana, ELK stack) [Experience and Technical Skillset which would be an advantage] Experience with the S.W.I.F.T messaging platform and…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7936625",
+    "posted_at": "2027-01-01T05:01:12Z"
+  },
+  {
+    "id": "gh-avepoint-7938077",
+    "title": "Tech Support/Admin (Asset Management and AP/AR)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Job Summary We are looking for a dynamic, versatile and well-rounded professional to take on a broad and impactful role spanning finance, office management, digital transformation and organisational change. You will be responsible for managing the Group’s asset portfolio, overseeing day-to-day…",
+    "requirements": [
+      "You will need to balance the rigour of financial management with the interpersonal skills required to engage stakeholders, support teams…",
+      "You will plan and conduct asset verification exercises where required, stock-take exercise and reconciliations, and oversee the end-to end…",
+      "On the receivables side, you will submit billing when required by Divisions.",
+      "You will liaise with internal and external auditors and support the preparation of financial statements and schedules as required.",
+      "What we are looking for The ideal candidate holds a degree or diploma in Accountancy, Finance, Business Administration, or a related field."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7938077",
+    "posted_at": "2027-01-01T05:01:12Z"
+  },
+  {
+    "id": "gh-avepoint-7854824",
+    "title": "IT Infra Engineer (Collaboration)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Job Title: Senior / IT Infra Engineer (Collaboration) Role Overview We are seeking highly skilled and innovative engineer to join our transformative SSOE Programme that manages more than 350 schools across Singapore. This is an exceptional opportunity to shape the future of educational technology…",
+    "requirements": [
+      "This is an exceptional opportunity to shape the future of educational technology infrastructure and enhance the learning experience of more…",
+      "What We Are Looking For Collaboration & Migration Mastery: At least 3 years of proven experience in the development and management of the…",
+      "Security & Identity Knowledge: Strong technical background in Identity Management (Active Directory, Entra AD) and endpoint security…",
+      "Automation-First Mindset: Advanced proficiency in optimizing and automating cross-platform workflows using PowerShell scripting and MS…",
+      "Analytical Rigor: Strong problem-solving skills, with the ability to conceptualize the operations of new productivity initiatives and act…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7854824",
+    "posted_at": "2027-01-01T05:01:10Z"
+  },
+  {
+    "id": "gh-avepoint-7854825",
+    "title": "IT Infra Engineer (Endpoint Management)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Job Description: Senior / IT Infra Engineer (Unified Endpoint Management) Role Overview We are seeking highly skilled and innovative engineer to join our transformative SSOE Programme that manages more than 350 schools across Singapore. This is an exceptional opportunity to shape the future of…",
+    "requirements": [
+      "This is an exceptional opportunity to shape the future of educational technology infrastructure and enhance the learning experience of more…",
+      "You will ensure that regardless of the hardware or the user, the experience is secure, automated, and ready for use from the moment the box…",
+      "What We Are Looking For Deep UEM Expertise: Proven experience migrating and managing 1,000+ endpoints across Windows, Apple, and Chrome…",
+      "M365 Mastery: Advanced knowledge of Microsoft Intune (MEM) and its integration with Entra ID and Defender.",
+      "Automation-First Mindset: Advanced proficiency in optimizing and automating cross-platform workflows using PowerShell scripting and MS…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7854825",
+    "posted_at": "2027-01-01T05:01:10Z"
+  },
+  {
+    "id": "gh-avepoint-7854834",
+    "title": "IT Infra Engineer (Identity and Security)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Job Title: Senior / IT Infra Engineer (Identity and Security) Role Overview We are seeking highly skilled and innovative engineer to join our transformative SSOE Programme that manages more than 350 schools across Singapore. This is an exceptional opportunity to shape the future of educational…",
+    "requirements": [
+      "This is an exceptional opportunity to shape the future of educational technology infrastructure and enhance the learning experience of more…",
+      "Mentor the team on security best practices, conducting knowledge-sharing sessions on the latest Entra features and identity threat…",
+      "Mentor the team on security best practices, conducting regular knowledge-sharing sessions on the latest M365 security features and threat…",
+      "Security Stack Mastery: Proven experience implementing the full Microsoft 365 Defender suite and Microsoft Purview, encompassing DLP, EDR…",
+      "Automation-First Mindset: Proficiency in PowerShell and MS Graph API for comprehensive security and identity auditing, as well as automated…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7854834",
+    "posted_at": "2027-01-01T05:01:10Z"
+  },
+  {
+    "id": "gh-avepoint-7854821",
+    "title": "Product Manager (Technical)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Product Manager (Technical) Skillsets: General a. Strong analytical, conceptualisation, and problem-solving skills, including ability to analyse user requirements and resolve complex technical issues with deep domain and architecture expertise.",
+    "requirements": [
+      "Strong analytical, conceptualisation, and problem-solving skills, including ability to analyse user requirements and resolve complex…",
+      "Ability to prioritise maintainability, reliability, security, and scalability alongside product delivery, balancing immediate delivery with…",
+      "Experience participating in roadmap and backlog discussions, providing technical input, surfacing complexity trade-offs, and communicating…",
+      "Ability to take a broad, strategic perspective as well as drill deep to understand business needs and challenges and recommend solutions…",
+      "Team player with strong organisation and people-handling skills."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7854821",
+    "posted_at": "2027-01-01T05:01:10Z"
+  },
+  {
+    "id": "gh-avepoint-7855901",
+    "title": "Senior Software Engineer (Managed Services)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Technical Requirements 5+ years of software engineering experience with demonstrated progression in technical complexity and scope Strong foundation in software architecture, system design, and engineering best practices Experience with modern tech stacks relevant to government systems (e.g., Java…",
+    "requirements": [
+      "Technical Requirements 5+ years of software engineering experience with demonstrated progression in technical complexity and scope Strong…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7855901",
+    "posted_at": "2027-01-01T05:01:10Z"
+  },
+  {
+    "id": "gh-avepoint-7829634",
+    "title": "Senior Product Manager",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "General Able to communicate well, strong conviction in the Government's mission and good user management skills Experienced in running major projects with strong management skills Can think of the big picture while being able to deep-dive into details if required Able to hands-on and go onsite e.g…",
+    "requirements": [
+      "General Able to communicate well, strong conviction in the Government's mission and good user management skills Experienced in running…",
+      "project sites if required Responsibilities Drive business outcomes by taking on a product from end (problem definition) to end (release and…",
+      "Ability to ensure deliverables support planning, analytics, and decision-making."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7829634",
+    "posted_at": "2027-01-01T05:01:07Z"
+  },
+  {
+    "id": "gh-avepoint-7824679",
+    "title": "Software Quality Engineer (Managed Service)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "RESPONSIBILITY The Quality Engineer is responsible for ensuring software reliability, test automation, and continuous quality improvement across the software development lifecycle. The role requires strong analytical skills, test automation expertise, and collaboration with product and development…",
+    "requirements": [
+      "The role requires strong analytical skills, test automation expertise, and collaboration with product and development teams to implement…",
+      "Engineers must work in an agile, DevOps-driven environment, ensuring fast feedback loops, risk-based testing, and high software quality.",
+      "EXPERIENCE AND SKILLS NEEDED Core Testing Expertise: Strong knowledge of test automation strategies and risk-based testing.",
+      "Experience designing and executing test cases, test plans, and test suites.",
+      "Hands-on experience with manual and automated testing for web, mobile, and API services."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7824679",
+    "posted_at": "2027-01-01T05:01:07Z"
+  },
+  {
+    "id": "gh-avepoint-7809999",
+    "title": "Application Support Analyst (Python, SQL, Java)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Application Support Analyst Key responsibilities: Monitor Production Systems: Continuously monitor the health and performance of production applications using monitoring tools and dashboards. Incident Management: Respond to and resolve application incidents, ensuring minimal impact on business…",
+    "requirements": [
+      "Skillset (Must have) CAT-1 cleared/eligible candidate is required for this role.",
+      "Possess a degree in Computer Science, Information Technology, or a related field.",
+      "At least 5 years of hands-on experience in application support or development in Python, SQL, Unix, Java, AWS, Datadog, CICD Pipelines, and…",
+      "Excellent written and verbal communication skills."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7809999",
+    "posted_at": "2027-01-01T05:01:06Z"
+  },
+  {
+    "id": "gh-avepoint-7809901",
+    "title": "Data Scientist",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Your roles and responsibilities include: Collaborating with business users to understand their key priorities and use cases; proposing and developing solutions using data science and/or Generative AI techniques to drive business value Researching emerging AI/data science techniques and identifying…",
+    "requirements": [
+      "Agentic, LLM, Predictive, Fraud/Anomaly Detection, Text Analytics, Customer Segmentation) Data wrangling & analysis - preprocessing…",
+      "RAG) Experience with context engineering techniques and prompt optimization strategies Proficient in git, SQL Proficient in Business…",
+      "Tableau, Qlik, MS PowerBI, Microstrategy) Bonus skillsets which will allow you to excel in this role include: Proficient in modern…",
+      "typescript, C#) Experience in cloud platform and services preferably in AWS Experience in Docker/Kubernetes Experience with web frameworks…",
+      "React, Vue.js, HTML/CSS, TypeScript) Experience with LLM frameworks (e.g."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7809901",
+    "posted_at": "2027-01-01T05:01:06Z"
+  },
+  {
+    "id": "gh-avepoint-7765557",
+    "title": "Application Support Analyst",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Application Support Analyst Key responsibilities: Support and troubleshoot issues with the platforms. Support existing solutions on the platforms.",
+    "requirements": [
+      "Skillset (Must have) Possess a degree in Computer Science, STEM, or related field.",
+      "At least 3 years of hands-on experience in supporting enterprise applications.",
+      "Experience in database and SQL, such as MSSQL, TSQL, Stored Procedure, Function, and Triggers.",
+      "Experience in supporting infrastructure, such as AWS, Windows Server, IIS, Azure ADFS (SSO), SSL Certificate, Control-M, and PingID.",
+      "Experience in tools, such as Visual Studio, Gitlab or GitHub, JIRA, and Confluence."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7765557",
+    "posted_at": "2027-01-01T05:01:05Z"
+  },
+  {
+    "id": "gh-avepoint-7772098",
+    "title": "Business Analyst (Proficiency in SharePoint)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Internship",
+    "summary": "Business Analyst Position Summary You will be part of the team responsible for defining and delivering the digital transformation of the MAS internal processes and products. You will be responsible for eliciting, analysing, validating, specifying, verifying, and managing the business needs for the…",
+    "requirements": [
+      "Assess deployed solutions to see how well they met the original need Apply Agile methodologies and principles in project delivery…",
+      "Key responsibilities Manage the Business Requirements and Functional Solution aspects - scope the problem and develop business case to…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7772098",
+    "posted_at": "2027-01-01T05:01:05Z"
+  },
+  {
+    "id": "gh-avepoint-7772124",
+    "title": "Business Analyst (Tech Enabled)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Key Responsibilities Gather and analyze business needs, processes, and pain points across stakeholders. Translate business requirements into clear functional specifications for implementation.",
+    "requirements": [
+      "Claude Code, GitHub Copolit) for prototyping and proof of concept Requirements Bachelor’s degree from a local university or equivalent…",
+      "3-5 years of relevant experience.",
+      "Strong business acumen with the ability to understand and contextualize business problems.",
+      "Solid analytical and problem-solving skills with a structured approach.",
+      "Hands-on ability to work with data (e.g., SQL) for analysis and validation."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7772124",
+    "posted_at": "2027-01-01T05:01:05Z"
+  },
+  {
+    "id": "gh-avepoint-7785115",
+    "title": "DevOps Engineer (GovTech)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Contract",
+    "summary": "DevSecOps Engineer (Contractor role, GovTech project) The Government Digital Product (GDP) Team aims to spearhead the digital transformation of government. GDP was established to develop new capabilities focusing on strategic systems of engagement where ICT provides a differentiating factor to…",
+    "requirements": [
+      "The team functions to deliver digital information and transactional services leveraging on Agile Application Development, Analytics, User…",
+      "Be part of a cross-functional team that values quality, automation, operational excellence, and user experience in the software we deliver.",
+      "Key Experiences and Quali fi cations We Seek: Educational Background : Bachelor’s degree or higher in Computer Science, Information…",
+      "Professional Experience : 5+ years of relevant experience in DevOps, Platform Engineering, Site Reliability Engineering, or Infrastructure…",
+      "3+ years of experience leading or guiding small engineering teams, projects, or technical initiatives."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7785115",
+    "posted_at": "2027-01-01T05:01:05Z"
+  },
+  {
+    "id": "gh-avepoint-7772156",
+    "title": "Low Code Engineer (OutSystems)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Position Overview We are seeking a talented Low Code Engineer who combines deep OutSystems expertise with strong full-stack engineering fundamentals to deliver and operate secure, reliable, citizen-facing digital services. You will work across application architecture, integrations, SQL Server…",
+    "requirements": [
+      "Promote secure, maintainable designs, engineering standards, documentation, knowledge sharing and platform governance.",
+      "Key Requirements OutSystems Development At least 4 years of experience developing and maintaining applications using the OutSystems…",
+      "Experience designing secure, scalable and maintainable OutSystems applications and integrations.",
+      "Ability to troubleshoot application, workflow, timer, integration and platform issues in production environments.",
+      "Full-Stack Engineering At least 6 years of professional software engineering experience, with strong fundamentals in modern application…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7772156",
+    "posted_at": "2027-01-01T05:01:05Z"
+  },
+  {
+    "id": "gh-avepoint-7765547",
+    "title": "Mainframe Engineer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Mainframe Engineer (Integration & Modernisation) Role Overview: Support maintenance, integration, and modernisation of legacy systems and enable interoperability with modern platforms. Key Responsibilities: Maintain COBOL, PL/I, JCL systems Support batch processing and DB2 Integrate with Java…",
+    "requirements": [
+      "Key Responsibilities: Maintain COBOL, PL/I, JCL systems Support batch processing and DB2 Integrate with Java, APIs, cloud Perform data…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7765547",
+    "posted_at": "2027-01-01T05:01:05Z"
+  },
+  {
+    "id": "gh-avepoint-7765554",
+    "title": "PeopleSoft Tech Lead / Senior Developer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "About AvePoint AvePoint is the unifying Trust Layer for AI. AvePoint enables more than 28,000 organizations and 6,000 channel partners to protect, secure, and govern their entire AI estate across data, infrastructure, AI and agents for Microsoft, Google, Salesforce, and other leading cloud…",
+    "requirements": [
+      "It also underpins faculty teaching management, degree-programme billing and payment (integrated with a third-party payment gateway), and…",
+      "Key Responsibilities Technical Leadership and Architecture Lead or contribute to the technical architecture and evolution of the PeopleSoft…",
+      "To learn more, visit www.avepoint.com"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7765554",
+    "posted_at": "2027-01-01T05:01:05Z"
+  },
+  {
+    "id": "gh-avepoint-7755781",
+    "title": "PowerBuilder Developer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Power Builder Developer (BAU & Production Support/Sybase Migration Specialist) Requirements: Minimum 3 years experience in PowerBuilder development Strong expertise in PowerBuilder UI design and enhancement Experience with production troubleshooting and incident resolution Knowledge of change…",
+    "requirements": [
+      "Power Builder Developer (BAU & Production Support/Sybase Migration Specialist) Requirements: Minimum 3 years experience in PowerBuilder…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7755781",
+    "posted_at": "2027-01-01T05:01:04Z"
+  },
+  {
+    "id": "gh-avepoint-7747798",
+    "title": "Salesforce Administrator",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Role Overview The Salesforce Administrator is responsible for the end-to-end administration, maintenance, and optimization of the Salesforce platform. This role ensures system stability, supports business users, assesses technical feasibility for enhancement requests, and drives continuous…",
+    "requirements": [
+      "Key Responsibilities Platform Administration & Operations Ensure system availability, performance, and data integrity within Salesforce…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7747798",
+    "posted_at": "2027-01-01T05:01:04Z"
+  },
+  {
+    "id": "gh-avepoint-7765479",
+    "title": "Senior Splunk Engineer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Senior Splunk Engineer for Automation and Reliability Engineering Project Project Summary Support Automation and Reliability Engineering project and operations. Responsibilities: Observability Engineering and Governance Architect and maintain enterprise SIEM solutions aligned with operational…",
+    "requirements": [
+      "Lead deployment, configuration, and optimization of Splunk for full-stack visibility across infrastructure, applications, networks, and…",
+      "Skillset (Must have) Possess a degree in Computer Science, Engineering, or related discipline.",
+      "Minimum 8 years of experience in Infrastructure, Cloud, or Site Reliability Engineering related roles, with at least 5 years of experience…",
+      "Proven hands-on expertise in the following technical areas: SIEM Platforms: Splunk (must), EL/Elastic Automation/IaC, Terraform, Ansible…",
+      "Strong analytical and troubleshooting skills, with the ability to perform deep-dive investigations and develop long-term preventive…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7765479",
+    "posted_at": "2027-01-01T05:01:04Z"
+  },
+  {
+    "id": "gh-avepoint-7738463",
+    "title": "Software Engineer / Platform Engineer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Software Engineer / Platform Engineer (Openshift/Kubernetes Specialist) Key Responsibilities: •Design, engineer, and automate the lifecycle of OpenShift clusters, treating infrastructure as software. •Develop robust automation for cluster provisioning, upgrades, and scaling using Ansible…",
+    "requirements": [
+      "Requirements: •Experience: Intermediate: 3+ years •Strong expertise in Red Hat OpenShift and Kubernetes internals.",
+      "•Proficiency in scripting and automation using Bash or Python.",
+      "•Experience with Infrastructure as Code (IaC) tools like Terraform or Ansible.",
+      "•Knowledge of storage (Ceph/ODF) and networking (SDN, OVN) in a containerized environment."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7738463",
+    "posted_at": "2027-01-01T05:01:04Z"
+  },
+  {
+    "id": "gh-avepoint-7699359",
+    "title": "Software Engineer (Atlassian Cloud Project | Min. 5 Yrs Exp)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "We are looking for a Software Engineer (Mid-Level / Senior) to support a large-scale Atlassian Cloud migration project . This role will focus on engineering solutions to support the transition from on-premise environments to the Atlassian Cloud platform , ensuring a secure, scalable, and…",
+    "requirements": [
+      "Requirements Degree in Computer Science, STEM, or a related discipline",
+      "Minimum 5 years of experience in software development, DevSecOps, or production/platform support.",
+      "Strong proficiency in modern programming languages (Python preferred)",
+      "Hands-on experience with Test Driven Development (TDD)",
+      "Experience building and integrating REST APIs and webhooks"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7699359",
+    "posted_at": "2027-01-01T05:01:03Z"
+  },
+  {
+    "id": "gh-avepoint-7649234",
+    "title": "Business Analyst #378",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Key responsibilities Manage the Business Requirements and Functional Solution aspects - scope the problem and develop business case to address the problem Document requirements / user stories, source and evaluate alternatives, and recommend solution that best fits the needs Perform business…",
+    "requirements": [
+      "Assess deployed solutions to see how well they met the original need Apply Agile methodologies and principles in project delivery…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7649234",
+    "posted_at": "2027-01-01T05:01:02Z"
+  },
+  {
+    "id": "gh-avepoint-7566363",
+    "title": "L1 Support / Webmaster",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "AvePoint is the global leader in data security, governance, and resilience, going beyond traditional solutions to ensure a robust data foundation and enable organizations everywhere to collaborate with confidence. Over 25,000 customers worldwide rely on the AvePoint Confidence Platform to prepare…",
+    "requirements": [
+      "L1 Support / Webmaster Work Location: Singapore, onsite at client side Employment Type: Full-Time Experience and Skills needed : Experience…",
+      "Experience in performing ticket triaging, escalation, and resolution in accordance with SLAs using a ticketing system (Eg.",
+      "Able to create and maintain relevant knowledge repository on systems, processes, and queries."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7566363",
+    "posted_at": "2027-01-01T05:01:00Z"
+  },
+  {
+    "id": "gh-avepoint-7566026",
+    "title": "Tester (Test Automation Focus - Accenture)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Scope of Work The Tester will be responsible for ensuring robust quality assurance through comprehensive functional and regression testing for critical on-premise systems operating within secure environments. The role requires strict adherence to governance standards and strong documentation…",
+    "requirements": [
+      "Key Requirements 3–5 years of experience in software testing, with strong functional testing background and exposure to automation.",
+      "Ability to design comprehensive test cases from requirements and specifications.",
+      "Hands-on experience with enterprise automation tools or readiness to transition.",
+      "Working knowledge of SQL for test data setup and validation.",
+      "Proficiency in at least one scripting/programming language (e.g., Java, Python, JavaScript, C#)."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7566026",
+    "posted_at": "2027-01-01T05:01:00Z"
+  },
+  {
+    "id": "gh-avepoint-7362013",
+    "title": "Program and Project Manager",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Overview We are seeking an experienced Program and Project Manager to lead and deliver complex projects to completion. The ideal candidate will drive project success through effective planning, execution, and stakeholder management and comply with governance framework, including security and…",
+    "requirements": [
+      "This position requires strong technical understanding, stakeholder management skills, and experience in managing complex system migrations.",
+      "What we are looking for CITPM (Certified ICT Project Management Programme) or PMP (Project Management Professional) or an equivalent…",
+      "Knowledge of Singapore Government governance processes will be an added advantage.",
+      "Proficiency in project management tools, Microsoft Office suite and Microsoft SharePoint Proficiency in JIRA and Atlassian suite for…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7362013",
+    "posted_at": "2027-01-01T05:00:51Z"
+  },
+  {
+    "id": "gh-avepoint-7303017",
+    "title": "Salesforce Marketing Cloud (SFMC) Specialist",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Key Responsibilities Platform Maintenance & Operations Ensure continuous availability, performance, and security of Salesforce Marketing Cloud. Perform routine checks and maintenance of Automation Studio, Journey Builder, Email Studio, and other SFMC modules.",
+    "requirements": [
+      "Required Skills & Experience Proficiency in Salesforce Marketing Cloud, including Email Studio, Automation Studio, Journey Builder, Contact…",
+      "Technical troubleshooting and maintenance skills, especially in resolving platform issues (e.g., data sync errors, send failures).",
+      "Ability to translate business requirements into platform capabilities and explain technical concepts in a business-friendly manner.",
+      "Experience in feasibility analysis and solution design for marketing and integration requests.",
+      "Desirable Attributes Experience mentoring or training junior staff."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7303017",
+    "posted_at": "2027-01-01T05:00:50Z"
+  },
+  {
+    "id": "gh-avepoint-7104490",
+    "title": "Operations Support Analyst",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "As an Operations Support Analyst, you will: Provide technical support to end users on various technical issues and problems relating to hardware and software. Responds, documents, resolves or escalates incidents, change request or service tickets in a timely manner in accordance to Service Level…",
+    "requirements": [
+      "Might be required to be on standby with on-call availability, varied shifts including nights, weekends and holidays.",
+      "EXPERIENCE AND SKILLS NEEDED Diploma from a recognized polytechnic (preferable IT related) Prior experience in technical support and usage…",
+      "Proactive and self-motivated with the ability to focus on priorities and deliver in a fast-paced environment Internet-savvy and proficient…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=7104490",
+    "posted_at": "2027-01-01T05:00:44Z"
+  },
+  {
+    "id": "gh-avepoint-6943768",
+    "title": "Solution Architect Cum Technical Lead",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Securing the Future with AvePoint AvePoint is a global leader in data management and governance, trusted by over 21,000 customers worldwide to enhance their digital workplaces across Microsoft, Google, Salesforce, and other collaboration platforms. Our global channel partner program includes more…",
+    "requirements": [
+      "Provide advice when required for enhancements related to product suite.",
+      "Pair-program with our technical team to level up their skillset and domain knowledge.",
+      "Review release notes for each of Salesforce major release to assess any impact to the System Work with the team to manage technical risks…",
+      "Experience in multiple types of Salesforce clouds (Sales, Service and etc) Familiar with Agile development methodologies Technical skillset…",
+      "Strong analytical and problem-solving capabilities Ability to create and maintain clear and comprehensive technical documentation Strong…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6943768",
+    "posted_at": "2027-01-01T05:00:40Z"
+  },
+  {
+    "id": "gh-avepoint-6933120",
+    "title": "Technical Writer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "AvePoint is the global leader in data security, governance, and resilience, going beyond traditional solutions to ensure a robust data foundation and enable organizations everywhere to collaborate with confidence. Over 25,000 customers worldwide rely on the AvePoint Confidence Platform to prepare…",
+    "requirements": [
+      "Products You’ll Support SHIP-HATS – CI/CD platform Container Stack – Containerization technologies StackOps – Observability and monitoring…",
+      "2–5 years of experience in the IT industry; candidates with 10+ years may be considered for a senior position.",
+      "Strong writing and communication skills with a sharp eye for clarity and structure.",
+      "Proven ability to document APIs, infrastructure tools, and developer workflows.",
+      "Experience with Kubernetes, CI/CD tools, and observability platforms."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6933120",
+    "posted_at": "2027-01-01T05:00:40Z"
+  },
+  {
+    "id": "gh-avepoint-6879993",
+    "title": "Business Analyst (Change Management Manager)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "We are seeking a dedicated and detail-oriented Business Analyst to join our team, specializing in Change Management and Change Enablement to join our Transformation Programme Office within the IT Group. In this role, you will work closely with cross-functional product teams to assess, design, and…",
+    "requirements": [
+      "Your ability to analyze our organization needs and translate them into actionable plans will be key to driving successful change…",
+      "Have a knowledge and/or experience of Talent & Organisation capabilities including large scale transformation and capabilities, operating…",
+      "Any other tasks as required by the Transformation Programme Office.",
+      "Job Qualifications 1 to 3 years of experience in Change Management work for Associate Consultants 4 to 7 years of experience in Change…",
+      "ACMP, PROSCI) is highly advantageous Experience in related areas such as Change Management, Talent Management, Learning & Collaboration…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6879993",
+    "posted_at": "2027-01-01T05:00:39Z"
+  },
+  {
+    "id": "gh-avepoint-6788042",
+    "title": "CStack Security Engineer (GovTech)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "We are seeking a skilled and passionate Security Engineer to join our team. In this role, you will be responsible for ensuring the security, compliance, and resilience of our infrastructure and applications.",
+    "requirements": [
+      "Requirements: • Proven experience managing cloud security, particularly within AWS environments (including GuardDuty, IAM, and other AWS…",
+      "• Solid background in securing Kubernetes clusters (preferably on EKS) including experience with container security best practices.",
+      "• Experience with SIEM tools and log analysis for threat detection.",
+      "• Proficiency in applying security patches and vulnerability management across cloud and containerized environments.",
+      "• Hands-on experience with incident response, including following and refining security playbooks."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6788042",
+    "posted_at": "2027-01-01T05:00:37Z"
+  },
+  {
+    "id": "gh-avepoint-6787743",
+    "title": "OpenStack Engineer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Key Responsibilities: • Design and implement OpenStack-based cloud solutions tailored to client requirements • Install, configure, and maintain OpenStack components (e.g., Nova, Neutron, Cinder, Swift) • Troubleshoot and resolve issues related to OpenStack deployments • Optimise OpenStack…",
+    "requirements": [
+      "Key Responsibilities: • Design and implement OpenStack-based cloud solutions tailored to client requirements • Install, configure, and…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6787743",
+    "posted_at": "2027-01-01T05:00:37Z"
+  },
+  {
+    "id": "gh-avepoint-6783206",
+    "title": "Operator",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Job Summary The candidate will play a key role in automating production operations, ensuring seamless integration with the daily monitoring operations of the Agency’s IT systems. Key Responsibilities • Continuous Service Improvement: Add value to Data Centre Operations by identifying improvement…",
+    "requirements": [
+      "Key Responsibilities • Continuous Service Improvement: Add value to Data Centre Operations by identifying improvement opportunities to…",
+      "What we are looking for • Strong analytical skills: The ability to analyse production processes and identify areas for improvement and…",
+      "• Technical Proficiency: Profound knowledge of production systems issues and effective solutions to enhance operation efficiency.",
+      "• Experience in Data Centre facilities, including temperature and humidity monitoring system, smoke detection and fire suppression systems…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6783206",
+    "posted_at": "2027-01-01T05:00:37Z"
+  },
+  {
+    "id": "gh-avepoint-6788052",
+    "title": "ServiceNow Solution Architect",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Job Summary We are seeking an exceptional ServiceNow Solution Architect to drive enterprise-wide digital transformation initiatives. This strategic role combines deep technical expertise with business acumen to design and implement innovative ServiceNow solutions.",
+    "requirements": [
+      "Core Responsibilities Strategic Leadership Spearhead the development of ServiceNow enterprise architecture vision and roadmap aligned with…",
+      "The ideal candidate will architect next-generation solutions leveraging ServiceNow's latest capabilities including AI/ML, Process…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6788052",
+    "posted_at": "2027-01-01T05:00:37Z"
+  },
+  {
+    "id": "gh-avepoint-6788033",
+    "title": "Site Reliability Engineer (SRE) (GovTech)",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "We are seeking a skilled and passionate Engineer to join our team to build and operate a Whole-of-Government (WoG) runtime platform. As a Site Reliability Engineer, you will be responsible for designing and operating GitLab, AWS and Kubernetes-based infrastructure and solutions that power our…",
+    "requirements": [
+      "Knowledge Sharing & Documentation • Develop and maintain detailed playbooks, runbooks, and documentation to facilitate team-wide knowledge…",
+      "Requirements: • Bachelor's degree or Diploma in Computer Science, Engineering, or a related field (or equivalent experience).",
+      "• Proven experience as a Site Reliability Engineer or similar role, with a strong background in containerization, orchestration, and…",
+      "• Proven ability to troubleshoot and resolve complex technical issues in containerized applications.",
+      "• Demonstrated experience with incident management, including post-incident reviews and continuous improvement."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6788033",
+    "posted_at": "2027-01-01T05:00:37Z"
+  },
+  {
+    "id": "gh-avepoint-6787757",
+    "title": "Test Engineer and SRE",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Key Responsibilities: • Design and develop test plans and test cases for infrastructure platforms • Create and maintain automated test suites for various infrastructure components • Execute manual and automated tests to ensure quality and reliability of infrastructure • Analyse test results and…",
+    "requirements": [
+      "Key Responsibilities: • Design and develop test plans and test cases for infrastructure platforms • Create and maintain automated test…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6787757",
+    "posted_at": "2027-01-01T05:00:37Z"
+  },
+  {
+    "id": "gh-avepoint-6787751",
+    "title": "Unix Engineer and SRE",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Key Responsibilities: • Manage and maintain RHEL systems across development, testing, and production environments • Design, implement, and support OpenShift container platforms • Administer and troubleshoot JBoss application servers • Utilise Red Hat Satellite for system provisioning, patching, and…",
+    "requirements": [
+      "Key Responsibilities: • Manage and maintain RHEL systems across development, testing, and production environments • Design, implement, and…",
+      "IBM MQ, Active MQ, etc.) • Strong knowledge of OpenShift container platform administration • Proficiency in using Red Hat Satellite for…"
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6787751",
+    "posted_at": "2027-01-01T05:00:37Z"
+  },
+  {
+    "id": "gh-avepoint-6606775",
+    "title": "Assistant Project Manager",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Key Responsibilities: Manage and operate Government-to-Employee surveys for Whole-of-Government (WOG) on satisfaction of public officers with ICT tools. Collaborate with vendors and various departments to ensure smooth survey operations, including materials preparation, database management…",
+    "requirements": [
+      "Perform other duties as assigned , including any additional project administrative or support tasks as required.",
+      "Qualifications: Over 3 years of experience in operations, project management and administration service.",
+      "Proficient in communication, active listening, and interpersonal skills.",
+      "Experience in program management, secretarial and administrative support.",
+      "Proficient in MS Office (Word, Outlook, Excel, PowerPoint), MS Teams, Qualtrics, Tableau."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6606775",
+    "posted_at": "2027-01-01T05:00:34Z"
+  },
+  {
+    "id": "gh-avepoint-6603726",
+    "title": "Java Developer",
+    "company": "AvePoint",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Job Summary Candidate should have extensive experience in Java development, Container technologies (Kubernetes, Openshift Container Platform), a strong background in solution architecture, and a deep understanding of payment systems. This role is crucial in driving technical excellence and leading…",
+    "requirements": [
+      "Job Summary Candidate should have extensive experience in Java development, Container technologies (Kubernetes, Openshift Container…",
+      "The ideal candidate will combine strong coding skills with leadership abilities to guide our development team and ensure high-quality…",
+      "What we are looking for At least 2 years of experience serving as technical lead throughout the full software development lifecycle, from…",
+      "Strong proficiency in software architecture principles, design patterns, and best practices.",
+      "Hands-on experience in designing and developing reusable components, microservices, containers and Kubernetes."
+    ],
+    "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6603726",
+    "posted_at": "2027-01-01T05:00:34Z"
+  },
+  {
+    "id": "gh-databricks-8922941002",
+    "title": "Sr. Deployment Strategist",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "CSQ128R189 As a Deployment Strategist (FDS), you are the critical bridge between a customer's multi-million dollar business problem and Databricks' technical solution. You are a product manager for the field, owning the entire non-technical lifecycle of an FDE engagement.",
+    "requirements": [
+      "What we look for: Executive Presence & Communication: A Trusted Advisor with C-suite gravitas and superb communication skills.",
+      "Ideal Experience: 2+ years as a Deployment Strategist OR 2+ years at a high-growth startup in a builder or founder capacity.",
+      "(Alternatively: 5+ years in a senior, client-facing product or delivery role at a top-tier tech company or consultancy).",
+      "Proven Skills: Demonstrated experience in value-based scoping (TCO/ROI), managing agile software projects, writing PRDs, and the…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922941002",
+    "posted_at": "2026-12-31T23:03:31Z"
+  },
+  {
+    "id": "gh-databricks-8916466002",
+    "title": "Named Hunter Account Executive - Singapore",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "SLSQ427R1137 As part of our accelerating APJ growth, Databricks is looking for a dynamic Named Hunter Account Executive to join the founding team. This exciting new logo Sales role will make an important impact on revenue and the expansion of our business in Singapore.",
+    "requirements": [
+      "What we look for: 7+ years of experience selling SaaS solutions to Enterprise Customers in Singapore Proven success in Enterprise Sales…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
+      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8916466002",
+    "posted_at": "2026-12-31T23:02:14Z"
+  },
+  {
+    "id": "gh-databricks-8910854002",
+    "title": "Strategic Core Account Executive - FSI",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "SLSQ128R113 As a Strategic Enterprise Account Executive - FSI, your mission will be to acquire and grow one of our focus customers in Databricks. You know how to sell within the FSI vertical domain and can guide deals forward to compress decision cycles.",
+    "requirements": [
+      "What we look for: 7+ years of experience selling complex software deals to the region's most recognizable organizations within the large…",
+      "Selling experience to the FSI Enterprise customers.",
+      "Knowledge of segment priorities, buying processes, buying cycles, decision-making process, and the ecosystem.",
+      "5+ years of experience in sales methodologies and processes, e.g.",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910854002",
+    "posted_at": "2026-12-31T23:01:13Z"
+  },
+  {
+    "id": "gh-databricks-8910842002",
+    "title": "Strategic Core Account Executive - Public Sector",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "SLSQ328R142 As a Strategic Enterprise Account Executive, your mission will be to grow one of our focus customers in Databricks PubSec team. You know how to sell within the healthcare domain and can guide deals forward to compress decision cycles.",
+    "requirements": [
+      "What we look for: 7+ years of experience selling complex software deals to the region's most recognizable organizations within the large…",
+      "Selling experience to Healthcare Public Sector customers is highly preferred.",
+      "Knowledge of segment priorities, buying processes, buying cycles, decision-making process, and the ecosystem.",
+      "5+ years of experience in sales methodologies and processes, e.g.",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910842002",
+    "posted_at": "2026-12-31T23:00:42Z"
+  },
+  {
+    "id": "gh-databricks-8907735002",
+    "title": "Sr. Designated Support Engineer - Spark",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Internship",
+    "summary": "CSQ128R63 Databricks is seeking an experienced Premier Support Engineer with a strong technical foundation and a passion for customer engagement. This self-motivated professional will demonstrate high commitment to both customers and internal teams, with excellent communication, project management…",
+    "requirements": [
+      "This self-motivated professional will demonstrate high commitment to both customers and internal teams, with excellent communication…",
+      "In this role, the Designated Support Engineer will build and maintain close relationships with strategic customers, manage and prioritize…",
+      "The impact you will have: Manage large strategic accounts to provide high-touch support experience Project manage all open support cases to…",
+      "Successfully engage with Senior Leadership, Technical and Functional staff to remove roadblocks, address delays and mitigate issues…",
+      "You are an excellent communicator (written and verbal skills), with demonstrable customer communication and coordination efforts, and the…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907735002",
+    "posted_at": "2026-12-31T22:59:51Z"
+  },
+  {
+    "id": "gh-databricks-8880406002",
+    "title": "Strategic Core Account Executive - Vietnam (Singapore Based)",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "SLSQ128R24 As a Strategic Enterprise Account Executive, your mission will be to grow one of our focus customers in Databricks Vietnam. You know how to sell within the FSI vertical domain and can guide deals forward to compress decision cycles.",
+    "requirements": [
+      "What we look for: 7+ years of experience selling complex software deals to the region's most recognizable organizations within the large…",
+      "Selling experience to the FSI Enterprise customers in vietnam is highly preferred.",
+      "Business proficiency in Vietnamese is preferred as the successful candidate is expected to engage with Vietnam-based customers for…",
+      "Knowledge of segment priorities, buying processes, buying cycles, decision-making process, and the ecosystem.",
+      "5+ years of experience in sales methodologies and processes, e.g."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880406002",
+    "posted_at": "2026-12-31T22:54:38Z"
+  },
+  {
+    "id": "gh-databricks-8878066002",
+    "title": "Hunter Account Executive - Indonesia",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "SLSQ427R902 Databricks Enterprise Sales team is looking for an Account Executive to join us in Singapore. This is a role to double down on the opportunity identified in the Indonesian market.",
+    "requirements": [
+      "The impact you will have: Assess your accounts and develop a strategy to identify and engage Use a solution approach and create value for…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…",
+      "government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878066002",
+    "posted_at": "2026-12-31T22:54:28Z"
+  },
+  {
+    "id": "gh-databricks-8857696002",
+    "title": "Manager, Field Engineering (Launchpad Program)",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "FEQ427R506 Team Overview & Mission The FE Launchpad program builds a high-performing early-career Solutions Engineering team that delivers customer value at scale while developing the next generation of Solutions Architects at Databricks. Our team exists to strengthen the SA talent pipeline, expand…",
+    "requirements": [
+      "Program Execution: Oversee the execution of the 9-month FE Launchpad curriculum, tracking ramp milestones, technical certifications (AWS…",
+      "What We Look For People Management Experience: 2+ years leading pre-sales/solutions architecture teams, or 4+ years as a Senior/Principal…",
+      "Operational Rigor: Ability to manage metrics, track team velocity via dashboards, and continuously refine pre-sales operational processes…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8857696002",
+    "posted_at": "2026-12-31T22:51:00Z"
+  },
+  {
+    "id": "gh-databricks-8849932002",
+    "title": "Sr. Solutions Architect (Greater China)",
+    "company": "Databricks",
+    "city": "Singapore",
+    "job_type": "Other",
+    "summary": "Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts.",
+    "requirements": [
+      "Own senior-level technical relationships — serving as a trusted advisor on enterprise data and AI strategy Lead the most complex…",
+      "You will complete a live coding assessment and a platform build during the interview Deep expertise in enterprise data architecture…",
+      "Nice to Have: Databricks certifications Prior experience at Databricks, Snowflake, AWS, Google, Microsoft, or a top-tier data/AI company…",
+      "Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital…",
+      "Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's…"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8849932002",
+    "posted_at": "2026-12-31T22:50:33Z"
+  },
+  {
     "id": "gh-geotab-5445656008",
     "title": "Site Reliability Engineer",
     "company": "Geotab",
@@ -2204,822 +3165,5 @@
     ],
     "apply_url": "https://jobs.ashbyhq.com/filigran/967ba800-5750-46ac-ac33-6a10503aad8b",
     "posted_at": "2026-12-28T11:12:21Z"
-  },
-  {
-    "id": "gh-databricks-8910828002",
-    "title": "Enterprise Hunter Account Executive - Malaysia",
-    "company": "Databricks",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Enterprise Hunter Account Executive - Malaysia position at Databricks in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002",
-    "posted_at": "2026-12-28T09:29:40Z"
-  },
-  {
-    "id": "gh-databricks-7856268002",
-    "title": "Enterprise Hunter Account Executive - Philippines",
-    "company": "Databricks",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Enterprise Hunter Account Executive - Philippines position at Databricks in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7856268002",
-    "posted_at": "2026-12-28T09:28:20Z"
-  },
-  {
-    "id": "gh-eositsolutions-8990218002",
-    "title": "Network Engineer Tier 1",
-    "company": "EOS",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Network Engineer Tier 1 position at EOS in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://eosits.com/company/careers/?gh_jid=8990218002",
-    "posted_at": "2026-12-28T09:14:41Z"
-  },
-  {
-    "id": "gh-asm-5088772101",
-    "title": "Principal Engineer, Global Product Support",
-    "company": "ASM",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Principal Engineer, Global Product Support position at ASM in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=5088772101",
-    "posted_at": "2026-12-28T08:58:06Z"
-  },
-  {
-    "id": "gh-agoda-8229408",
-    "title": "[Data Scientist] Principal Data Scientist - SG",
-    "company": "Agoda",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "[Data Scientist] Principal Data Scientist - SG position at Agoda in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8229408",
-    "posted_at": "2026-12-28T08:14:58Z"
-  },
-  {
-    "id": "gh-agoda-8280925",
-    "title": "Global People Experience Specialist (Singapore-based)",
-    "company": "Agoda",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Global People Experience Specialist (Singapore-based) position at Agoda in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8280925",
-    "posted_at": "2026-12-28T08:14:58Z"
-  },
-  {
-    "id": "gh-agoda-7009865",
-    "title": "Lead Data Scientist - (Singapore Based)",
-    "company": "Agoda",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Lead Data Scientist - (Singapore Based) position at Agoda in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/7009865",
-    "posted_at": "2026-12-28T08:14:58Z"
-  },
-  {
-    "id": "gh-agoda-8238989",
-    "title": "Lead/Principal Data Scientist",
-    "company": "Agoda",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Lead/Principal Data Scientist position at Agoda in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8238989",
-    "posted_at": "2026-12-28T08:14:58Z"
-  },
-  {
-    "id": "gh-agoda-7946210",
-    "title": "Manager, Flight Supply - Singapore based",
-    "company": "Agoda",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Manager, Flight Supply - Singapore based position at Agoda in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/7946210",
-    "posted_at": "2026-12-28T08:14:58Z"
-  },
-  {
-    "id": "gh-agoda-8416604",
-    "title": "[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)",
-    "company": "Agoda",
-    "city": "Singapore",
-    "job_type": "Internship",
-    "summary": "[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months) position at Agoda in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8416604",
-    "posted_at": "2026-12-28T08:14:58Z"
-  },
-  {
-    "id": "gh-okx-8243597003",
-    "title": "Staff/Senior Staff Engineer, Offensive Security",
-    "company": "OKX",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Staff/Senior Staff Engineer, Offensive Security position at OKX in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8243597003",
-    "posted_at": "2026-12-28T07:00:55Z"
-  },
-  {
-    "id": "gh-lucanetgroup-5035433101",
-    "title": "Senior Solution Engineer",
-    "company": "Lucanet Group",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "The role and the team As a Solutions Engineer (all genders) at Lucanet in Singapore, you are the technical expert who shows finance teams how our software helps them get the jobs done in the office of the CFO. You lead technical discovery, deliver product demonstrations and respond to RFPs/RFIs, so…",
-    "requirements": [
-      "Mentor junior colleagues and share best practices and technical knowledge.",
-      "Experience in sales engineering or technical pre-sales, ideally in SaaS or FinTech, with a track record in value selling.",
-      "Experience leading technical discovery and demos, and turning customer challenges into tailored solutions.",
-      "Strong English communication skills to work with stakeholders across APAC and our international teams.",
-      "Analytical and problem-solving skills to deliver innovative solutions."
-    ],
-    "apply_url": "https://www.lucanet.com/en/careers/jobs/?gh_jid=5035433101",
-    "posted_at": "2026-12-25T10:00:01Z"
-  },
-  {
-    "id": "lever-ciandt-aae8fed6-c776-4ea9-b772-cc0775cc6e8e",
-    "title": "Senior ML/AI Engineer-SG",
-    "company": "Ciandt",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "The ML/AI Engineer sits within the Data Science and AI Division’s Platform and Architecture Team and is responsible for productionising, operating and improving machine-learning and AI workloads on the data platform using AWS and Databricks. The role combines ML/AI engineering with practical data…",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jobs.lever.co/ciandt/aae8fed6-c776-4ea9-b772-cc0775cc6e8e",
-    "posted_at": "2026-12-25T01:30:02Z"
-  },
-  {
-    "id": "lever-ciandt-796c397f-0d69-45b1-b083-071497852c9d",
-    "title": "Senior Data Engineer-SG",
-    "company": "Ciandt",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "The Senior Data Engineer sits within the Data Science and AI Division’s Platform and Architecture Team and is responsible for designing, building, productionising and operating trusted data pipelines and reusable data products on the data platform using AWS and Databricks. The role will provide…",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://jobs.lever.co/ciandt/796c397f-0d69-45b1-b083-071497852c9d",
-    "posted_at": "2026-12-25T01:22:15Z"
-  },
-  {
-    "id": "gh-point72-8005710002",
-    "title": "Data Operations Analyst - Reference Data",
-    "company": "Point72",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Data Operations Analyst - Reference Data position at Point72 in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002",
-    "posted_at": "2026-12-24T18:02:27Z"
-  },
-  {
-    "id": "gh-point72-8486835002",
-    "title": "Quantitative Researcher Intern",
-    "company": "Point72",
-    "city": "Singapore",
-    "job_type": "Internship",
-    "summary": "Quantitative Researcher Intern position at Point72 in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
-    "posted_at": "2026-12-24T17:54:24Z"
-  },
-  {
-    "id": "gh-point72-8999287002",
-    "title": "Quantitative Researcher Intern",
-    "company": "Point72",
-    "city": "Singapore",
-    "job_type": "Internship",
-    "summary": "Quantitative Researcher Intern position at Point72 in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
-    "posted_at": "2026-12-24T17:47:45Z"
-  },
-  {
-    "id": "gh-okx-8242931003",
-    "title": "(Senior) Compliance Data Scientist",
-    "company": "OKX",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "(Senior) Compliance Data Scientist position at OKX in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8242931003",
-    "posted_at": "2026-12-24T15:51:35Z"
-  },
-  {
-    "id": "gh-okx-8242928003",
-    "title": "Director, Compliance Data Science & AI",
-    "company": "OKX",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Director, Compliance Data Science & AI position at OKX in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8242928003",
-    "posted_at": "2026-12-24T15:44:09Z"
-  },
-  {
-    "id": "gh-ionq-6210596004",
-    "title": "Senior Quantum Field Engineer - Singapore",
-    "company": "IonQ",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Quantum Field Engineer - Singapore position at IonQ in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://ionq.com/job?gh_jid=6210596004",
-    "posted_at": "2026-12-24T15:38:02Z"
-  },
-  {
-    "id": "gh-ebury-5088735101",
-    "title": "FX Sales / Key Account Director - Funds",
-    "company": "Ebury",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "FX Sales / Key Account Director - Funds position at Ebury in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5088735101",
-    "posted_at": "2026-12-24T14:07:16Z"
-  },
-  {
-    "id": "gh-adyen-8508632",
-    "title": "Compensation Manager, APAC",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.",
-    "requirements": [
-      "Who you are Minimum 5 years of experience in compensation.A builder - you embrace the science and art of compensation and apply both to…",
-      "An analytical thinker with high data literacy and ability to transform data into actionable guidance that supports the Adyen business.",
-      "Someone with familiarity with APAC pay regulations, market trends, and best practices - you are comfortable looking around the corner at…",
-      "Someone with experience and comfort working with large, complex data sets.",
-      "Excellent written and verbal communication skills, with a proven ability to distill complex concepts into clear, actionable insights."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8508632",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8009789",
-    "title": "APAC AML/CFT Compliance Lead",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "APAC AML/CFT Compliance Lead position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8009789",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8420122",
-    "title": "Customer Onboarding Manager",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Customer Onboarding Manager position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8420122",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-7840869",
-    "title": "Manager, Account Management",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Manager, Account Management position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/7840869",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8098410",
-    "title": "Senior CDD Risk Analyst",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior CDD Risk Analyst position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8098410",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8258553",
-    "title": "Senior CDD Risk Analyst, Onboarding",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior CDD Risk Analyst, Onboarding position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8258553",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8418678",
-    "title": "Senior Compliance Monitoring Officer",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Compliance Monitoring Officer position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8418678",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8288362",
-    "title": "Senior Compliance Officer - Brand Integrity",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Compliance Officer - Brand Integrity position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8288362",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8241913",
-    "title": "Team Lead - CDD Risk, Onboarding",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Team Lead - CDD Risk, Onboarding position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8241913",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8351928",
-    "title": "Team Lead, Compliance Advisory (APAC)",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Team Lead, Compliance Advisory (APAC) position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8351928",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8225004",
-    "title": "Team lead, Deal Desk (Enterprise)",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Team lead, Deal Desk (Enterprise) position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8225004",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-adyen-8212878",
-    "title": "Technical Support Engineer (Finance)",
-    "company": "Adyen",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Technical Support Engineer (Finance) position at Adyen in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8212878",
-    "posted_at": "2026-12-24T09:12:27Z"
-  },
-  {
-    "id": "gh-okx-7777028003",
-    "title": "Principal/Senior Product Manager, AI & Web3 Wallet",
-    "company": "OKX",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Principal/Senior Product Manager, AI & Web3 Wallet position at OKX in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/7777028003",
-    "posted_at": "2026-12-24T08:33:12Z"
-  },
-  {
-    "id": "gh-asm-5002914101",
-    "title": "Manager I, Field Service (NPI)",
-    "company": "ASM",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Manager I, Field Service (NPI) position at ASM in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.asm.com/open-vacancies/?gh_jid=5002914101",
-    "posted_at": "2026-12-24T07:42:14Z"
-  },
-  {
-    "id": "gh-oliverseapac-8494976",
-    "title": "Junior Project Manager",
-    "company": "OLIVER - APAC",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Junior Project Manager position at OLIVER - APAC in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/oliverseapac/jobs/8494976",
-    "posted_at": "2026-12-24T06:53:16Z"
-  },
-  {
-    "id": "gh-oliverseapac-8411019",
-    "title": "Junior Project Manager",
-    "company": "OLIVER - APAC",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Junior Project Manager position at OLIVER - APAC in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/oliverseapac/jobs/8411019",
-    "posted_at": "2026-12-24T06:50:52Z"
-  },
-  {
-    "id": "gh-commvault-5513527008",
-    "title": "Cloud Partner Development Manager",
-    "company": "Commvault",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Cloud Partner Development Manager position at Commvault in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5513527008",
-    "posted_at": "2026-12-24T06:32:13Z"
-  },
-  {
-    "id": "gh-zscaler-5330774007",
-    "title": "Associate Sales Development Specialist",
-    "company": "Zscaler",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Associate Sales Development Specialist position at Zscaler in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5330774007",
-    "posted_at": "2026-12-24T04:29:38Z"
-  },
-  {
-    "id": "ashby-hud-ed3cca5d-1662-4312-9756-8cb61d63d4cf",
-    "title": "Product Manager, Platform",
-    "company": "Hud",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT HUD HUD https://www.hud.ai/'s mission is to build reliable, fair and open infrastructure for AI data. We want data to be valuable for the people who create it and trustworthy for the labs that train on it.",
-    "requirements": [
-      "RESPONSIBILITIES - Own the marketplace product lifecycle, from understanding vendor and buyer needs through prioritization, launch, and…",
-      "Our team is a quickly growing group of researchers, engineers and operators building the economy that shapes what AI will become.",
-      "Backed by $16M from top VCs and YC (W25), our marketplace and platform are used by startups, Fortune 500 companies and frontier labs."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf",
-    "posted_at": "2026-12-24T04:05:27Z"
-  },
-  {
-    "id": "ashby-hud-c7910863-f102-46df-9adb-f70afed28820",
-    "title": "Product Manager, Marketplace",
-    "company": "Hud",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT HUD HUD https://www.hud.ai/'s mission is to build reliable, fair and open infrastructure for AI data. We want data to be valuable for the people who create it and trustworthy for the labs that train on it.",
-    "requirements": [
-      "RESPONSIBILITIES - Own the marketplace product lifecycle, from understanding vendor and buyer needs through prioritization, launch, and…",
-      "Our team is a quickly growing group of researchers, engineers and operators building the economy that shapes what AI will become.",
-      "Backed by $16M from top VCs and YC (W25), our marketplace and platform are used by startups, Fortune 500 companies and frontier labs."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hud/c7910863-f102-46df-9adb-f70afed28820",
-    "posted_at": "2026-12-24T04:05:09Z"
-  },
-  {
-    "id": "ashby-hud-efebb114-5ae0-4b19-b934-972e8fb8161f",
-    "title": "Product Engineer",
-    "company": "Hud",
-    "city": "Singapore",
-    "job_type": "Full-time",
-    "summary": "ABOUT HUD HUD https://www.hud.ai/'s mission is to build reliable, fair and open infrastructure for AI data. We want data to be valuable for the people who create it and trustworthy for the labs that train on it.",
-    "requirements": [
-      "RESPONSIBILITIES - Talk with users and internal teams to find friction in creating, testing, evaluating, and discovering RL environments…",
-      "Our team is a quickly growing group of researchers, engineers and operators building the economy that shapes what AI will become.",
-      "Backed by $16M from top VCs and YC (W25), our marketplace and platform are used by startups, Fortune 500 companies and frontier labs."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f",
-    "posted_at": "2026-12-24T04:04:00Z"
-  },
-  {
-    "id": "gh-alphasense-8999452002",
-    "title": "Pre-Sales Consultant, Financial Services (Japanese Speaker)",
-    "company": "AlphaSense",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "Pre-Sales Consultants combine deep product knowledge, commercial acumen, financial services industry experience, and strong client…",
-      "What You Bring: Financial Services Expertise: 2+ years’ hands-on experience in Financial Services, with buy-side or sell-side experience…",
-      "Curiosity About Generative AI in Financial Services: A demonstrated interest in the transformative potential of AI for the financial…",
-      "Executive Presence & Strong Presentation Skills: A proven capacity to engage stakeholders at all levels, earn their trust, and explain…",
-      "High-Impact, Ownership Mindset: An exceptional ability to thrive on autonomy, tackle client questions and challenges with enthusiasm, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999452002",
-    "posted_at": "2026-12-24T02:47:10Z"
-  },
-  {
-    "id": "gh-alphasense-8999446002",
-    "title": "Solutions Engineer",
-    "company": "AlphaSense",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "Your technical skills let you earn client engineers’ trust and resolve issues quickly.",
-      "Own technical escalations, such as authentication errors and credential or license problems, by testing API requests and reviewing logs.",
-      "Who You Are Required 5+ years in a client-facing technical role, such as solutions engineering, solutions architect, sales engineering…",
-      "Hands-on engineering experience, such as a software engineer or working on projects that show you can write and debug code.",
-      "Strong preference for experience selling to or performing Analyst roles in Banking, Asset Management, Private Markets, or corporate and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999446002",
-    "posted_at": "2026-12-24T02:45:57Z"
-  },
-  {
-    "id": "gh-alphasense-8999445002",
-    "title": "Sales Enablement Lead - Financial Services",
-    "company": "AlphaSense",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "We identify skill/knowledge gaps and opportunities for optimization to shape a scalable enablement strategy that improves overall…",
-      "This person will play a critical role in accelerating time-to-productivity for new hires, equipping them with the highly specialized…",
-      "You have either successfully sold to investment banks, private equity (PE) firms, and hedge funds, or you have direct professional…",
-      "Commercial Transformation Catalyst : You have proven experience or a strong understanding of how to enable sales organizations through…",
-      "AI, Tools & Systems Proficiency: You are proficient with AI and enjoy exploring new tools to improve how you work."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999445002",
-    "posted_at": "2026-12-24T02:45:14Z"
-  },
-  {
-    "id": "gh-alphasense-8999444002",
-    "title": "Sales Development Representative, Korean-Speaker",
-    "company": "AlphaSense",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "At our core, we are a dynamic team of highly driven self-starters who are passionate about the AlphaSense product and rely on product and…",
-      "Who You Are Business proficiency in Korean and English is required to effectively serve clients in the Korean-speaking market.",
-      "Passionate about sales: Whether you have sales experience or are transitioning from another career/industry; you possess the drive and…",
-      "Apply sales development best practices with email, phone and social outreach to connect with new prospects Engage with prospects to…",
-      "In addition, it is the policy of AlphaSense to provide reasonable accommodation to qualified employees who have protected disabilities to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999444002",
-    "posted_at": "2026-12-24T02:44:24Z"
-  },
-  {
-    "id": "gh-alphasense-8999443002",
-    "title": "Sales Development Representative, Japanese-speaker",
-    "company": "AlphaSense",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over…",
-    "requirements": [
-      "At our core, we are a dynamic team of highly driven self-starters who are passionate about the AlphaSense product and rely on product and…",
-      "Who You Are Passionate about sales: Whether you have sales experience or are transitioning from another career/industry; you possess the…",
-      "Apply sales development best practices with email, phone and social outreach to connect with new prospects Engage with prospects to…",
-      "In addition, it is the policy of AlphaSense to provide reasonable accommodation to qualified employees who have protected disabilities to…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8999443002",
-    "posted_at": "2026-12-24T02:43:38Z"
-  },
-  {
-    "id": "gh-coupang-8376987",
-    "title": "Staff Back-end Engineer",
-    "company": "Coupang",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Staff Back-end Engineer position at Coupang in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8376987",
-    "posted_at": "2026-12-24T02:28:11Z"
-  },
-  {
-    "id": "gh-neteasegames-5324115007",
-    "title": "Senior Monetization Designer",
-    "company": "NetEase Games",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Monetization Designer position at NetEase Games in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/neteasegames/jobs/5324115007",
-    "posted_at": "2026-12-24T01:58:54Z"
-  },
-  {
-    "id": "gh-neteasegames-5324116007",
-    "title": "Global Influencer & Creator Partnerships",
-    "company": "NetEase Games",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Global Influencer & Creator Partnerships position at NetEase Games in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/neteasegames/jobs/5324116007",
-    "posted_at": "2026-12-24T01:58:23Z"
-  },
-  {
-    "id": "gh-xendit-8242299003",
-    "title": "IT Operations Lead",
-    "company": "Xendit",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "IT Operations Lead position at Xendit in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/xendit/jobs/8242299003",
-    "posted_at": "2026-12-24T01:26:50Z"
-  },
-  {
-    "id": "gh-thetradedesk-5319362007",
-    "title": "Senior Applied Scientist",
-    "company": "The Trade Desk",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Senior Applied Scientist position at The Trade Desk in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5319362007",
-    "posted_at": "2026-12-24T01:23:42Z"
-  },
-  {
-    "id": "gh-thetradedesk-5297751007",
-    "title": "Benefits Manager",
-    "company": "The Trade Desk",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Benefits Manager position at The Trade Desk in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5297751007",
-    "posted_at": "2026-12-24T01:21:47Z"
-  },
-  {
-    "id": "gh-thetradedesk-5281241007",
-    "title": "Sr Cash Application Specialist",
-    "company": "The Trade Desk",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Sr Cash Application Specialist position at The Trade Desk in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5281241007",
-    "posted_at": "2026-12-24T01:20:54Z"
-  },
-  {
-    "id": "gh-coupang-8510517",
-    "title": "Senior Data Analyst (Analytics Team) - Coupang Play",
-    "company": "Coupang",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "About Coupang Play Coupang Play is an OTT video streaming service. We offer a wide range of content, including Original Series, TV Shows, Movies, and Sports.",
-    "requirements": [
-      "The ideal candidate is highly self-motivated and able to combine the strategic rigor of a Management Consultant with the technical skills…",
-      "Basic Qualifications Bachelor’s or Master’s degree in Computer Science, Information Systems, Data Science, or a related field, or 3+ years…",
-      "3+ years of experience working with complex and unstructured datasets using SQL.",
-      "Experience building and maintaining data marts and data pipelines, as well as developing dashboards and data visualizations for executive…",
-      "Experience in experimentation and measurement, including hypothesis testing, experimental design, and statistical analysis."
-    ],
-    "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8510517",
-    "posted_at": "2026-12-24T00:50:58Z"
-  },
-  {
-    "id": "gh-spacexglobal-8971924002",
-    "title": "Field Engineer - ASEAN",
-    "company": "SpaceX_Global",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Field Engineer - ASEAN position at SpaceX_Global in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8971924002",
-    "posted_at": "2026-12-24T00:08:53Z"
-  },
-  {
-    "id": "gh-okta-8050396",
-    "title": "Regional Alliances Manager - Asia",
-    "company": "Okta",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Regional Alliances Manager - Asia position at Okta in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8050396",
-    "posted_at": "2026-12-23T23:27:57Z"
-  },
-  {
-    "id": "gh-agoda-8263843",
-    "title": "Staff Software Engineer, GenAI",
-    "company": "Agoda",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Staff Software Engineer, GenAI position at Agoda in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8263843",
-    "posted_at": "2026-12-23T23:00:01Z"
-  },
-  {
-    "id": "gh-liftoff-8507446",
-    "title": "Account Coordinator, Demand - Greater China Region",
-    "company": "Liftoff",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Account Coordinator, Demand - Greater China Region position at Liftoff in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://liftoff.io/job/8507446?gh_jid=8507446",
-    "posted_at": "2026-12-23T22:51:35Z"
-  },
-  {
-    "id": "gh-robinhood-8512420",
-    "title": "Markets & Risk Operations Specialist",
-    "company": "Robinhood",
-    "city": "Singapore",
-    "job_type": "Other",
-    "summary": "Markets & Risk Operations Specialist position at Robinhood in Singapore. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8512420?t=gh_src=&gh_jid=8512420",
-    "posted_at": "2026-12-23T22:49:54Z"
   }
 ]
