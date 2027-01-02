@@ -295,6 +295,19 @@
     "posted_at": "2026-12-31T12:51:37Z"
   },
   {
+    "id": "gh-doordashcanada-8412347",
+    "title": "Sr. Associate, Consumer Promotion Strategy, Canada",
+    "company": "DoorDash Canada",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Sr. Associate, Consumer Promotion Strategy, Canada position at DoorDash Canada in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8412347",
+    "posted_at": "2026-12-31T12:44:22Z"
+  },
+  {
     "id": "gh-doordashcanada-8372675",
     "title": "Associate, Sales Compliance",
     "company": "DoorDash Canada",
@@ -977,6 +990,19 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/rivaltechnologies/jobs/5518886008",
     "posted_at": "2026-12-23T18:57:12Z"
+  },
+  {
+    "id": "gh-dept-8502184",
+    "title": "Lead, Visual Design, E-commerce (6m FTC)",
+    "company": "DEPT®",
+    "city": "Vancouver, Canada",
+    "job_type": "Other",
+    "summary": "Lead, Visual Design, E-commerce (6m FTC) position at DEPT® in Vancouver, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8502184",
+    "posted_at": "2026-12-23T16:42:25Z"
   },
   {
     "id": "gh-dept-8498912",
@@ -1716,8 +1742,8 @@
     "posted_at": "2026-12-20T00:29:47Z"
   },
   {
-    "id": "ashby-xero-c2a928ed-990f-4677-85e2-f3a670adde78",
-    "title": "Senior Engineer - Data-In",
+    "id": "ashby-xero-782f66b8-4b24-4c50-b9e5-16684e5956ab",
+    "title": "Senior Software Engineer, Data-In",
     "company": "Xero",
     "city": "Vancouver, Canada",
     "job_type": "Full-time",
@@ -1725,98 +1751,25 @@
     "requirements": [
       "Our ambition is for the books to keep themselves: a customer sends a document from anywhere, and Xero does the rest.",
       "The work combines applied AI with complex engineering problems in correctness, resilience and scale, on a platform that the rest of Xero…",
-      "As a Senior Engineer on the new Vancouver team, you'll own initiatives end to end, from design through to production."
+      "As a Senior Engineer on the new Vancouver team, you'll own initiatives end-to-end, from design through to production."
     ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/c2a928ed-990f-4677-85e2-f3a670adde78",
-    "posted_at": "2026-12-19T02:47:56Z"
+    "apply_url": "https://jobs.ashbyhq.com/xero/782f66b8-4b24-4c50-b9e5-16684e5956ab",
+    "posted_at": "2026-12-19T21:08:56Z"
   },
   {
-    "id": "ashby-xero-eb3d3503-d79b-4970-bcff-a125dcef9e4a",
-    "title": "Senior Engineer - Payments Platform",
+    "id": "ashby-xero-c182a8b2-d16c-49e8-83b5-986dcf924e12",
+    "title": "Senior Software Engineer - Reporting & Insights",
     "company": "Xero",
     "city": "Vancouver, Canada",
     "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE For a small business, getting paid isn’t an abstract technical problem. It affects whether they can pay their people, buy supplies and take on their next opportunity.",
+    "summary": "The role and its impact Reporting, Insights and Data-In builds reporting experiences and shared platform capabilities that help small businesses and their advisors understand how their business is performing and answer meaningful financial questions. The team is moving beyond static reports to more…",
     "requirements": [
-      "Lili brings extensive experience building platforms and leading engineering teams in Silicon Valley.",
-      "We connect money movement with financial context to help small businesses manage cash flow with greater confidence.",
-      "Payments is one of Xero’s biggest areas of investment and growth."
+      "- Modernization alongside delivery: Improve architecture and developer experience incrementally while continuing to deliver customer value.",
+      "- Strong systems thinking and engineering judgement, including the ability to make sound architectural trade-offs across APIs, data sto",
+      "With more than 160 million reports run each month, the work combines customer impact with engineering challenges in performance, financial…"
     ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/eb3d3503-d79b-4970-bcff-a125dcef9e4a",
-    "posted_at": "2026-12-19T02:44:17Z"
-  },
-  {
-    "id": "ashby-xero-898d2caa-8bce-4363-840e-44fae3023309",
-    "title": "Senior Engineer - Accounting Core",
-    "company": "Xero",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE Accounting Core builds the foundations behind Xero’s accounting records, helping ensure that when a business records invoices, payments and other activity, its accounting stays accurate and dependable. You’ll help evolve a mature platform by decoupling key accounting capabilities…",
-    "requirements": [
-      "He has over 10 years of SaaS software experience, including six years building platforms and growing teams at Samsara.",
-      "As a Senior Engineer, you’ll own significant end-to-end initiatives from technical design through to production, helping decide how…",
-      "You’ll stay hands-on in production code, work through trade-offs where accounting-data integrity and scalability matter, and collaborate…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/898d2caa-8bce-4363-840e-44fae3023309",
-    "posted_at": "2026-12-19T02:41:42Z"
-  },
-  {
-    "id": "ashby-xero-bfd66fcf-5fd8-4c27-b79a-242a662ab379",
-    "title": "Lead Engineer - Data-In",
-    "company": "Xero",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE Every business runs on documents: bills, receipts, invoices, bank statements. Data-In is building the platform that brings them into Xero and uses AI to turn them into accurate, trusted accounting data, so businesses and their advisors spend less time on data entry and more time…",
-    "requirements": [
-      "Our ambition is for the books to keep themselves: a customer sends a document from anywhere, and Xero does the rest.",
-      "The work combines applied AI with complex engineering problems in correctness, resilience and scale, on a platform that the rest of Xero…",
-      "As a Lead Engineer on our new Vancouver Data-In team, you’ll set the technical direction for the platform that brings financial documents…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/bfd66fcf-5fd8-4c27-b79a-242a662ab379",
-    "posted_at": "2026-12-19T00:12:18Z"
-  },
-  {
-    "id": "gh-atomiccartoons-8239297003",
-    "title": "Holiday Studio Closure - 2027",
-    "company": "Atomic Cartoons",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Holiday Studio Closure - 2027 position at Atomic Cartoons in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/atomiccartoons/jobs/8239297003",
-    "posted_at": "2026-12-19T00:00:02Z"
-  },
-  {
-    "id": "ashby-jobber-c170236d-a638-4981-b9b3-53072a50f379",
-    "title": "Senior Manager, Channel Partnerships and Franchises",
-    "company": "Jobber",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "DO YOU WANT TO LEAD THE TEAM THAT BRINGS FRANCHISE BRANDS TO JOBBER? Then Jobber might be the place for you!",
-    "requirements": [
-      "With Jobber, they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer…",
-      "With an executive team that has more than 30 years of industry experience, we've come a long way since serving our first customer in…",
-      "We’re looking for a Senior Manager, Channel Partnerships and Franchises to join our Channel Partnerships department."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/jobber/c170236d-a638-4981-b9b3-53072a50f379",
-    "posted_at": "2026-12-18T22:59:47Z"
-  },
-  {
-    "id": "lever-getwingapp-20968602-20d2-41a9-8d9f-e81148664fbd",
-    "title": "Senior Paid Media Specialist, Google Ads",
-    "company": "Getwingapp",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "About Us At Wing, we're looking for a high-level Google Ads Expert who knows how to turn search intent into revenue. You will own the strategy, execution, and optimization of our entire Google Ads ecosystem, with direct responsibility for one of our most important customer acquisition channels.",
-    "requirements": [
-      "Continuously improve ad relevance, expected CTR, and landing page experience.",
-      "We need someone who is data-obsessed, understands the nuances of the Google Ads auction, and knows how to scale advertising budgets…",
-      "Someone who can look at thousands of rows of performance data, identify opportunities others would miss, and translate those insights into…"
-    ],
-    "apply_url": "https://jobs.lever.co/getwingapp/20968602-20d2-41a9-8d9f-e81148664fbd",
-    "posted_at": "2026-12-18T22:07:57Z"
+    "apply_url": "https://jobs.ashbyhq.com/xero/c182a8b2-d16c-49e8-83b5-986dcf924e12",
+    "posted_at": "2026-12-19T21:08:50Z"
   },
   {
     "id": "ashby-xero-5898f73b-3063-41ef-a38f-3c8b3db4cbf4",
@@ -1832,135 +1785,6 @@
       "- Fluency with AI coding agents and tools, using them with good judgement to move faster and raise the quality bar, while staying hands-on…"
     ],
     "apply_url": "https://jobs.ashbyhq.com/xero/5898f73b-3063-41ef-a38f-3c8b3db4cbf4",
-    "posted_at": "2026-12-18T21:46:38Z"
-  },
-  {
-    "id": "gh-brex-8993786002",
-    "title": "Enterprise Customer Success Manager",
-    "company": "Brex",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Enterprise Customer Success Manager position at Brex in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
-    "posted_at": "2026-12-18T21:37:36Z"
-  },
-  {
-    "id": "ashby-klue-def738c4-e074-4025-bd0b-302f91c7b6e6",
-    "title": "Head of Enterprise Security",
-    "company": "Klue",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "AT KLUE https://klue.com/, WE’RE BUILDING AGENTS TO MAKE COMPANIES IMPOSSIBLE TO COMPETE WITH. Customers trust Klue with their most sensitive competitive intelligence.",
-    "requirements": [
-      "You have depth of experience at running incident response, and everyone knows their role.",
-      "What You Bring Must Haves - Y",
-      "As our Head of Enterprise Security, you'll turn that trust into one of the reasons they choose us."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/klue/def738c4-e074-4025-bd0b-302f91c7b6e6",
-    "posted_at": "2026-12-18T21:16:43Z"
-  },
-  {
-    "id": "gh-penninteractive-6301660004",
-    "title": "Digital Sales Coordinator",
-    "company": "Penn Interactive",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Digital Sales Coordinator position at Penn Interactive in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/penninteractive/jobs/6301660004",
-    "posted_at": "2026-12-18T21:06:43Z"
-  },
-  {
-    "id": "ashby-xero-c182a8b2-d16c-49e8-83b5-986dcf924e12",
-    "title": "Senior Software Engineer - Reporting & Insights",
-    "company": "Xero",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "The role and its impact Reporting, Insights and Data-In builds reporting experiences and shared platform capabilities that help small businesses and their advisors understand how their business is performing and answer meaningful financial questions. The team is moving beyond static reports to more…",
-    "requirements": [
-      "- Modernization alongside delivery: Improve architecture and developer experience incrementally while continuing to deliver customer value.",
-      "- Strong systems thinking and engineering judgement, including the ability to make sound architectural trade-offs across APIs, data sto",
-      "With more than 160 million reports run each month, the work combines customer impact with engineering challenges in performance, financial…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/c182a8b2-d16c-49e8-83b5-986dcf924e12",
-    "posted_at": "2026-12-18T21:00:58Z"
-  },
-  {
-    "id": "ashby-xero-782f66b8-4b24-4c50-b9e5-16684e5956ab",
-    "title": "Senior Software Engineer, Data-In",
-    "company": "Xero",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE Every business runs on documents: bills, receipts, invoices, bank statements. Data-In is building the platform that brings them into Xero and uses AI to turn them into accurate, trusted accounting data, so businesses and their advisors spend less time on data entry and more time…",
-    "requirements": [
-      "Our ambition is for the books to keep themselves: a customer sends a document from anywhere, and Xero does the rest.",
-      "The work combines applied AI with complex engineering problems in correctness, resilience and scale, on a platform that the rest of Xero…",
-      "As a Senior Engineer on the new Vancouver team, you'll own initiatives end-to-end, from design through to production."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/782f66b8-4b24-4c50-b9e5-16684e5956ab",
-    "posted_at": "2026-12-18T20:48:38Z"
-  },
-  {
-    "id": "ashby-xero-0d6436f4-77a3-4788-82fa-5db72658b788",
-    "title": "Principal Engineer - Accounting Core",
-    "company": "Xero",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "ABOUT THE ROLE Xero's ledger is the source of truth for millions of businesses, and every product we ship is built on it. We're rebuilding this integrity layer for the next 20 years, and we're building our Vancouver engineering hub around it from day one.",
-    "requirements": [
-      "We're rebuilding this integrity layer for the next 20 years, and we're building our Vancouver engineering hub around it from day one.",
-      "The ledger runs on modern services alongside systems that have grown with Xero over many years.",
-      "As the senior technical leader for Accounting Core, you'll set the multi-year technical direction for the platform the rest of Xero depends…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/xero/0d6436f4-77a3-4788-82fa-5db72658b788",
-    "posted_at": "2026-12-18T20:42:41Z"
-  },
-  {
-    "id": "gh-dept-8502184",
-    "title": "Lead, Visual Design, E-commerce (6m FTC)",
-    "company": "DEPT®",
-    "city": "Vancouver, Canada",
-    "job_type": "Other",
-    "summary": "Lead, Visual Design, E-commerce (6m FTC) position at DEPT® in Vancouver, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8502184",
-    "posted_at": "2026-12-18T20:40:49Z"
-  },
-  {
-    "id": "ashby-directive-8b8b6222-8565-4d38-91f1-e94e8013930f",
-    "title": "Senior Recruiter (Remote Canada)",
-    "company": "Directive",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes.",
-    "requirements": [
-      "About The Role As a member of the Talent Acquisition Team, you will bring your passion and experience to help us build deep talent…",
-      "Roles and Responsibilities - Manage the full recruitment process from job posting to offer negotiation within the performance marketing…",
-      "We run through 3 divisions: Performance, Communications, and Commerce, all wired to share intelligence and answer to revenue."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/directive/8b8b6222-8565-4d38-91f1-e94e8013930f",
-    "posted_at": "2026-12-18T20:20:52Z"
-  },
-  {
-    "id": "ashby-directive-e6d2de47-51f6-4cc8-9505-bbd7a15536bf",
-    "title": "Recruiter (Remote Canada)",
-    "company": "Directive",
-    "city": "Vancouver, Canada",
-    "job_type": "Full-time",
-    "summary": "Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes.",
-    "requirements": [
-      "About The Role As a member of the Talent Acquisition Team, you will bring your passion and experience to help us build deep talent…",
-      "Roles and Responsibilities - Manage the full recruitment process from job posting to offer negotiation within the performance marketing…",
-      "We run through 3 divisions: Performance, Communications, and Commerce, all wired to share intelligence and answer to revenue."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/directive/e6d2de47-51f6-4cc8-9505-bbd7a15536bf",
-    "posted_at": "2026-12-18T20:20:34Z"
+    "posted_at": "2026-12-19T21:08:44Z"
   }
 ]

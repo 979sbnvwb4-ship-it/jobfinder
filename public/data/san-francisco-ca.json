@@ -1,5 +1,540 @@
 [
   {
+    "id": "gh-redwoodmaterials-6238341004",
+    "title": "Software Validation Engineer, Energy Storage",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
+    "requirements": [
+      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
+      "You will transition our validation processes from manual intervention to a fully automated, scalable framework V&V Strategy: Define and…",
+      "You should be proficient with standard lab equipment (oscilloscopes, power supplies, electronic loads) and digital protocols like CAN, SPI…",
+      "You have a track record of finding critical edge cases in complex state machines and control loops Infrastructure: Experience with Git…",
+      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6238341004?gh_jid=6238341004",
+    "posted_at": "2027-01-02T05:30:50Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-5998458004",
+    "title": "Solutions Engineer, Energy Storage",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
+    "requirements": [
+      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
+      "Desired Qualifications Bachelor’s degree in Electrical Engineering, Mechanical Engineering, or a related technical field.",
+      "Hands-on, “get it done” mindset — willing to travel to a customer site, roll up your sleeves, and figure out what’s needed Ability to…",
+      "Ability to travel up to 30% of time Strong interpersonal and communication skills with the ability to work well cross-functionally but also…",
+      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5998458004?gh_jid=5998458004",
+    "posted_at": "2027-01-02T04:45:54Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-6219628004",
+    "title": "Supplier Industrialization Engineer, PCBA & Electrical Components",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
+    "requirements": [
+      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
+      "Essential Duties and Responsibilities Support supplier audits (process, system, product) and risk assessments to help qualify new sources…",
+      "in Industrial Engineering, Engineering Management, Supply Chain, and/or MBA a plus 3+ years of supplier quality, industrial engineering…",
+      "Familiarity with PCBA manufacturing processes (SMT, through-hole wave and selective soldering, reflow oven profiles, test strategies, etc.)…",
+      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6219628004?gh_jid=6219628004",
+    "posted_at": "2027-01-02T04:15:41Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-5737879004",
+    "title": "Infrastructure Software Engineer, Energy Storage",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
+    "requirements": [
+      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
+      "Success in this role requires deep technical expertise, a collaborative mindset, and the ability to thrive in an ambiguous, fast-paced…",
+      "Desired Qualifications: 5+ years of relevant industry experience in infrastructure, platform, or site reliability engineering.",
+      "Strong grasp of system design principles and real-world experience building available, reliable, scalable, and secure distributed systems.",
+      "Experience designing, implementing, and maintaining secure network systems and infrastructure."
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5737879004?gh_jid=5737879004",
+    "posted_at": "2027-01-02T04:00:39Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-6007517004",
+    "title": "Senior Systems Engineer, Energy Storage",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
+    "requirements": [
+      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
+      "Reinforce system safety and reliability through participation in DFMEAs, risk assessments, and hazard analyses to identify and mitigate…",
+      "Experience with hybrid or electric powertrain development, PV system development, or energy storage systems Proficiency in system modeling…",
+      "Strong communication and collaboration skills.",
+      "Actual compensation may vary based on a variety of factors, including experience, education, and skills."
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6007517004?gh_jid=6007517004",
+    "posted_at": "2027-01-02T03:45:48Z"
+  },
+  {
+    "id": "ashby-eliseai-c4bb80d3-b9e3-4961-97c7-0a394f2febe0",
+    "title": "Senior DevOps Engineer",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "Key Responsibilities - Build, maintain, and improve infrastructure using AWS and modern DevOps practices - Design and implement monitoring…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/c4bb80d3-b9e3-4961-97c7-0a394f2febe0",
+    "posted_at": "2027-01-02T03:31:08Z"
+  },
+  {
+    "id": "ashby-eliseai-94197c3b-2fbc-44f3-ba89-a026798fe678",
+    "title": "Staff Software Engineer",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/94197c3b-2fbc-44f3-ba89-a026798fe678",
+    "posted_at": "2027-01-02T02:43:12Z"
+  },
+  {
+    "id": "ashby-eliseai-2684d640-f53e-4bba-b114-cbf64a21874a",
+    "title": "Senior Product Manager | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "Every day, property teams manage high volumes of resident communication, leasing operations, maintenance, payments, compliance, and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/2684d640-f53e-4bba-b114-cbf64a21874a",
+    "posted_at": "2027-01-02T02:41:51Z"
+  },
+  {
+    "id": "ashby-eliseai-1a171c37-e3d9-4823-93a2-c38eb32b761d",
+    "title": "Deployment Lead, Finance Transformation | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "This team will blend go-to-market, product, operations, and strategy with a mandate to push the frontier of AI and own everything required…",
+      "Our goal is to take Elise from agentic AI to truly end-to-end autonomous operations, fundamentally transforming how housing operators run…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/1a171c37-e3d9-4823-93a2-c38eb32b761d",
+    "posted_at": "2027-01-02T02:39:03Z"
+  },
+  {
+    "id": "ashby-eliseai-a6327925-8b80-4b55-83ba-760668e13d0c",
+    "title": "Deployment Manager, Finance Transformation | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "This team will blend go-to-market, product, operations, and strategy with a mandate to push the frontier of AI and own everything required…",
+      "Our goal is to take Elise from agentic AI to truly end-to-end autonomous operations, fundamentally transforming how housing operators run…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/a6327925-8b80-4b55-83ba-760668e13d0c",
+    "posted_at": "2027-01-02T02:35:31Z"
+  },
+  {
+    "id": "gh-redwoodmaterials-6242474004",
+    "title": "Senior Manager, Power Electronics Controls and Software",
+    "company": "Redwood Materials",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
+    "requirements": [
+      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
+      "Skills, Knowledge, and Abilities Education & Experience: MS or PhD in Electrical Engineering, Computer Engineering, or a closely related…",
+      "Production Track Record: Demonstrated history of taking complex, high-power hardware/software systems from initial mathematical modeling…",
+      "Actual compensation may vary based on a variety of factors, including experience, education, and skills.",
+      "Compensation will be commensurate with experience."
+    ],
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6242474004?gh_jid=6242474004",
+    "posted_at": "2027-01-02T02:16:14Z"
+  },
+  {
+    "id": "ashby-eliseai-8bd19ecf-fd1d-4218-8a28-9f78a8262779",
+    "title": "Senior Software Engineer",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/8bd19ecf-fd1d-4218-8a28-9f78a8262779",
+    "posted_at": "2027-01-02T01:48:49Z"
+  },
+  {
+    "id": "ashby-eliseai-656ddad8-dd56-4147-b721-33e148d0de8e",
+    "title": "Enterprise Account Executive | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/656ddad8-dd56-4147-b721-33e148d0de8e",
+    "posted_at": "2027-01-02T01:43:49Z"
+  },
+  {
+    "id": "ashby-eliseai-89bc8f0f-7e31-47f9-91e4-0d35aa41fd3a",
+    "title": "Technical Talent Acquisition Manager",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "About The Role Hiring has been a top priority at EliseAI as we’ve doubled year over year for five consecutive years."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/89bc8f0f-7e31-47f9-91e4-0d35aa41fd3a",
+    "posted_at": "2027-01-02T01:33:59Z"
+  },
+  {
+    "id": "ashby-eliseai-f00ea573-6bf1-48bb-aca7-47b6817dbf36",
+    "title": "Senior Software Engineer (Full Stack)",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "Key Responsibilities - Work in a cross-functional team with frontend, backend, machine learning engineers and product managers to build and…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/f00ea573-6bf1-48bb-aca7-47b6817dbf36",
+    "posted_at": "2027-01-02T00:47:30Z"
+  },
+  {
+    "id": "ashby-eliseai-e20b96bc-b131-476b-8df5-0dd030835b7c",
+    "title": "Product Strategy and Operations, Senior Manager - New Verticals | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/e20b96bc-b131-476b-8df5-0dd030835b7c",
+    "posted_at": "2027-01-02T00:39:30Z"
+  },
+  {
+    "id": "gh-anthropic-5505693008",
+    "title": "Finance & Strategy, GTM AMER Sales",
+    "company": "Anthropic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "requirements": [
+      "Key responsibilities Provide expert guidance, recommendations, and influence to go-to-market stakeholders on financial strategies…",
+      "Annual Salary: $245,000 — $325,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training…",
+      "As such, we greatly value communication skills."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008",
+    "posted_at": "2027-01-02T00:33:33Z"
+  },
+  {
+    "id": "ashby-eliseai-d0f56380-d10a-4774-a6f0-5c6edadf72ce",
+    "title": "Software Engineer (Full Stack and Mobile)",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/d0f56380-d10a-4774-a6f0-5c6edadf72ce",
+    "posted_at": "2027-01-01T23:44:54Z"
+  },
+  {
+    "id": "ashby-eliseai-953b4019-ed70-407f-969b-19211c5b3746",
+    "title": "Solutions Engineer (Product Expert) | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/953b4019-ed70-407f-969b-19211c5b3746",
+    "posted_at": "2027-01-01T22:38:18Z"
+  },
+  {
+    "id": "ashby-eliseai-06e6947f-5336-40ed-bd61-fd1d035171e4",
+    "title": "Associate Product Manager | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/06e6947f-5336-40ed-bd61-fd1d035171e4",
+    "posted_at": "2027-01-01T22:36:54Z"
+  },
+  {
+    "id": "ashby-eliseai-59ea1f32-70a2-410d-9f47-46a086cb5853",
+    "title": "Mid-Market Account Executive | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/59ea1f32-70a2-410d-9f47-46a086cb5853",
+    "posted_at": "2027-01-01T22:35:12Z"
+  },
+  {
+    "id": "ashby-eliseai-228ae464-0964-470a-8bad-ee38c1401146",
+    "title": "Customer Education Specialist | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/228ae464-0964-470a-8bad-ee38c1401146",
+    "posted_at": "2027-01-01T22:30:38Z"
+  },
+  {
+    "id": "ashby-eliseai-b6b0225a-b0ad-452f-8fef-f6f8764ef797",
+    "title": "Customer Training Specialist | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/b6b0225a-b0ad-452f-8fef-f6f8764ef797",
+    "posted_at": "2027-01-01T21:45:35Z"
+  },
+  {
+    "id": "ashby-eliseai-feda3028-f8b0-4df0-878a-5b3ee078c0ae",
+    "title": "Compliance Officer, Financial Services and Bank Partnerships | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "This is a high-impact role with direct influence on our ability to meet critical compliance timelines, maintain trusted partner…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/feda3028-f8b0-4df0-878a-5b3ee078c0ae",
+    "posted_at": "2027-01-01T21:38:59Z"
+  },
+  {
+    "id": "ashby-eliseai-2adc13d2-9884-410c-9a98-9d80db86c7ea",
+    "title": "Engagement Lead, Future Platforms | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "This team will blend go-to-market, product, operations, and strategy with a mandate to push the frontier of AI and own everything required…",
+      "Our goal is to take Elise from agentic AI to truly end-to-end autonomous operations, fundamentally transforming how housing operators run…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/2adc13d2-9884-410c-9a98-9d80db86c7ea",
+    "posted_at": "2027-01-01T21:34:35Z"
+  },
+  {
+    "id": "ashby-eliseai-94efa288-a94d-465e-a732-e49745bc6637",
+    "title": "Lead Deployment Strategist, Future Platforms | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "This team will blend go-to-market, product, operations, and strategy with a mandate to push the frontier of AI and own everything required…",
+      "Our goal is to take Elise from agentic AI to truly end-to-end autonomous operations, fundamentally transforming how housing operators run…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/94efa288-a94d-465e-a732-e49745bc6637",
+    "posted_at": "2027-01-01T21:33:28Z"
+  },
+  {
+    "id": "gh-coreweave-4735873006",
+    "title": "Staff Technical Program Manager - Product Security",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role: Partner with the Head of Product Security to turn the product security roadmap into programs with clear scope, milestones…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4735873006&board=coreweave&gh_jid=4735873006",
+    "posted_at": "2027-01-01T21:26:21Z"
+  },
+  {
+    "id": "gh-coreweave-4730716006",
+    "title": "Senior Technical Program Manager, Security Detection and Response",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "About the role: Lead end-to-end program management for cross-functional log onboarding into the SIEM with teams that own CoreWeave…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
+      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4730716006&board=coreweave&gh_jid=4730716006",
+    "posted_at": "2027-01-01T21:23:07Z"
+  },
+  {
+    "id": "gh-coreweave-4717610006",
+    "title": "Senior Security Operations Engineer",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are 3–5+ years of experience in security operations, incident response, digital forensics, detection engineering, or a related…",
+      "Strong experience investigating and responding to security events with limited or incomplete information.",
+      "Strong working knowledge of Linux and macOS systems, including system internals, logging, and common forensic artifacts.",
+      "Experience investigating Kubernetes or container security events.",
+      "Proficiency with modern security tools and platforms, including SIEM, EDR, IDS/IPS, and firewalls."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4717610006&board=coreweave&gh_jid=4717610006",
+    "posted_at": "2027-01-01T21:22:06Z"
+  },
+  {
+    "id": "gh-coreweave-4732109006",
+    "title": "Senior Security Engineer, Vulnerability Management",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Experience owning a significant technical area within vulnerability management or a related security engineering discipline…",
+      "Strong software development experience in Python, Go, Rust, or a similar language.",
+      "Experience leading software design for systems that process security data and integrate multiple services.",
+      "Hands-on experience building LLM-based workflows or agents for production use, including evaluating accuracy, understanding limitations…",
+      "A strong understanding of Linux, containers, cloud, and Kubernetes, with experience investigating vulnerabilities and weighing remediation…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4732109006&board=coreweave&gh_jid=4732109006",
+    "posted_at": "2027-01-01T21:18:10Z"
+  },
+  {
+    "id": "gh-coreweave-4718155006",
+    "title": "Senior Security Engineer, Networking",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "The ideal candidate is a seasoned security expert (3–7 years experience) with a deep understanding of modern cloud/network architectures…",
+      "Required Qualifications Experience: 3–7 years of hands-on experience in network security engineering, with exposure to large-scale cloud or…",
+      "Network Security Expertise: Deep understanding of network security principles and technologies – including experience mitigating DDoS…",
+      "Cloud & Network Architecture: Strong conceptual and practical knowledge of securing modern cloud and network architectures.",
+      "Proficient in network protocols (TCP/IP, DNS, BGP, HTTP/S, etc.), network segmentation, VPNs, and firewall configurations."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4718155006&board=coreweave&gh_jid=4718155006",
+    "posted_at": "2027-01-01T21:15:42Z"
+  },
+  {
+    "id": "gh-coreweave-4719176006",
+    "title": "Senior Security Engineer, Vulnerability Management",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: 7+ years of experience in security engineering, software engineering, or a related technical role, including designing and…",
+      "Experience owning a technical area within vulnerability management or a related security engineering discipline, including shaping what to…",
+      "Strong software development experience in Python, Go, Rust, or a similar language.",
+      "Experience designing systems that process security data and integrate multiple services.",
+      "Hands-on experience building LLM-based workflows or agents for production use, including evaluating accuracy, understanding limitations…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4719176006&board=coreweave&gh_jid=4719176006",
+    "posted_at": "2027-01-01T21:14:44Z"
+  },
+  {
+    "id": "ashby-eliseai-b47c0c11-bbf1-4de1-bd07-4f0800c6da89",
+    "title": "Solutions Consultant, Future Platforms (Accounting) | Housing",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "This team will blend go-to-market, product, operations, and strategy with a mandate to push the frontier of AI and own everything required…",
+      "Our goal is to take Elise from agentic AI to truly end-to-end autonomous operations, fundamentally transforming how housing operators run…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/b47c0c11-bbf1-4de1-bd07-4f0800c6da89",
+    "posted_at": "2027-01-01T20:40:10Z"
+  },
+  {
+    "id": "ashby-eliseai-340fa6df-ef2a-4333-9426-75359c946d53",
+    "title": "Senior Data Engineer",
+    "company": "Eliseai",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "About EliseAI At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be.",
+    "requirements": [
+      "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.",
+      "With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services.",
+      "- Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/340fa6df-ef2a-4333-9426-75359c946d53",
+    "posted_at": "2027-01-01T19:48:28Z"
+  },
+  {
     "id": "gh-redwoodmaterials-6211118004",
     "title": "Principal Engineer, Extractive Metallurgy",
     "company": "Redwood Materials",
@@ -121,6 +656,122 @@
     "posted_at": "2027-01-01T08:46:20Z"
   },
   {
+    "id": "gh-klaviyo-8245000003",
+    "title": "Industry Advisor, Retail",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "If you've spent your career in retail, leading marketing, eCommerce, CRM, loyalty or customer experience at a well-known brand, or advising…",
+      "25% of time) Own Klaviyo's point of view on where enterprise retail marketing and customer experience are heading, including AI in commerce…",
+      "Who you are A credible retail operator who has led marketing, eCommerce, CRM, loyalty or customer experience at a recognized retail brand.",
+      "Education and experience 10+ years of retail marketing, eCommerce, CRM, loyalty or customer experience experience, with meaningful time…",
+      "Experience at a consultancy, agency or technology platform serving enterprise retailers is a strong complement."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8245000003?gh_jid=8245000003",
+    "posted_at": "2027-01-01T08:04:16Z"
+  },
+  {
+    "id": "gh-klaviyo-8237086003",
+    "title": "Deliverability Strategist",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Deliverability Strategists at Klaviyo are critical to the success of our Professional and Enterprise package customers, ensuring a…",
+      "This role requires a positive, proactive attitude, the ability to lead with solutions rather than concerns, and the presence to engage…",
+      "Duties and Responsibilities Manage an assigned book of business with professionalism and accountability Develop proactive, preventative…",
+      "Maintain a professional demeanor and executive presence in customer interactions, presentations, and internal discussions Participate in…",
+      "The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant…"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8237086003?gh_jid=8237086003",
+    "posted_at": "2027-01-01T08:03:54Z"
+  },
+  {
+    "id": "gh-klaviyo-8231770003",
+    "title": "Sr. Customer Success Manager",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Our mission is to deliver exceptional assistance to our customers with the highest level of quality in both product knowledge and…",
+      "We are looking for a Senior CSM who is passionate about providing the best experience to large enterprise customers who are scaling their…",
+      "This is a great opportunity for someone with a passion for customer success, strong technical skills, and a background in email marketing…",
+      "We are very interested in individuals who have a track record of finding creative solutions to unique problems, who thrive in challenging…",
+      "You'll also be expected to share your AI workflows with the team and help raise AI proficiency across the segment."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8231770003?gh_jid=8231770003",
+    "posted_at": "2027-01-01T08:03:44Z"
+  },
+  {
+    "id": "gh-klaviyo-8229634003",
+    "title": "Large Enterprise AE Manager, Hospitality - West",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Run weekly 1:1s that invest in each seller's skills and career.",
+      "What you bring [4]+ years leading quota-carrying enterprise AEs in B2B SaaS, and [8]+ years of enterprise selling with a record of personal…",
+      "Experience selling to, or leading teams that sell to, hospitality brands or the technology they run: POS, ordering, loyalty, reservations…",
+      "Experience building something new, such as a vertical, segment or region, and turning early wins into a repeatable motion.",
+      "Proven ability to teach MEDDPICC or an equivalent methodology."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8229634003?gh_jid=8229634003",
+    "posted_at": "2027-01-01T08:03:35Z"
+  },
+  {
+    "id": "gh-klaviyo-8227762003",
+    "title": "Deal Desk Specialist",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "This requires strategic, process-driven, and strong negotiation skills to ensure teams are equipped with the knowledge to execute customer…",
+      "How You'll Make a Difference Serve as an expert on the company’s deal structures, pricing, standard terms and conditions, systems and…",
+      "Who You Are: Bachelor's degree in Business or another relevant field 2-3 years of Deal Desk, Finance, or Operations experience in a…",
+      "The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant…"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8227762003?gh_jid=8227762003",
+    "posted_at": "2027-01-01T08:03:33Z"
+  },
+  {
+    "id": "gh-klaviyo-8202056003",
+    "title": "Head of Organic Search (SEO & AEO)",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Who you are 10+ years in SEO with global scope, with hands-on AEO experience, at least 3 years leading a team, and experience working with…",
+      "A builder with hands-on experience in AI agents and automation tools and an instinct for turning them into repeatable systems.",
+      "The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant…"
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8202056003?gh_jid=8202056003",
+    "posted_at": "2027-01-01T08:02:36Z"
+  },
+  {
+    "id": "gh-klaviyo-8182740003",
+    "title": "Lead, Customer Experience Strategy and Operations (High-Touch)",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "This role makes sure that book is run like a business: clear on who we serve and how, deliberate about the experience we create, and…",
+      "What you'll do Shape the high-touch customer experience Design and pilot the moments that matter for high-touch customers: onboarding to…",
+      "Who you are 5-8 years in Customer Success, CS Operations, strategy, or program management, ideally in SaaS, with time close to enterprise…",
+      "Experience using AI or automation to scale customer engagement and CSM efficiency Nice to have Experience with customer segmentation…",
+      "Program or project management certification."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8182740003?gh_jid=8182740003",
+    "posted_at": "2027-01-01T08:02:27Z"
+  },
+  {
     "id": "gh-gusto-7369003",
     "title": "Enterprise Application AI Engineer",
     "company": "Gusto, Inc.",
@@ -132,6 +783,40 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003",
     "posted_at": "2027-01-01T08:02:23Z"
+  },
+  {
+    "id": "gh-klaviyo-8004318003",
+    "title": "Large Enterprise Sales Manager",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "Run weekly 1:1s that invest in each seller's skills and career.",
+      "What you bring 4+ years leading quota-carrying enterprise AEs in B2B SaaS Plus 8+ years of enterprise selling with a record of personal…",
+      "Proven ability to teach MEDDPICC or an equivalent methodology.",
+      "Experience leading teams that sell more than one product into the same account.",
+      "Nice to have: MarTech or ecommerce experience, ideally competing against Salesforce Marketing Cloud, Adobe, or Braze."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8004318003?gh_jid=8004318003",
+    "posted_at": "2027-01-01T08:02:14Z"
+  },
+  {
+    "id": "gh-klaviyo-7710023003",
+    "title": "Director, Mid-Enterprise Partnerships",
+    "company": "Klaviyo",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
+    "requirements": [
+      "These goals will also be met by working on a variety of initiatives that ultimately will benefit the ongoing partner experience.",
+      "You will leverage strong communication and consultative skills to understand your team's needs and establish a growth strategy so that your…",
+      "How you’ll make a difference: Become a trusted management advisor that your team can lean on regularly Become a fierce internal advocate of…",
+      "Have a positive outlook and excellent written and verbal communication skills.",
+      "Have 4-6 years of SaaS account management, channel and/or sales experience."
+    ],
+    "apply_url": "https://www.klaviyo.com/careers/jobs/7710023003?gh_jid=7710023003",
+    "posted_at": "2027-01-01T08:01:51Z"
   },
   {
     "id": "gh-databricks-8637368002",
@@ -1682,6 +2367,23 @@
     "posted_at": "2026-12-31T19:39:45Z"
   },
   {
+    "id": "gh-hubblenetwork-5522288008",
+    "title": "Vice President of Marketing",
+    "company": "Hubble Network",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "Hubble Network was founded with the intention of delivering on the promise of what Internet-of-Things (IoT) was supposed to be. We're building a global Bluetooth® network dedicated to machine-to-machine connectivity.",
+    "requirements": [
+      "Treat developer experience as a growth lever.",
+      "First Principles Engineering : Have a strong understanding of the whys behind the \"what's\"; have the ability to extrapolate from first…",
+      "Excellent Communication Skills : Effectively convey ideas and communicate technical topics with engineering, build staff, and operations…",
+      "BASIC QUALIFICATIONS 10+ years in B2B technology marketing, including time as the most senior marketing leader at a venture-backed company.",
+      "You have experience in IoT, connectivity, wireless, or hardware, including enterprise sales cycles and OEM or channel partners."
+    ],
+    "apply_url": "https://hubble.com/careers?gh_jid=5522288008",
+    "posted_at": "2026-12-31T19:24:10Z"
+  },
+  {
     "id": "gh-formic-4695379006",
     "title": "Staff Accountant",
     "company": "Formic",
@@ -1797,6 +2499,263 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004?gh_jid=6277005004",
     "posted_at": "2026-12-31T18:24:36Z"
+  },
+  {
+    "id": "gh-formic-4627802006",
+    "title": "AI & Automation Product Engineer",
+    "company": "Formic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive.",
+    "requirements": [
+      "In this role, you will: Build and maintain internal applications, AI-powered tools, automations, and integrations that solve problems…",
+      "You can understand what users need, distinguish symptoms from underlying problems, and prioritize work based on impact Comfort working…",
+      "Experience working in a startup or small technical team where you've had substantial ownership.",
+      "Final offers are customized based on experience, geographic location, market considerations, and a candidate’s preferred balance of cash…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/formic/jobs/4627802006",
+    "posted_at": "2026-12-31T18:17:09Z"
+  },
+  {
+    "id": "gh-coreweave-4739370006",
+    "title": "Revenue Operations Manager",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are 8+ years in revenue operations, sales operations, GTM systems, or business process design in high-growth B2B technology…",
+      "Hands-on experience designing and shipping AI agents and LLM-powered workflows used in production by business teams, including prompt and…",
+      "Strong grasp of data governance and SOX compliance in a public-company environment, and experience evaluating and monitoring the quality of…",
+      "Experience leading or mentoring others, and strong analytical fluency to translate complex operational reality into clean, scalable…",
+      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739370006&board=coreweave&gh_jid=4739370006",
+    "posted_at": "2026-12-31T18:09:03Z"
+  },
+  {
+    "id": "gh-sofi-8008387003",
+    "title": "Senior Product Manager",
+    "company": "SoFi",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Employee Applicant Privacy Notice Who we are: Shape a brighter financial future with us. Together with our members, we’re changing the way people think about and interact with personal finance.",
+    "requirements": [
+      "What you'll need Bachelor's degree or higher, ideally in a technical, finance, or quantitative field.",
+      "5+ years of product management experience.",
+      "Experience owning end-to-end product delivery, from discovery through launch and iteration.",
+      "Superior communication skills, written and verbal, with experience presenting to senior leadership.",
+      "Ability to work closely with engineering to own and dive deep into backlogs, definition of done, and technical details."
+    ],
+    "apply_url": "https://sofi.com/careers/job/8008387003?gh_jid=8008387003",
+    "posted_at": "2026-12-31T18:01:32Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-8042596003",
+    "title": "Enterprise Account Executive - Global Corporate",
+    "company": "GLG",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "The Enterprise Account Executive is a key client-facing role on GLG’s Corporate Sales team based in New York, San Francisco, or Austin that plays a vital part in GLG's relationships with Technology companies in the Americas. The Enterprise Account Executive engages and manages client relationships…",
+    "requirements": [
+      "Specific responsibilities include (but are not limited to): Directly engage and build relationships across all seniority levels within the…",
+      "No pre-determined limits on vacation time, plus 10 company holidays 401(k) and Roth 401(k) plans with an employer match (subject to annual…",
+      "Actual compensation is based on several factors that are unique to each candidate, including but not limited to skill set, depth of…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/8042596003?gh_jid=8042596003",
+    "posted_at": "2026-12-31T18:01:20Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-8016900003",
+    "title": "Founding Solutions Architect - AI Solutions",
+    "company": "GLG",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "A founding seat at GLG AI Solutions, our new model-training business. You will sell human-data programs to frontier AI labs and enterprises, and own the technical conversation from first call to delivery.",
+    "requirements": [
+      "What we're looking for: Has owned a quota New-logo sales experience Technical depth: credible with frontier-lab researchers on evals…",
+      "No pre-determined limits on vacation time, plus 10 company holidays 401(k) and Roth 401(k) plans with an employer match (subject to annual…",
+      "Actual compensation is based on several factors that are unique to each candidate, including but not limited to skill set, depth of…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/8016900003?gh_jid=8016900003",
+    "posted_at": "2026-12-31T18:01:20Z"
+  },
+  {
+    "id": "gh-gersonlehrmangroup-7761122003",
+    "title": "Senior Account Manager - Global Corporate",
+    "company": "GLG",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "The Account Manager on the Tech team is a key client-facing role on GLG’s Corporate Sales team that plays a vital part in GLG's relationships with leading Enterprise Tech companies. This role will specifically contribute to the management of GLG’s largest Corporate client relationships with the…",
+    "requirements": [
+      "An ideal candidate will have the following: 5 years of work experience in an Account Management/Sales role in relevant industries Proven…",
+      "No pre-determined limits on vacation time, plus 10 company holidays 401(k) and Roth 401(k) plans with an employer match (subject to annual…",
+      "Actual compensation is based on several factors that are unique to each candidate, including but not limited to skill set, depth of…",
+      "We connect global decision-makers—from hedge fund managers and private equity partners to strategy leaders at Fortune 500s—with the…"
+    ],
+    "apply_url": "https://glginsights.com/careers/jobs/7761122003?gh_jid=7761122003",
+    "posted_at": "2026-12-31T18:01:20Z"
+  },
+  {
+    "id": "gh-sofi-8238155003",
+    "title": "Recruiting Coordinator (Contract)",
+    "company": "SoFi",
+    "city": "San Francisco, CA",
+    "job_type": "Contract",
+    "summary": "Employee Applicant Privacy Notice Who we are: Shape a brighter financial future with us. Together with our members, we’re changing the way people think about and interact with personal finance.",
+    "requirements": [
+      "The ideal candidate is someone who wants to develop their skills in recruiting, can multi-task and handle multiple priorities at once, and…",
+      "What you’ll do: Schedule interviews for the recruiting team, including high volume group interviews, informing both interviewers and…",
+      "Final base pay offer will be determined based on individual factors such as the candidate’s experience, skills, and location."
+    ],
+    "apply_url": "https://sofi.com/careers/job/8238155003?gh_jid=8238155003",
+    "posted_at": "2026-12-31T17:59:44Z"
+  },
+  {
+    "id": "ashby-talkiatry-07699056-5b12-4600-9061-fc08c16735b1",
+    "title": "Remote Psychiatrist (MD/DO) - California",
+    "company": "Talkiatry",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Talkiatry is a clinician-led, virtual psychiatry practice built to combine the stability of a hospital practice with the clinical autonomy of private practice. This role is designed for psychiatrists who want: - Predictable, W-2 compensation and benefits - Flexible scheduling, control over their…",
+    "requirements": [
+      "anxiety, depression, ADHD, mood disorders, OCD, PTSD) - Patient population across the lifespan: children & adolescents (treated by…",
+      "4-week paid sabbatical after 5 years) - CME reimbursement and dedicated CME days - Licensing support with upfront coverage of costs…",
+      "Georgia Gaveras, a triple board-certified p"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/talkiatry/07699056-5b12-4600-9061-fc08c16735b1",
+    "posted_at": "2026-12-31T17:52:47Z"
+  },
+  {
+    "id": "ashby-talkiatry-d16066fe-20d6-47d0-9378-ee561c517b35",
+    "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - California",
+    "company": "Talkiatry",
+    "city": "San Francisco, CA",
+    "job_type": "Full-time",
+    "summary": "Talkiatry is a clinician-led, virtual psychiatry practice built to combine the stability of a hospital practice with the clinical autonomy of private practice. This role is designed for experienced Psychiatric Mental Health Nurse Practitioners (PMHNPs) who want: - Predictable, W-2 compensation and…",
+    "requirements": [
+      "anxiety, depression, ADHD, mood disorders, PTSD) - Standard session lengths (60-minute intakes, 30-minute follow-ups) - No inpatient…"
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/talkiatry/d16066fe-20d6-47d0-9378-ee561c517b35",
+    "posted_at": "2026-12-31T17:51:17Z"
+  },
+  {
+    "id": "gh-formic-4730505006",
+    "title": "Head of Sales",
+    "company": "Formic",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive.",
+    "requirements": [
+      "Establish clear standards for opportunity ownership, workload distribution, response times, pipeline progression, and follow-through…",
+      "Recruit, develop, and hold accountable sellers and managers; equip regional leads with clear expectations, performance metrics, coaching…",
+      "Own commercial execution for expansion within existing accounts, partnering with Customer Success to surface whitespace, prioritize…",
+      "Final offers are customized based on experience, geographic location, market considerations, and a candidate’s preferred balance of cash…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/formic/jobs/4730505006",
+    "posted_at": "2026-12-31T17:46:30Z"
+  },
+  {
+    "id": "gh-gusto-8353794",
+    "title": "PEO Sales, Account Executive",
+    "company": "Gusto, Inc.",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers.",
+    "requirements": [
+      "AI experience requirements vary by role and will be assessed during the interview process.",
+      "You'll partner closely with HR, benefits, and payroll counterparts to deliver a seamless customer experience, and you'll work alongside the…",
+      "Build and maintain deep knowledge of PEO compliance, co-employment regulations, and applicable state and federal employment law.",
+      "Work closely with Marketing, Product, and the broader Sales org to surface market signals, sharpen positioning, and improve the customer…",
+      "Here’s what we're looking for: PEO / HCM Sales Experience: 4+ years in a closing sales role, ideally in PEO, HCM, or benefits."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8353794",
+    "posted_at": "2026-12-31T17:17:03Z"
+  },
+  {
+    "id": "ashby-sieve-7cec2abc-e4a5-43cb-bf32-78f3c59c64e5",
+    "title": "Hardware Procurement & Logistics Lead",
+    "company": "Sieve",
+    "city": "San Francisco, CA",
+    "job_type": "Internship",
+    "summary": "ABOUT US Sieve is the only AI research lab exclusively focused on video data. We combine exabyte-scale video infrastructure, novel video understanding techniques, and dozens of data sources to develop datasets that push the frontier of video modeling.",
+    "requirements": [
+      "Video makes up 80% of internet traffic and has become the enabling digital medium powering creativity, communication, gaming, AR/VR, and…",
+      "Sieve exists to solve the biggest bottleneck in growth of these applications: high-quality training data.",
+      "We’ve partnered with top AI labs and did $XXM last quarter alone, as a team of just 15 people."
+    ],
+    "apply_url": "https://jobs.ashbyhq.com/sieve/7cec2abc-e4a5-43cb-bf32-78f3c59c64e5",
+    "posted_at": "2026-12-31T16:57:33Z"
+  },
+  {
+    "id": "gh-gusto-7656216",
+    "title": "Staff Data Scientist, Risk",
+    "company": "Gusto, Inc.",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers.",
+    "requirements": [
+      "AI experience requirements vary by role and will be assessed during the interview process.",
+      "The ideal candidate is a trusted data storyteller with strong statistical and coding skills, and a passion for applying these skills to…",
+      "Here’s what we're looking for: 7-10 years of experience in Data Science at a product-focused software company.",
+      "Experience with Risk DS and risk modeling.",
+      "Strong SQL skills and comfort with Python."
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7656216",
+    "posted_at": "2026-12-31T16:47:02Z"
+  },
+  {
+    "id": "gh-coreweave-4739368006",
+    "title": "Director - Partner Program",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Experienced sales and partnership leader: 10+ years of partner or sales program and operations experience with a high-growth…",
+      "Program and relationship manager: Strong project and relationship management skills; you’re comfortable spending a significant amount of…",
+      "Clear and adaptable communicator: Ability to understand and communicate complex technical concepts to both technical and non-technical…",
+      "Data-driven operator: Strong analytical skills and a proven track record of developing and scaling sophisticated, data-driven global and…",
+      "We believe in investing in our people and value candidates who can bring their diverse experiences to our teams – even if you aren't a 100%…"
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739368006&board=coreweave&gh_jid=4739368006",
+    "posted_at": "2026-12-31T16:43:26Z"
+  },
+  {
+    "id": "gh-coreweave-4739372006",
+    "title": "Sales Development Representative - SFO",
+    "company": "CoreWeave",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
+    "requirements": [
+      "Who You Are: Bachelor’s degree or equivalent 2+ years of experience in sales development or sales roles involving outbound prospecting.",
+      "Experience independently conducting discovery calls and assessing opportunities according to lead qualification frameworks.",
+      "Experience managing leads in a CRM such as Salesforce and building outbound sequences using platforms such as Outreach or Salesloft.",
+      "Experience supporting the development of peers through coaching, onboarding or knowledge sharing.",
+      "Preferred: Experience selling to ML engineers, AI/ML leaders or infrastructure teams."
+    ],
+    "apply_url": "https://coreweave.com/careers/job?4739372006&board=coreweave&gh_jid=4739372006",
+    "posted_at": "2026-12-31T16:42:30Z"
+  },
+  {
+    "id": "gh-carta-8046185003",
+    "title": "Loan Operations Manager",
+    "company": "Carta",
+    "city": "San Francisco, CA",
+    "job_type": "Other",
+    "summary": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run…",
+    "requirements": [
+      "You combine deep technical loan knowledge with a collaborative mindset and a passion for process improvement.",
+      "8+ years of experience recommended in private credit loan operations, bank loan servicing, CLO administration, or through a third-party…",
+      "Proficiency in LSTA/LMA conventions, day count standards, and benchmark rate calculations (SOFR, Term SOFR, Daily Simple).",
+      "Attention to detail with strong numerical accuracy and ability to analyze complex position and cash reconciliations.",
+      "Experience with direct lending portfolios, including unitranche, DDTL, super-senior/first-out structures, and PIK toggles, is highly…"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/carta/jobs/8046185003",
+    "posted_at": "2026-12-31T15:46:19Z"
   },
   {
     "id": "gh-reddit-8477770",
@@ -2108,951 +3067,5 @@
     ],
     "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8049518",
     "posted_at": "2026-12-31T00:21:01Z"
-  },
-  {
-    "id": "gh-reddit-8414418",
-    "title": "Senior Manager, Large Customer Sales (Pharma)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "This role is required to be based in person in San Francisco.",
-      "Responsibilities: Leadership & Talent Development Actively coach, develop and lead a team of Client Partners and Client Account Managers…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8414418",
-    "posted_at": "2026-12-31T00:21:01Z"
-  },
-  {
-    "id": "gh-reddit-8244090",
-    "title": "Senior Client Partner, Large Customer Sales (Tech)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "This role is required to be based in person in either SF or LA.",
-      "Responsibilities: Proactively manage and deepen relationships with existing advertising partners, both with agencies and directly with…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8244090",
-    "posted_at": "2026-12-31T00:21:00Z"
-  },
-  {
-    "id": "gh-reddit-8444258",
-    "title": "Client Account Manager, Large Customer Sales (Tech)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Please note that this role is required to be based in person in New York or San Francisco",
-      "Responsibilities: Collaborate closely with Client Partners to meet and exceed your clients’ marketing goals Proactively manage and deepen…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8444258",
-    "posted_at": "2026-12-31T00:20:58Z"
-  },
-  {
-    "id": "gh-reddit-8396679",
-    "title": "Lead Client Partner, Large Customer Sales (Tech / AI)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "This role is required to be based in person in San Francisco.",
-      "Responsibilities: Proactively manage and deepen relationships with existing advertising partners, both with agencies and directly with…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8396679",
-    "posted_at": "2026-12-31T00:20:58Z"
-  },
-  {
-    "id": "gh-reddit-8293700",
-    "title": "Senior Client Partner, Mid-Market Sales (Signature Goods)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Please note that this role is required to work in-person from our SF office 1-2 days per week.",
-      "Core Responsibilities: Collaborate with existing clients to deliver Reddit solutions that help achieve those customers’ marketing and…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8293700",
-    "posted_at": "2026-12-31T00:20:13Z"
-  },
-  {
-    "id": "gh-reddit-8329278",
-    "title": "Client Account Manager, Startups",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Please note that this role is required to work in person from our San Francisco office 1-2 days per week.",
-      "Qualifications: 4-7 years of experience in client success, account management, media planning, or strategy within digital advertising…",
-      "Experience managing or contributing to revenue targets through client expansion, upsell, or portfolio growth.",
-      "Experience developing structured test-and-learn plans and optimizing campaigns against measurable business or lower-funnel conversion goals.",
-      "Strong analytical and communication skills, including proficiency in Excel or Google Sheets and the ability to turn campaign data into…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8329278",
-    "posted_at": "2026-12-31T00:17:18Z"
-  },
-  {
-    "id": "gh-reddit-8429734",
-    "title": "Director, Mid-Market Sales (B2B Services)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Please note that this role is required to be based in-person from either our New York or San Francisco office.",
-      "You’ll be responsible for: Recruiting, training, and leading an org of top-of-industry Sales Managers, Same Store Growth Client Partners…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8429734",
-    "posted_at": "2026-12-31T00:17:18Z"
-  },
-  {
-    "id": "gh-reddit-8429757",
-    "title": "Director, Mid-Market Sales (Signature Goods)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "You’ll be responsible for: Recruiting, training, and leading an org of top-of-industry Sales Managers, Client Partners, Client Account…",
-      "Ability to forecast critical business needs, look around corners, unblock barriers to success, and influence at all levels Experience…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8429757",
-    "posted_at": "2026-12-31T00:17:18Z"
-  },
-  {
-    "id": "gh-reddit-8114666",
-    "title": "Client Partner, Startups",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Please note that this role is required to work in-person from our SF office 1-2 days per week.",
-      "Qualifications: 4-7 years of experience in digital media with at least 1-3 years of experience in sales Track record of personally sourcing…",
-      "Experience selling lower-funnel digital advertising or marketing solutions tied to measurable conversion goals Knowledge of social and…",
-      "BA / BS degree or equivalent work experience Preferred Experience: Experience selling to B2B companies, working at a startup, or partnering…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8114666",
-    "posted_at": "2026-12-31T00:17:16Z"
-  },
-  {
-    "id": "gh-reddit-8441025",
-    "title": "Senior Client Account Executive, Mid-Market Sales (Signature Goods)",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Please note that this role is required to work in person from our San Francisco office 1–2 days per week.",
-      "Proactively share best practices and learnings across the broader team Leverage your sales expertise to mentor other Account Executives on…",
-      "Excellent communication skills - written, verbal, and visual - with a strong ability to craft and present narratives that drive action.",
-      "Proficiency in Excel/Google Sheets and strong understanding of performance measurement and attribution.",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8441025",
-    "posted_at": "2026-12-31T00:17:16Z"
-  },
-  {
-    "id": "gh-reddit-8196990",
-    "title": "Senior Client Partner, Startups",
-    "company": "Reddit",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet.",
-    "requirements": [
-      "Please note that this role is required to work in-person from our SF office 1-2 days per week.",
-      "Qualifications: 8-12 years of experience in digital media with at least 4-7 years of experience in sales Track record of personally…",
-      "Experience selling lower-funnel digital advertising or marketing solutions tied to measurable conversion goals Knowledge of social and…",
-      "BA / BS degree or equivalent work experience Preferred Experience: Experience selling to B2B companies, working at a startup, or partnering…",
-      "Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8196990",
-    "posted_at": "2026-12-31T00:17:16Z"
-  },
-  {
-    "id": "gh-oscar-8407160",
-    "title": "Senior User Experience Researcher",
-    "company": "Oscar Health",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "We're hiring a Senior User Experience Researcher to join our Insights & Analytics team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members.",
-    "requirements": [
-      "We're hiring a Senior User Experience Researcher to join our Insights & Analytics team.",
-      "About the role: Oscar is building a centralized Insights and Analytics function within Technology, bringing together User Experience…",
-      "Success requires comfort with ambiguity, a clear research point of view, and the ability to connect human insights to business needs.",
-      "You will report into the Associate Director, User Experience Research.",
-      "Use AI-enabled tools thoughtfully to accelerate research planning, analysis, synthesis, and knowledge reuse while upholding rigor, privacy…"
-    ],
-    "apply_url": "https://oscarhealth.com/careers/jobs?gh_jid=8407160",
-    "posted_at": "2026-12-31T00:04:54Z"
-  },
-  {
-    "id": "gh-oscar-8429971",
-    "title": "Senior Product Designer, Design Systems",
-    "company": "Oscar Health",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "We're hiring a Senior Product Designer to join our Product Design team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members.",
-    "requirements": [
-      "Requirements: 6+ years in product or UX design or a related field, including substantial work on design systems or shared product…",
-      "Experience using research and feedback to set priorities, explain tradeoffs, and bring teams with different needs together around a plan.",
-      "Bonus points: Experience with React, MUI, or a comparable frontend component framework.",
-      "Experience designing data-rich applications or software for operational teams.",
-      "Experience building design guidance, tooling, or automated quality checks for teams or AI agents."
-    ],
-    "apply_url": "https://oscarhealth.com/careers/jobs?gh_jid=8429971",
-    "posted_at": "2026-12-31T00:01:24Z"
-  },
-  {
-    "id": "gh-newlimit-6310070004",
-    "title": "Director, Quality",
-    "company": "NewLimit",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About NewLimit NewLimit is a biotechnology company working to radically extend human healthspan. We’re developing medicines to treat age-related diseases by reprogramming the epigenome, a new therapeutic mechanism to restore regenerative potential in aged and diseased cells.",
-    "requirements": [
-      "Own batch disposition for clinical supply, including certificate of analysis review, release of material for clinical use and coordination…",
-      "Requirements Bachelor’s degree in a scientific or engineering field with 10+ years of biotech or pharma experience, and 5+ years of…",
-      "Experience building a QMS from the ground up.",
-      "Deep GMP quality operations experience for biologics or nucleic-acid products.",
-      "Deep knowledge of global GMP regulations and guidance (FDA, EMA, ICH)."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newlimit/jobs/6310070004",
-    "posted_at": "2026-12-30T23:51:37Z"
-  },
-  {
-    "id": "gh-pallet-5294958007",
-    "title": "Strategic Partnerships Lead",
-    "company": "Pallet",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Pallet Pallet is building AI Agents to transform the physical economy, a $12 trillion global TAM. We’ve raised $50M from top investors, including General Catalyst, Bessemer Venture Partners, and Bain Capital Ventures.",
-    "requirements": [
-      "Join a well-funded, high-growth startup on the path to IPO ($50M raised, 700% revenue growth in 2 years, targeting a $6T market) Work…",
-      "Why this role is different Our first dedicated partnerships hire in the US, at an applied AI company A seat across from CEOs as they decide…",
-      "Final compensation will be determined based on a combination of factors, including experience, qualifications, and location.",
-      "We will reasonably accommodate qualified individuals with a disability during the application process and throughout employment as required…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/pallet/jobs/5294958007",
-    "posted_at": "2026-12-30T23:48:17Z"
-  },
-  {
-    "id": "ashby-nabihealth-51458909-9e32-4e98-a9d7-bb4adcd844a0",
-    "title": "Part-Time Registered Dietitian",
-    "company": "Nabihealth",
-    "city": "San Francisco, CA",
-    "job_type": "Part-time",
-    "summary": "Location: Remote, United States Hours: Part-time (20 hours of weekly availability across 3 or more days). Looking for full-time?",
-    "requirements": [
-      "WHAT YOU’LL DO - Provide virtual, 1:1 nutrition counseling and evidence-based Medical Nutrition Therapy to adolescents and/or adults with…",
-      "Pay within the range depends on outpatient counseling and clinical specialty experience.",
-      "https://jobs.ashbyhq.com/nabihealth/714e5fa6-4f49-419c-9241-d5c8ce98c05b Compensation: $45–$65 per hour.* ABOUT NABI At Nabi…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/nabihealth/51458909-9e32-4e98-a9d7-bb4adcd844a0",
-    "posted_at": "2026-12-30T23:46:12Z"
-  },
-  {
-    "id": "gh-sigmacomputing-8247068003",
-    "title": "Recruiter, EPD & Emerging Talent",
-    "company": "Sigma Computing",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About us: Sigma is the AI Apps and agentic analytics platform built on the cloud data warehouse. Business and technical teams use Sigma to explore live data, build intelligent applications, and automate critical workflows all without moving data or breaking governance.",
-    "requirements": [
-      "Give every candidate a clear, timely, and warm experience at each stage.",
-      "Compensation may vary outside this range depending on a candidate's qualifications, skills, competencies, and experience.",
-      "We look forward to learning how your experience can enable all of us to grow."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8247068003",
-    "posted_at": "2026-12-30T23:37:03Z"
-  },
-  {
-    "id": "ashby-fieldguide-27f95779-06f6-4723-bd3e-e1ccc7c02170",
-    "title": "Senior Technical Sourcer",
-    "company": "Fieldguide",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets by augmenting the work of assurance and audit practitioners with AI agents. The value we bring firms: Expertise, amplified.",
-    "requirements": [
-      "We are headquarteredbased in San Francisco and operate globally and have raised over $125M+ in venture funding from top Silicon Valley…",
-      "We are the leading transformation partner for agentic audit and advisory with more than 50% of the top 100 CPA firms as customers…",
-      "We save up to 75% of time on manual tasks and unlock over 4x capacity for audit practitioners, helping provide the work-life balance that…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/fieldguide/27f95779-06f6-4723-bd3e-e1ccc7c02170",
-    "posted_at": "2026-12-30T23:32:13Z"
-  },
-  {
-    "id": "gh-tippingpointcommunity-8580777002",
-    "title": "Technology Director",
-    "company": "Tipping Point Community",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Tipping Point Tipping Point finds, funds, and strengthens the most promising poverty-fighting solutions so one day everyone in the Bay Area can prosper. Since 2005, Tipping Point has invested $510 million in the community to support organizations, advance policies, and develop new ideas to…",
-    "requirements": [
-      "Qualifications In addition to our core values, Tipping Point staff exhibit four core competencies: flexibility, exceptional communication…",
-      "Additionally, the Strategic Technology Director must have: Deep knowledge of emerging technologies, enterprise systems, cybersecurity, data…",
-      "Demonstrated technical proficiency with platforms and tools such as Salesforce Administration, Tableau, Python, Stata, Box, Klaviyo, and…",
-      "Proven ability to develop and execute forward-looking technology strategies that align systems, infrastructure, data, and operations with…",
-      "Strong strategic and systems-thinking skills, including the ability to anticipate trends, simplify complex challenges, and translate vision…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tippingpointcommunity/jobs/8580777002",
-    "posted_at": "2026-12-30T23:25:26Z"
-  },
-  {
-    "id": "ashby-nabihealth-4dc790fa-682d-4158-8eb0-dd0260735776",
-    "title": "Registered Dietitian",
-    "company": "Nabihealth",
-    "city": "San Francisco, CA",
-    "job_type": "Part-time",
-    "summary": "Location: Remote, United States Hours: Full-time (30–35 hours/week). Looking for part-time?",
-    "requirements": [
-      "WHAT YOU’LL DO - Provide virtual, 1:1 nutrition counseling and evidence-based Medical Nutrition Therapy to adolescents and/or adults with…",
-      "https://jobs.ashbyhq.com/nabihealth/f2a9639e-fd77-4058-9402-d10f126cd96b Compensation: $62,400–$88,400* ABOUT NABI At Nabi…",
-      "We support patients with a wide range of nutrition needs."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/nabihealth/4dc790fa-682d-4158-8eb0-dd0260735776",
-    "posted_at": "2026-12-30T23:21:58Z"
-  },
-  {
-    "id": "gh-sigmacomputing-8246918003",
-    "title": "Lead Recruiting Coordinator",
-    "company": "Sigma Computing",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About us: Sigma is the AI Apps and agentic analytics platform built on the cloud data warehouse. Business and technical teams use Sigma to explore live data, build intelligent applications, and automate critical workflows all without moving data or breaking governance.",
-    "requirements": [
-      "What you'll own Talent operations and systems Own our ATS and scheduling stack (Greenhouse and GoodTime today): configuration, custom…",
-      "What you'll bring 6+ years in talent acquisition, with deep experience in coordination and TA operations Hands-on Greenhouse administration…",
-      "Compensation may vary outside this range depending on a candidate's qualifications, skills, competencies, and experience.",
-      "We look forward to learning how your experience can enable all of us to grow."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8246918003",
-    "posted_at": "2026-12-30T23:18:46Z"
-  },
-  {
-    "id": "gh-impinjexternal-4757007005",
-    "title": "Senior Director, Product Marketing",
-    "company": "Impinj",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Impinj delivers the Physical Intelligence that connects the physical world to the AI-powered digital world, fueling automated workflows and improving consumer experiences. From retail merchandise and groceries to packages and shipping pallets, Impinj products and solutions identify and track tens…",
-    "requirements": [
-      "What You Will Do: Define and implement product marketing initiatives to support key performance indicators and revenue goals for the Impinj…",
-      "Individual base pay depends on various factors such as complexity and responsibility of role, job duties, requirements, and relevant…",
-      "We may require additional documentation related to national identity to determine whether an export compliance license is required for any…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/impinjexternal/jobs/4757007005",
-    "posted_at": "2026-12-30T23:04:59Z"
-  },
-  {
-    "id": "gh-veranahealth-8575033002",
-    "title": "Senior Director, Data Development",
-    "company": "Verana Health",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Verana Health, a digital health company that delivers quality drug lifecycle and medical practice insights from an exclusive real-world data network, recently secured a $150 million Series E led by Johnson & Johnson Innovation – JJDC, Inc. (JJDC) and Novo Growth, the growth-stage investment arm of…",
-    "requirements": [
-      "All employees are required to have permanent residency in one of these states.",
-      "Candidates must be legally authorized to work in the United States.",
-      "*Applicants must be authorized to work for any employer in the U.S.",
-      "Lead a team developing and operationalizing machine learning solutions for structured and unstructured healthcare data, including clinical…",
-      "Here at Verana, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/veranahealth/jobs/8575033002",
-    "posted_at": "2026-12-30T22:58:56Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6223647004",
-    "title": "Senior Electrical Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Success depends on sound engineering judgment, hands-on lab validation skills, and the ability to resolve ambiguous system-level trade-offs…",
-      "Essential Duties and Responsibilities Own low-voltage (LV) electrical system architecture for power electronics products, including the…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills.",
-      "Compensation will be commensurate with experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6223647004?gh_jid=6223647004",
-    "posted_at": "2026-12-30T22:30:46Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6117129004",
-    "title": "Staff Mechanical Design Engineer, Big Machines",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "You work from first principles when there is no precedent to lean on, run your own analysis, and you hold a high standard for detail…",
-      "Responsibilities Own the design, build, and commissioning of low-volume, custom integrated machines Perform engineering hand calculations…",
-      "Actual compensation may vary based on a variety of factors, including experience, education, and skills.",
-      "Compensation will be commensurate with experience."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6117129004?gh_jid=6117129004",
-    "posted_at": "2026-12-30T22:30:37Z"
-  },
-  {
-    "id": "gh-okx-8231765003",
-    "title": "Compliance Analyst, Market Surveillance",
-    "company": "OKX",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps).",
-    "requirements": [
-      "Use data, research, and analytical skills to conduct both quantitative and qualitative assessments.",
-      "What We Look For In You BA/BS in a related technical field or equivalent practical experience.",
-      "2-3 years of experience in market surveillance, trade surveillance, or closely related field.",
-      "Knowledge of market structure and order-book dynamics.",
-      "Working knowledge of relevant regulatory and compliance requirements."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8231765003",
-    "posted_at": "2026-12-30T22:24:05Z"
-  },
-  {
-    "id": "ashby-higgsfieldai-196e2912-c761-48a8-a5fa-bd57d901d29f",
-    "title": "Manager, Treasury Operations",
-    "company": "Higgsfieldai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Why work at Higgsfield AI? Higgsfield AI is the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 30M+ users worldwide, 6M+ generations per day, and powering 390 of Fortune 500 brands.",
-    "requirements": [
-      "We're building at the absolute frontier of AI-powered video creation and next-generation creative tools.",
-      "Joining Higgsfield means becoming part of a high-impact team shaping the future of AI-native experiences, at a company that isn't just…",
-      "About the role: Higgsfield moves a large volume of money every day across several legal entities, banks, payment processors, and currencies."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/higgsfieldai/196e2912-c761-48a8-a5fa-bd57d901d29f",
-    "posted_at": "2026-12-30T22:22:54Z"
-  },
-  {
-    "id": "ashby-higgsfieldai-3d6ecf52-387c-47fc-bfd2-9df89a5061b6",
-    "title": "Manager, Global Indirect Tax",
-    "company": "Higgsfieldai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Why work at Higgsfield AI? Higgsfield AI is the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 30M+ users worldwide, 6M+ generations per day, and powering 390 of Fortune 500 brands.",
-    "requirements": [
-      "We're building at the absolute frontier of AI-powered video creation and next-generation creative tools.",
-      "Joining Higgsfield means becoming part of a high-impact team shaping the future of AI-native experiences, at a company that isn't just…",
-      "About the role: We sell subscriptions and credits to creators and businesses around the world."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/higgsfieldai/3d6ecf52-387c-47fc-bfd2-9df89a5061b6",
-    "posted_at": "2026-12-30T22:19:00Z"
-  },
-  {
-    "id": "gh-newlimit-6309965004",
-    "title": "Scientific Data Engineer",
-    "company": "NewLimit",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About NewLimit NewLimit is a biotechnology company working to radically extend human healthspan. We’re developing medicines to treat age-related diseases by reprogramming the epigenome, a new therapeutic mechanism to restore regenerative potential in aged and diseased cells.",
-    "requirements": [
-      "We expect roughly 2+ years of relevant experience and welcome equivalent work in a research or regulatory setting.",
-      "You write tested Python and SQL, design relational schemas and have experience building reliable data pipelines using APIs, cloud object…",
-      "Nice to haves Hands-on experience with lab instruments, ELNs, LIMS, assay data or genomics.",
-      "Experience with AWS S3, Notion or Google Workspace APIs, workflow orchestration or lightweight web apps.",
-      "Experience with manufacturing or analytical data, versioned research records, CRO or clinical transfers, or quality systems."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/newlimit/jobs/6309965004",
-    "posted_at": "2026-12-30T21:57:54Z"
-  },
-  {
-    "id": "ashby-serval-6b7eeafd-aa6e-4386-a085-675c5e24753c",
-    "title": "Founding Demo Architect",
-    "company": "Serval",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "WHO WE ARE Serval http://serval.com/ is the AI-native enterprise service management platform that automates the work legacy IT service management tools only track. Our AI agents build the automations that power employee support, then resolve requests against them instantly—helping teams across IT…",
-    "requirements": [
-      "Companies including Fox, Live Nation, Notion, Ramp, and Lucid Motors run on Serval.",
-      "Headquartered in San Francisco, we’ve raised $277 million from investors including Sequoia Capital, Redpoint Ventures, First Round, General…",
-      "We’re building a team that moves quickly, takes ownership, and wants to make a meaningful impact on how the world’s largest organizations…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/Serval/6b7eeafd-aa6e-4386-a085-675c5e24753c",
-    "posted_at": "2026-12-30T21:54:15Z"
-  },
-  {
-    "id": "gh-redwoodmaterials-6220901004",
-    "title": "Senior Power Electronics Engineer, Energy Storage",
-    "company": "Redwood Materials",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Redwood Materials Redwood Materials was founded in 2017 by JB Straubel, co-founder and former CTO of Tesla, on a simple but radical idea: the critical minerals powering the energy transition already exist. They just need to come back.",
-    "requirements": [
-      "On the energy side, Redwood has deployed the largest second-life battery project in the world, delivering power to AI data centers in…",
-      "Success depends on sound engineering judgment, hands-on lab validation skills, and the ability to resolve ambiguous technical trade-offs…",
-      "Collaborate with cross-functional teams (Mechanical, Controls/Firmware, Supply Chain, Manufacturing, Compliance) to define requirements…",
-      "2-4 years of experience in electrical engineering, with a strong focus on power conversion or energy storage products, ideally for mass…",
-      "Hands-on experience in high-voltage (up to 1.5kVdc and 800Vac) hardware design."
-    ],
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6220901004?gh_jid=6220901004",
-    "posted_at": "2026-12-30T21:45:54Z"
-  },
-  {
-    "id": "ashby-sydecar-bb71c5fa-178f-4931-aea7-9a19dda409b0",
-    "title": "Deal Operations Consultant",
-    "company": "Sydecar",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT US Sydecar is on a mission to transform the world of private markets. Our goal is to make these markets more accessible, transparent, and liquid, and we're achieving this by revolutionizing the way investment vehicles are created and executed.",
-    "requirements": [
-      "We're dedicated to simplifying and standardizing the private investing experience, empowering capital allocators to discover and support…",
-      "At Sydecar, we're not just a platform; we're a trusted partner in venture capital.",
-      "Our platform is designed with ease and efficiency in mind."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/sydecar/bb71c5fa-178f-4931-aea7-9a19dda409b0",
-    "posted_at": "2026-12-30T21:43:52Z"
-  },
-  {
-    "id": "gh-klaviyo-8215639003",
-    "title": "Value Consultant",
-    "company": "Klaviyo",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job…",
-    "requirements": [
-      "You'll translate complex platform capabilities into quantifiable value-led solutions, backed by scalable tooling and financial models that…",
-      "What makes someone successful in this role is defined by the ability to drive scalable adoption of value tooling across the organization.",
-      "Where time is spent 35% AI-enabled tooling and financial models: ROI and TCO models, calculators, and AI tooling built for field adoption…",
-      "The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant…"
-    ],
-    "apply_url": "https://www.klaviyo.com/careers/jobs/8215639003?gh_jid=8215639003",
-    "posted_at": "2026-12-30T21:43:35Z"
-  },
-  {
-    "id": "ashby-fieldguide-deadf4a3-0a6d-413e-b975-19699f964669",
-    "title": "Program Manager",
-    "company": "Fieldguide",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets by augmenting the work of assurance and audit practitioners with AI agents. The value we bring firms: Expertise, amplified.",
-    "requirements": [
-      "Up to 25% travel required.",
-      "We are headquarteredbased in San Francisco and operate globally and have raised over $125M+ in venture funding from top Silicon Valley…",
-      "We are the leading transformation partner for agentic audit and advisory with more than 50% of the top 100 CPA firms as customers…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669",
-    "posted_at": "2026-12-30T21:28:40Z"
-  },
-  {
-    "id": "ashby-socure-270785c5-e75c-4761-87ac-5e14b146ddb1",
-    "title": "GTM Lead",
-    "company": "Socure",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.",
-    "requirements": [
-      "Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.",
-      "We hire people who want high ownership and real impact.",
-      "You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/socure/270785c5-e75c-4761-87ac-5e14b146ddb1",
-    "posted_at": "2026-12-30T21:26:55Z"
-  },
-  {
-    "id": "gh-lyft-9001162002",
-    "title": "Director, Chief of Staff, Chief People Officer",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Lyft’s mission is to serve and connect. Our strategy is to move Lyft up, out, and forward while continuing to perform with excellence in the business we run today.",
-    "requirements": [
-      "What you'll do Executive partnership & decision support Serve as a strategic thought partner and sounding board for the CPO on people…",
-      "You have a track record of earning and keeping trust with sensitive people information at the highest levels You care about people and the…",
-      "Total compensation is dependent on a variety of factors, including qualifications, experience, and geographic location."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/9001162002?gh_jid=9001162002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8971779002",
-    "title": "Senior Product Manager, Customer Care Platform & Data",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "We are looking for product managers who bring exceptional creative and analytical skills to drive forward a best in class product.",
-      "Every great support experience depends on the person behind it having the right tools, context, and intelligence to solve the problem in…",
-      "Responsibilities: Own the vision, strategy, and multi-quarter roadmap for Lyft's agent platform and the data that powers customer care &…",
-      "Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8916924002",
-    "title": "Senior Product Manager, Rider ML/AI",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "Responsibilities: Define, own and be responsible for the roadmap of applied ML and AI products in every screen of the Rider Application…",
-      "Ideally the applications are consumer facing and involve UI interactions with users Experience in managing (from product perspective) a…",
-      "Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8916924002?gh_jid=8916924002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8985681002",
-    "title": "Senior Product Manager, Rider Products & Experience",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "The Rider org is responsible for the Lyft consumer experience you know and love.",
-      "Within Rider, we're hiring a Senior Product Manager on Core Offerings, which is responsible for growing Lyft's ride mode portfolio and…",
-      "Experience: 5+ years in product management or equivalent experience leading consumer products.",
-      "Experience in marketplaces, transportation, or managing product portfolios.",
-      "Strong commercial judgment, including experience with packaging, pricing inputs, or unit economics."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8927263002",
-    "title": "Senior Software Engineer, Forecasting & Real-Time Optimization",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "The Forecasting and Real-Time Optimization Platform (FORTOP) team in Lyft’s Rideshare Experience & Marketplace (REM) org provides reliable…",
-      "Grow the team: Mentor engineers, take part in hiring and onboarding, and share knowledge through design docs, runbooks, and tech talks.",
-      "Experience: 5+ years of software engineering industry experience, including building and operating backend or data systems in production…",
-      "Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927263002?gh_jid=8927263002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8445493002",
-    "title": "Senior Software Engineer, Lyft Business",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "Responsibilities: Write well-crafted, well-tested, readable, maintainable code Have the ability to explain the various trade offs made in…",
-      "Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location.",
-      "Lyft is looking for an experienced Backend Engineer from a scope of disciplines."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8445493002?gh_jid=8445493002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8979067002",
-    "title": "Senior Software Engineer, Rider",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "The Rider organization is focused on building a seamless, best-in-class rideshare experience for riders.",
-      "As a Senior Software Engineer on the Rider Team, you will work hand in hand with various teams across Lyft, fostering collaboration, and…",
-      "Responsibilities: Write well-crafted, well-tested, readable, maintainable code Participate in code reviews to ensure code quality and…",
-      "Identify, triage, debug and resolve issues/bugs across our various applications and platforms Have the ability to explain the various trade…",
-      "Partner with product managers, designers, data scientists and other engineering teams to build complex features and products from idea to…"
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8988738002",
-    "title": "Staff Data Scientist, Rider Experience",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "Responsibilities: Set the science vision and multi-quarter roadmap for rider growth, retention, and lifecycle problem areas, and align it…",
-      "in Statistics, Economics, Operations Research, Computer Science, Applied Mathematics, or another quantitative field 7+ years of industry…",
-      "Deep expertise in causal inference and experimentation, including experimental design, heterogeneous treatment effects, and…",
-      "Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8614717002",
-    "title": "Staff Product Manager, Core Rider",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "We are looking for product managers who bring exceptional creative and analytical skills to drive forward a best in class product.",
-      "This team spans the entire consumer journey across the request and purchase flows, search, pickups and dropoffs, the post-match experience…",
-      "As a Staff Product Manager on the Core Rider team, you’ll lead a large cross-functional team to build the rider “journey” (anything that…",
-      "You’ll also be responsible for how this “golden path” experience extends to serve AVs and segments of interest – owning targeted…",
-      "This represents a large percentage of the core Lyft rider experience used by millions of people every day."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8614717002?gh_jid=8614717002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8917426002",
-    "title": "Staff Product Manager I, Base Pricing",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "We are looking for product managers who bring exceptional creative, strategic, and analytical skills to drive forward a best in class…",
-      "Experience: 8+ years of product management or relevant experience, with significant time spent on algorithmic, data-driven, pricing, or…",
-      "Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8917426002?gh_jid=8917426002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "gh-lyft-8927801002",
-    "title": "SVP, Chief Communications Officer",
-    "company": "Lyft",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.",
-    "requirements": [
-      "Shape Lyft’s policy and social impact narrative in partnership with Policy teams, supporting the company’s positions with regulators…",
-      "Total compensation is dependent on a variety of factors, including qualifications, experience, and geographic location.",
-      "Lyft is becoming a global hybrid transportation platform."
-    ],
-    "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927801002?gh_jid=8927801002",
-    "posted_at": "2026-12-30T21:24:39Z"
-  },
-  {
-    "id": "ashby-bland-1dccae4d-33aa-48d4-af15-eb29829c11b9",
-    "title": "Internal Platform Engineer",
-    "company": "Bland",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "ABOUT BLAND At Bland http://Bland.com, our goal is to empower enterprises to make AI-phone agents at scale. Based out of San Francisco, we're a quickly growing team striving to change the way customers interact with businesses.",
-    "requirements": [
-      "We've raised $100 million from Silicon Valley's finest; including Emergence Capital, Scale Venture Partners, YC, the founders of Twilio…",
-      "The Internal Platform Team builds the systems Bland runs on: revenue, finance, HR, security, and operations.",
-      "We've already shipped internal apps for billing, commissions, sales reporting, and marketing attribution."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9",
-    "posted_at": "2026-12-30T21:23:05Z"
-  },
-  {
-    "id": "ashby-moderntreasury-9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
-    "title": "Engineering Manager",
-    "company": "Moderntreasury",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "OVERVIEW This position is based out of our San Francisco office. We're looking for an Engineering Manager to lead our Trust team in building onboarding workflows and our risk platform.",
-    "requirements": [
-      "You'll balance a smooth onboarding experience for good customers with the controls needed to identify risk, support compliance, and keep…",
-      "WHAT YOU’LL DO - Manage and grow a team of full-stack engineers: 1:1s, career development, mentorship - Own delivery and quality for a core…",
-      "You'll set direction with Product and act as a player-coach, helping the team deliver experiences that enable customers to move money…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
-    "posted_at": "2026-12-30T21:21:33Z"
-  },
-  {
-    "id": "gh-formic-4730086006",
-    "title": "AI Technical Program Manager",
-    "company": "Formic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive.",
-    "requirements": [
-      "In this role, you will: Build and maintain internal applications, AI-powered tools, automations, and integrations that solve problems…",
-      "You can understand what users need, distinguish symptoms from underlying problems, and prioritize work based on impact Comfort working…",
-      "Experience working in a startup or small technical team where you've had substantial ownership.",
-      "Final offers are customized based on experience, geographic location, market considerations, and a candidate’s preferred balance of cash…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/formic/jobs/4730086006",
-    "posted_at": "2026-12-30T21:19:58Z"
-  },
-  {
-    "id": "gh-coreweave-4730698006",
-    "title": "Senior Technical Program Manager - Security Engineering IAM",
-    "company": "CoreWeave",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence.",
-    "requirements": [
-      "You’ll also run related trust and identity programs, including service-to-service authentication, certificate and PKI services, and secrets…",
-      "About the role: Own the end-to-end program to deploy SPIFFE/SPIRE across CoreWeave, from architecture decisions and phased rollout to…",
-      "The starting salary will be determined based on job-related knowledge, skills, experience, and market location.",
-      "These include: Medical, dental, and vision insurance - 100% paid for by CoreWeave Company-paid Life Insurance Voluntary supplemental life…"
-    ],
-    "apply_url": "https://coreweave.com/careers/job?4730698006&board=coreweave&gh_jid=4730698006",
-    "posted_at": "2026-12-30T21:12:51Z"
-  },
-  {
-    "id": "gh-formic-4733081006",
-    "title": "AI Product Manager",
-    "company": "Formic",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive.",
-    "requirements": [
-      "In this role, you will: Build and maintain internal applications, AI-powered tools, automations, and integrations that solve problems…",
-      "You can understand what users need, distinguish symptoms from underlying problems, and prioritize work based on impact Comfort working…",
-      "Experience working in a startup or small technical team where you've had substantial ownership.",
-      "Final offers are customized based on experience, geographic location, market considerations, and a candidate’s preferred balance of cash…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/formic/jobs/4733081006",
-    "posted_at": "2026-12-30T21:11:09Z"
-  },
-  {
-    "id": "ashby-sieve-e7073694-b2de-4dd1-bcc7-e78ba942d638",
-    "title": "Member of Technical Staff, Internal Platform",
-    "company": "Sieve",
-    "city": "San Francisco, CA",
-    "job_type": "Internship",
-    "summary": "ABOUT US Sieve is a multimodal data lab building training datasets and evaluation environments for frontier AI across audiovisual modeling, robotics, and multimodal interaction. We combine exabyte-scale data infrastructure, global data collection operations, and multimodal research to help machines…",
-    "requirements": [
-      "We're a team of about 45 people working with leading AI labs.",
-      "Our investors include Matrix Partners https://matrix.vc/, Swift Ventures https://swift.vc/, Y Combinator https://www.ycombinator.com/, and…",
-      "WHY NOW We process petabytes of multimodal data and run millions of jobs a day."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638",
-    "posted_at": "2026-12-30T21:10:27Z"
-  },
-  {
-    "id": "gh-flex-4767626005",
-    "title": "Senior Director, Strategic Finance",
-    "company": "Flex",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and…",
-    "requirements": [
-      "What You’ll Do Leadership & Partnership Serve as the CFO’s senior deputy and thought partner on all aspects of strategic and operational…",
-      "That work brings together people with different perspectives who challenge the status quo and take ownership of solving difficult problems.",
-      "For you, that means doing the best work of your career next to people who make you better, and together bringing ideas to life that make a…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/flex/jobs/4767626005",
-    "posted_at": "2026-12-30T20:50:15Z"
-  },
-  {
-    "id": "ashby-eightsleep-e23f8002-ffc8-49b6-b44e-2f14f27b6159",
-    "title": "Data Engineer",
-    "company": "Eightsleep",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "JOIN THE SLEEP FITNESS MOVEMENT At Eight Sleep, we’re on a mission to fuel human potential through optimal sleep. As the world’s first sleep fitness company, we’re redefining what it means to be well-rested and building the most advanced hardware, software, and AI technology to make it possible.",
-    "requirements": [
-      "Our products power peak mental, physical, and emotional performance by transforming every night of sleep into a personalized, data-driven…",
-      "We are trusted by high performers, professional athletes, and health-conscious consumers in over 30 countries worldwide.",
-      "Recognized as one of Fast Company's Most Innovative Companies in 2019, 2022, and 2023, and twice named to TIME's “Best Inventions of the…"
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159",
-    "posted_at": "2026-12-30T20:48:53Z"
-  },
-  {
-    "id": "gh-sweetgreen-8009142",
-    "title": "Restaurant General Manager",
-    "company": "sweetgreen",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "A Healthier Future Starts With You As a Head Coach (General Manager), you're the leader, strategist, and mentor of your store. You'll inspire your team, drive operational excellence, and deliver exceptional guest experiences using data-driven insights to build healthier communities through real…",
-    "requirements": [
-      "Customer Experience: Deliver clean, hospitable, and brand-aligned experiences, acting on guest metrics and making data-informed business…",
-      "What Makes You Stand Out Experience in high-volume, fast-paced restaurants.",
-      "Hands-on experience with local, organic, and sustainable products ServSafe Manager or Regional Manager Food Safety Certification Tech-savvy…",
-      "3+ years in food service, with at least 2 years in hands-on management Experience hiring, developing, training, and motivating team members…",
-      "Salary range for this role: Starting salary range based on experience $80,000 — $100,000 USD Sweetgreen provides equal opportunities for…"
-    ],
-    "apply_url": "https://careers.sweetgreen.com/jobs/8009142?gh_jid=8009142",
-    "posted_at": "2026-12-30T20:43:26Z"
-  },
-  {
-    "id": "lever-windfalldata-dc8be59e-c9ab-4a83-8b5f-19b06bdda7e9",
-    "title": "Senior Data Analyst",
-    "company": "Windfalldata",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "Windfall helps organizations find and engage the people who matter most to them, from national nonprofits working to beat their fundraising goals to major brands in financial services, retail, and hospitality looking for more return on every marketing dollar. As a Senior Data Analyst, you'll dig…",
-    "requirements": [
-      "You'll work alongside a talented team of Analysts, Data Scientists, and Engineers, sharpen your skills on complex problems, and help shape…",
-      "Because data is our product, your analysis feeds directly into what we build and sell.",
-      "We’re on a mission to change how organizations perceive and use people data."
-    ],
-    "apply_url": "https://jobs.lever.co/windfalldata/dc8be59e-c9ab-4a83-8b5f-19b06bdda7e9",
-    "posted_at": "2026-12-30T20:39:45Z"
-  },
-  {
-    "id": "ashby-liquid-ai-2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e",
-    "title": "Member of Technical Staff - Distributed ML Systems & Algorithms",
-    "company": "Liquid Ai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT LIQUID AI Spun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, with low latency, minimal memory use, privacy, and reliability. We release our foundation models as open weights and…",
-    "requirements": [
-      "THE OPPORTUNITY We are hiring engineers and researchers to build the distributed systems behind Liquid Foundation Models, and to develop…",
-      "The role spans pre-training, post-training, and inference.",
-      "At scale, the systems problem and the algorithm problem are often the same problem."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/liquid-ai/2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e",
-    "posted_at": "2026-12-30T20:25:59Z"
-  },
-  {
-    "id": "ashby-liquid-ai-a596c7da-bfbe-4d6e-a469-dc346c977738",
-    "title": "Member of Technical Staff - Compute Infrastructure & Security",
-    "company": "Liquid Ai",
-    "city": "San Francisco, CA",
-    "job_type": "Full-time",
-    "summary": "ABOUT LIQUID AI Spun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, with low latency, minimal memory use, privacy, and reliability. We release our foundation models as open weights and…",
-    "requirements": [
-      "THE OPPORTUNITY Building Liquid Foundation Models takes two kinds of compute.",
-      "GPU clusters run training, inference, and evaluation.",
-      "Large CPU pools run the sandboxes where models execute code, use tools, and learn from the results during reinforcement learning."
-    ],
-    "apply_url": "https://jobs.ashbyhq.com/liquid-ai/a596c7da-bfbe-4d6e-a469-dc346c977738",
-    "posted_at": "2026-12-30T20:09:45Z"
-  },
-  {
-    "id": "gh-pallet-5220881007",
-    "title": "Agent Product Manager",
-    "company": "Pallet",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "About Pallet Pallet is building AI Agents to transform the physical economy, a $12 trillion global TAM. We’ve raised $50M from top investors, including General Catalyst, Bessemer Venture Partners, and Bain Capital Ventures.",
-    "requirements": [
-      "How You’ll Make an Impact Serve as the executive point of contact for customer deployments and long-term success Lead customer discovery to…",
-      "-- The estimated salary range for this role is $150,000 – $220,000, depending on experience and skill set.",
-      "Final compensation will be determined based on a combination of factors, including experience, qualifications, and location.",
-      "We will reasonably accommodate qualified individuals with a disability during the application process and throughout employment as required…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/pallet/jobs/5220881007",
-    "posted_at": "2026-12-30T20:06:16Z"
-  },
-  {
-    "id": "gh-gongio-4735667006",
-    "title": "Enterprise Revenue Architect (CSM) - Industry Expansion",
-    "company": "Gong.io",
-    "city": "San Francisco, CA",
-    "job_type": "Other",
-    "summary": "Gong is the Revenue AI company, helping revenue teams win more with less work. Powered by the world’s largest revenue graph, Gong learns from every customer interaction and connects it to what happened next.",
-    "requirements": [
-      "Delete this verbiage when complete.*** RESPONSIBILITIES Revenue Transformation Strategy: Partner with senior GTM leaders to design and…",
-      "The annual salary hiring range for this position is $128,000 - $185,000 OTE USD Compensation is based on factors unique to each candidate…",
-      "Its purpose-built agents work side by side with people: agents handle the research, outreach, and admin, while people build relationships…"
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/gongio/jobs/4735667006",
-    "posted_at": "2026-12-30T20:00:26Z"
   }
 ]
