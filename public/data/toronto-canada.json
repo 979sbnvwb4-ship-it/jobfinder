@@ -1,5 +1,31 @@
 [
   {
+    "id": "gh-databricks-5898477002",
+    "title": "Solutions Architect",
+    "company": "Databricks",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Solutions Architect position at Databricks in Toronto, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5898477002",
+    "posted_at": "2027-01-02T17:56:55Z"
+  },
+  {
+    "id": "gh-junoveterinary-5331086007",
+    "title": "Senior Full Stack Developer",
+    "company": "Juno Veterinary",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Senior Full Stack Developer position at Juno Veterinary in Toronto, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://job-boards.greenhouse.io/junoveterinary/jobs/5331086007",
+    "posted_at": "2027-01-02T14:37:18Z"
+  },
+  {
     "id": "ashby-eliseai-1a171c37-e3d9-4823-93a2-c38eb32b761d",
     "title": "Deployment Lead, Finance Transformation | Housing",
     "company": "Eliseai",
@@ -1999,6 +2025,19 @@
     "posted_at": "2026-12-29T16:31:49Z"
   },
   {
+    "id": "gh-lightmatter-5295127008",
+    "title": "Analog/Mixed Signal Architect",
+    "company": "Lightmatter",
+    "city": "Toronto, Canada",
+    "job_type": "Other",
+    "summary": "Analog/Mixed Signal Architect position at Lightmatter in Toronto, Canada. See the employer's site for full details.",
+    "requirements": [
+      "See the full job details on the employer's official site"
+    ],
+    "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5295127008?gh_jid=5295127008",
+    "posted_at": "2026-12-29T16:31:49Z"
+  },
+  {
     "id": "gh-zafinlabsamericasinc-5182812007",
     "title": "Product Engineer III",
     "company": "Zafin",
@@ -2859,48 +2898,5 @@
     ],
     "apply_url": "https://www.axiomlaw.com/careers/lawyers/available-positions/7923683002?gh_jid=7923683002",
     "posted_at": "2026-12-29T05:02:58Z"
-  },
-  {
-    "id": "gh-axiomtalentplatform-5959923002",
-    "title": "Data Privacy Lawyer",
-    "company": "Axiom Talent Platform",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Data Privacy Lawyer position at Axiom Talent Platform in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.axiomlaw.com/careers/lawyers/available-positions/5959923002?gh_jid=5959923002",
-    "posted_at": "2026-12-29T05:01:56Z"
-  },
-  {
-    "id": "gh-axiomtalentplatform-5959922002",
-    "title": "Payments Lawyer",
-    "company": "Axiom Talent Platform",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Payments Lawyer position at Axiom Talent Platform in Toronto, Canada. See the employer's site for full details.",
-    "requirements": [
-      "See the full job details on the employer's official site"
-    ],
-    "apply_url": "https://www.axiomlaw.com/careers/lawyers/available-positions/5959922002?gh_jid=5959922002",
-    "posted_at": "2026-12-29T05:01:56Z"
-  },
-  {
-    "id": "gh-tenstorrent-5319016007",
-    "title": "Lead Applied AI Engineer, Operations",
-    "company": "Tenstorrent",
-    "city": "Toronto, Canada",
-    "job_type": "Other",
-    "summary": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and…",
-    "requirements": [
-      "With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking…",
-      "We welcome candidates at various experience levels for this role.",
-      "Who You Are 4+ years building data pipelines, integrations, or internal tools that teams depend on, with strong Python and SQL.",
-      "Forward-deployed engineering experience is a plus.",
-      "Experience, skills, education, background and location all impact the actual offer made."
-    ],
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5319016007",
-    "posted_at": "2026-12-29T03:32:23Z"
   }
 ]
